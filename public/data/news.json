@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-11-28T15:10:32.166Z",
-  "lastAttemptAt": "2026-11-28T15:10:32.166Z",
+  "lastSuccessAt": "2026-11-28T15:20:30.544Z",
+  "lastAttemptAt": "2026-11-28T15:20:30.544Z",
   "aiSummary": true,
   "summaryAt": "2026-11-28T14:20:33.333Z",
   "aiError": null,
@@ -16,17 +16,19 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 9
+    "count": 10
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 26
+    "count": 28,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 11
+    "count": 11,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
@@ -66,7 +68,7 @@
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 54
+    "count": 53
    }
   ],
   "mofaLatest": [
@@ -132,6 +134,38 @@
      "reportedAt": "2026-11-28T14:56:31.000Z",
      "dateOnly": false,
      "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-down-four-houthi-missiles-coalition-says-3014357"
+    }
+   ]
+  },
+  {
+   "id": "903de8dd400d",
+   "articleIds": [
+    "4b878d28ea2f"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "사우디·후티, 서로 수도 겨냥 공격…\"리야드행 순항미사일 요격\"",
+   "titleAuto": false,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-11-28T15:20:30.544Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "뉴스1",
+     "cat": "kr",
+     "title": "사우디·후티, 서로 수도 겨냥 공격…\"리야드행 순항미사일 요격\"",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-11-28T14:29:25.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rdTNNVVZfbS14a2NRYzRwT0xRTXlzUE1EWjZlYlV5bGEtc3k4R3JGMFExWnVoMVkxR180Zkg4V3paeXlMVTItZlpjNFk4TVU3N0tfUW55ZGdGSlBqVFJWOW9R?oc=5"
     }
    ]
   },
@@ -3019,6 +3053,20 @@
     "firstSeen": 1795878047603
    },
    {
+    "id": "4b878d28ea2f",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "뉴스1",
+    "title": "사우디·후티, 서로 수도 겨냥 공격…\"리야드행 순항미사일 요격\"",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rdTNNVVZfbS14a2NRYzRwT0xRTXlzUE1EWjZlYlV5bGEtc3k4R3JGMFExWnVoMVkxR180Zkg4V3paeXlMVTItZlpjNFk4TVU3N0tfUW55ZGdGSlBqVFJWOW9R?oc=5",
+    "reportedAt": 1795876165000,
+    "assumeSaudi": false,
+    "firstSeen": 1795879230544
+   },
+   {
     "id": "dd23107e7891",
     "feed": "Arab News",
     "cat": "local",
@@ -4894,6 +4942,12 @@
    {
     "articleIds": [
      "7be589b8b2ff"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "4b878d28ea2f"
     ],
     "fromRule": true
    }
