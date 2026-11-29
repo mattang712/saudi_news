@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-11-29T13:50:40.130Z",
-  "lastAttemptAt": "2026-11-29T13:50:40.130Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-11-29T14:00:48.544Z",
+  "lastAttemptAt": "2026-11-29T14:00:48.544Z",
   "aiSummary": true,
   "summaryAt": "2026-11-29T13:20:30.521Z",
   "aiError": null,
@@ -15,33 +15,39 @@
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": true,
-    "count": 24
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Reuters",
-    "ok": true,
-    "count": 45
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AP",
-    "ok": true,
-    "count": 11
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AFP",
-    "ok": true,
-    "count": 14
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 116
+    "count": 50,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 28
+    "count": 21,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Asharq Al-Awsat",
@@ -51,7 +57,8 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 73
+    "count": 25,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "외교부 여행경보",
@@ -65,8 +72,9 @@
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": true,
-    "count": 72
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    }
   ],
   "mofaLatest": [
@@ -103,6 +111,38 @@
   ]
  },
  "events": [
+  {
+   "id": "b799d1685fb5",
+   "articleIds": [
+    "5d7e76f70738"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "“전쟁은 내일 끝날 수 있다”: 사우디 주도 연합, 후티에 유엔 계획 참여 촉구",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-11-29T14:00:48.544Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+     "titleKo": "“전쟁은 내일 끝날 수 있다”: 사우디 주도 연합, 후티에 유엔 계획 참여 촉구",
+     "summary": "",
+     "reportedAt": "2026-11-29T13:40:35.000Z",
+     "dateOnly": false,
+     "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss"
+    }
+   ]
+  },
   {
    "id": "1e4754ec249e",
    "articleIds": [
@@ -2253,6 +2293,24 @@
  ],
  "timeline": [
   {
+   "id": "5d7e76f70738",
+   "outlet": "Al Jazeera",
+   "official": false,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "“전쟁은 내일 끝날 수 있다”: 사우디 주도 연합, 후티에 유엔 계획 참여 촉구",
+   "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+   "summary": "",
+   "reportedAt": "2026-11-29T13:40:35.000Z",
+   "dateOnly": false,
+   "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss"
+  },
+  {
    "id": "2470506b1ef9",
    "outlet": "Asharq Al-Awsat",
    "official": false,
@@ -2796,6 +2854,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "5d7e76f70738",
+    "feed": "Al Jazeera",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Al Jazeera",
+    "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+    "snippet": "Saudi-led coalition spokesman Turki al-Maliki says the &#039;best solution is the political solution&#039;.",
+    "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
+    "reportedAt": 1795959635000,
+    "assumeSaudi": false,
+    "firstSeen": 1795960848544
+   },
    {
     "id": "bbec4347f5f9",
     "feed": "한국 주요 언론",
@@ -4468,7 +4540,8 @@
    "168e3fe64258": "후티가 협상 테이블에 앉으면 예멘 전쟁은 '내일' 끝날 수 있다고 연합 대변인 주장",
    "7196439bd1f4": "후티가 협상에 나오면 예멘 전쟁은 '내일' 끝날 수 있다고 사우디 주도 연합 관계자 주장",
    "dc8ef38b6591": "후티, 사우디 홍해 항만 위협했다고 주장",
-   "2470506b1ef9": "연합군: 사우디 방공요격 탄약 고갈 상태 아냐, 아덴은 '레드라인'"
+   "2470506b1ef9": "연합군: 사우디 방공요격 탄약 고갈 상태 아냐, 아덴은 '레드라인'",
+   "5d7e76f70738": "“전쟁은 내일 끝날 수 있다”: 사우디 주도 연합, 후티에 유엔 계획 참여 촉구"
   },
   "aiClusters": [
    {
@@ -4849,6 +4922,12 @@
    {
     "articleIds": [
      "bbec4347f5f9"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "5d7e76f70738"
     ],
     "fromRule": true
    }
