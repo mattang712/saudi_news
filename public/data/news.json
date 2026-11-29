@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-11-29T11:20:34.224Z",
-  "lastAttemptAt": "2026-11-29T11:20:34.224Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-11-29T11:30:49.058Z",
+  "lastAttemptAt": "2026-11-29T11:30:49.058Z",
   "aiSummary": true,
   "summaryAt": "2026-11-29T10:50:29.208Z",
   "aiError": null,
@@ -15,33 +15,39 @@
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": true,
-    "count": 19
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Reuters",
-    "ok": true,
-    "count": 37
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AP",
-    "ok": true,
-    "count": 13
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AFP",
-    "ok": true,
-    "count": 7
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 100
+    "count": 50,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 26
+    "count": 19,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Asharq Al-Awsat",
@@ -51,7 +57,8 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 68
+    "count": 25,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "외교부 여행경보",
@@ -65,8 +72,9 @@
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": true,
-    "count": 70
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    }
   ],
   "mofaLatest": [
@@ -103,6 +111,38 @@
   ]
  },
  "events": [
+  {
+   "id": "b0649fa2910a",
+   "articleIds": [
+    "2470506b1ef9"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "연합군: 사우디아라비아의 방공 요격탄 고갈은 아냐, 아덴은 '레드라인'",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-11-29T11:30:49.058Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Coalition: Saudi Arabia Not Facing Depletion of Air Defense Interceptors, Aden is ‘Red Line’",
+     "titleKo": "연합군: 사우디아라비아의 방공 요격탄 고갈은 아냐, 아덴은 '레드라인'",
+     "summary": "",
+     "reportedAt": "2026-11-29T11:28:29.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5346908"
+    }
+   ]
+  },
   {
    "id": "fb502cd0408d",
    "articleIds": [
@@ -2366,6 +2406,24 @@
  ],
  "timeline": [
   {
+   "id": "2470506b1ef9",
+   "outlet": "Asharq Al-Awsat",
+   "official": false,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "연합군: 사우디아라비아의 방공 요격탄 고갈은 아냐, 아덴은 '레드라인'",
+   "title": "Coalition: Saudi Arabia Not Facing Depletion of Air Defense Interceptors, Aden is ‘Red Line’",
+   "summary": "",
+   "reportedAt": "2026-11-29T11:28:29.000Z",
+   "dateOnly": false,
+   "url": "https://english.aawsat.com/node/5346908"
+  },
+  {
    "id": "dc8ef38b6591",
    "outlet": "Reuters",
    "official": false,
@@ -2999,6 +3057,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "2470506b1ef9",
+    "feed": "Asharq Al-Awsat",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Asharq Al-Awsat",
+    "title": "Coalition: Saudi Arabia Not Facing Depletion of Air Defense Interceptors, Aden is ‘Red Line’",
+    "snippet": "",
+    "url": "https://english.aawsat.com/node/5346908",
+    "reportedAt": 1795951709000,
+    "assumeSaudi": false,
+    "firstSeen": 1795951849058
+   },
    {
     "id": "168e3fe64258",
     "feed": "Arab News",
@@ -4659,7 +4731,8 @@
    "24d7c524d81b": "후티·사우디, 서로 수도 겨냥해 맞불 난타전",
    "168e3fe64258": "후티가 협상 테이블에 앉으면 예멘 전쟁은 '내일' 끝날 수 있다고 연합 대변인 주장",
    "7196439bd1f4": "후티가 협상에 나오면 예멘 전쟁은 '내일' 끝날 수 있다고 사우디 주도 연합 관계자 주장",
-   "dc8ef38b6591": "후티, 연합군의 '군사적 대응'에 맞서 사우디 홍해 항구 위협"
+   "dc8ef38b6591": "후티, 연합군의 '군사적 대응'에 맞서 사우디 홍해 항구 위협",
+   "2470506b1ef9": "연합군: 사우디아라비아의 방공 요격탄 고갈은 아냐, 아덴은 '레드라인'"
   },
   "aiClusters": [
    {
@@ -5056,6 +5129,12 @@
    {
     "articleIds": [
      "4c66faba1754"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "2470506b1ef9"
     ],
     "fromRule": true
    }
