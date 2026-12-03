@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-03T12:30:53.331Z",
-  "lastAttemptAt": "2026-12-03T12:30:53.331Z",
+  "lastSuccessAt": "2026-12-03T12:40:40.146Z",
+  "lastAttemptAt": "2026-12-03T12:40:40.146Z",
   "aiSummary": true,
   "summaryAt": "2026-12-03T11:50:37.379Z",
   "aiError": null,
@@ -21,14 +21,12 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 96,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 90
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 14,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 14
    },
    {
     "name": "AFP",
@@ -38,12 +36,12 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 135
+    "count": 133
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 39
+    "count": 38
    },
    {
     "name": "Asharq Al-Awsat",
@@ -53,7 +51,7 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 67
+    "count": 64
    },
    {
     "name": "외교부 여행경보",
@@ -68,7 +66,7 @@
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 64
+    "count": 85
    }
   ],
   "mofaLatest": [
@@ -105,6 +103,38 @@
   ]
  },
  "events": [
+  {
+   "id": "b78c5e36d0d4",
+   "articleIds": [
+    "eec80da48781"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "GCC·요르단·아랍의회, 후티의 리야드 미사일 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-03T12:40:40.146Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "GCC, Jordan and Arab Parliament condemn Houthi missile attack on Riyadh",
+     "titleKo": "GCC·요르단·아랍의회, 후티의 리야드 미사일 공격 규탄",
+     "summary": "",
+     "reportedAt": "2026-12-03T12:33:36.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/gcc-jordan-and-arab-parliament-condemn-houthi-missile-attack-on-riyadh-3015038"
+    }
+   ]
+  },
   {
    "id": "fe393bfd0e21",
    "articleIds": [
@@ -1861,6 +1891,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "eec80da48781",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "GCC, Jordan and Arab Parliament condemn Houthi missile attack on Riyadh",
+    "snippet": "RIYADH: The GCC, Jordan and the Arab Parliament on Thursday condemned a Houthi missile attack on Riyadh in which a number of people were injured when fragments from the intercepted missile fell on an office tower. The Arab Parliament said the Houthis had fired a cruise missile toward the city, and called for the international community to move beyond statements of condemnation to “serious and firm",
+    "url": "https://www.arabnews.com/saudi-arabia/gcc-jordan-and-arab-parliament-condemn-houthi-missile-attack-on-riyadh-3015038",
+    "reportedAt": 1796301216000,
+    "assumeSaudi": false,
+    "firstSeen": 1796301640146
+   },
+   {
     "id": "5dd3b8ec12ea",
     "feed": "AP",
     "cat": "wire",
@@ -2979,7 +3023,8 @@
    "cf7b4c4141db": "후티 전쟁으로 사우디 수도 중심부 공격 발생",
    "bfedc70e037b": "요르단, 반도체용 실리콘 생산 위해 한국과 계약 체결",
    "b570b1936dd7": "리야드에서 요격된 후티 미사일 잔해로 4명 부상 등 중동 관련 소식",
-   "5dd3b8ec12ea": "사우디아라비아에서 후티의 공격으로 최소 4명의 시리아 군인 사망했다고 당국자들 밝힘"
+   "5dd3b8ec12ea": "사우디아라비아에서 후티의 공격으로 최소 4명의 시리아 군인 사망했다고 당국자들 밝힘",
+   "eec80da48781": "GCC·요르단·아랍의회, 후티의 리야드 미사일 공격 규탄"
   },
   "aiClusters": [
    {
@@ -3198,6 +3243,12 @@
    {
     "articleIds": [
      "3ce2af9489be"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "eec80da48781"
     ],
     "fromRule": true
    }
