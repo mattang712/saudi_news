@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-03T13:20:38.460Z",
-  "lastAttemptAt": "2026-12-03T13:20:38.460Z",
+  "lastSuccessAt": "2026-12-03T13:30:49.929Z",
+  "lastAttemptAt": "2026-12-03T13:30:49.929Z",
   "aiSummary": true,
   "summaryAt": "2026-12-03T11:50:37.379Z",
   "aiError": null,
@@ -16,7 +16,7 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 13
+    "count": 12
    },
    {
     "name": "Reuters",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 132
+    "count": 136
    },
    {
     "name": "Saudi Gazette",
@@ -51,7 +51,8 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 57
+    "count": 56,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
@@ -66,7 +67,7 @@
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 58
+    "count": 84
    }
   ],
   "mofaLatest": [
@@ -103,6 +104,38 @@
   ]
  },
  "events": [
+  {
+   "id": "b90b1e4f210f",
+   "articleIds": [
+    "12bb33c4448e"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 수도에 후티 미사일 잔해 떨어져 4명 부상",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-03T13:30:49.929Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "MBC",
+     "cat": "kr",
+     "title": "사우디 수도에 후티 미사일 잔해 떨어져 4명 부상",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-03T13:17:02.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pa3oxWnA5UW5veXB5UTRSTm1xd2YyejRZZFlPbTNLeUtlZkgzMmp6a2JwMHIwQmJibHNVUVJFeGlSX2Y5R2pETlhrQmtvVC05RHpoUmpWWGRmYUFWMi03V1o0YWFfamI4a3dIdW9ZMHY1d09M?oc=5"
+    }
+   ]
+  },
   {
    "id": "fab0f69f3163",
    "articleIds": [
@@ -1973,6 +2006,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "12bb33c4448e",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "MBC",
+    "title": "사우디 수도에 후티 미사일 잔해 떨어져 4명 부상",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pa3oxWnA5UW5veXB5UTRSTm1xd2YyejRZZFlPbTNLeUtlZkgzMmp6a2JwMHIwQmJibHNVUVJFeGlSX2Y5R2pETlhrQmtvVC05RHpoUmpWWGRmYUFWMi03V1o0YWFfamI4a3dIdW9ZMHY1d09M?oc=5",
+    "reportedAt": 1796303822000,
+    "assumeSaudi": false,
+    "firstSeen": 1796304649929
+   },
+   {
     "id": "59d30d47aab9",
     "feed": "한국 주요 언론",
     "cat": "kr",
@@ -3372,6 +3419,12 @@
    {
     "articleIds": [
      "59d30d47aab9"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "12bb33c4448e"
     ],
     "fromRule": true
    }
