@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-04T06:20:31.839Z",
-  "lastAttemptAt": "2026-12-04T06:20:31.839Z",
+  "lastSuccessAt": "2026-12-04T06:30:37.283Z",
+  "lastAttemptAt": "2026-12-04T06:30:37.283Z",
   "aiSummary": true,
   "summaryAt": "2026-12-04T04:50:32.042Z",
   "aiError": null,
@@ -15,17 +15,17 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 33
+    "count": 35
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 68
+    "count": 66
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 147
+    "count": 144
    },
    {
     "name": "AFP",
@@ -35,7 +35,8 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 142
+    "count": 125,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
@@ -45,12 +46,13 @@
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 174
+    "count": 172
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 64
+    "count": 55,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
@@ -852,6 +854,38 @@
      "reportedAt": "2026-12-03T17:29:17.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1qT1ctMmtUSUc3X3V2THpteUlOeG92TEVBTkFNbWxaN2YtUzJaRHoybUJLQ2FrZkpFWUZKM2VrODlvVEluMHVLNm9B?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "78fb3a3d4b98",
+   "articleIds": [
+    "c5d44b674bc6"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 수도 리야드 도심에 후티 미사일 잔해 낙하…4명 부상",
+   "titleAuto": false,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-04T06:30:37.283Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "cat": "kr",
+     "title": "사우디 수도 리야드 도심에 후티 미사일 잔해 낙하…4명 부상",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-03T15:30:36.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nU2pXV2pJeERzbnZUNVZPUzE4QjhfV3pHSjFydzlpTzFMQlg2UUV6T2R5ODRzYl9HYlZOU3A1Y2R1b3dxWkFPUE1JNU1jQTVQbFpDSkp3?oc=5"
     }
    ]
   },
@@ -2647,6 +2681,20 @@
     "firstSeen": 1796313653525
    },
    {
+    "id": "c5d44b674bc6",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "중앙일보",
+    "title": "사우디 수도 리야드 도심에 후티 미사일 잔해 낙하…4명 부상",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nU2pXV2pJeERzbnZUNVZPUzE4QjhfV3pHSjFydzlpTzFMQlg2UUV6T2R5ODRzYl9HYlZOU3A1Y2R1b3dxWkFPUE1JNU1jQTVQbFpDSkp3?oc=5",
+    "reportedAt": 1796311836000,
+    "assumeSaudi": false,
+    "firstSeen": 1796365837283
+   },
+   {
     "id": "3192ebfa8c22",
     "feed": "한국 주요 언론",
     "cat": "kr",
@@ -3928,6 +3976,12 @@
    {
     "articleIds": [
      "1195c37c58f8"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "c5d44b674bc6"
     ],
     "fromRule": true
    }
