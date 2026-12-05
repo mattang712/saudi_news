@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-05T00:10:32.301Z",
-  "lastAttemptAt": "2026-12-05T00:10:32.301Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-05T00:20:38.061Z",
+  "lastAttemptAt": "2026-12-05T00:20:38.061Z",
   "aiSummary": true,
   "summaryAt": "2026-12-04T23:10:31.985Z",
   "aiError": null,
@@ -15,33 +15,39 @@
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": true,
-    "count": 54
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Reuters",
-    "ok": true,
-    "count": 106
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AP",
-    "ok": true,
-    "count": 106
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AFP",
-    "ok": true,
-    "count": 11
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 134
+    "count": 50,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 37
+    "count": 26,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Asharq Al-Awsat",
@@ -51,7 +57,8 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 45
+    "count": 25,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "외교부 여행경보",
@@ -65,8 +72,9 @@
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": true,
-    "count": 58
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    }
   ],
   "mofaLatest": [
@@ -103,6 +111,38 @@
   ]
  },
  "events": [
+  {
+   "id": "db0d296f035c",
+   "articleIds": [
+    "4b8f42eb0ed6"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "이란 전쟁 실시간: 예멘 후티, 리야드 겨냥 공격 사흘 연속 이어져",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-05T00:20:38.061Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
+     "titleKo": "이란 전쟁 실시간: 예멘 후티, 리야드 겨냥 공격 사흘 연속 이어져",
+     "summary": "",
+     "reportedAt": "2026-12-05T00:00:00.000Z",
+     "dateOnly": false,
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
+    }
+   ]
+  },
   {
    "id": "ca6647ef0d2e",
    "articleIds": [
@@ -1675,6 +1715,24 @@
  ],
  "timeline": [
   {
+   "id": "4b8f42eb0ed6",
+   "outlet": "Al Jazeera",
+   "official": false,
+   "claim": false,
+   "type": "missile",
+   "sev": "high",
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "titleKo": "이란 전쟁 실시간: 예멘 후티, 리야드 겨냥 공격 사흘 연속 이어져",
+   "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
+   "summary": "",
+   "reportedAt": "2026-12-05T00:00:00.000Z",
+   "dateOnly": false,
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
+  },
+  {
    "id": "3d1264f7f640",
    "outlet": "SPA (사우디 국영통신)",
    "official": true,
@@ -2218,6 +2276,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "4b8f42eb0ed6",
+    "feed": "Al Jazeera",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Al Jazeera",
+    "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
+    "snippet": "Saudi-led coalition says it intercepted a ballistic missile fired by Houthi rebels towards the Saudi capital, Riyadh.",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+    "reportedAt": 1796428800000,
+    "assumeSaudi": false,
+    "firstSeen": 1796430038061
+   },
    {
     "id": "3d1264f7f640",
     "feed": "SPA (사우디 국영통신)",
@@ -3515,7 +3587,8 @@
    "d50e86653928": "뉴시스: 시리아 해군사령관 사우디서 경위불명 사망, 후티가 공격 주장",
    "b741e92cfbf8": "사우디: 요격으로 리야드 향 탄도미사일 파괴했다고 발표",
    "c5d44b674bc6": "중앙일보: 리야드 도심에 미사일 잔해 낙하, 4명 부상",
-   "3d1264f7f640": "연합군: 방공망, 리야드 지역 향해 발사된 테러리스트 후티 민병대의 탄도미사일 요격·파괴"
+   "3d1264f7f640": "연합군: 방공망, 리야드 지역 향해 발사된 테러리스트 후티 민병대의 탄도미사일 요격·파괴",
+   "4b8f42eb0ed6": "이란 전쟁 실시간: 예멘 후티, 리야드 겨냥 공격 사흘 연속 이어져"
   },
   "aiClusters": [
    {
@@ -3791,6 +3864,12 @@
    {
     "articleIds": [
      "3d1264f7f640"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "4b8f42eb0ed6"
     ],
     "fromRule": true
    }
