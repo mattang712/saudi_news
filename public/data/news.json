@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-06T08:40:36.651Z",
-  "lastAttemptAt": "2026-12-06T08:40:36.651Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-06T08:50:38.639Z",
+  "lastAttemptAt": "2026-12-06T08:50:38.639Z",
   "aiSummary": true,
   "summaryAt": "2026-12-06T06:00:46.921Z",
   "aiError": null,
@@ -14,33 +14,39 @@
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": true,
-    "count": 63
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Reuters",
-    "ok": true,
-    "count": 13
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AP",
-    "ok": true,
-    "count": 13
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AFP",
-    "ok": true,
-    "count": 8
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 110
+    "count": 50,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 32
+    "count": 24,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Asharq Al-Awsat",
@@ -50,7 +56,8 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 52
+    "count": 25,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "외교부 여행경보",
@@ -64,8 +71,9 @@
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": true,
-    "count": 64
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    }
   ],
   "mofaLatest": [
@@ -1392,9 +1400,8 @@
    ]
   },
   {
-   "id": "9a341dda396e",
+   "id": "e218be227d7b",
    "articleIds": [
-    "664645859516",
     "3ce2af9489be",
     "59d30d47aab9",
     "12bb33c4448e",
@@ -1404,7 +1411,7 @@
    "sev": "high",
    "status": "multi",
    "directive": null,
-   "title": "사우디 수도 리야드에 후티 미사일 잔해 낙하…4명 부상",
+   "title": "사우디 수도 중심부 건물에 후티 미사일 잔해 추락…4명 부상",
    "titleAuto": false,
    "regions": [
     "riyadh"
@@ -1412,19 +1419,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-03T09:40:36.391Z",
+   "collectedAt": "2026-12-03T12:30:53.331Z",
    "aiNote": null,
    "sources": [
-    {
-     "outlet": "KBS",
-     "cat": "kr",
-     "title": "사우디 수도 리야드에 후티 미사일 잔해 낙하…4명 부상",
-     "titleKo": null,
-     "summary": "리야드에 후티 미사일 잔해 낙하로 4명이 부상했다고 보도했어요.",
-     "reportedAt": "2026-12-03T08:46:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhWlB5Zm1pTzRIT1JkaGtRdC0yTWZwZnprZElybTJHdktjYUc3UFRHS09GdmwyVlhkZGdRUmt1X085TEROY1ZIYk1jZ29JWGJnc3hQZEQ2VG9ieHc?oc=5"
-    },
     {
      "outlet": "뉴스1",
      "cat": "kr",
@@ -3398,26 +3395,11 @@
     "reportedAt": 1796290748000,
     "assumeSaudi": false,
     "firstSeen": 1796294433719
-   },
-   {
-    "id": "664645859516",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "KBS",
-    "title": "사우디 수도 리야드에 후티 미사일 잔해 낙하…4명 부상",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhWlB5Zm1pTzRIT1JkaGtRdC0yTWZwZnprZElybTJHdktjYUc3UFRHS09GdmwyVlhkZGdRUmt1X085TEROY1ZIYk1jZ29JWGJnc3hQZEQ2VG9ieHc?oc=5",
-    "reportedAt": 1796287560000,
-    "assumeSaudi": false,
-    "firstSeen": 1796290836391
    }
   ],
   "summaries": {
    "b34ba24afcb3": "요격된 후티 미사일 잔해가 리야드 마천루에 떨어져 4명이 다쳤다고 전했습니다.",
    "9c17647d63b1": "후티 미사일 파편으로 리야드에서 부상자가 발생했다고 전했습니다.",
-   "664645859516": "리야드에 후티 미사일 잔해 낙하로 4명이 부상했다고 보도했어요.",
    "cf7b4c4141db": "리야드 중심부가 후티의 공격으로 타격을 받았다고 보도했어요.",
    "752c65a83971": "GCC가 리야드의 오피스 타워 공격을 규탄했다고 보도했어요.",
    "3ce2af9489be": "리야드 중심부 건물로 미사일 잔해가 떨어져 4명이 부상했다고 보도했어요.",
@@ -3498,7 +3480,6 @@
   "titlesKo": {
    "b34ba24afcb3": "요격 미사일 잔해가 리야드 타워에 떨어져 4명 부상",
    "9c17647d63b1": "후티 미사일 파편으로 리야드서 부상자 발생",
-   "664645859516": "KBS: 리야드에 후티 미사일 잔해 낙하, 4명 부상",
    "752c65a83971": "GCC 사무총장, 리야드 오피스 타워 공격 규탄",
    "cf7b4c4141db": "후티 공격이 리야드 심장부를 타격했다고 보도",
    "b570b1936dd7": "요격된 미사일 잔해가 리야드서 4명 부상",
@@ -3794,8 +3775,7 @@
      "c5d44b674bc6",
      "12bb33c4448e",
      "59d30d47aab9",
-     "3ce2af9489be",
-     "664645859516"
+     "3ce2af9489be"
     ],
     "fromRule": true
    },
