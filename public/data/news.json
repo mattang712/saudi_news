@@ -1,16 +1,16 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-06T03:40:25.400Z",
-  "lastAttemptAt": "2026-12-06T03:40:25.400Z",
+  "lastSuccessAt": "2026-12-06T03:50:36.109Z",
+  "lastAttemptAt": "2026-12-06T03:50:36.109Z",
   "aiSummary": true,
-  "summaryAt": "2026-12-06T01:50:30.547Z",
+  "summaryAt": "2026-12-06T03:50:36.109Z",
   "aiError": null,
   "summaryKo": [
-   "새벽 연합군이 리야드 향 무인기·미사일을 요격·파괴했다고 국영통신 발표",
-   "동부 담맘·자푸라 관련 새 소식은 기사 없음, 기존 리야드 위협 대응 보도들이 확인됨(국영통신·로이터 보도)",
-   "후티가 홍해·레드씨 항구와 리야드 공격을 주장했다고 후티 발표·알자지라 보도, 미확인 주장도 포함",
-   "사우디 외교부가 파키스탄 작업자 캠프 공격을 강력 규탄했다고 국영통신 보도"
+   "리야드를 겨냥한 미사일·드론 위협과 요격 소식이 연달아 보도됐어요(로이터·국영통신 발표).",
+   "후티가 홍해 인근 사우디 항구에 탄도미사일 공격을 가했다고 주장하는 보도가 있었습니다(후티 주장, 일부 연합 반응 보도).",
+   "에너지 시설 연쇄 피격으로 원유 생산·송유량이 급감했다고 보도됐어요.",
+   "시리아 장교 4명 사망 관련해 후티가 공격을 주장했으나 외부 확인은 엇갈리고 있습니다(후티 주장, 일부 언론 보도)."
   ],
   "sources": [
    {
@@ -21,7 +21,7 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 16
+    "count": 15
    },
    {
     "name": "AP",
@@ -104,74 +104,396 @@
  },
  "events": [
   {
-   "id": "92729f418b12",
+   "id": "6b87849f76f2",
    "articleIds": [
-    "b0811bb308c8"
+    "28bdabfed07c",
+    "d0f2c046a748",
+    "9cdfe9c1bbfb",
+    "45a4e94df544",
+    "04eef5b1741f",
+    "0297e1c3fbac",
+    "9c17647d63b1",
+    "986a44e0f83d",
+    "37934f63df06",
+    "0418888ec7ab",
+    "d50e86653928",
+    "c243166c6500",
+    "fda7a3e72a5d",
+    "00adb1acb054",
+    "ea012016bab1",
+    "3d1264f7f640",
+    "4b8f42eb0ed6",
+    "6e5e0af78f17",
+    "394e2a913187",
+    "724170254d6e",
+    "e77e86d6ee96",
+    "e810734d5846",
+    "66a765a0dd54",
+    "9da23c8171ef",
+    "b741e92cfbf8",
+    "6cb4c04c6ffe",
+    "c7aa8a3f8b5b",
+    "c218131932be",
+    "3e18f874402c",
+    "b0811bb308c8",
+    "90fcf9859732"
    ],
-   "type": "drone",
+   "type": "missile",
    "sev": "high",
    "status": "official",
    "directive": null,
-   "title": "연합군, 리야드 지역 향해 발사된 테러리스트 후티 민병대의 무인기 요격·격파",
-   "titleAuto": true,
+   "title": "후티반군 \"사우디 공항·송유관·군기지 등 공격…사우디군 다수 사상\"",
+   "titleAuto": false,
    "regions": [
-    "riyadh"
+    "riyadh",
+    "eastern",
+    "airport",
+    "jeddah"
    ],
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-06T01:30:34.425Z",
-   "aiNote": null,
+   "collectedAt": "2026-12-03T05:00:47.114Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
+    {
+     "outlet": "AP",
+     "cat": "wire",
+     "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
+     "titleKo": "AP: 시리아 해군사령관 등 4명, 후티 공격으로 사망",
+     "summary": "시리아 해군사령관을 포함해 4명의 시리아 장교가 후티 공격으로 사망했다고 AP가 보도했어요.",
+     "reportedAt": "2026-12-03T17:13:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbm1GMXA3ZUNwRkVfV3dTQzF5WjNFYzc2aVBUaHZtWG5Pd05iOFhKRHpQZWtpalBuQ1M3NHVEMXpIOE1mTUJhbGZHUlNPZG1PQVZLbnhJelNQNUZ6bmdITEhuS0pxZTlROXhxZDNhaGJCR1NFellZUWxOZFJEdXRIeWxhb3B3TVFlMFBEWHNKcUdKRUpueWlBYlZ3?oc=5"
+    },
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say",
+     "titleKo": "로이터: 후티 공격으로 시리아 장교 사망",
+     "summary": "후티의 공격으로 시리아군 장교들이 사망했다고 시리아 당국이 밝혔다고 로이터가 전했어요.",
+     "reportedAt": "2026-12-03T17:19:06.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUZnLUY4LWVyM0xYMTdXZGkxekpNRUdqUkJfbTVGcE56VWU1UlFEdHpLTExaazE4TFNLd0JkZFNhLVJHYUtJTktLa0pUZy03N2tBTjdKeXdUbzd5QllwVkFCLU5xT3VSZzhkMTFpSk55NWx5RU1WaVhQX3F6RV9IbVNzYjRGMGhhU241a21aLW9hdXRTYXBOTlF2cy1raEJERnduaEhiWG4yWnRUSlJsT1VsNEIxeG9kYlJpdjdfeEdNaVZa?oc=5"
+    },
+    {
+     "outlet": "뉴시스",
+     "cat": "kr",
+     "title": "후티반군 \"사우디 공항·송유관·군기지 등 공격…사우디군 다수 사상\"",
+     "titleKo": null,
+     "summary": "후티가 공항·송유관·군기지를 공격해 사우디군 다수가 사상했다고 주장했다고 보도됐어요.",
+     "reportedAt": "2026-12-03T17:40:27.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tamJEWjdBelRaZEdIcW82SUJNNmRLcXlrTmd2SWNYLU1aMmgtTnJSSThxN0w1MHo1cXBqWnFLOEhZajJ5bl9ieFpDV0xGVlI5RjNMT0VRWW9OY2JsY2Y1U9IBeEFVX3lxTE1ITjlDSWo4Q3M5WmlLdkNTaUlVMlU4enMxTGQ0RE91RXBObTRyYS05dzRfMEdEdHdfTUZXU1hUZFVyTXRuYjFOUkFra0tUcmpQRC1vcVRETTFOXzBPdmllYzM3REJndDlIendNY0tuLXFGX3NOZllmVg?oc=5"
+    },
+    {
+     "outlet": "뉴스1",
+     "cat": "kr",
+     "title": "후티 \"사우디 군사시설 공격…시리아 해군사령관 등 사망\" 주장",
+     "titleKo": null,
+     "summary": "후티가 사우디 군사시설을 공격해 시리아 장교들이 사망했다고 주장했다고 전해졌어요.",
+     "reportedAt": "2026-12-03T18:18:39.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFWktjSW04N25KYzFEOHFFT28xUVpyeEh4cUJ2RGxTVlR0QlIxWnZQaVVpOEU5cmQ0eVl3ZXJ4YWFlM3FZc3RsNVpycU92ZXFBUjdfR0dUclhGT201SlJiajFB?oc=5"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Coalition spokesman briefs military attaches on Houthi attacks on Saudi Arabia",
+     "titleKo": "연합 대변인, 후티 공격 관련 브리핑",
+     "summary": "연합 대변인이 후티의 사우디 공격에 관해 군사 첨부들을 브리핑했다고 보도했어요.",
+     "reportedAt": "2026-12-03T19:16:42.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOW8xUHFXQXNUTnlWWnYwbi1QZkRXTHk3UTV4Q2g3TGR2U3FfWXdLWW0wbU1QSjRVOEs0MlE2ZTlKSzdvd3hmaFhHY2tId3VwZWpoVXNhQ3RaSWJlZWdPdnVMckJacFEtYTc5elQzbTN2WG9sMUQxVi0tblZpTjZIcUZYWHlSMmtZWWQ2dlprQ3d6eTk5WUxSZ3UtM2NoSC10MlNIanY2MTljR05XZUU3cDYyN2l0S1VHSmdlemFPaVc?oc=5"
+    },
+    {
+     "outlet": "SBS",
+     "cat": "kr",
+     "title": "후티 반군 사우디 군기지·송유관·리야드 공항 타격",
+     "titleKo": null,
+     "summary": "후티가 사우디의 군기지·송유관·리야드 공항을 타격했다고 주장했다고 전했어요.",
+     "reportedAt": "2026-12-03T19:53:01.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUUmt2M2xMMmlDNEVQOEh0dzFyRTNsdnNoallSenAzSEpnMmJmeE52cmZMelZrbmY4ZWExOWVIaW9wQ3ltUGxydzBROFU2WjhhV3FN0gFYQVVfeXFMTlNTMzNseENkZEZiMEJKY04tZk9abll3N2V1djJudS1hMldaS1lqeGNWVFNTSnREQ29fY3BqSE1BS0Q5alllS1R1RG1OVW1lSDVzOHhkUnBQeQ?oc=5"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+     "titleKo": "미사일 잔해로 리야드 빌딩 4명 부상",
+     "summary": "리야드 빌딩에 미사일 잔해가 떨어져 4명이 다쳤다고 보도됐어요.",
+     "reportedAt": "2026-12-03T20:05:22.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5"
+    },
+    {
+     "outlet": "MBC",
+     "cat": "kr",
+     "title": "사우디 심장부 리야드 마천루에 후티 미사일 '쿵'",
+     "titleKo": null,
+     "summary": "리야드 고층건물에 후티 미사일 잔해가 떨어졌다는 보도가 있었어요.",
+     "reportedAt": "2026-12-03T21:13:42.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YeE1HazBoRE5LTTF4UEQyN2xwVlRrY2hHMjNSdEljQXNqYXpXOV9VdEdzbUlNeFc2cDZyQUFacllQcWwzRHFYV2NVT3BTeW8yVFlBOUI3TVFlQTMwRW8yR2tSTUtPbnF3YnN5eEdvYUdIN3VlaTNJUEtn0gF6QVVfeXFMTVh4TUdrMGhETktNMXhQRDI3bHBWVGtjaEcyM1J0SWNBc2phelc5X1V0R3NtSU14VzZwNnJBQVpyWVBxbDNEcVhXY1VPcFN5bzJUWUE5QjdNUWVBMzBFbzJHa1JNS09ucXdic3l4R29hR0g3dWVpM0lQS2c?oc=5"
+    },
+    {
+     "outlet": "KBS",
+     "cat": "kr",
+     "title": "사우디서 시리아 사령관 등 4명 사망…후티 “군기지 공격해 다수 살상”",
+     "titleKo": null,
+     "summary": "사우디에서 시리아 사령관 등 4명이 사망했다고 보도됐고 후티가 공격을 주장했어요.",
+     "reportedAt": "2026-12-03T21:25:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QelAyR1hBNUlJNVo2Rzc0NGlrLVdJeExSaER2SEhwNEN3VTRyVmw2dGgzNFh6bm1kRUp4OXJCWnBJYWRQSkUweW9pbmx6Uk5Bdy1ndWZJU3lRVzV2SnlGYldUMGNUZw?oc=5"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "Iran war live: Saudi air defences intercept Houthi missile over Riyadh",
+     "titleKo": "리야드 상공에서 후티 미사일 요격 보도",
+     "summary": "연합군이 리야드를 향한 후티 미사일을 요격했다고 보도했어요.",
+     "reportedAt": "2026-12-04T00:00:00.000Z",
+     "dateOnly": false,
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss"
+    },
+    {
+     "outlet": "뉴시스",
+     "cat": "kr",
+     "title": "시리아 해군사령관, 사우디서 경위불명 사망…후티 \"우리가 공격\"",
+     "titleKo": null,
+     "summary": "시리아 해군사령관 등 4명이 사우디에서 경위불명 사망했고 후티는 자신들의 공격이라고 주장했어요.",
+     "reportedAt": "2026-12-04T02:11:42.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCbmZINkM0SmRnaG5NTENYcVR0QmRKTEE0UHF5WEd2UE4wZlY5S2hnOXB3YWJSNExCMEstbHBDeTl3NmRzcUY0U3lkbmcwOW9oWHdVdXdzejhkRk5acEZES9IBeEFVX3lxTE1naUJtSkJaN09TZ1JyODdsOTY3WDFZTTE3QzVUVnI3cGYtYnB5UEpVbGx0aGVmUFNwZEtva0VTanNEaGFLMklYbUctVVpySWVSbVdYYS1tWmMtbDFERGtNS0ZkVEpZQUJyZHlVclVvX3FWaHNlMnlPag?oc=5"
+    },
+    {
+     "outlet": "연합뉴스",
+     "cat": "kr",
+     "title": "[영상] 사우디 수도에 미사일 잔해…후티 \"공항·군기지도 타격\"",
+     "titleKo": null,
+     "summary": "리야드에서 미사일 잔해가 발견됐고 후티는 공항·군기지도 타격했다고 주장했다고 보도됐어요.",
+     "reportedAt": "2026-12-04T04:40:28.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vSW9hdzBYRUxkMTFUUERLcG9rdWNZUjZMMG1BSWFUTzNQZmZJSWtWQ0hPN0RldWRDN3NlcWpXSlF1T0Z6UFBQUXpkWEtaRmRDS25rdm15UlZfdTdDUVJtWEtTd1ZSUmZhZkRPLTYwTW1OcEtl?oc=5"
+    },
+    {
+     "outlet": "KBS",
+     "cat": "kr",
+     "title": "사우디서 시리아 사령관 등 4명 사망…후티“군기지 공격해 다수 살상”",
+     "titleKo": null,
+     "summary": "아랍 내무장관회의가 후티의 민간시설 공격을 규탄했다고 전했어요.",
+     "reportedAt": "2026-12-04T08:20:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15NExTSjBRUTl5NmMzVWM3em9fOXdtbEh5WG9tQUNKV3NXamh5OFVfZGtBUk1OYWNjTzJ6WlUxdHNzZ2ZwWTFRODljOWN5RXY0YktCczhzaW9fYUE?oc=5"
+    },
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Coalition intercepts Houthi cruise missile in Riyadh region, vows firm response to attacks on civilians",
+     "titleKo": "연합군, 리야드 지역 순항미사일 요격",
+     "summary": "연합군이 리야드 지역에서 후티의 순항미사일을 요격했다고 보도했어요.",
+     "reportedAt": "2026-12-04T13:29:58.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/666737/saudi-arabia/coalition-intercepts-houthi-cruise-missile-in-riyadh-region"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Attacks on Saudi Arabia are an attack on all of humanity: Mauritian ambassador",
+     "titleKo": "모리셔스 대사: 사우디에 대한 공격은 인류 전체에 대한 공격",
+     "summary": "모리셔스 대사는 사우디에 대한 공격은 인류 전체에 대한 공격이라고 발언했다고 보도됐어요.",
+     "reportedAt": "2026-12-04T15:04:18.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNHR6LTkyenJlUjZfX0k3cllFc3JWc0NmeUhXcW5EVGV4a3QzanRtdXdSNHRuWklpVkJWZ0ZMY1ZYUjIydkNIOFdYbDRKVnlUN0ZEZlNlY1d1TmZ2NUZXV3VxOVdRRWh2RURRbHVYWGQ1SUxOQ0xYY2pxTEpDMHJ5NTl3dS1MUFFoUkNnQ2p2Y1pIQjRsUUR6X2RGRUJZS2JROHItZTdnQTVBSi1ZckJWYkFQSkphdzhQeG1kSGtYc3o?oc=5"
+    },
     {
      "outlet": "SPA (사우디 국영통신)",
      "cat": "local",
-     "title": "Coalition: Air Defense Intercepts and Destroys UAV Launched by Terrorist Houthi Militia toward Riyadh Region",
-     "titleKo": "연합군, 리야드 지역 향해 발사된 테러리스트 후티 민병대의 무인기 요격·격파",
-     "summary": "",
-     "reportedAt": "2026-12-06T01:24:21.000Z",
+     "title": "Coalition: Air Defenses Intercept, Destroy Ballistic Missile Launched by Terrorist Houthi Militia toward Riyadh Region",
+     "titleKo": "연합, 리야드를 향한 탄도미사일 격파",
+     "summary": "연합군이 리야드를 향한 탄도미사일을 요격·파괴했다고 발표했어요.",
+     "reportedAt": "2026-12-04T23:19:16.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rU0ZNVmR6c3RCNXBjQ2RwbmlqZUtRTjFwN2FsVnRFYkRUUGtjdUZRNUtkRldYelExR0E5ZFF1aWg5TFp2bHZPYVlB?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "66131d51e85a",
-   "articleIds": [
-    "6e5e0af78f17",
-    "25559cbb356b"
-   ],
-   "type": "energy",
-   "sev": "high",
-   "status": "claim",
-   "directive": null,
-   "title": "사우디 “에너지 시설 연쇄 피격에 원유 생산·송유량 급감”",
-   "titleAuto": false,
-   "regions": [
-    "eastern"
-   ],
-   "inferred": true,
-   "inferNote": "기사에 직접 지명이 없으나 에너지 시설 피해 관련 보도로 동부(석유·가스 인프라)를 추정했어요.",
-   "occurredAt": null,
-   "collectedAt": "2026-12-05T04:40:33.770Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBqajlacm9tQ09QTGVDS1E0RnZZQm5ZTUhyQjhENE1hWVhYMFY4UVFUcExFOXBpMnYtcWthWFVfelVHeEMtMzAxbUpR?oc=5"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
+     "titleKo": "후티, 사우디 수도 리야드 겨냥 사흘 연속 공격 주장",
+     "summary": "후티가 사우디 수도를 사흘 연속 겨냥했다고 보도됐고 연합군은 미사일을 요격했다고 전했어요.",
+     "reportedAt": "2026-12-05T00:00:00.000Z",
+     "dateOnly": false,
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
+    },
     {
      "outlet": "KBS",
      "cat": "kr",
      "title": "사우디 “에너지 시설 연쇄 피격에 원유 생산·송유량 급감”",
      "titleKo": null,
-     "summary": "사우디 에너지 시설 연쇄 피격으로 원유 생산·송유량이 급감했다고 보도했어요.",
+     "summary": "사우디의 에너지 시설 연쇄 피격으로 원유 생산·송유량이 급감했다고 보도됐어요.",
      "reportedAt": "2026-12-05T00:20:07.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fdV9oMUZuVEhObkdZdkRUZjZnSVd5ZkxNVUlzaGEtVmQ2TFV0MWZSLTlFOG5ranRZNGRUX3hBTlp3VXZnajh1cGJKTjMtbjdWZmJPRnd1Wm8wNEduTXpLVlNkZnVvZXVodFBNVTln?oc=5"
     },
     {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Coalition: Air Defenses Intercept and Destroy UAV Launched by Terrorist Houthi Militia toward Riyadh Region",
+     "titleKo": "연합군, 리야드 향한 후티 UAV 요격·파괴",
+     "summary": "연합군이 리야드를 향한 후티 UAV를 요격·파괴했다고 보도됐어요.",
+     "reportedAt": "2026-12-05T03:44:38.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8teEx2TXZUMkIzakE0VlU0cFFUWUM1S3FoaGF6eUI1Z3VtajI3d1FUSHJNa0stajExNUVZRFZ6T2VjeENlMGxvNEdB?oc=5"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Civil Defense Showcases 'Falcon' Drone at Hajj Conference and Exhibition in Jeddah",
+     "titleKo": "민방위, 제다서 '팔콘' 드론 전시",
+     "summary": "민방위가 제다에서 '팔콘' 드론을 전시했다는 소식을 전했어요.",
+     "reportedAt": "2026-12-05T04:39:48.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBJNjdfSEQzeDc5R3NGYlJxR0p0NHB6LVlfN0pIeGhoWUFfUVZzOE5kQUdhZncydU9tQzRTX3htWmEyUWlIa0VPMW5B?oc=5"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Air defenses down outhi missile, drone targeting Riyadh",
+     "titleKo": "대공이 리야드를 겨냥한 후티 미사일 요격",
+     "summary": "대공이 리야드를 겨냥한 후티 미사일을 요격했다고 보도됐어요.",
+     "reportedAt": "2026-12-05T04:40:45.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcjdRTFVfeUJMeGFDbjR2QXZzdlRnUFJtZlpxRDdXeTMxd1g1VDgyUno3eFFEUkVpWmNyNUJYSnphM3p3eXNSc2VmYVdCYVJLQXh1Tmp4aFN6RlExVlBzV3lzSmJ4b052ekhvQnpRRVBMNEhaRGd2ZGZBZWFiOVpxSFVGMWE2clE5SC1PSXBCbmg3bTF2NDY5UWhLQll5VHVBRmc?oc=5"
+    },
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Coalition: Air Defenses Destroy Ballistic Missile, UAV Launched by the Houthis Toward Riyadh Region",
+     "titleKo": "연합: 리야드 향한 탄도미사일·무인기 파괴",
+     "summary": "연합군이 리야드를 향한 탄도미사일과 무인기를 파괴했다고 보도됐어요.",
+     "reportedAt": "2026-12-05T06:28:51.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5349238"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Air defenses down Houthi missile, drone targeting Riyadh",
+     "titleKo": "대공 방어, 리야드 겨냥 후티 미사일 격추",
+     "summary": "대공 방어가 리야드를 겨냥한 후티의 미사일을 격추했다고 전해졌어요.",
+     "reportedAt": "2026-12-05T07:54:49.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYzV0Y0FDczYxVEI3UTA1Y3hNQ0h4Y045QWMtYlhwbG0yaXRkdVpkLV9SdTh2NDNxa18tWnQ5aWJBemZ6WWlWTU9FTnU0bnlFTTRzRlBTcWtBRnVDdnZKX2s1UVRCQ1FodllaanZwVy1SaEdoOU02aE03VF9FM2lNdm1LYkpaWmlDTkFsTEI4LXFnazFYczNFdDVmamZCMXJBem5J?oc=5"
+    },
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Coalition intercepts Houthi missile and drone targeting Riyadh region",
+     "titleKo": "연합, 리야드 향해 발사된 탄도미사일·드론 요격",
+     "summary": "연합이 리야드를 향한 탄도미사일과 드론을 요격했고 시민당국이 리야드·파라산에 경보를 발령했다고 보도됐어요.",
+     "reportedAt": "2026-12-05T08:35:01.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/666742/saudi-arabia/coalition-intercepts-houthi-missile-and-drone-targeting-riyadh-region"
+    },
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region",
+     "titleKo": "사우디, 리야드를 향한 후티의 탄도미사일 격파",
+     "summary": "사우디가 리야드 지역을 향한 예멘 후티의 탄도미사일을 격파했다고 로이터가 전했어요.",
+     "reportedAt": "2026-12-05T12:55:33.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5"
+    },
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Saudi Arabia strongly condemns attack on workers&#039; camp in Pakistan",
+     "titleKo": "사우디 외교부, 파키스탄 광산 노동자 캠프 공격 강력 규탄",
+     "summary": "사우디 외교부가 파키스탄 광산의 노동자 캠프 공격을 강력히 규탄했다고 전했어요.",
+     "reportedAt": "2026-12-05T13:32:26.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/666750/saudi-arabia/saudi-arabia-strongly-condemns-attack-on-workers-camp-in-pakistan"
+    },
+    {
+     "outlet": "연합뉴스",
+     "cat": "kr",
+     "title": "후티, 홍해 사우디 항구에 탄도미사일 공격…충돌 격화",
+     "titleKo": null,
+     "summary": "후티가 홍해 인근 사우디 항구에 탄도미사일을 발사했다고 보도됐어요.",
+     "reportedAt": "2026-12-05T14:48:54.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4weXRoaHlmQS1wVkVkUUhZSU9LVndjVkVFTzRRV1NXNjMycmpIMjJYWENLSjV2LWlwZDhlNUFMWlZDQ0h2SjNkc2k4YnNkWTFzVXh6Tk00bHlCVWvSAWBBVV95cUxPSHFKNzhubmQ2Tm1FWkNFMkU1TUJndnRMSGZvMnZKV0wtakR6SVBnNnV3ZWVjNVVfQW84bE1lZE85dmFoazY4SlNKbDBXTW5yTWRKaTNXaVo4WXVEOVhadzg?oc=5"
+    },
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Saudi-led coalition launches response as Houthis threaten Riyadh sites",
+     "titleKo": "로이터: 연합, 후티의 리야드 위협에 대응해 군사작전 개시",
+     "summary": "사우디 주도 연합이 후티의 리야드 위협에 대응해 군사작전을 시작했다고 로이터가 전했어요.",
+     "reportedAt": "2026-12-05T16:15:22.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5"
+    },
+    {
+     "outlet": "AP",
+     "cat": "wire",
+     "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
+     "titleKo": "사우디, 후티의 항구 공격 규탄 등 중동 소식",
+     "summary": "사우디가 후티의 항구 공격을 비난했다는 소식 등 중동 소식을 전했어요.",
+     "reportedAt": "2026-12-05T18:59:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlJXTGVNWkpUOWtUU0NBMG55aGFkQXNLeXpVVVpoLWZldDd4MGVpTmxqQUF1UEVuMmMtdGtveHJPNDdrN2FDa3BwYzUyUTVpVjdMUG9Oa0hYcVVYXzZkMExrZVlZa2w1UE13M0s5UDRUdGdDY1JfRVg1Z3dBaXc0cld2cXlnanR4ZFZGNUxqUFZraHNyeUVIRzJPQTF2Qnl6U3dUZjlVbG5vbllxR1E?oc=5"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Coalition: Air Defense Intercepts and Destroys UAV Launched by Terrorist Houthi Militia toward Riyadh Region",
+     "titleKo": "연합군: 테러 후티가 리야드 지역으로 발사한 무인기 요격·파괴",
+     "summary": "연합군이 리야드 지역을 향해 발사된 후티 무인기(UAV)를 요격·파괴했다고 사우디 국영통신이 전했어요.",
+     "reportedAt": "2026-12-06T01:24:21.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rU0ZNVmR6c3RCNXBjQ2RwbmlqZUtRTjFwN2FsVnRFYkRUUGtjdUZRNUtkRldYelExR0E5ZFF1aWg5TFp2bHZPYVlB?oc=5"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Coalition: Air defenses destroy Houthi drones targeting Riyadh",
+     "titleKo": "연합군: 리야드를 겨냥한 후티 드론 요격",
+     "summary": "연합군 대공시스템이 리야드를 겨냥한 후티의 드론 2대를 요격했다고 발표했어요.",
+     "reportedAt": "2026-12-06T03:46:35.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/coalition-air-defenses-destroy-houthi-drones-targeting-riyadh-3015404"
+    }
+   ]
+  },
+  {
+   "id": "af913b5a106e",
+   "articleIds": [
+    "25559cbb356b"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "예멘 후티, \"사우디 공습으로 8명 죽고 10명 부상\" 추가발표",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-05T23:40:32.904Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
      "outlet": "뉴시스",
      "cat": "kr",
      "title": "예멘 후티, \"사우디 공습으로 8명 죽고 10명 부상\" 추가발표",
      "titleKo": null,
-     "summary": "후티는 사우디 공습으로 8명이 숨지고 10명이 다쳤다고 추가로 발표했어요.",
+     "summary": "예멘 후티는 사우디 공습으로 8명이 사망하고 10명이 부상했다고 추가 발표했어요.",
      "reportedAt": "2026-12-05T23:27:02.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNUVtZi1LR09Ydjc3LWdJZWtOcDR0akx5TE93czZST1JGLXFaZUZJTnNsZWNmQ0NIQ0tsUllSbzlhZGN1Szl0UExxSUNVbkdDcVhmWTNCaFVncWVQZFVkOTZ5N1VxUGNRdDA2dWRJa3JCWDlRUElzLdIBeEFVX3lxTE1YNUVtZi1LR09Ydjc3LWdJZWtOcDR0akx5TE93czZST1JGLXFaZUZJTnNsZWNmQ0NIQ0tsUllSbzlhZGN1Szl0UExxSUNVbkdDcVhmWTNCaFVncWVQZFVkOTZ5N1VxUGNRdDA2dWRJa3JCWDlRUElzLQ?oc=5"
@@ -203,7 +525,7 @@
      "cat": "kr",
      "title": "'미사일 떨어지는데' UFC 사우디 대회 강행이라니, \"돈 안 잃을 생각만 하네\" 뜨거워진 비판 여론",
      "titleKo": null,
-     "summary": "UFC 사우디 대회가 미사일 위협 속에서도 예정대로 열려 비판이 일고 있다고 보도했어요.",
+     "summary": "사우디에서 열린 UFC 대회를 미사일 위협 속에서도 강행해 비판 여론이 일었다고 보도됐어요.",
      "reportedAt": "2026-12-05T22:01:00.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBibjZ3eDVGX05JakIxc3hHSmRuTGgzNnRvakZpMDdidVgwSVNqQ3NyQmV6cWZiMTVEWnNvQWFlaXZjS0RWNlowNnFPUnRiblJJUG5pZXJzRGpRZUk3U2xjQWVPZGtRTnQ2c0J2TTBLd9IBb0FVX3lxTFBibjZ3eDVGX05JakIxc3hHSmRuTGgzNnRvakZpMDdidVgwSVNqQ3NyQmV6cWZiMTVEWnNvQWFlaXZjS0RWNlowNnFPUnRiblJJUG5pZXJzRGpRZUk3U2xjQWVPZGtRTnQ2c0J2TTBLdw?oc=5"
@@ -211,186 +533,31 @@
    ]
   },
   {
-   "id": "685d14e88b01",
+   "id": "669e80739466",
    "articleIds": [
-    "0418888ec7ab",
-    "00adb1acb054",
-    "3d1264f7f640",
-    "4b8f42eb0ed6",
-    "394e2a913187",
-    "724170254d6e",
-    "e77e86d6ee96",
-    "845b0c438582",
-    "e810734d5846",
-    "66a765a0dd54",
-    "9da23c8171ef",
-    "c218131932be",
-    "89e6d447ecf4",
-    "3e18f874402c",
     "605fafd6f10c"
    ],
    "type": "missile",
    "sev": "high",
    "status": "official",
    "directive": null,
-   "title": "후티가 리야드 지역을 겨냥한 미사일·드론을 발사했다고 주장",
+   "title": "연합군, 자잔·리야드 겨냥 미사일 발사대 파괴 영상 공개",
    "titleAuto": true,
    "regions": [
-    "riyadh",
-    "jeddah"
+    "riyadh"
    ],
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-04T04:50:32.042Z",
+   "collectedAt": "2026-12-05T20:50:28.763Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "cat": "local",
-     "title": "Iran war live: Saudi air defences intercept Houthi missile over Riyadh",
-     "titleKo": "리야드 상공에서 후티 미사일 요격 보도",
-     "summary": "연합군이 리야드를 향한 후티 미사일을 요격했다고 보도했어요.",
-     "reportedAt": "2026-12-04T00:00:00.000Z",
-     "dateOnly": false,
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss"
-    },
-    {
-     "outlet": "Saudi Gazette",
-     "cat": "local",
-     "title": "Coalition intercepts Houthi cruise missile in Riyadh region, vows firm response to attacks on civilians",
-     "titleKo": "연합군, 리야드 지역 순항미사일 요격",
-     "summary": "연합군이 리야드 지역에서 후티의 순항미사일을 요격했다고 보도했어요.",
-     "reportedAt": "2026-12-04T13:29:58.000Z",
-     "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/666737/saudi-arabia/coalition-intercepts-houthi-cruise-missile-in-riyadh-region"
-    },
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Coalition: Air Defenses Intercept, Destroy Ballistic Missile Launched by Terrorist Houthi Militia toward Riyadh Region",
-     "titleKo": "연합, 리야드 향한 탄도미사일 요격·파괴 발표",
-     "summary": "연합이 리야드를 향한 탄도미사일을 요격·파괴했다고 보도했어요.",
-     "reportedAt": "2026-12-04T23:19:16.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBqajlacm9tQ09QTGVDS1E0RnZZQm5ZTUhyQjhENE1hWVhYMFY4UVFUcExFOXBpMnYtcWthWFVfelVHeEMtMzAxbUpR?oc=5"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "cat": "local",
-     "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
-     "titleKo": "후티, 사흘 연속 리야드 겨냥 보도",
-     "summary": "후티가 사흘 연속 리야드를 겨냥했다고 보도했어요.",
-     "reportedAt": "2026-12-05T00:00:00.000Z",
-     "dateOnly": false,
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
-    },
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Coalition: Air Defenses Intercept and Destroy UAV Launched by Terrorist Houthi Militia toward Riyadh Region",
-     "titleKo": "연합군, 리야드 향 무인기 요격·파괴 발표",
-     "summary": "연합군이 리야드를 향한 무인기를 요격·파괴했다고 보도했어요.",
-     "reportedAt": "2026-12-05T03:44:38.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8teEx2TXZUMkIzakE0VlU0cFFUWUM1S3FoaGF6eUI1Z3VtajI3d1FUSHJNa0stajExNUVZRFZ6T2VjeENlMGxvNEdB?oc=5"
-    },
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Civil Defense Showcases 'Falcon' Drone at Hajj Conference and Exhibition in Jeddah",
-     "titleKo": "민방위, 제다서 '팔콘' 드론 전시",
-     "summary": "민방위가 제다에서 '팔콘' 드론을 전시했다는 소식을 전했어요.",
-     "reportedAt": "2026-12-05T04:39:48.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBJNjdfSEQzeDc5R3NGYlJxR0p0NHB6LVlfN0pIeGhoWUFfUVZzOE5kQUdhZncydU9tQzRTX3htWmEyUWlIa0VPMW5B?oc=5"
-    },
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Air defenses down outhi missile, drone targeting Riyadh",
-     "titleKo": "방공이 리야드 겨냥 미사일·드론 격추",
-     "summary": "방공이 리야드를 겨냥한 후티 미사일과 드론을 격추했다고 보도했어요.",
-     "reportedAt": "2026-12-05T04:40:45.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcjdRTFVfeUJMeGFDbjR2QXZzdlRnUFJtZlpxRDdXeTMxd1g1VDgyUno3eFFEUkVpWmNyNUJYSnphM3p3eXNSc2VmYVdCYVJLQXh1Tmp4aFN6RlExVlBzV3lzSmJ4b052ekhvQnpRRVBMNEhaRGd2ZGZBZWFiOVpxSFVGMWE2clE5SC1PSXBCbmg3bTF2NDY5UWhLQll5VHVBRmc?oc=5"
-    },
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Arab Interior Ministers Council Condemns Houthi Attacks on Civilian Sites in Saudi Arabia",
-     "titleKo": "아랍 내무장관회의, 후티의 민간 공격 규탄",
-     "summary": "아랍 내무장관회의가 후티의 민간지역 공격을 규탄했다고 보도했어요.",
-     "reportedAt": "2026-12-05T05:44:11.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iZ19TTnJub2p6SVhONmE1TDUtVzRkVjZrODBwcVpKclRuRHpVT29BUUlRYmpfWjhBSlFiMVZLY3hfbm5uX25kdW13?oc=5"
-    },
-    {
-     "outlet": "Asharq Al-Awsat",
-     "cat": "local",
-     "title": "Coalition: Air Defenses Destroy Ballistic Missile, UAV Launched by the Houthis Toward Riyadh Region",
-     "titleKo": "연합, 리야드 향한 탄도미사일·무인기 격추",
-     "summary": "연합이 리야드 지역을 향한 탄도미사일과 무인기를 격추했다고 보도했어요.",
-     "reportedAt": "2026-12-05T06:28:51.000Z",
-     "dateOnly": false,
-     "url": "https://english.aawsat.com/node/5349238"
-    },
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Air defenses down Houthi missile, drone targeting Riyadh",
-     "titleKo": "방공, 후티 미사일·드론 요격 보도",
-     "summary": "사우디 방공망이 후티의 미사일과 드론을 요격했다고 보도했어요.",
-     "reportedAt": "2026-12-05T07:54:49.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYzV0Y0FDczYxVEI3UTA1Y3hNQ0h4Y045QWMtYlhwbG0yaXRkdVpkLV9SdTh2NDNxa18tWnQ5aWJBemZ6WWlWTU9FTnU0bnlFTTRzRlBTcWtBRnVDdnZKX2s1UVRCQ1FodllaanZwVy1SaEdoOU02aE03VF9FM2lNdm1LYkpaWmlDTkFsTEI4LXFnazFYczNFdDVmamZCMXJBem5J?oc=5"
-    },
-    {
-     "outlet": "Saudi Gazette",
-     "cat": "local",
-     "title": "Coalition intercepts Houthi missile and drone targeting Riyadh region",
-     "titleKo": "연합, 리야드 향한 미사일·드론 요격·민방위 경보 발령",
-     "summary": "연합이 리야드 지역을 향한 탄도미사일과 드론을 요격했고 민방위가 비상 경보를 발령했다고 보도했어요.",
-     "reportedAt": "2026-12-05T08:35:01.000Z",
-     "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/666742/saudi-arabia/coalition-intercepts-houthi-missile-and-drone-targeting-riyadh-region"
-    },
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Saudi-led coalition launches response as Houthis threaten Riyadh sites",
-     "titleKo": "연합, 리야드 위협에 대응해 작전 개시",
-     "summary": "사우디 주도 연합이 리야드를 위협한 후티에 대응 공격을 시작했다고 보도했어요.",
-     "reportedAt": "2026-12-05T16:15:22.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "cat": "local",
-     "title": "Saudi-led coalition launches response as Houthis threaten Riyadh",
-     "titleKo": "사우디 주도 연합, 리야드 위협에 대응해 공습 개시",
-     "summary": "사우디 주도 연합이 리야드 위협에 대응해 공습을 개시했다고 보도했어요.",
-     "reportedAt": "2026-12-05T18:58:51.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX1l0elFQdmh1b2VUMWh0UUpPcnU5QzJIUkhoUU5Ka3Zhby1URnF5LWd6SVZrN0Qzb3BTbzFOTGlGYjZrMV9GQmFxUU1wY1dMTGpUX296V3p6cG1PV19EM01QRGp5Q0ZZMTRNTlVKZlN3NzVPWm8wckR0OGRYS3M5Z2pvZ0FwWFBRZ2h1WHFaXzNoaHhoLTVwdnZHSHVMdkxpaDM3ckFudzRScWRNV1FNRTJwTkxobVXSAbwBQVVfeXFMT2k2MjgxVV9MTzZRQ1FPR3BraFVtaFZKb0phalY5VGgxZndMUl8tdUVhVmZtcWx5SDFmYlJsR2JlXzE1VEMxbXcxN2pCZFlnbjRuUDNqdDdWdEk1dlZvM2MzUXMxU3R4RkRnc0pMNTZxU0VXS0VuZEZmUGtMZlBHMlBoc2d6cnNReWpMdEw3TFJUcWZSb2RxTWFCMWwtWndHTHlObmR2aEozNVpYMGZDR3Z2akhQS0dYTG9DaUI?oc=5"
-    },
-    {
-     "outlet": "AP",
-     "cat": "wire",
-     "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
-     "titleKo": "사우디, 후티의 항구 공격 비난 등 중동 소식",
-     "summary": "사우디가 후티의 항구 공격을 비난했고 중동 관련 기타 소식도 전한다고 보도했어요.",
-     "reportedAt": "2026-12-05T18:59:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlJXTGVNWkpUOWtUU0NBMG55aGFkQXNLeXpVVVpoLWZldDd4MGVpTmxqQUF1UEVuMmMtdGtveHJPNDdrN2FDa3BwYzUyUTVpVjdMUG9Oa0hYcVVYXzZkMExrZVlZa2w1UE13M0s5UDRUdGdDY1JfRVg1Z3dBaXc0cld2cXlnanR4ZFZGNUxqUFZraHNyeUVIRzJPQTF2Qnl6U3dUZjlVbG5vbllxR1E?oc=5"
-    },
     {
      "outlet": "SPA (사우디 국영통신)",
      "cat": "local",
      "title": "Coalition Releases Footage of Destruction of Houthi Missile Launchers Used to Target Jazan, Riyadh",
-     "titleKo": "연합, 자잔·리야드 표적 미사일 발사대 파괴 영상 공개",
-     "summary": "연합사가 자잔·리야드를 표적한 후티 미사일 발사대 파괴 영상을 공개했다고 보도했어요.",
+     "titleKo": "연합군, 자잔·리야드 겨냥 미사일 발사대 파괴 영상 공개",
+     "summary": "연합군이 자잔과 리야드를 겨냥한 후티 미사일 발사대 파괴 영상을 공개했다고 사우디 통신이 보도했어요.",
      "reportedAt": "2026-12-05T20:47:44.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhNGFxaVZzMjEtR3p1ZzdhRHRIUU9VMktnZy1jWHVkZm9WNDY0cHBYOFpRUEJWN3JtVHhDckc5QzhUbzcwYkJjTkNB?oc=5"
@@ -398,104 +565,15 @@
    ]
   },
   {
-   "id": "2fb2ec5f1239",
+   "id": "b2c93909f817",
    "articleIds": [
-    "8c6ba710c098",
-    "c7aa8a3f8b5b",
-    "9189245040fc",
-    "3a90d312f1e6",
-    "1440baa40004",
-    "d0298112c40a"
-   ],
-   "type": "missile",
-   "sev": "high",
-   "status": "claim",
-   "directive": null,
-   "title": "후티, 홍해 사우디 항구에 탄도미사일 공격…충돌 격화",
-   "titleAuto": false,
-   "regions": [
-    "jafurah",
-    "eastern",
-    "riyadh"
-   ],
-   "inferred": true,
-   "inferNote": "기사들이 홍해의 사우디 항구 공격을 보도하지만 특정 항구 표기가 없어 자푸라 등 동부 연안 근처일 수 있다고 추정했어요.",
-   "occurredAt": null,
-   "collectedAt": "2026-12-05T12:40:31.095Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "cat": "local",
-     "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
-     "titleKo": "후티, 홍해의 레드씨 항구 공격 주장",
-     "summary": "후티가 홍해의 레드씨 항구를 공격했다고 보도했어요.",
-     "reportedAt": "2026-12-05T12:36:10.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX1l0elFQdmh1b2VUMWh0UUpPcnU5QzJIUkhoUU5Ka3Zhby1URnF5LWd6SVZrN0Qzb3BTbzFOTGlGYjZrMV9GQmFxUU1wY1dMTGpUX296V3p6cG1PV19EM01QRGp5Q0ZZMTRNTlVKZlN3NzVPWm8wckR0OGRYS3M5Z2pvZ0FwWFBRZ2h1WHFaXzNoaHhoLTVwdnZHSHVMdkxpaDM3ckFudzRScWRNV1FNRTJwTkxobVXSAbwBQVVfeXFMT2k2MjgxVV9MTzZRQ1FPR3BraFVtaFZKb0phalY5VGgxZndMUl8tdUVhVmZtcWx5SDFmYlJsR2JlXzE1VEMxbXcxN2pCZFlnbjRuUDNqdDdWdEk1dlZvM2MzUXMxU3R4RkRnc0pMNTZxU0VXS0VuZEZmUGtMZlBHMlBoc2d6cnNReWpMdEw3TFJUcWZSb2RxTWFCMWwtWndHTHlObmR2aEozNVpYMGZDR3Z2akhQS0dYTG9DaUI?oc=5"
-    },
-    {
-     "outlet": "연합뉴스",
-     "cat": "kr",
-     "title": "후티, 홍해 사우디 항구에 탄도미사일 공격…충돌 격화",
-     "titleKo": null,
-     "summary": "후티가 홍해 사우디 항구에 탄도미사일을 발사했다고 보도했어요.",
-     "reportedAt": "2026-12-05T14:48:54.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4weXRoaHlmQS1wVkVkUUhZSU9LVndjVkVFTzRRV1NXNjMycmpIMjJYWENLSjV2LWlwZDhlNUFMWlZDQ0h2SjNkc2k4YnNkWTFzVXh6Tk00bHlCVWvSAWBBVV95cUxPSHFKNzhubmQ2Tm1FWkNFMkU1TUJndnRMSGZvMnZKV0wtakR6SVBnNnV3ZWVjNVVfQW84bE1lZE85dmFoazY4SlNKbDBXTW5yTWRKaTNXaVo4WXVEOVhadzg?oc=5"
-    },
-    {
-     "outlet": "뉴시스",
-     "cat": "kr",
-     "title": "예멘 후티반군, 사우디 리야드·홍해섬 공격 주장…아람코 시설도 위협",
-     "titleKo": null,
-     "summary": "후티가 리야드와 홍해섬 공격을 주장하며 아람코 시설을 위협했다고 보도했어요.",
-     "reportedAt": "2026-12-05T15:01:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRaXkxdnE0TTZKbHpFbDFKdnBFMlgyZHRjcHJ5OE1nV1RIeG81MkRxQ2kzLTNiakhXOW96OXpSdjBYVVBUR3lYV3NTZmdSUk03YzAteUQyYXRYTVNMaTh2cdIBeEFVX3lxTE9oQkEtOTI5VWpEWDNQWHZhZjRlY3Z3VE9YQzFIdGh3b1JpVndxcmVHVTJDMDJJOUpLdkxobi1oaEF5VU05SkhHaUxZeGFWSkMydFJNcllsbXRHcGc0d2NWWTZ3eVZFZUtuQzdDMlZpMzBocGdYOGVKRQ?oc=5"
-    },
-    {
-     "outlet": "KBS",
-     "cat": "kr",
-     "title": "후티, 홍해 사우디 파라산제도 항구에 탄도미사일 공격…충돌 격화",
-     "titleKo": null,
-     "summary": "후티가 홍해의 특정 사우디 항구를 탄도미사일로 공격했다고 보도했어요.",
-     "reportedAt": "2026-12-05T15:14:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CM2Fja0xxNE5sZ2JvdjdSMXBjVmJxeG45YnlyYUMybFlhMFpJbDZZcDE0bXVyTUtBTmxsQ3ZiNE1ZZFpQZEdHWG8wVWtZZ1hhVm1HaXU0MG9yOGM?oc=5"
-    },
-    {
-     "outlet": "뉴스1",
-     "cat": "kr",
-     "title": "후티 반군, 사우디 수도 랜드마크·아람코 본사 공격 경고",
-     "titleKo": null,
-     "summary": "후티가 리야드 랜드마크와 아람코 본사 등을 공격하겠다고 위협했다고 보도했어요.",
-     "reportedAt": "2026-12-05T15:32:06.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XNi1tUWVLdlRGTEtUY3Z3RXpzbHp4NnFWamJCZ2FsejYtR2hIcUhFVDJLV3o2cWhYaElYWlEydmh5Y0FyWHJ6LUJwS05LNElJVFljVkY1VWp5YzF2NGNYOEp3?oc=5"
-    },
-    {
-     "outlet": "SBS",
-     "cat": "kr",
-     "title": "후티, 홍해 사우디 항구에 탄도미사일 공격…충돌 격화",
-     "titleKo": null,
-     "summary": "후티가 홍해의 사우디 항구에 탄도미사일을 발사했다고 보도했어요.",
-     "reportedAt": "2026-12-05T18:07:55.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBRHVkWXdQU1l5NlpmS3U5bDFEdkx6T0tSTURhMUc1S0VvTUdzdzNBdTcwbEN2MXdTSUo5NGpmUlJHTUJMamczQ0xNOVVVSVk3WEpRSGhfbXJZV05RQWp0RzNsN21pTkFIREE?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "63a27112aee3",
-   "articleIds": [
-    "eac4e09c28ef"
+    "89e6d447ecf4"
    ],
    "type": "security",
    "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "연합 대변인 \"후티에 대한 단호한 군사 대응\" 발표",
+   "title": "사우디 주도 연합, 후티의 리야드 위협에 대응해 공습 개시",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -503,40 +581,43 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-05T17:40:28.622Z",
+   "collectedAt": "2026-12-05T17:20:32.441Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
     {
-     "outlet": "Saudi Gazette",
+     "outlet": "Al Jazeera",
      "cat": "local",
-     "title": "Al-Maliki: Coalition delivers decisive military response against Houthi militia",
-     "titleKo": "연합 대변인 \"후티에 대한 단호한 군사 대응\" 발표",
-     "summary": "연합 대변인이 후티에 대한 단호한 군사적 대응을 발표했다고 보도했어요.",
-     "reportedAt": "2026-12-05T17:16:58.000Z",
+     "title": "Saudi-led coalition launches response as Houthis threaten Riyadh",
+     "titleKo": "사우디 주도 연합, 후티의 리야드 위협에 대응해 공습 개시",
+     "summary": "사우디 주도 연합이 후티의 리야드 위협에 대응해 공습을 시작했다고 전해졌어요.",
+     "reportedAt": "2026-12-05T18:58:51.000Z",
      "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/666754/saudi-arabia/al-maliki-coalition-delivers-decisive-military-response-against-houthi-militia"
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX1l0elFQdmh1b2VUMWh0UUpPcnU5QzJIUkhoUU5Ka3Zhby1URnF5LWd6SVZrN0Qzb3BTbzFOTGlGYjZrMV9GQmFxUU1wY1dMTGpUX296V3p6cG1PV19EM01QRGp5Q0ZZMTRNTlVKZlN3NzVPWm8wckR0OGRYS3M5Z2pvZ0FwWFBRZ2h1WHFaXzNoaHhoLTVwdnZHSHVMdkxpaDM3ckFudzRScWRNV1FNRTJwTkxobVXSAbwBQVVfeXFMT2k2MjgxVV9MTzZRQ1FPR3BraFVtaFZKb0phalY5VGgxZndMUl8tdUVhVmZtcWx5SDFmYlJsR2JlXzE1VEMxbXcxN2pCZFlnbjRuUDNqdDdWdEk1dlZvM2MzUXMxU3R4RkRnc0pMNTZxU0VXS0VuZEZmUGtMZlBHMlBoc2d6cnNReWpMdEw3TFJUcWZSb2RxTWFCMWwtWndHTHlObmR2aEozNVpYMGZDR3Z2akhQS0dYTG9DaUI?oc=5"
     }
    ]
   },
   {
-   "id": "4e4e49814545",
+   "id": "ef4dc004a9db",
    "articleIds": [
     "c0f59d63c28a",
-    "a9295328f957",
-    "6cb4c04c6ffe",
-    "daf4533fe07f"
+    "8c6ba710c098",
+    "3a90d312f1e6",
+    "eac4e09c28ef",
+    "d0298112c40a"
    ],
-   "type": "advisory",
-   "sev": "mid",
+   "type": "missile",
+   "sev": "high",
    "status": "official",
-   "directive": "advice",
-   "title": "사우디·관계국, 파키스탄 발 공격 강력 규탄 보도",
-   "titleAuto": true,
+   "directive": null,
+   "title": "후티, 홍해 사우디 파라산제도 항구에 탄도미사일 공격…충돌 격화",
+   "titleAuto": false,
    "regions": [
+    "jeddah",
+    "eastern",
     "riyadh"
    ],
-   "inferred": false,
-   "inferNote": null,
+   "inferred": true,
+   "inferNote": "기사들이 홍해·파라산·항구 등 지명을 언급해 홍해 연안 사우디 지역으로 추정했어요.",
    "occurredAt": null,
    "collectedAt": "2026-12-05T12:40:31.095Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
@@ -545,12 +626,170 @@
      "outlet": "SPA (사우디 국영통신)",
      "cat": "local",
      "title": "Saudi Arabia Strongly Condemns Armed Attack Targeting Workers' Camp at Reko Diq Mine in Pakistan",
-     "titleKo": "사우디 외교부, 파키스탄 공격 강력 규탄",
-     "summary": "사우디 외교부가 파키스탄 공격을 강력히 규탄했다고 보도했어요.",
+     "titleKo": "사우디 외교부, 파키스탄 광산 공격 규탄 성명",
+     "summary": "사우디 외교부가 파키스탄 광산 공격을 규탄하는 성명을 냈다고 보도됐어요.",
      "reportedAt": "2026-12-05T12:31:40.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DSTZwV0s4Y1BmXzdGbUMwR0dEOTI2TWh3SVg5MjhBZ1U3QTZNQ0s1V3d6d2o2aHdaSm5USjBwOEZhN05SeTVFaUFR?oc=5"
     },
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+     "titleKo": "후티, 사우디 홍해 항구 공격…연합은 사나 공습",
+     "summary": "후티가 홍해의 사우디 적재항을 공격했고 연합은 사나를 폭격했다고 보도됐어요.",
+     "reportedAt": "2026-12-05T12:36:10.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX1l0elFQdmh1b2VUMWh0UUpPcnU5QzJIUkhoUU5Ka3Zhby1URnF5LWd6SVZrN0Qzb3BTbzFOTGlGYjZrMV9GQmFxUU1wY1dMTGpUX296V3p6cG1PV19EM01QRGp5Q0ZZMTRNTlVKZlN3NzVPWm8wckR0OGRYS3M5Z2pvZ0FwWFBRZ2h1WHFaXzNoaHhoLTVwdnZHSHVMdkxpaDM3ckFudzRScWRNV1FNRTJwTkxobVXSAbwBQVVfeXFMT2k2MjgxVV9MTzZRQ1FPR3BraFVtaFZKb0phalY5VGgxZndMUl8tdUVhVmZtcWx5SDFmYlJsR2JlXzE1VEMxbXcxN2pCZFlnbjRuUDNqdDdWdEk1dlZvM2MzUXMxU3R4RkRnc0pMNTZxU0VXS0VuZEZmUGtMZlBHMlBoc2d6cnNReWpMdEw3TFJUcWZSb2RxTWFCMWwtWndHTHlObmR2aEozNVpYMGZDR3Z2akhQS0dYTG9DaUI?oc=5"
+    },
+    {
+     "outlet": "KBS",
+     "cat": "kr",
+     "title": "후티, 홍해 사우디 파라산제도 항구에 탄도미사일 공격…충돌 격화",
+     "titleKo": null,
+     "summary": "후티가 홍해 파라산제도 인근 항구를 탄도미사일로 공격했다고 보도됐어요.",
+     "reportedAt": "2026-12-05T15:14:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CM2Fja0xxNE5sZ2JvdjdSMXBjVmJxeG45YnlyYUMybFlhMFpJbDZZcDE0bXVyTUtBTmxsQ3ZiNE1ZZFpQZEdHWG8wVWtZZ1hhVm1HaXU0MG9yOGM?oc=5"
+    },
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Al-Maliki: Coalition delivers decisive military response against Houthi militia",
+     "titleKo": "연합 대변인: 후티에 대한 단호한 군사 대응 개시",
+     "summary": "연합군 대변인이 후티에 대한 단호한 군사 대응을 개시했다고 밝혔어요.",
+     "reportedAt": "2026-12-05T17:16:58.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/666754/saudi-arabia/al-maliki-coalition-delivers-decisive-military-response-against-houthi-militia"
+    },
+    {
+     "outlet": "SBS",
+     "cat": "kr",
+     "title": "후티, 홍해 사우디 항구에 탄도미사일 공격…충돌 격화",
+     "titleKo": null,
+     "summary": "후티가 홍해 인근의 사우디 항구에 탄도미사일 공격을 감행했다고 보도됐어요.",
+     "reportedAt": "2026-12-05T18:07:55.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBRHVkWXdQU1l5NlpmS3U5bDFEdkx6T0tSTURhMUc1S0VvTUdzdzNBdTcwbEN2MXdTSUo5NGpmUlJHTUJMamczQ0xNOVVVSVk3WEpRSGhfbXJZV05RQWp0RzNsN21pTkFIREE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "8c3adbbdad46",
+   "articleIds": [
+    "daf4533fe07f"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디, 파키스탄에서의 무력 공격 강력 규탄",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-05T16:50:32.444Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Saudi Arabia Strongly Condemns Armed Attack in Pakistan’s Balochistan Province",
+     "titleKo": "사우디, 파키스탄에서의 무력 공격 강력 규탄",
+     "summary": "사우디가 파키스탄 발 공격을 강력히 규탄했다고 보도됐어요.",
+     "reportedAt": "2026-12-05T16:31:52.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5349427"
+    }
+   ]
+  },
+  {
+   "id": "ae6ca8bdf53c",
+   "articleIds": [
+    "1440baa40004"
+   ],
+   "type": "energy",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "후티 반군, 사우디 수도 랜드마크·아람코 본사 공격 경고",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-05T15:50:27.821Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "뉴스1",
+     "cat": "kr",
+     "title": "후티 반군, 사우디 수도 랜드마크·아람코 본사 공격 경고",
+     "titleKo": null,
+     "summary": "후티가 리야드의 랜드마크와 아람코 본사 등을 공격하겠다고 경고했다고 전해졌어요.",
+     "reportedAt": "2026-12-05T15:32:06.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XNi1tUWVLdlRGTEtUY3Z3RXpzbHp4NnFWamJCZ2FsejYtR2hIcUhFVDJLV3o2cWhYaElYWlEydmh5Y0FyWHJ6LUJwS05LNElJVFljVkY1VWp5YzF2NGNYOEp3?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ebeee91f05bf",
+   "articleIds": [
+    "9189245040fc"
+   ],
+   "type": "energy",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "예멘 후티반군, 사우디 리야드·홍해섬 공격 주장…아람코 시설도 위협",
+   "titleAuto": false,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-05T15:10:32.336Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "뉴시스",
+     "cat": "kr",
+     "title": "예멘 후티반군, 사우디 리야드·홍해섬 공격 주장…아람코 시설도 위협",
+     "titleKo": null,
+     "summary": "후티가 리야드와 홍해섬 등을 공격했다고 주장하며 아람코 시설도 위협했다고 전해졌어요.",
+     "reportedAt": "2026-12-05T15:01:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRaXkxdnE0TTZKbHpFbDFKdnBFMlgyZHRjcHJ5OE1nV1RIeG81MkRxQ2kzLTNiakhXOW96OXpSdjBYVVBUR3lYV3NTZmdSUk03YzAteUQyYXRYTVNMaTh2cdIBeEFVX3lxTE9oQkEtOTI5VWpEWDNQWHZhZjRlY3Z3VE9YQzFIdGh3b1JpVndxcmVHVTJDMDJJOUpLdkxobi1oaEF5VU05SkhHaUxZeGFWSkMydFJNcllsbXRHcGc0d2NWWTZ3eVZFZUtuQzdDMlZpMzBocGdYOGVKRQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "54f1355f15eb",
+   "articleIds": [
+    "a9295328f957"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 외교부, 파키스탄 광산 공격 강력 규탄 보도",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-05T13:40:31.995Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
     {
      "outlet": "Saudi Gazette",
      "cat": "local",
@@ -560,71 +799,19 @@
      "reportedAt": "2026-12-05T13:32:00.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTGY1TDV3SFpHN1lmb0NXZEVlS2FDZXdHb1k3UjhucHlBYXZFcVRWNmxuUzNnQ0M3b3ZMcGg4Z1JsblFLNEtlQlJ0a2RPMmRtREZSNjc3MGcwSWt6YURQVTBtNVNfWGhhSlhzY1RHTW9ubDVZTW5oZzJKNHpYMjFpQ1Rxb0tMbXpERTdMbFl0X0JfdDVITHhlOThlN0lOV3NzcFVNcnF3Y2RfWU5yMnM5dGJoLWN1WkVoRmtWN0VR?oc=5"
-    },
-    {
-     "outlet": "Saudi Gazette",
-     "cat": "local",
-     "title": "Saudi Arabia strongly condemns attack on workers&#039; camp in Pakistan",
-     "titleKo": "사우디 외교부, 파키스탄 작업자 캠프 공격 규탄",
-     "summary": "사우디 외교부가 파키스탄에서의 노동자 캠프 공격을 규탄했다고 보도했어요.",
-     "reportedAt": "2026-12-05T13:32:26.000Z",
-     "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/666750/saudi-arabia/saudi-arabia-strongly-condemns-attack-on-workers-camp-in-pakistan"
-    },
-    {
-     "outlet": "Asharq Al-Awsat",
-     "cat": "local",
-     "title": "Saudi Arabia Strongly Condemns Armed Attack in Pakistan’s Balochistan Province",
-     "titleKo": "사우디, 파키스탄에서의 무력 공격 강력 규탄",
-     "summary": "사우디가 파키스탄 발 무력 공격을 강력히 규탄했다고 보도했어요.",
-     "reportedAt": "2026-12-05T16:31:52.000Z",
-     "dateOnly": false,
-     "url": "https://english.aawsat.com/node/5349427"
     }
    ]
   },
   {
-   "id": "d9b977d3690c",
+   "id": "7601919259e0",
    "articleIds": [
-    "b741e92cfbf8"
-   ],
-   "type": "missile",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "사우디, 리야드 향한 후티 탄도미사일 파괴 발표",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-04T23:10:31.985Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region",
-     "titleKo": "사우디, 리야드 향한 후티 탄도미사일 파괴 발표",
-     "summary": "사우디가 리야드 지역을 향한 후티 발사탄도미사일을 파괴했다고 발표했다고 보도했어요.",
-     "reportedAt": "2026-12-05T12:55:33.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "ff0d2ab7993d",
-   "articleIds": [
-    "938473d76aef"
+    "845b0c438582"
    ],
    "type": "security",
    "sev": "mid",
-   "status": "single",
+   "status": "official",
    "directive": null,
-   "title": "알나스르 경기: 호날두 결승골로 2위 도약",
+   "title": "아랍 내무장관회의, 후티의 민간시설 공격 규탄",
    "titleAuto": true,
    "regions": [
     "all"
@@ -632,249 +819,18 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-04T20:30:42.656Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Ronaldo strike moves Al-Nassr to second in Saudi Pro League",
-     "titleKo": "알나스르 경기: 호날두 결승골로 2위 도약",
-     "summary": "알나스르의 경기 소식으로 사우디 축구 관련 기사예요.",
-     "reportedAt": "2026-12-04T20:26:09.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVgyWURYcHVtSS1CQWNZZ29CRE0xamtsbzNwT2dwYlNHcl9lYmR5U0N5SXNNenBuVmZPa0hBSFNKNndkbEVGbVFLVVFhNkswVmlJcktBaDY0YmJSSWVSRzg2MEZORkt4Q1VaQWFyQjIxS2Fhekc2TUhobkFQUzY3c0JRb1ZYeUdvWFdVUmREcERTSVRxQnhiaE9MVHRaX0k?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "3bdc48f5d737",
-   "articleIds": [
-    "ea012016bab1"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "사우디 공격은 인류에 대한 공격이라고 모리셔스 대사 발언",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-04T15:10:33.822Z",
+   "collectedAt": "2026-12-05T08:10:35.181Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
     {
-     "outlet": "Arab News",
+     "outlet": "SPA (사우디 국영통신)",
      "cat": "local",
-     "title": "Attacks on Saudi Arabia are an attack on all of humanity: Mauritian ambassador",
-     "titleKo": "사우디 공격은 인류에 대한 공격이라고 모리셔스 대사 발언",
-     "summary": "모리셔스 대사가 사우디에 대한 공격을 규탄했다고 보도했어요.",
-     "reportedAt": "2026-12-04T15:04:18.000Z",
+     "title": "Arab Interior Ministers Council Condemns Houthi Attacks on Civilian Sites in Saudi Arabia",
+     "titleKo": "아랍 내무장관회의, 후티의 민간시설 공격 규탄",
+     "summary": "아랍 내무장관회의가 사우디의 민간시설에 대한 후티 공격을 규탄했다고 전했어요.",
+     "reportedAt": "2026-12-05T05:44:11.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNHR6LTkyenJlUjZfX0k3cllFc3JWc0NmeUhXcW5EVGV4a3QzanRtdXdSNHRuWklpVkJWZ0ZMY1ZYUjIydkNIOFdYbDRKVnlUN0ZEZlNlY1d1TmZ2NUZXV3VxOVdRRWh2RURRbHVYWGQ1SUxOQ0xYY2pxTEpDMHJ5NTl3dS1MUFFoUkNnQ2p2Y1pIQjRsUUR6X2RGRUJZS2JROHItZTdnQTVBSi1ZckJWYkFQSkphdzhQeG1kSGtYc3o?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "ec0e238f562b",
-   "articleIds": [
-    "c1219bd9b186",
-    "0ec8c593dea0",
-    "3192ebfa8c22",
-    "06a6a214cd76",
-    "28bdabfed07c",
-    "d0f2c046a748",
-    "9cdfe9c1bbfb",
-    "fedbe64d59f6",
-    "45a4e94df544",
-    "763e30fcdba7",
-    "04eef5b1741f",
-    "0297e1c3fbac",
-    "9c17647d63b1",
-    "d50e86653928",
-    "c243166c6500",
-    "fda7a3e72a5d"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "claim",
-   "directive": null,
-   "title": "사우디서 시리아군 장교 4명 사망…“훈련 사고” vs “후티 공격”",
-   "titleAuto": false,
-   "regions": [
-    "riyadh",
-    "eastern",
-    "airport"
-   ],
-   "inferred": true,
-   "inferNote": "여러 보도에 리야드 공격은 명시되나 일부 피해 대상(송유관 등)은 지역이 직접 언급되지 않아 동부 가능성을 함께 추정했어요.",
-   "occurredAt": null,
-   "collectedAt": "2026-12-03T05:00:47.114Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "세계일보",
-     "cat": "kr",
-     "title": "사우디서 시리아군 장교 4명 사망…“훈련 사고” vs “후티 공격”",
-     "titleKo": null,
-     "summary": "시리아 장교 사망 원인을 놓고 후티 공격설과 훈련사고 주장이 엇갈린다고 보도했어요.",
-     "reportedAt": "2026-12-03T15:50:51.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YWmZwTV9DZ2RFa3B6Mk9YcC15QnVIVG1Fd01YNC01VGxjbF9mM2pfVkVoMnVqNXY1YVlVMGNJRUZtbU9ZRXhYaGtrNVdocE83T0lGdVJHMmzSAVRBVV95cUxQd3BhR3QzSk5JRVZrZFg3UmliYVZEaHczcGh1b0V5V2dxY1hlWGtvWnU3cm9MYzNHLWs1WjBJTmpUTEo5SXlmMS1tZzF6VG9IYW9TTjE?oc=5"
-    },
-    {
-     "outlet": "중앙일보",
-     "cat": "kr",
-     "title": "사우디 주둔 시리아군 장교 4명 사망…후티 공격설",
-     "titleKo": null,
-     "summary": "리야드 도심에 후티 미사일 잔해 낙하로 4명이 부상했다고 보도했어요.",
-     "reportedAt": "2026-12-03T16:21:16.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84T3RGdUd0aXN4SlctU1ZmYm5GT3BNSzNTRHhLNlFtY3JtQWNCTlNNbm9tZktwVFpYdHMwM1lkY2t0anZYSXZ3a25lT2ZVVVJDU0pGZHF3?oc=5"
-    },
-    {
-     "outlet": "MBC",
-     "cat": "kr",
-     "title": "사우디 주둔 시리아군 장교 4명 사망‥\"후티 공격이 원인\"",
-     "titleKo": null,
-     "summary": "사우디 주둔 시리아군 장교 4명이 사망했고 후티 공격설이 있다고 보도했어요.",
-     "reportedAt": "2026-12-03T16:43:07.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUczdsSVhsTzRmVGp2RVVZQ2hJUjdpUGx3RmtkRTlLRUhGaXd0WWV1V3d6TGRTQlRsZGszY0xRMk8wLVFMckhkSmFjSkFLN09uUWx1SGx1aTNicW5wOFdYUVVJMmtmLS1YS0ppNmdJMGtrbWVM0gF0QVVfeXFMTnlJeWlNUkVtY3R0NDljRG1vb0dkc2FtNF9xYmMyRWc0YnBwR19xSUVoV3pzUzNmQW82TjZVUUxoM2VESVRaVDM1MnBFOVk0cWUyVS1sWEN0TXNGLW1zVFJTX1BfQ2V2OUc2ZUhyWHUwY2lQaFA?oc=5"
-    },
-    {
-     "outlet": "연합뉴스",
-     "cat": "kr",
-     "title": "후티 반군 \"사우디 군기지·송유관·리야드 공항 타격\"",
-     "titleKo": null,
-     "summary": "후티가 사우디의 군사시설·송유관·공항을 타격했다고 주장했다고 보도했어요.",
-     "reportedAt": "2026-12-03T16:50:41.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OYVZ3Q1BQR2VkVUFMOElIbDhObjJFMVFPS3Bka3M1X3lta0NfcXpYV1FCNEFLajFmeFZ4ZkF1YjdZUEJvQTlJa2VReWxCRWFnRk5sMENUYXJUc0XSAWBBVV95cUxPMVlyRjRxc1VaOENzNXBWNGotbDhIOVpGdC1mZFdmQ3l4OTlhUkFfV0lUcUY3X3YxZzBiQVRLZnNjVFZlMGpaZExTMnd3al9FWEdzT0tVWDQ3bmhwdkFoekw?oc=5"
-    },
-    {
-     "outlet": "AP",
-     "cat": "wire",
-     "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
-     "titleKo": "해군 지휘관 등 4명 사망, 후티 공격으로 보도",
-     "summary": "해군 지휘관 등 4명의 시리아 장교가 후티 공격으로 사우디에서 숨졌다고 보도했어요.",
-     "reportedAt": "2026-12-03T17:13:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbm1GMXA3ZUNwRkVfV3dTQzF5WjNFYzc2aVBUaHZtWG5Pd05iOFhKRHpQZWtpalBuQ1M3NHVEMXpIOE1mTUJhbGZHUlNPZG1PQVZLbnhJelNQNUZ6bmdITEhuS0pxZTlROXhxZDNhaGJCR1NFellZUWxOZFJEdXRIeWxhb3B3TVFlMFBEWHNKcUdKRUpueWlBYlZ3?oc=5"
-    },
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say",
-     "titleKo": "후티 공격으로 시리아 장교들 사망했다고 시리아 당국 발표",
-     "summary": "후티 공격으로 시리아 군 장교들이 사망했다고 시리아 당국이 밝혔다고 보도했어요.",
-     "reportedAt": "2026-12-03T17:19:06.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUZnLUY4LWVyM0xYMTdXZGkxekpNRUdqUkJfbTVGcE56VWU1UlFEdHpLTExaazE4TFNLd0JkZFNhLVJHYUtJTktLa0pUZy03N2tBTjdKeXdUbzd5QllwVkFCLU5xT3VSZzhkMTFpSk55NWx5RU1WaVhQX3F6RV9IbVNzYjRGMGhhU241a21aLW9hdXRTYXBOTlF2cy1raEJERnduaEhiWG4yWnRUSlJsT1VsNEIxeG9kYlJpdjdfeEdNaVZa?oc=5"
-    },
-    {
-     "outlet": "뉴시스",
-     "cat": "kr",
-     "title": "후티반군 \"사우디 공항·송유관·군기지 등 공격…사우디군 다수 사상\"",
-     "titleKo": null,
-     "summary": "후티가 공항·송유관·군기지 등을 타격했다고 주장했다고 보도했어요.",
-     "reportedAt": "2026-12-03T17:40:27.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tamJEWjdBelRaZEdIcW82SUJNNmRLcXlrTmd2SWNYLU1aMmgtTnJSSThxN0w1MHo1cXBqWnFLOEhZajJ5bl9ieFpDV0xGVlI5RjNMT0VRWW9OY2JsY2Y1U9IBeEFVX3lxTE1ITjlDSWo4Q3M5WmlLdkNTaUlVMlU4enMxTGQ0RE91RXBObTRyYS05dzRfMEdEdHdfTUZXU1hUZFVyTXRuYjFOUkFra0tUcmpQRC1vcVRETTFOXzBPdmllYzM3REJndDlIendNY0tuLXFGX3NOZllmVg?oc=5"
-    },
-    {
-     "outlet": "MBC",
-     "cat": "kr",
-     "title": "후티 반군 \"사우디 군기지·송유관·리야드 공항 타격\"",
-     "titleKo": null,
-     "summary": "후티가 사우디 군기지·송유관·리야드 공항을 타격했다고 주장했다고 보도했어요.",
-     "reportedAt": "2026-12-03T18:03:53.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11R1ZrQmVIeURJMEV4WlJsUlR4WTRwLS1JZ3d0b1ZJN05iQlhFeWxPUUd4YVBuT2l4UmhHS0dFLVRFX3pVbkpZMEdjRjNRcGZXNUExb2ZIUGRTRC1uS09rOGNyVGg2eEQ5TDNGZWlXYk0ycG0z0gF0QVVfeXFMTXVHVmtCZUh5REkwRXhaUmxSVHhZNHAtLUlnd3RvVkk3TmJCWEV5bE9RR3hhUG5PaXhSaEdLR0UtVEVfelVuSlkwR2NGM1FwZlc1QTFvZkhQZFNELW5LT2s4Y3JUaDZ4RDlMM0ZlaVdiTTJwbTM?oc=5"
-    },
-    {
-     "outlet": "뉴스1",
-     "cat": "kr",
-     "title": "후티 \"사우디 군사시설 공격…시리아 해군사령관 등 사망\" 주장",
-     "titleKo": null,
-     "summary": "후티가 사우디 군사시설 공격으로 시리아 장교 사망을 주장했다고 보도했어요.",
-     "reportedAt": "2026-12-03T18:18:39.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFWktjSW04N25KYzFEOHFFT28xUVpyeEh4cUJ2RGxTVlR0QlIxWnZQaVVpOEU5cmQ0eVl3ZXJ4YWFlM3FZc3RsNVpycU92ZXFBUjdfR0dUclhGT201SlJiajFB?oc=5"
-    },
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Coalition spokesman briefs military attaches on Houthi attacks targeting Saudi Arabia",
-     "titleKo": "연합 대변인, 후티 공격 관련 군사 첨부 브리핑",
-     "summary": "연합 대변인이 외교관들에게 후티 공격 관련 설명을 했다고 보도했어요.",
-     "reportedAt": "2026-12-03T19:16:42.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSVJtRFRpdUh0bGpPTlFabFk5eFNOTEVhWkRUdUlxTnRfaURnWENqamdDUjVKWTVTRHBnUUNoelJMV2Q1LUo1TDROeU4xNGR6bkdUN3RCLUxGdDdZU3dNSlpNb1BpQmpkZ1RrcHVqUllYcnB0bUZsVS1FbENGOHcyTDNGTy1DbkdUYmVmOTZxM3p6MGplUHFxbEJkYVhkWjltbk5Od0t4eVFoQTNfNHlyWEJlcWNrWVNiQXJWQnB6dWJJUXNWdkpyblpR?oc=5"
-    },
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Coalition spokesman briefs military attaches on Houthi attacks on Saudi Arabia",
-     "titleKo": "연합 대변인, 후티 공격 관련 브리핑",
-     "summary": "연합 대변인이 후티의 사우디 공격에 관해 군사 첨부들을 브리핑했다고 보도했어요.",
-     "reportedAt": "2026-12-03T19:16:42.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOW8xUHFXQXNUTnlWWnYwbi1QZkRXTHk3UTV4Q2g3TGR2U3FfWXdLWW0wbU1QSjRVOEs0MlE2ZTlKSzdvd3hmaFhHY2tId3VwZWpoVXNhQ3RaSWJlZWdPdnVMckJacFEtYTc5elQzbTN2WG9sMUQxVi0tblZpTjZIcUZYWHlSMmtZWWQ2dlprQ3d6eTk5WUxSZ3UtM2NoSC10MlNIanY2MTljR05XZUU3cDYyN2l0S1VHSmdlemFPaVc?oc=5"
-    },
-    {
-     "outlet": "SBS",
-     "cat": "kr",
-     "title": "후티 반군 사우디 군기지·송유관·리야드 공항 타격",
-     "titleKo": null,
-     "summary": "후티가 사우디 군기지·송유관·리야드 공항을 타격했다고 보도했어요.",
-     "reportedAt": "2026-12-03T19:53:01.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUUmt2M2xMMmlDNEVQOEh0dzFyRTNsdnNoallSenAzSEpnMmJmeE52cmZMelZrbmY4ZWExOWVIaW9wQ3ltUGxydzBROFU2WjhhV3FN0gFYQVVfeXFMTlNTMzNseENkZEZiMEJKY04tZk9abll3N2V1djJudS1hMldaS1lqeGNWVFNTSnREQ29fY3BqSE1BS0Q5alllS1R1RG1OVW1lSDVzOHhkUnBQeQ?oc=5"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "cat": "local",
-     "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
-     "titleKo": "리야드 빌딩에 미사일 잔해 낙하…부상자 발생",
-     "summary": "리야드 빌딩에 미사일 잔해가 떨어져 4명이 다쳤다고 보도했어요.",
-     "reportedAt": "2026-12-03T20:05:22.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5"
-    },
-    {
-     "outlet": "뉴시스",
-     "cat": "kr",
-     "title": "시리아 해군사령관, 사우디서 경위불명 사망…후티 \"우리가 공격\"",
-     "titleKo": null,
-     "summary": "시리아 해군사령관이 사우디에서 경위불명 사망했으며 후티가 공격을 자칭했다고 보도했어요.",
-     "reportedAt": "2026-12-04T02:11:42.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCbmZINkM0SmRnaG5NTENYcVR0QmRKTEE0UHF5WEd2UE4wZlY5S2hnOXB3YWJSNExCMEstbHBDeTl3NmRzcUY0U3lkbmcwOW9oWHdVdXdzejhkRk5acEZES9IBeEFVX3lxTE1naUJtSkJaN09TZ1JyODdsOTY3WDFZTTE3QzVUVnI3cGYtYnB5UEpVbGx0aGVmUFNwZEtva0VTanNEaGFLMklYbUctVVpySWVSbVdYYS1tWmMtbDFERGtNS0ZkVEpZQUJyZHlVclVvX3FWaHNlMnlPag?oc=5"
-    },
-    {
-     "outlet": "연합뉴스",
-     "cat": "kr",
-     "title": "[영상] 사우디 수도에 미사일 잔해…후티 \"공항·군기지도 타격\"",
-     "titleKo": null,
-     "summary": "리야드에 미사일 잔해가 떨어졌고 후티가 공항·군기지를 타격했다고 주장한다고 보도했어요.",
-     "reportedAt": "2026-12-04T04:40:28.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vSW9hdzBYRUxkMTFUUERLcG9rdWNZUjZMMG1BSWFUTzNQZmZJSWtWQ0hPN0RldWRDN3NlcWpXSlF1T0Z6UFBQUXpkWEtaRmRDS25rdm15UlZfdTdDUVJtWEtTd1ZSUmZhZkRPLTYwTW1OcEtl?oc=5"
-    },
-    {
-     "outlet": "KBS",
-     "cat": "kr",
-     "title": "사우디서 시리아 사령관 등 4명 사망…후티“군기지 공격해 다수 살상”",
-     "titleKo": null,
-     "summary": "사우디에서 시리아 사령관 등 4명이 사망했고 후티가 군기지 공격을 주장했다고 보도했어요.",
-     "reportedAt": "2026-12-04T08:20:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15NExTSjBRUTl5NmMzVWM3em9fOXdtbEh5WG9tQUNKV3NXamh5OFVfZGtBUk1OYWNjTzJ6WlUxdHNzZ2ZwWTFRODljOWN5RXY0YktCczhzaW9fYUE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iZ19TTnJub2p6SVhONmE1TDUtVzRkVjZrODBwcVpKclRuRHpVT29BUUlRYmpfWjhBSlFiMVZLY3hfbm5uX25kdW13?oc=5"
     }
    ]
   },
@@ -943,47 +899,25 @@
    ]
   },
   {
-   "id": "2a7fbd976caf",
+   "id": "e8279f11fac8",
    "articleIds": [
-    "b34ba24afcb3",
-    "986a44e0f83d",
     "6c75d63fc016"
    ],
-   "type": "drone",
-   "sev": "high",
-   "status": "multi",
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
    "directive": null,
-   "title": "사우디 심장부 리야드 마천루에 후티 미사일 '쿵'",
-   "titleAuto": false,
+   "title": "후티, 리야드 중심부 타격했다는 보도",
+   "titleAuto": true,
    "regions": [
     "riyadh"
    ],
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-03T01:50:32.885Z",
+   "collectedAt": "2026-12-03T22:50:40.060Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Four injured as debris from intercepted Houthi missile falls on Riyadh tower",
-     "titleKo": "요격 미사일 잔해가 리야드 타워에 떨어져 4명 부상",
-     "summary": "요격된 미사일 잔해가 리야드 타워에 떨어져 4명이 다쳤다고 보도했어요.",
-     "reportedAt": "2026-12-03T16:25:15.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeEhyeFkwRk5xdVZBVlFWcm9JYmY0bU1xcWNJZ1JuVFVUT1BvVGY3TUNWOUJiUkYzNlBmV2oxZEFsdVBDbm5UMkRidmxfUV9FM2daY3R6SkZldlAyS0dTNDRqTG1GMm9QUUdJRDFPUFRiRTI0aFk0TzE3bGNCU0Q1T1FqWEQ4NzFfaGZ1VjBwaWtXTC12T1labDNGWkJMdjNldjBpRk40MUNURGZ4bS0wbVFWWUdkMldWc3BSZnNiaw?oc=5"
-    },
-    {
-     "outlet": "MBC",
-     "cat": "kr",
-     "title": "사우디 심장부 리야드 마천루에 후티 미사일 '쿵'",
-     "titleKo": null,
-     "summary": "리야드 마천루에 후티 미사일 잔해가 떨어졌다고 보도했어요.",
-     "reportedAt": "2026-12-03T21:13:42.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YeE1HazBoRE5LTTF4UEQyN2xwVlRrY2hHMjNSdEljQXNqYXpXOV9VdEdzbUlNeFc2cDZyQUFacllQcWwzRHFYV2NVT3BTeW8yVFlBOUI3TVFlQTMwRW8yR2tSTUtPbnF3YnN5eEdvYUdIN3VlaTNJUEtn0gF6QVVfeXFMTVh4TUdrMGhETktNMXhQRDI3bHBWVGtjaEcyM1J0SWNBc2phelc5X1V0R3NtSU14VzZwNnJBQVpyWVBxbDNEcVhXY1VPcFN5bzJUWUE5QjdNUWVBMzBFbzJHa1JNS09ucXdic3l4R29hR0g3dWVpM0lQS2c?oc=5"
-    },
     {
      "outlet": "AFP",
      "cat": "wire",
@@ -1014,7 +948,7 @@
    "inferNote": null,
    "occurredAt": null,
    "collectedAt": "2026-12-03T22:40:31.712Z",
-   "aiNote": null,
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
     {
      "outlet": "Arab News",
@@ -1025,38 +959,6 @@
      "reportedAt": "2026-12-03T22:35:00.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOekFjcDhVdS1VNjVweHM3TG15TWNpVUx6bXp0ek14b1JrSDBwZ1R4RWFjN3l3czVpNExkdWtvZVlNQ3ZldE56SW9uamVIT2RMYlN6d2ZrdEZKYVgzUmw5NUpwcW9pdUNqVnV4cWFpWWdpNjgwQmNpc0pZVk9IWXJuWlJWdFJMZUJtdVR5c0VfQk1jbjNyRFEwd2MyS1UwSVR4TzJKVlNnX255SWw1V3drQ3U5RFN3R0ZFNTVlSTJiVFo5dW5MNVBzVzJGLXRuXzUyeFE5M1d1R1Y?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "39f9dcfa13a6",
-   "articleIds": [
-    "37934f63df06"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "사우디서 시리아 사령관 등 4명 사망…후티 “군기지 공격해 다수 살상”",
-   "titleAuto": false,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-04T00:20:32.985Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "KBS",
-     "cat": "kr",
-     "title": "사우디서 시리아 사령관 등 4명 사망…후티 “군기지 공격해 다수 살상”",
-     "titleKo": null,
-     "summary": "KBS는 사우디에서 시리아 장교 등 4명이 사망했다고 보도했고 후티의 공격 주장을 소개했어요.",
-     "reportedAt": "2026-12-03T21:25:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QelAyR1hBNUlJNVo2Rzc0NGlrLVdJeExSaER2SEhwNEN3VTRyVmw2dGgzNFh6bm1kRUp4OXJCWnBJYWRQSkUweW9pbmx6Uk5Bdy1ndWZJU3lRVzV2SnlGYldUMGNUZw?oc=5"
     }
    ]
   },
@@ -1089,6 +991,104 @@
      "reportedAt": "2026-12-03T19:52:49.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOWHRXUm5ma184c0hVczlwUURuOGEtNXctRDNZUXZWN3daVFV0TzBvZFhscktzSU5NWEgwQnJiWjgxRU40eFdVY2JYMnAtVXJMMFh2U1QxTXlmcEE2czVscNIBYEFVX3lxTFBOWHRXUm5ma184c0hVczlwUURuOGEtNXctRDNZUXZWN3daVFV0TzBvZFhscktzSU5NWEgwQnJiWjgxRU40eFdVY2JYMnAtVXJMMFh2U1QxTXlmcEE2czVscA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ee6ee58c5bb8",
+   "articleIds": [
+    "c1219bd9b186",
+    "0ec8c593dea0",
+    "3192ebfa8c22",
+    "763e30fcdba7"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "claim",
+   "directive": null,
+   "title": "사우디서 시리아군 장교 4명 사망…“훈련 사고” vs “후티 공격”",
+   "titleAuto": false,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-03T16:00:53.525Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "세계일보",
+     "cat": "kr",
+     "title": "사우디서 시리아군 장교 4명 사망…“훈련 사고” vs “후티 공격”",
+     "titleKo": null,
+     "summary": "시리아 장교 사망 원인을 놓고 후티 공격설과 훈련사고 주장이 엇갈린다고 보도했어요.",
+     "reportedAt": "2026-12-03T15:50:51.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YWmZwTV9DZ2RFa3B6Mk9YcC15QnVIVG1Fd01YNC01VGxjbF9mM2pfVkVoMnVqNXY1YVlVMGNJRUZtbU9ZRXhYaGtrNVdocE83T0lGdVJHMmzSAVRBVV95cUxQd3BhR3QzSk5JRVZrZFg3UmliYVZEaHczcGh1b0V5V2dxY1hlWGtvWnU3cm9MYzNHLWs1WjBJTmpUTEo5SXlmMS1tZzF6VG9IYW9TTjE?oc=5"
+    },
+    {
+     "outlet": "중앙일보",
+     "cat": "kr",
+     "title": "사우디 주둔 시리아군 장교 4명 사망…후티 공격설",
+     "titleKo": null,
+     "summary": "사우디 주둔 시리아군 장교 4명 사망 소식이 보도됐어요.",
+     "reportedAt": "2026-12-03T16:21:16.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84T3RGdUd0aXN4SlctU1ZmYm5GT3BNSzNTRHhLNlFtY3JtQWNCTlNNbm9tZktwVFpYdHMwM1lkY2t0anZYSXZ3a25lT2ZVVVJDU0pGZHF3?oc=5"
+    },
+    {
+     "outlet": "MBC",
+     "cat": "kr",
+     "title": "사우디 주둔 시리아군 장교 4명 사망‥\"후티 공격이 원인\"",
+     "titleKo": null,
+     "summary": "사우디 주둔 시리아군 장교 4명이 사망했고 후티 공격설이 있다고 보도했어요.",
+     "reportedAt": "2026-12-03T16:43:07.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUczdsSVhsTzRmVGp2RVVZQ2hJUjdpUGx3RmtkRTlLRUhGaXd0WWV1V3d6TGRTQlRsZGszY0xRMk8wLVFMckhkSmFjSkFLN09uUWx1SGx1aTNicW5wOFdYUVVJMmtmLS1YS0ppNmdJMGtrbWVM0gF0QVVfeXFMTnlJeWlNUkVtY3R0NDljRG1vb0dkc2FtNF9xYmMyRWc0YnBwR19xSUVoV3pzUzNmQW82TjZVUUxoM2VESVRaVDM1MnBFOVk0cWUyVS1sWEN0TXNGLW1zVFJTX1BfQ2V2OUc2ZUhyWHUwY2lQaFA?oc=5"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Coalition spokesman briefs military attaches on Houthi attacks targeting Saudi Arabia",
+     "titleKo": "연합 대변인, 후티의 사우디 대상 공격 관련 군사 브리핑",
+     "summary": "연합 대변인이 후티의 사우디 대상 공격에 대해 군사 attach들에게 브리핑했다고 보도됐어요.",
+     "reportedAt": "2026-12-03T19:16:42.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSVJtRFRpdUh0bGpPTlFabFk5eFNOTEVhWkRUdUlxTnRfaURnWENqamdDUjVKWTVTRHBnUUNoelJMV2Q1LUo1TDROeU4xNGR6bkdUN3RCLUxGdDdZU3dNSlpNb1BpQmpkZ1RrcHVqUllYcnB0bUZsVS1FbENGOHcyTDNGTy1DbkdUYmVmOTZxM3p6MGplUHFxbEJkYVhkWjltbk5Od0t4eVFoQTNfNHlyWEJlcWNrWVNiQXJWQnB6dWJJUXNWdkpyblpR?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "f3dd1ea978ef",
+   "articleIds": [
+    "fedbe64d59f6"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "후티 반군 \"사우디 군기지·송유관·리야드 공항 타격\"",
+   "titleAuto": false,
+   "regions": [
+    "riyadh",
+    "airport"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-03T19:30:41.731Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "MBC",
+     "cat": "kr",
+     "title": "후티 반군 \"사우디 군기지·송유관·리야드 공항 타격\"",
+     "titleKo": null,
+     "summary": "후티가 사우디 군기지·송유관·리야드 공항을 타격했다고 주장했다고 보도했어요.",
+     "reportedAt": "2026-12-03T18:03:53.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11R1ZrQmVIeURJMEV4WlJsUlR4WTRwLS1JZ3d0b1ZJN05iQlhFeWxPUUd4YVBuT2l4UmhHS0dFLVRFX3pVbkpZMEdjRjNRcGZXNUExb2ZIUGRTRC1uS09rOGNyVGg2eEQ5TDNGZWlXYk0ycG0z0gF0QVVfeXFMTXVHVmtCZUh5REkwRXhaUmxSVHhZNHAtLUlnd3RvVkk3TmJCWEV5bE9RR3hhUG5PaXhSaEdLR0UtVEVfelVuSlkwR2NGM1FwZlc1QTFvZkhQZFNELW5LT2s4Y3JUaDZ4RDlMM0ZlaVdiTTJwbTM?oc=5"
     }
    ]
   },
@@ -1158,15 +1158,85 @@
    ]
   },
   {
-   "id": "78fb3a3d4b98",
+   "id": "ac78bff1e838",
    "articleIds": [
-    "c5d44b674bc6"
+    "06a6a214cd76"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "후티 반군 \"사우디 군기지·송유관·리야드 공항 타격\"",
+   "titleAuto": false,
+   "regions": [
+    "riyadh",
+    "airport"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-03T17:00:53.685Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "cat": "kr",
+     "title": "후티 반군 \"사우디 군기지·송유관·리야드 공항 타격\"",
+     "titleKo": null,
+     "summary": "후티가 사우디의 군사시설·송유관·공항을 타격했다고 주장했다고 보도했어요.",
+     "reportedAt": "2026-12-03T16:50:41.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OYVZ3Q1BQR2VkVUFMOElIbDhObjJFMVFPS3Bka3M1X3lta0NfcXpYV1FCNEFLajFmeFZ4ZkF1YjdZUEJvQTlJa2VReWxCRWFnRk5sMENUYXJUc0XSAWBBVV95cUxPMVlyRjRxc1VaOENzNXBWNGotbDhIOVpGdC1mZFdmQ3l4OTlhUkFfV0lUcUY3X3YxZzBiQVRLZnNjVFZlMGpaZExTMnd3al9FWEdzT0tVWDQ3bmhwdkFoekw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "dce5780a9b0b",
+   "articleIds": [
+    "b34ba24afcb3"
    ],
    "type": "missile",
    "sev": "high",
    "status": "single",
    "directive": null,
-   "title": "사우디 수도 리야드 도심에 후티 미사일 잔해 낙하…4명 부상",
+   "title": "요격 미사일 잔해가 리야드 타워에 떨어져 4명 부상",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-03T01:50:32.885Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Four injured as debris from intercepted Houthi missile falls on Riyadh tower",
+     "titleKo": "요격 미사일 잔해가 리야드 타워에 떨어져 4명 부상",
+     "summary": "요격된 미사일 잔해가 리야드 타워에 떨어져 4명이 다쳤다고 보도했어요.",
+     "reportedAt": "2026-12-03T16:25:15.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeEhyeFkwRk5xdVZBVlFWcm9JYmY0bU1xcWNJZ1JuVFVUT1BvVGY3TUNWOUJiUkYzNlBmV2oxZEFsdVBDbm5UMkRidmxfUV9FM2daY3R6SkZldlAyS0dTNDRqTG1GMm9QUUdJRDFPUFRiRTI0aFk0TzE3bGNCU0Q1T1FqWEQ4NzFfaGZ1VjBwaWtXTC12T1labDNGWkJMdjNldjBpRk40MUNURGZ4bS0wbVFWWUdkMldWc3BSZnNiaw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ec6cf1b80d7a",
+   "articleIds": [
+    "3bac46b9a7a0",
+    "664645859516",
+    "3ce2af9489be",
+    "59d30d47aab9",
+    "12bb33c4448e",
+    "c5d44b674bc6"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "multi",
+   "directive": null,
+   "title": "사우디 수도 리야드에 후티 미사일 잔해 낙하…4명 부상",
    "titleAuto": false,
    "regions": [
     "riyadh"
@@ -1174,9 +1244,59 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-04T06:30:37.283Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "collectedAt": "2026-12-03T08:30:41.425Z",
+   "aiNote": null,
    "sources": [
+    {
+     "outlet": "연합뉴스",
+     "cat": "kr",
+     "title": "사우디 수도 리야드에 후티 미사일 잔해 낙하…4명 부상",
+     "titleKo": null,
+     "summary": "리야드 미사일 사건과 해상 우려가 주식에 영향을 미쳤다고 보도했어요.",
+     "reportedAt": "2026-12-03T08:13:11.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbmtqWkYydUtDem9ESHhYbkQxc3RudUFTaDcyd0pFNE01enFiaksxUDNJcDZwY3l5dURlUzBid0hqRjZtV0NfVkdsMnpDd1NiUXBqMm0xZTgwMGfSAWBBVV95cUxPLVZMYXY4alpab2k5ZTFROFNaalFVVnhZbjlucFQtWmdlN2l2TmU0MlBxUjJMQ3h0Qk43cHVQTzA2STM2VUVqQXRfMTd2VjFPcnBsazBzUWxzVlR2LS1Rd1Q?oc=5"
+    },
+    {
+     "outlet": "KBS",
+     "cat": "kr",
+     "title": "사우디 수도 리야드에 후티 미사일 잔해 낙하…4명 부상",
+     "titleKo": null,
+     "summary": "리야드에 후티 미사일 잔해 낙하로 4명이 부상했다고 보도했어요.",
+     "reportedAt": "2026-12-03T08:46:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhWlB5Zm1pTzRIT1JkaGtRdC0yTWZwZnprZElybTJHdktjYUc3UFRHS09GdmwyVlhkZGdRUmt1X085TEROY1ZIYk1jZ29JWGJnc3hQZEQ2VG9ieHc?oc=5"
+    },
+    {
+     "outlet": "뉴스1",
+     "cat": "kr",
+     "title": "사우디 수도 중심부 건물에 후티 미사일 잔해 추락…4명 부상",
+     "titleKo": null,
+     "summary": "리야드 중심부 건물로 미사일 잔해가 떨어져 4명이 부상했다고 보도했어요.",
+     "reportedAt": "2026-12-03T12:12:15.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2R1VaYVRHU0RGV0gzMG8zUlB5cVo2dHA2cHRwUXFIMVFiQ3IySTFBdVNpOFdPempGajE5SWlBV1FzUGNGcDR1aDJ5VUVrYlYwUEE5X0s5VTl6WmhxTW13NFpn?oc=5"
+    },
+    {
+     "outlet": "연합뉴스",
+     "cat": "kr",
+     "title": "사우디 수도 심장부에 후티 미사일 잔해 충돌…4명 부상(종합)",
+     "titleKo": null,
+     "summary": "리야드 도심 건물에 미사일 잔해가 떨어져 4명이 부상했다고 보도했어요.",
+     "reportedAt": "2026-12-03T13:04:43.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfTVZXb09GYUdEandEdGxxcEhoMFNHeTBQUlhUUHNTZnV4aUh2VjhtT1VqMjhob0FxRlhEZlItNGdybWFtREo2c3JHUm5jOUVYSVZuV01ZU3lTcDA?oc=5"
+    },
+    {
+     "outlet": "MBC",
+     "cat": "kr",
+     "title": "사우디 수도에 후티 미사일 잔해 떨어져 4명 부상",
+     "titleKo": null,
+     "summary": "리야드에 미사일 잔해가 떨어져 4명이 부상했다고 보도했어요.",
+     "reportedAt": "2026-12-03T13:17:02.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pa3oxWnA5UW5veXB5UTRSTm1xd2YyejRZZFlPbTNLeUtlZkgzMmp6a2JwMHIwQmJibHNVUVJFeGlSX2Y5R2pETlhrQmtvVC05RHpoUmpWWGRmYUFWMi03V1o0YWFfamI4a3dIdW9ZMHY1d09M?oc=5"
+    },
     {
      "outlet": "중앙일보",
      "cat": "kr",
@@ -1207,7 +1327,7 @@
    "inferNote": null,
    "occurredAt": null,
    "collectedAt": "2026-12-03T15:20:41.475Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "aiNote": null,
    "sources": [
     {
      "outlet": "Al Jazeera",
@@ -1286,69 +1406,25 @@
    ]
   },
   {
-   "id": "54134f40d537",
+   "id": "afcbbf5fa314",
    "articleIds": [
-    "3bac46b9a7a0",
-    "664645859516",
-    "3ce2af9489be",
-    "59d30d47aab9",
     "0602f97caea0"
    ],
    "type": "missile",
    "sev": "high",
-   "status": "multi",
+   "status": "single",
    "directive": null,
-   "title": "사우디 수도 리야드에 후티 미사일 잔해 낙하…4명 부상",
+   "title": "사우디 수도 심장부에 후티 미사일 잔해 충돌…4명 다쳐",
    "titleAuto": false,
    "regions": [
-    "riyadh"
+    "all"
    ],
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-03T08:30:41.425Z",
+   "collectedAt": "2026-12-03T20:40:30.218Z",
    "aiNote": null,
    "sources": [
-    {
-     "outlet": "연합뉴스",
-     "cat": "kr",
-     "title": "사우디 수도 리야드에 후티 미사일 잔해 낙하…4명 부상",
-     "titleKo": null,
-     "summary": "리야드 미사일 사건과 해상 우려가 주식에 영향을 미쳤다고 보도했어요.",
-     "reportedAt": "2026-12-03T08:13:11.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbmtqWkYydUtDem9ESHhYbkQxc3RudUFTaDcyd0pFNE01enFiaksxUDNJcDZwY3l5dURlUzBid0hqRjZtV0NfVkdsMnpDd1NiUXBqMm0xZTgwMGfSAWBBVV95cUxPLVZMYXY4alpab2k5ZTFROFNaalFVVnhZbjlucFQtWmdlN2l2TmU0MlBxUjJMQ3h0Qk43cHVQTzA2STM2VUVqQXRfMTd2VjFPcnBsazBzUWxzVlR2LS1Rd1Q?oc=5"
-    },
-    {
-     "outlet": "KBS",
-     "cat": "kr",
-     "title": "사우디 수도 리야드에 후티 미사일 잔해 낙하…4명 부상",
-     "titleKo": null,
-     "summary": "리야드에 후티 미사일 잔해 낙하로 4명이 부상했다고 보도했어요.",
-     "reportedAt": "2026-12-03T08:46:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhWlB5Zm1pTzRIT1JkaGtRdC0yTWZwZnprZElybTJHdktjYUc3UFRHS09GdmwyVlhkZGdRUmt1X085TEROY1ZIYk1jZ29JWGJnc3hQZEQ2VG9ieHc?oc=5"
-    },
-    {
-     "outlet": "뉴스1",
-     "cat": "kr",
-     "title": "사우디 수도 중심부 건물에 후티 미사일 잔해 추락…4명 부상",
-     "titleKo": null,
-     "summary": "리야드 중심부 건물로 미사일 잔해가 떨어져 4명이 부상했다고 보도했어요.",
-     "reportedAt": "2026-12-03T12:12:15.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2R1VaYVRHU0RGV0gzMG8zUlB5cVo2dHA2cHRwUXFIMVFiQ3IySTFBdVNpOFdPempGajE5SWlBV1FzUGNGcDR1aDJ5VUVrYlYwUEE5X0s5VTl6WmhxTW13NFpn?oc=5"
-    },
-    {
-     "outlet": "연합뉴스",
-     "cat": "kr",
-     "title": "사우디 수도 심장부에 후티 미사일 잔해 충돌…4명 부상(종합)",
-     "titleKo": null,
-     "summary": "리야드 도심 건물에 미사일 잔해가 떨어져 4명이 부상했다고 보도했어요.",
-     "reportedAt": "2026-12-03T13:04:43.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfTVZXb09GYUdEandEdGxxcEhoMFNHeTBQUlhUUHNTZnV4aUh2VjhtT1VqMjhob0FxRlhEZlItNGdybWFtREo2c3JHUm5jOUVYSVZuV01ZU3lTcDA?oc=5"
-    },
     {
      "outlet": "SBS",
      "cat": "kr",
@@ -1454,38 +1530,6 @@
      "reportedAt": "2026-12-03T13:24:36.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ULXQ1Mzd6VFpWZXo5RTZqNW4zTDh5ay1MQ2Uwa2xYX0duSTIwUGNmbTRvRGpGS1ZRWVVvVVpnczVTemlfTko0S0Rn?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "b90b1e4f210f",
-   "articleIds": [
-    "12bb33c4448e"
-   ],
-   "type": "missile",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "사우디 수도에 후티 미사일 잔해 떨어져 4명 부상",
-   "titleAuto": false,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-03T13:30:49.929Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "MBC",
-     "cat": "kr",
-     "title": "사우디 수도에 후티 미사일 잔해 떨어져 4명 부상",
-     "titleKo": null,
-     "summary": "리야드에 미사일 잔해가 떨어져 4명이 부상했다고 보도했어요.",
-     "reportedAt": "2026-12-03T13:17:02.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pa3oxWnA5UW5veXB5UTRSTm1xd2YyejRZZFlPbTNLeUtlZkgzMmp6a2JwMHIwQmJibHNVUVJFeGlSX2Y5R2pETlhrQmtvVC05RHpoUmpWWGRmYUFWMi03V1o0YWFfamI4a3dIdW9ZMHY1d09M?oc=5"
     }
    ]
   },
@@ -1951,9 +1995,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "연합군, 리야드 지역 향해 발사된 테러리스트 후티 민병대의 무인기 요격·격파",
+   "titleKo": "연합군: 테러 후티가 리야드 지역으로 발사한 무인기 요격·파괴",
    "title": "Coalition: Air Defense Intercepts and Destroys UAV Launched by Terrorist Houthi Militia toward Riyadh Region",
-   "summary": "",
+   "summary": "연합군이 리야드 지역을 향해 발사된 후티 무인기(UAV)를 요격·파괴했다고 사우디 국영통신이 전했어요.",
    "reportedAt": "2026-12-06T01:24:21.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rU0ZNVmR6c3RCNXBjQ2RwbmlqZUtRTjFwN2FsVnRFYkRUUGtjdUZRNUtkRldYelExR0E5ZFF1aWg5TFp2bHZPYVlB?oc=5"
@@ -1969,9 +2013,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "연합, 자잔·리야드 표적 미사일 발사대 파괴 영상 공개",
+   "titleKo": "연합군, 자잔·리야드 겨냥 미사일 발사대 파괴 영상 공개",
    "title": "Coalition Releases Footage of Destruction of Houthi Missile Launchers Used to Target Jazan, Riyadh",
-   "summary": "연합사가 자잔·리야드를 표적한 후티 미사일 발사대 파괴 영상을 공개했다고 보도했어요.",
+   "summary": "연합군이 자잔과 리야드를 겨냥한 후티 미사일 발사대 파괴 영상을 공개했다고 사우디 통신이 보도했어요.",
    "reportedAt": "2026-12-05T20:47:44.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhNGFxaVZzMjEtR3p1ZzdhRHRIUU9VMktnZy1jWHVkZm9WNDY0cHBYOFpRUEJWN3JtVHhDckc5QzhUbzcwYkJjTkNB?oc=5"
@@ -1987,9 +2031,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "사우디 주도 연합, 리야드 위협에 대응해 공습 개시",
+   "titleKo": "사우디 주도 연합, 후티의 리야드 위협에 대응해 공습 개시",
    "title": "Saudi-led coalition launches response as Houthis threaten Riyadh",
-   "summary": "사우디 주도 연합이 리야드 위협에 대응해 공습을 개시했다고 보도했어요.",
+   "summary": "사우디 주도 연합이 후티의 리야드 위협에 대응해 공습을 시작했다고 전해졌어요.",
    "reportedAt": "2026-12-05T18:58:51.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX1l0elFQdmh1b2VUMWh0UUpPcnU5QzJIUkhoUU5Ka3Zhby1URnF5LWd6SVZrN0Qzb3BTbzFOTGlGYjZrMV9GQmFxUU1wY1dMTGpUX296V3p6cG1PV19EM01QRGp5Q0ZZMTRNTlVKZlN3NzVPWm8wckR0OGRYS3M5Z2pvZ0FwWFBRZ2h1WHFaXzNoaHhoLTVwdnZHSHVMdkxpaDM3ckFudzRScWRNV1FNRTJwTkxobVXSAbwBQVVfeXFMT2k2MjgxVV9MTzZRQ1FPR3BraFVtaFZKb0phalY5VGgxZndMUl8tdUVhVmZtcWx5SDFmYlJsR2JlXzE1VEMxbXcxN2pCZFlnbjRuUDNqdDdWdEk1dlZvM2MzUXMxU3R4RkRnc0pMNTZxU0VXS0VuZEZmUGtMZlBHMlBoc2d6cnNReWpMdEw3TFJUcWZSb2RxTWFCMWwtWndHTHlObmR2aEozNVpYMGZDR3Z2akhQS0dYTG9DaUI?oc=5"
@@ -2007,7 +2051,7 @@
    "inferred": false,
    "titleKo": "사우디, 파키스탄에서의 무력 공격 강력 규탄",
    "title": "Saudi Arabia Strongly Condemns Armed Attack in Pakistan’s Balochistan Province",
-   "summary": "사우디가 파키스탄 발 무력 공격을 강력히 규탄했다고 보도했어요.",
+   "summary": "사우디가 파키스탄 발 공격을 강력히 규탄했다고 보도됐어요.",
    "reportedAt": "2026-12-05T16:31:52.000Z",
    "dateOnly": false,
    "url": "https://english.aawsat.com/node/5349427"
@@ -2023,9 +2067,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "연합, 리야드 위협에 대응해 작전 개시",
+   "titleKo": "로이터: 연합, 후티의 리야드 위협에 대응해 군사작전 개시",
    "title": "Saudi-led coalition launches response as Houthis threaten Riyadh sites",
-   "summary": "사우디 주도 연합이 리야드를 위협한 후티에 대응 공격을 시작했다고 보도했어요.",
+   "summary": "사우디 주도 연합이 후티의 리야드 위협에 대응해 군사작전을 시작했다고 로이터가 전했어요.",
    "reportedAt": "2026-12-05T16:15:22.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5"
@@ -2041,9 +2085,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "사우디, 리야드 향한 후티 탄도미사일 파괴 발표",
+   "titleKo": "사우디, 리야드를 향한 후티의 탄도미사일 격파",
    "title": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region",
-   "summary": "사우디가 리야드 지역을 향한 후티 발사탄도미사일을 파괴했다고 발표했다고 보도했어요.",
+   "summary": "사우디가 리야드 지역을 향한 예멘 후티의 탄도미사일을 격파했다고 로이터가 전했어요.",
    "reportedAt": "2026-12-05T12:55:33.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5"
@@ -2059,9 +2103,9 @@
     "all"
    ],
    "inferred": false,
-   "titleKo": "후티, 홍해의 레드씨 항구 공격 주장",
+   "titleKo": "후티, 사우디 홍해 항구 공격…연합은 사나 공습",
    "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
-   "summary": "후티가 홍해의 레드씨 항구를 공격했다고 보도했어요.",
+   "summary": "후티가 홍해의 사우디 적재항을 공격했고 연합은 사나를 폭격했다고 보도됐어요.",
    "reportedAt": "2026-12-05T12:36:10.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX1l0elFQdmh1b2VUMWh0UUpPcnU5QzJIUkhoUU5Ka3Zhby1URnF5LWd6SVZrN0Qzb3BTbzFOTGlGYjZrMV9GQmFxUU1wY1dMTGpUX296V3p6cG1PV19EM01QRGp5Q0ZZMTRNTlVKZlN3NzVPWm8wckR0OGRYS3M5Z2pvZ0FwWFBRZ2h1WHFaXzNoaHhoLTVwdnZHSHVMdkxpaDM3ckFudzRScWRNV1FNRTJwTkxobVXSAbwBQVVfeXFMT2k2MjgxVV9MTzZRQ1FPR3BraFVtaFZKb0phalY5VGgxZndMUl8tdUVhVmZtcWx5SDFmYlJsR2JlXzE1VEMxbXcxN2pCZFlnbjRuUDNqdDdWdEk1dlZvM2MzUXMxU3R4RkRnc0pMNTZxU0VXS0VuZEZmUGtMZlBHMlBoc2d6cnNReWpMdEw3TFJUcWZSb2RxTWFCMWwtWndHTHlObmR2aEozNVpYMGZDR3Z2akhQS0dYTG9DaUI?oc=5"
@@ -2077,9 +2121,9 @@
     "all"
    ],
    "inferred": false,
-   "titleKo": "사우디 외교부, 파키스탄 공격 강력 규탄",
+   "titleKo": "사우디 외교부, 파키스탄 광산 공격 규탄 성명",
    "title": "Saudi Arabia Strongly Condemns Armed Attack Targeting Workers' Camp at Reko Diq Mine in Pakistan",
-   "summary": "사우디 외교부가 파키스탄 공격을 강력히 규탄했다고 보도했어요.",
+   "summary": "사우디 외교부가 파키스탄 광산 공격을 규탄하는 성명을 냈다고 보도됐어요.",
    "reportedAt": "2026-12-05T12:31:40.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DSTZwV0s4Y1BmXzdGbUMwR0dEOTI2TWh3SVg5MjhBZ1U3QTZNQ0s1V3d6d2o2aHdaSm5USjBwOEZhN05SeTVFaUFR?oc=5"
@@ -2095,9 +2139,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "연합, 리야드 향한 탄도미사일·무인기 격추",
+   "titleKo": "연합: 리야드 향한 탄도미사일·무인기 파괴",
    "title": "Coalition: Air Defenses Destroy Ballistic Missile, UAV Launched by the Houthis Toward Riyadh Region",
-   "summary": "연합이 리야드 지역을 향한 탄도미사일과 무인기를 격추했다고 보도했어요.",
+   "summary": "연합군이 리야드를 향한 탄도미사일과 무인기를 파괴했다고 보도됐어요.",
    "reportedAt": "2026-12-05T06:28:51.000Z",
    "dateOnly": false,
    "url": "https://english.aawsat.com/node/5349238"
@@ -2113,9 +2157,9 @@
     "all"
    ],
    "inferred": false,
-   "titleKo": "아랍 내무장관회의, 후티의 민간 공격 규탄",
+   "titleKo": "아랍 내무장관회의, 후티의 민간시설 공격 규탄",
    "title": "Arab Interior Ministers Council Condemns Houthi Attacks on Civilian Sites in Saudi Arabia",
-   "summary": "아랍 내무장관회의가 후티의 민간지역 공격을 규탄했다고 보도했어요.",
+   "summary": "아랍 내무장관회의가 사우디의 민간시설에 대한 후티 공격을 규탄했다고 전했어요.",
    "reportedAt": "2026-12-05T05:44:11.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iZ19TTnJub2p6SVhONmE1TDUtVzRkVjZrODBwcVpKclRuRHpVT29BUUlRYmpfWjhBSlFiMVZLY3hfbm5uX25kdW13?oc=5"
@@ -2149,9 +2193,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "연합군, 리야드 향 무인기 요격·파괴 발표",
+   "titleKo": "연합군, 리야드 향한 후티 UAV 요격·파괴",
    "title": "Coalition: Air Defenses Intercept and Destroy UAV Launched by Terrorist Houthi Militia toward Riyadh Region",
-   "summary": "연합군이 리야드를 향한 무인기를 요격·파괴했다고 보도했어요.",
+   "summary": "연합군이 리야드를 향한 후티 UAV를 요격·파괴했다고 보도됐어요.",
    "reportedAt": "2026-12-05T03:44:38.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8teEx2TXZUMkIzakE0VlU0cFFUWUM1S3FoaGF6eUI1Z3VtajI3d1FUSHJNa0stajExNUVZRFZ6T2VjeENlMGxvNEdB?oc=5"
@@ -2167,9 +2211,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "후티, 사흘 연속 리야드 겨냥 보도",
+   "titleKo": "후티, 사우디 수도 리야드 겨냥 사흘 연속 공격 주장",
    "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
-   "summary": "후티가 사흘 연속 리야드를 겨냥했다고 보도했어요.",
+   "summary": "후티가 사우디 수도를 사흘 연속 겨냥했다고 보도됐고 연합군은 미사일을 요격했다고 전했어요.",
    "reportedAt": "2026-12-05T00:00:00.000Z",
    "dateOnly": false,
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
@@ -2185,9 +2229,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "연합, 리야드 향한 탄도미사일 요격·파괴 발표",
+   "titleKo": "연합, 리야드를 향한 탄도미사일 격파",
    "title": "Coalition: Air Defenses Intercept, Destroy Ballistic Missile Launched by Terrorist Houthi Militia toward Riyadh Region",
-   "summary": "연합이 리야드를 향한 탄도미사일을 요격·파괴했다고 보도했어요.",
+   "summary": "연합군이 리야드를 향한 탄도미사일을 요격·파괴했다고 발표했어요.",
    "reportedAt": "2026-12-04T23:19:16.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBqajlacm9tQ09QTGVDS1E0RnZZQm5ZTUhyQjhENE1hWVhYMFY4UVFUcExFOXBpMnYtcWthWFVfelVHeEMtMzAxbUpR?oc=5"
@@ -2257,9 +2301,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "리야드 빌딩에 미사일 잔해 낙하…부상자 발생",
+   "titleKo": "미사일 잔해로 리야드 빌딩 4명 부상",
    "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
-   "summary": "리야드 빌딩에 미사일 잔해가 떨어져 4명이 다쳤다고 보도했어요.",
+   "summary": "리야드 빌딩에 미사일 잔해가 떨어져 4명이 다쳤다고 보도됐어요.",
    "reportedAt": "2026-12-03T20:05:22.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5"
@@ -2293,9 +2337,9 @@
     "all"
    ],
    "inferred": false,
-   "titleKo": "후티 공격으로 시리아 장교들 사망했다고 시리아 당국 발표",
+   "titleKo": "로이터: 후티 공격으로 시리아 장교 사망",
    "title": "Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say",
-   "summary": "후티 공격으로 시리아 군 장교들이 사망했다고 시리아 당국이 밝혔다고 보도했어요.",
+   "summary": "후티의 공격으로 시리아군 장교들이 사망했다고 시리아 당국이 밝혔다고 로이터가 전했어요.",
    "reportedAt": "2026-12-03T17:19:06.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUZnLUY4LWVyM0xYMTdXZGkxekpNRUdqUkJfbTVGcE56VWU1UlFEdHpLTExaazE4TFNLd0JkZFNhLVJHYUtJTktLa0pUZy03N2tBTjdKeXdUbzd5QllwVkFCLU5xT3VSZzhkMTFpSk55NWx5RU1WaVhQX3F6RV9IbVNzYjRGMGhhU241a21aLW9hdXRTYXBOTlF2cy1raEJERnduaEhiWG4yWnRUSlJsT1VsNEIxeG9kYlJpdjdfeEdNaVZa?oc=5"
@@ -2537,6 +2581,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "90fcf9859732",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Coalition: Air defenses destroy Houthi drones targeting Riyadh",
+    "snippet": "Coalition air defenses successfully intercepted two Houthi drones targeting Riyadh, according to Major General Turki Al-Maliki. This interception is part of a broader military response to increased Houthi attacks on Saudi Arabia, which have recently threatened civilian infrastructure, including oil facilities and airports.",
+    "url": "https://www.arabnews.com/saudi-arabia/coalition-air-defenses-destroy-houthi-drones-targeting-riyadh-3015404",
+    "reportedAt": 1796528795000,
+    "assumeSaudi": false,
+    "firstSeen": 1796529036109
+   },
    {
     "id": "b0811bb308c8",
     "feed": "SPA (사우디 국영통신)",
@@ -3772,7 +3830,7 @@
   ],
   "summaries": {
    "b34ba24afcb3": "요격된 미사일 잔해가 리야드 타워에 떨어져 4명이 다쳤다고 보도했어요.",
-   "9c17647d63b1": "리야드 빌딩에 미사일 잔해가 떨어져 4명이 다쳤다고 보도했어요.",
+   "9c17647d63b1": "리야드 빌딩에 미사일 잔해가 떨어져 4명이 다쳤다고 보도됐어요.",
    "93f914133d37": "요격된 후티 미사일의 파편이 리야드 사무용 빌딩에 떨어져 4명이 다쳤다고 보도해요.",
    "661f05226591": "사우디 민방위는 요격된 후티 순항미사일 잔해가 오피스 타워를 타격해 4명이 부상했다고 발표했어요.",
    "2f623fc04a01": "Asharq Al-Awsat는 사우디가 후티 공격을 규탄하며 유엔 안보리 조치를 촉구했다고 보도했어요.",
@@ -3794,75 +3852,77 @@
    "12bb33c4448e": "리야드에 미사일 잔해가 떨어져 4명이 부상했다고 보도했어요.",
    "59d30d47aab9": "리야드 도심 건물에 미사일 잔해가 떨어져 4명이 부상했다고 보도했어요.",
    "5dd3b8ec12ea": "후티 공격으로 사우디에서 시리아 장교 등 최소 4명이 사망했다고 보도했어요.",
-   "d0f2c046a748": "후티 공격으로 시리아 군 장교들이 사망했다고 시리아 당국이 밝혔다고 보도했어요.",
+   "d0f2c046a748": "후티의 공격으로 시리아군 장교들이 사망했다고 시리아 당국이 밝혔다고 로이터가 전했어요.",
    "a195e1af99e6": "사우디 주둔 시리아 장교 4명 사망을 후티 공격 탓으로 보도하는 기사입니다.",
    "06a6a214cd76": "후티가 사우디의 군사시설·송유관·공항을 타격했다고 주장했다고 보도했어요.",
-   "0ec8c593dea0": "리야드 도심에 후티 미사일 잔해 낙하로 4명이 부상했다고 보도했어요.",
+   "0ec8c593dea0": "사우디 주둔 시리아군 장교 4명 사망 소식이 보도됐어요.",
    "c1219bd9b186": "시리아 장교 사망 원인을 놓고 후티 공격설과 훈련사고 주장이 엇갈린다고 보도했어요.",
    "3192ebfa8c22": "사우디 주둔 시리아군 장교 4명이 사망했고 후티 공격설이 있다고 보도했어요.",
    "47ae0bfc1859": "후티 미사일 공격에 대한 광범위한 규탄이 있었다고 보도했어요.",
    "7d127696ff84": "GCC 사무총장이 리야드 사무실 타워를 향한 후티 공격을 규탄했다고 전했어요.",
    "54ac0a57442e": "후티 분쟁에도 불구하고 금융시장이 상승 마감했다고 보도했어요.",
    "04eef5b1741f": "연합 대변인이 후티의 사우디 공격에 관해 군사 첨부들을 브리핑했다고 보도했어요.",
-   "45a4e94df544": "후티가 사우디 군사시설 공격으로 시리아 장교 사망을 주장했다고 보도했어요.",
-   "9cdfe9c1bbfb": "후티가 공항·송유관·군기지 등을 타격했다고 주장했다고 보도했어요.",
+   "45a4e94df544": "후티가 사우디 군사시설을 공격해 시리아 장교들이 사망했다고 주장했다고 전해졌어요.",
+   "9cdfe9c1bbfb": "후티가 공항·송유관·군기지를 공격해 사우디군 다수가 사상했다고 주장했다고 보도됐어요.",
    "0acec089cb16": "아랍 내무장관회의가 후티의 적대행위를 규탄했다고 보도했어요.",
-   "28bdabfed07c": "해군 지휘관 등 4명의 시리아 장교가 후티 공격으로 사우디에서 숨졌다고 보도했어요.",
+   "28bdabfed07c": "시리아 해군사령관을 포함해 4명의 시리아 장교가 후티 공격으로 사망했다고 AP가 보도했어요.",
    "09faecd62e19": "후티가 사우디의 군기지·송유관·리야드 공항을 타격했다고 주장하는 보도가 있었습니다.",
    "4b6a807ebc17": "리야드에서 요격된 미사일 잔해로 4명이 다쳤다고 보도했어요.",
    "ebeea8624fdd": "후티 공격이 리야드 중심부를 타격했다고 보도했어요.",
-   "986a44e0f83d": "리야드 마천루에 후티 미사일 잔해가 떨어졌다고 보도했어요.",
-   "0297e1c3fbac": "후티가 사우디 군기지·송유관·리야드 공항을 타격했다고 보도했어요.",
-   "763e30fcdba7": "연합 대변인이 외교관들에게 후티 공격 관련 설명을 했다고 보도했어요.",
+   "986a44e0f83d": "리야드 고층건물에 후티 미사일 잔해가 떨어졌다는 보도가 있었어요.",
+   "0297e1c3fbac": "후티가 사우디의 군기지·송유관·리야드 공항을 타격했다고 주장했다고 전했어요.",
+   "763e30fcdba7": "연합 대변인이 후티의 사우디 대상 공격에 대해 군사 attach들에게 브리핑했다고 보도됐어요.",
    "fedbe64d59f6": "후티가 사우디 군기지·송유관·리야드 공항을 타격했다고 주장했다고 보도했어요.",
    "96bce5da8778": "리야드의 미사일 잔해로 4명이 다쳤다고 보도했어요.",
    "1195c37c58f8": "사우디 당국이 망고 안에 숨긴 180만 알의 암페타민 알약을 적발해 12명을 체포했다고 보도됐습니다.",
-   "c243166c6500": "리야드에 미사일 잔해가 떨어졌고 후티가 공항·군기지를 타격했다고 주장한다고 보도했어요.",
-   "d50e86653928": "시리아 해군사령관이 사우디에서 경위불명 사망했으며 후티가 공격을 자칭했다고 보도했어요.",
+   "c243166c6500": "리야드에서 미사일 잔해가 발견됐고 후티는 공항·군기지도 타격했다고 주장했다고 보도됐어요.",
+   "d50e86653928": "시리아 해군사령관 등 4명이 사우디에서 경위불명 사망했고 후티는 자신들의 공격이라고 주장했어요.",
    "7b0b24df71a0": "연합은 리야드를 향한 순항미사일을 요격·파괴했다고 발표했습니다.",
    "0418888ec7ab": "연합군이 리야드를 향한 후티 미사일을 요격했다고 보도했어요.",
    "6c75d63fc016": "후티가 리야드 중심을 타격했다고 보도했어요.",
-   "37934f63df06": "KBS는 사우디에서 시리아 장교 등 4명이 사망했다고 보도했고 후티의 공격 주장을 소개했어요.",
+   "37934f63df06": "사우디에서 시리아 사령관 등 4명이 사망했다고 보도됐고 후티가 공격을 주장했어요.",
    "0602f97caea0": "SBS는 리야드 심장부에 후티 미사일 잔해가 떨어져 4명이 다쳤다고 보도했습니다.",
    "93e4c2164c72": "파키스탄이 리야드에 대한 후티 공격을 규탄했다고 보도했어요.",
    "c5d44b674bc6": "리야드 도심에 미사일 잔해가 떨어져 부상자가 발생했다고 보도했어요.",
-   "938473d76aef": "알나스르의 경기 소식으로 사우디 축구 관련 기사예요.",
-   "ea012016bab1": "모리셔스 대사가 사우디에 대한 공격을 규탄했다고 보도했어요.",
+   "938473d76aef": "호날두의 결승골로 알나스르가 리그 2위로 올라섰다고 전해졌어요.",
+   "ea012016bab1": "모리셔스 대사는 사우디에 대한 공격은 인류 전체에 대한 공격이라고 발언했다고 보도됐어요.",
    "00adb1acb054": "연합군이 리야드 지역에서 후티의 순항미사일을 요격했다고 보도했어요.",
-   "fda7a3e72a5d": "사우디에서 시리아 사령관 등 4명이 사망했고 후티가 군기지 공격을 주장했다고 보도했어요.",
-   "b741e92cfbf8": "사우디가 리야드 지역을 향한 후티 발사탄도미사일을 파괴했다고 발표했다고 보도했어요.",
-   "3d1264f7f640": "연합이 리야드를 향한 탄도미사일을 요격·파괴했다고 보도했어요.",
-   "394e2a913187": "연합군이 리야드를 향한 무인기를 요격·파괴했다고 보도했어요.",
-   "4b8f42eb0ed6": "후티가 사흘 연속 리야드를 겨냥했다고 보도했어요.",
-   "66a765a0dd54": "사우디 방공망이 후티의 미사일과 드론을 요격했다고 보도했어요.",
-   "e77e86d6ee96": "방공이 리야드를 겨냥한 후티 미사일과 드론을 격추했다고 보도했어요.",
+   "fda7a3e72a5d": "아랍 내무장관회의가 후티의 민간시설 공격을 규탄했다고 전했어요.",
+   "b741e92cfbf8": "사우디가 리야드 지역을 향한 예멘 후티의 탄도미사일을 격파했다고 로이터가 전했어요.",
+   "3d1264f7f640": "연합군이 리야드를 향한 탄도미사일을 요격·파괴했다고 발표했어요.",
+   "394e2a913187": "연합군이 리야드를 향한 후티 UAV를 요격·파괴했다고 보도됐어요.",
+   "4b8f42eb0ed6": "후티가 사우디 수도를 사흘 연속 겨냥했다고 보도됐고 연합군은 미사일을 요격했다고 전했어요.",
+   "66a765a0dd54": "대공 방어가 리야드를 겨냥한 후티의 미사일을 격추했다고 전해졌어요.",
+   "e77e86d6ee96": "대공이 리야드를 겨냥한 후티 미사일을 요격했다고 보도됐어요.",
    "724170254d6e": "민방위가 제다에서 '팔콘' 드론을 전시했다는 소식을 전했어요.",
-   "6e5e0af78f17": "사우디 에너지 시설 연쇄 피격으로 원유 생산·송유량이 급감했다고 보도했어요.",
-   "e810734d5846": "연합이 리야드 지역을 향한 탄도미사일과 무인기를 격추했다고 보도했어요.",
-   "845b0c438582": "아랍 내무장관회의가 후티의 민간지역 공격을 규탄했다고 보도했어요.",
-   "3e18f874402c": "사우디가 후티의 항구 공격을 비난했고 중동 관련 기타 소식도 전한다고 보도했어요.",
-   "9da23c8171ef": "연합이 리야드 지역을 향한 탄도미사일과 드론을 요격했고 민방위가 비상 경보를 발령했다고 보도했어요.",
-   "c7aa8a3f8b5b": "후티가 홍해 사우디 항구에 탄도미사일을 발사했다고 보도했어요.",
-   "8c6ba710c098": "후티가 홍해의 레드씨 항구를 공격했다고 보도했어요.",
-   "6cb4c04c6ffe": "사우디 외교부가 파키스탄에서의 노동자 캠프 공격을 규탄했다고 보도했어요.",
+   "6e5e0af78f17": "사우디의 에너지 시설 연쇄 피격으로 원유 생산·송유량이 급감했다고 보도됐어요.",
+   "e810734d5846": "연합군이 리야드를 향한 탄도미사일과 무인기를 파괴했다고 보도됐어요.",
+   "845b0c438582": "아랍 내무장관회의가 사우디의 민간시설에 대한 후티 공격을 규탄했다고 전했어요.",
+   "3e18f874402c": "사우디가 후티의 항구 공격을 비난했다는 소식 등 중동 소식을 전했어요.",
+   "9da23c8171ef": "연합이 리야드를 향한 탄도미사일과 드론을 요격했고 시민당국이 리야드·파라산에 경보를 발령했다고 보도됐어요.",
+   "c7aa8a3f8b5b": "후티가 홍해 인근 사우디 항구에 탄도미사일을 발사했다고 보도됐어요.",
+   "8c6ba710c098": "후티가 홍해의 사우디 적재항을 공격했고 연합은 사나를 폭격했다고 보도됐어요.",
+   "6cb4c04c6ffe": "사우디 외교부가 파키스탄 광산의 노동자 캠프 공격을 강력히 규탄했다고 전했어요.",
    "a9295328f957": "사우디가 파키스탄의 작업자 캠프 공격을 규탄했다고 보도했어요.",
-   "c0f59d63c28a": "사우디 외교부가 파키스탄 공격을 강력히 규탄했다고 보도했어요.",
-   "1440baa40004": "후티가 리야드 랜드마크와 아람코 본사 등을 공격하겠다고 위협했다고 보도했어요.",
-   "9189245040fc": "후티가 리야드와 홍해섬 공격을 주장하며 아람코 시설을 위협했다고 보도했어요.",
-   "89e6d447ecf4": "사우디 주도 연합이 리야드 위협에 대응해 공습을 개시했다고 보도했어요.",
-   "daf4533fe07f": "사우디가 파키스탄 발 무력 공격을 강력히 규탄했다고 보도했어요.",
-   "605fafd6f10c": "연합사가 자잔·리야드를 표적한 후티 미사일 발사대 파괴 영상을 공개했다고 보도했어요.",
-   "d0298112c40a": "후티가 홍해의 사우디 항구에 탄도미사일을 발사했다고 보도했어요.",
-   "eac4e09c28ef": "연합 대변인이 후티에 대한 단호한 군사적 대응을 발표했다고 보도했어요.",
-   "c218131932be": "사우디 주도 연합이 리야드를 위협한 후티에 대응 공격을 시작했다고 보도했어요.",
-   "3a90d312f1e6": "후티가 홍해의 특정 사우디 항구를 탄도미사일로 공격했다고 보도했어요.",
-   "25559cbb356b": "후티는 사우디 공습으로 8명이 숨지고 10명이 다쳤다고 추가로 발표했어요.",
-   "f7c95b87b7c1": "UFC 사우디 대회가 미사일 위협 속에서도 예정대로 열려 비판이 일고 있다고 보도했어요."
+   "c0f59d63c28a": "사우디 외교부가 파키스탄 광산 공격을 규탄하는 성명을 냈다고 보도됐어요.",
+   "1440baa40004": "후티가 리야드의 랜드마크와 아람코 본사 등을 공격하겠다고 경고했다고 전해졌어요.",
+   "9189245040fc": "후티가 리야드와 홍해섬 등을 공격했다고 주장하며 아람코 시설도 위협했다고 전해졌어요.",
+   "89e6d447ecf4": "사우디 주도 연합이 후티의 리야드 위협에 대응해 공습을 시작했다고 전해졌어요.",
+   "daf4533fe07f": "사우디가 파키스탄 발 공격을 강력히 규탄했다고 보도됐어요.",
+   "605fafd6f10c": "연합군이 자잔과 리야드를 겨냥한 후티 미사일 발사대 파괴 영상을 공개했다고 사우디 통신이 보도했어요.",
+   "d0298112c40a": "후티가 홍해 인근의 사우디 항구에 탄도미사일 공격을 감행했다고 보도됐어요.",
+   "eac4e09c28ef": "연합군 대변인이 후티에 대한 단호한 군사 대응을 개시했다고 밝혔어요.",
+   "c218131932be": "사우디 주도 연합이 후티의 리야드 위협에 대응해 군사작전을 시작했다고 로이터가 전했어요.",
+   "3a90d312f1e6": "후티가 홍해 파라산제도 인근 항구를 탄도미사일로 공격했다고 보도됐어요.",
+   "25559cbb356b": "예멘 후티는 사우디 공습으로 8명이 사망하고 10명이 부상했다고 추가 발표했어요.",
+   "f7c95b87b7c1": "사우디에서 열린 UFC 대회를 미사일 위협 속에서도 강행해 비판 여론이 일었다고 보도됐어요.",
+   "90fcf9859732": "연합군 대공시스템이 리야드를 겨냥한 후티의 드론 2대를 요격했다고 발표했어요.",
+   "b0811bb308c8": "연합군이 리야드 지역을 향해 발사된 후티 무인기(UAV)를 요격·파괴했다고 사우디 국영통신이 전했어요."
   },
   "titlesKo": {
    "b34ba24afcb3": "요격 미사일 잔해가 리야드 타워에 떨어져 4명 부상",
    "93f914133d37": "요격된 후티 미사일 파편이 리야드 사무용 빌딩에 떨어져 4명 부상",
-   "9c17647d63b1": "리야드 빌딩에 미사일 잔해 낙하…부상자 발생",
+   "9c17647d63b1": "미사일 잔해로 리야드 빌딩 4명 부상",
    "e7fb7784f316": "민방위 발표: 요격된 후티 미사일 잔해로 리야드서 4명 부상",
    "2f623fc04a01": "사우디, 후티 공격 규탄하며 유엔 안보리 조치 촉구",
    "661f05226591": "요격된 후티 순항미사일 잔해가 리야드 오피스 타워를 타격해 4명 부상",
@@ -3882,184 +3942,155 @@
    "cb7ce322194f": "아랍 의회 등 후티 공격 규탄 보도",
    "7d127696ff84": "사우디: 유엔 안보리 대응 촉구 보도",
    "4b6a807ebc17": "리야드 요격 미사일 잔해로 4명 부상",
-   "d0f2c046a748": "후티 공격으로 시리아 장교들 사망했다고 시리아 당국 발표",
+   "d0f2c046a748": "로이터: 후티 공격으로 시리아 장교 사망",
    "54ac0a57442e": "후티 분쟁에도 주식시장 상승 마감",
    "47ae0bfc1859": "리야드에 대한 후티 미사일 공격에 대한 광범위한 규탄",
    "06a6a214cd76": "후티 반군, 사우디 군기지·송유관·공항 타격 주장",
-   "0ec8c593dea0": "리야드 도심에 미사일 잔해 낙하…4명 부상",
+   "0ec8c593dea0": "사우디 주둔 시리아군 장교 4명 사망 보도",
    "c1219bd9b186": "시리아 군 장교 4명 사망, 원인 놓고 주장 엇갈림",
    "3192ebfa8c22": "사우디 주둔 시리아군 장교 4명 사망‥후티 공격설",
    "ebeea8624fdd": "후티 전쟁 중 처음으로 리야드 중심부 타격 보고",
-   "28bdabfed07c": "해군 지휘관 등 4명 사망, 후티 공격으로 보도",
+   "28bdabfed07c": "AP: 시리아 해군사령관 등 4명, 후티 공격으로 사망",
    "0acec089cb16": "아랍 내무장관회의, 후티의 사우디 공격 규탄",
    "04eef5b1741f": "연합 대변인, 후티 공격 관련 브리핑",
-   "45a4e94df544": "후티, 사우디 군사시설 공격…시리아 장교 사망 주장",
-   "9cdfe9c1bbfb": "후티반군 \"사우디 공항·송유관·군기지 등 공격\"",
+   "45a4e94df544": "후티, 사우디 군사시설 공격으로 시리아 장교 사망 주장",
+   "9cdfe9c1bbfb": "후티 '사우디 공항·송유관·군기지 등 공격, 다수 사상' 주장",
    "09faecd62e19": "후티 “사우디 군기지·송유관·공항 타격” 주장",
    "a195e1af99e6": "사우디 주둔 시리아 장교 4명 사망 보도",
    "12bb33c4448e": "리야드에 미사일 잔해 낙하로 4명 부상",
    "59d30d47aab9": "리야드 도심 건물에 미사일 잔해 떨어져 4명 부상",
    "3ce2af9489be": "리야드 중심부 건물에 후티 미사일 잔해 추락, 4명 부상",
-   "763e30fcdba7": "연합 대변인, 후티 공격 관련 군사 첨부 브리핑",
-   "986a44e0f83d": "리야드 마천루에 후티 미사일 잔해 낙하",
-   "0297e1c3fbac": "후티 반군 사우디 군기지·송유관·리야드 공항 타격",
+   "763e30fcdba7": "연합 대변인, 후티의 사우디 대상 공격 관련 군사 브리핑",
+   "986a44e0f83d": "리야드 마천루에 후티 미사일 잔해 떨어져 충격",
+   "0297e1c3fbac": "후티 '사우디 군기지·송유관·리야드 공항 타격' 주장",
    "fedbe64d59f6": "후티 반군 \"사우디 군기지·송유관·리야드 공항 타격\"",
    "1195c37c58f8": "망고에 숨긴 180만 알 약물 적발해 12명 체포",
    "6c75d63fc016": "후티, 리야드 중심부 타격했다는 보도",
    "96bce5da8778": "리야드 미사일 잔해로 4명 부상",
    "7b0b24df71a0": "연합, 리야드 향 순항미사일 요격·파괴 발표",
    "0418888ec7ab": "리야드 상공에서 후티 미사일 요격 보도",
-   "37934f63df06": "사우디서 시리아 사령관 등 4명 사망…후티 공격 주장",
+   "37934f63df06": "사우디서 시리아 사령관 등 4명 사망…후티가 공격 주장",
    "93e4c2164c72": "파키스탄, 리야드에 대한 후티 공격 규탄",
    "00adb1acb054": "연합군, 리야드 지역 순항미사일 요격",
-   "ea012016bab1": "사우디 공격은 인류에 대한 공격이라고 모리셔스 대사 발언",
-   "938473d76aef": "알나스르 경기: 호날두 결승골로 2위 도약",
-   "fda7a3e72a5d": "사우디서 시리아 사령관 등 4명 사망…후티 \"군기지 공격해 다수 살상\"",
-   "c243166c6500": "리야드에 미사일 잔해…후티 \"공항·군기지 타격\" 주장",
-   "d50e86653928": "시리아 해군사령관, 사우디서 경위불명 사망…후티 \"우리가 공격\"",
-   "b741e92cfbf8": "사우디, 리야드 향한 후티 탄도미사일 파괴 발표",
+   "ea012016bab1": "모리셔스 대사: 사우디에 대한 공격은 인류 전체에 대한 공격",
+   "938473d76aef": "호날두 결승골로 알나스르 리그 2위로 도약",
+   "fda7a3e72a5d": "아랍 내무장관회의, 후티 공격 규탄",
+   "c243166c6500": "리야드에 떨어진 미사일 잔해와 후티의 공항·군기지 타격 주장",
+   "d50e86653928": "시리아 해군사령관 등 4명 사우디서 경위불명 사망…후티 주장",
+   "b741e92cfbf8": "사우디, 리야드를 향한 후티의 탄도미사일 격파",
    "c5d44b674bc6": "리야드 도심에 미사일 잔해 낙하…4명 부상",
-   "3d1264f7f640": "연합, 리야드 향한 탄도미사일 요격·파괴 발표",
-   "4b8f42eb0ed6": "후티, 사흘 연속 리야드 겨냥 보도",
-   "394e2a913187": "연합군, 리야드 향 무인기 요격·파괴 발표",
-   "e77e86d6ee96": "방공이 리야드 겨냥 미사일·드론 격추",
-   "66a765a0dd54": "방공, 후티 미사일·드론 요격 보도",
+   "3d1264f7f640": "연합, 리야드를 향한 탄도미사일 격파",
+   "4b8f42eb0ed6": "후티, 사우디 수도 리야드 겨냥 사흘 연속 공격 주장",
+   "394e2a913187": "연합군, 리야드 향한 후티 UAV 요격·파괴",
+   "e77e86d6ee96": "대공이 리야드를 겨냥한 후티 미사일 요격",
+   "66a765a0dd54": "대공 방어, 리야드 겨냥 후티 미사일 격추",
    "724170254d6e": "민방위, 제다서 '팔콘' 드론 전시",
-   "6e5e0af78f17": "사우디 에너지 시설 연쇄 피격에 원유 생산·송유량 급감",
-   "e810734d5846": "연합, 리야드 향한 탄도미사일·무인기 격추",
-   "845b0c438582": "아랍 내무장관회의, 후티의 민간 공격 규탄",
-   "9da23c8171ef": "연합, 리야드 향한 미사일·드론 요격·민방위 경보 발령",
-   "3e18f874402c": "사우디, 후티의 항구 공격 비난 등 중동 소식",
-   "c0f59d63c28a": "사우디 외교부, 파키스탄 공격 강력 규탄",
-   "8c6ba710c098": "후티, 홍해의 레드씨 항구 공격 주장",
-   "6cb4c04c6ffe": "사우디 외교부, 파키스탄 작업자 캠프 공격 규탄",
+   "6e5e0af78f17": "사우디 '에너지 시설 연쇄 피격에 원유 생산·송유량 급감'",
+   "e810734d5846": "연합: 리야드 향한 탄도미사일·무인기 파괴",
+   "845b0c438582": "아랍 내무장관회의, 후티의 민간시설 공격 규탄",
+   "9da23c8171ef": "연합, 리야드 향해 발사된 탄도미사일·드론 요격",
+   "3e18f874402c": "사우디, 후티의 항구 공격 규탄 등 중동 소식",
+   "c0f59d63c28a": "사우디 외교부, 파키스탄 광산 공격 규탄 성명",
+   "8c6ba710c098": "후티, 사우디 홍해 항구 공격…연합은 사나 공습",
+   "6cb4c04c6ffe": "사우디 외교부, 파키스탄 광산 노동자 캠프 공격 강력 규탄",
    "a9295328f957": "사우디, 파키스탄 작업자 캠프 공격 규탄",
    "c7aa8a3f8b5b": "후티, 홍해 사우디 항구에 탄도미사일 공격…충돌 격화",
    "daf4533fe07f": "사우디, 파키스탄에서의 무력 공격 강력 규탄",
-   "89e6d447ecf4": "사우디 주도 연합, 리야드 위협에 대응해 공습 개시",
+   "89e6d447ecf4": "사우디 주도 연합, 후티의 리야드 위협에 대응해 공습 개시",
    "1440baa40004": "후티, 리야드 랜드마크·아람코 본사 공격 위협",
    "9189245040fc": "후티반군, 리야드·홍해섬 공격 주장…아람코 위협",
-   "eac4e09c28ef": "연합 대변인 \"후티에 대한 단호한 군사 대응\" 발표",
-   "c218131932be": "연합, 리야드 위협에 대응해 작전 개시",
-   "605fafd6f10c": "연합, 자잔·리야드 표적 미사일 발사대 파괴 영상 공개",
-   "d0298112c40a": "후티, 홍해 사우디 항구에 탄도미사일 공격…충돌 격화",
+   "eac4e09c28ef": "연합 대변인: 후티에 대한 단호한 군사 대응 개시",
+   "c218131932be": "로이터: 연합, 후티의 리야드 위협에 대응해 군사작전 개시",
+   "605fafd6f10c": "연합군, 자잔·리야드 겨냥 미사일 발사대 파괴 영상 공개",
+   "d0298112c40a": "후티, 홍해 사우디 항구에 탄도미사일 공격 주장",
    "3a90d312f1e6": "후티, 홍해 사우디 항구에 탄도미사일 공격…충돌 격화",
-   "f7c95b87b7c1": "'미사일 떨어지는데' UFC 사우디 대회 강행이라니, 비판 확산",
-   "b0811bb308c8": "연합군, 리야드 지역 향해 발사된 테러리스트 후티 민병대의 무인기 요격·격파"
+   "f7c95b87b7c1": "미사일 위협에도 UFC 사우디 대회 강행에 비판 확산",
+   "b0811bb308c8": "연합군: 테러 후티가 리야드 지역으로 발사한 무인기 요격·파괴",
+   "90fcf9859732": "연합군: 리야드를 겨냥한 후티 드론 요격",
+   "25559cbb356b": "예멘 후티, '사우디 공습으로 8명 사망·10명 부상' 추가 발표"
   },
   "aiClusters": [
    {
     "articleIds": [
-     "3d1264f7f640",
+     "90fcf9859732",
+     "b0811bb308c8",
      "394e2a913187",
+     "3d1264f7f640",
+     "724170254d6e",
+     "00adb1acb054",
      "e77e86d6ee96",
      "66a765a0dd54",
-     "9da23c8171ef",
      "e810734d5846",
-     "00adb1acb054",
-     "724170254d6e",
+     "9da23c8171ef",
+     "6cb4c04c6ffe",
+     "04eef5b1741f",
+     "c7aa8a3f8b5b",
      "0418888ec7ab",
      "4b8f42eb0ed6",
-     "c218131932be",
-     "605fafd6f10c",
-     "845b0c438582",
-     "3e18f874402c",
-     "89e6d447ecf4"
-    ],
-    "titleKo": "후티가 리야드 지역을 겨냥한 미사일·드론을 발사했다고 주장",
-    "type": "missile",
-    "regions": [
-     "riyadh"
-    ],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "6e5e0af78f17",
-     "25559cbb356b"
-    ],
-    "titleKo": "후티, 사우디 공습으로 민간인 사상 발생했다고 주장",
-    "type": "energy",
-    "regions": [
-     "eastern"
-    ],
-    "regionInferred": true,
-    "inferNote": "기사에 직접 지명이 없으나 에너지 시설 피해 관련 보도로 동부(석유·가스 인프라)를 추정했어요.",
-    "claimOnly": true,
-    "regionInferredReason": "",
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
+     "ea012016bab1",
      "c243166c6500",
-     "d50e86653928",
+     "6e5e0af78f17",
+     "3e18f874402c",
+     "c218131932be",
+     "b741e92cfbf8",
      "fda7a3e72a5d",
-     "3192ebfa8c22",
+     "37934f63df06",
+     "986a44e0f83d",
+     "9c17647d63b1",
+     "0297e1c3fbac",
+     "9cdfe9c1bbfb",
      "d0f2c046a748",
      "28bdabfed07c",
-     "0ec8c593dea0",
-     "c1219bd9b186",
-     "45a4e94df544",
-     "9cdfe9c1bbfb",
-     "06a6a214cd76",
-     "fedbe64d59f6",
-     "0297e1c3fbac",
-     "9c17647d63b1",
-     "763e30fcdba7",
-     "04eef5b1741f"
+     "d50e86653928",
+     "45a4e94df544"
     ],
-    "titleKo": "후티, 사우디 군사시설·공항·송유관 등 공격했다고 주장",
-    "type": "security",
+    "titleKo": "후티가 리야드를 겨냥한 미사일·드론 공격을 감행했다고 주장",
+    "type": "missile",
     "regions": [
      "riyadh",
      "eastern"
     ],
-    "regionInferred": true,
-    "inferNote": "여러 보도에 리야드 공격은 명시되나 일부 피해 대상(송유관 등)은 지역이 직접 언급되지 않아 동부 가능성을 함께 추정했어요.",
-    "claimOnly": true,
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
     "evacuationOrder": false,
     "occurredAt": null
    },
    {
     "articleIds": [
-     "8c6ba710c098",
-     "3a90d312f1e6",
-     "c7aa8a3f8b5b",
      "d0298112c40a",
-     "1440baa40004",
-     "9189245040fc"
+     "3a90d312f1e6",
+     "8c6ba710c098",
+     "eac4e09c28ef",
+     "c0f59d63c28a"
     ],
-    "titleKo": "후티, 홍해 사우디 항구에 탄도미사일 공격했다고 주장",
+    "titleKo": "후티가 홍해 인근 사우디 항구에 탄도미사일 공격을 가했다고 주장",
     "type": "missile",
     "regions": [
-     "jafurah",
+     "jeddah",
      "eastern"
     ],
     "regionInferred": true,
-    "inferNote": "기사들이 홍해의 사우디 항구 공격을 보도하지만 특정 항구 표기가 없어 자푸라 등 동부 연안 근처일 수 있다고 추정했어요.",
-    "claimOnly": true,
+    "inferNote": "기사들이 홍해·파라산·항구 등 지명을 언급해 홍해 연안 사우디 지역으로 추정했어요.",
+    "claimOnly": false,
     "evacuationOrder": false,
     "occurredAt": null
    },
    {
     "articleIds": [
-     "b34ba24afcb3",
-     "986a44e0f83d",
-     "6c75d63fc016"
+     "c1219bd9b186",
+     "3192ebfa8c22",
+     "0ec8c593dea0",
+     "763e30fcdba7"
     ],
-    "titleKo": "리야드 빌딩에 미사일 잔해가 떨어져 부상자 발생 보도",
-    "type": "drone",
+    "titleKo": "후티 공격으로 사우디 주둔 시리아 장교 4명 사망했다고 후티가 주장",
+    "type": "security",
     "regions": [
      "riyadh"
     ],
     "regionInferred": false,
     "inferNote": "",
-    "claimOnly": false,
+    "claimOnly": true,
     "evacuationOrder": false,
     "occurredAt": null
    },
@@ -4067,7 +4098,7 @@
     "articleIds": [
      "f7c95b87b7c1"
     ],
-    "titleKo": "사우디에서 열린 스포츠 경기·축구 소식 보도",
+    "titleKo": "UFC 사우디 대회 강행에 대한 비판 여론 확산",
     "type": "korean",
     "regions": [],
     "regionInferred": false,
@@ -4078,13 +4109,10 @@
    },
    {
     "articleIds": [
-     "daf4533fe07f",
-     "6cb4c04c6ffe",
-     "a9295328f957",
-     "c0f59d63c28a"
+     "a9295328f957"
     ],
-    "titleKo": "사우디·관계국, 파키스탄 발 공격 강력 규탄 보도",
-    "type": "advisory",
+    "titleKo": "사우디 외교부, 파키스탄 광산 공격 강력 규탄 보도",
+    "type": "security",
     "regions": [],
     "regionInferred": false,
     "inferNote": "",
@@ -4094,17 +4122,37 @@
    },
    {
     "articleIds": [
-     "eac4e09c28ef"
+     "25559cbb356b"
     ]
    },
    {
     "articleIds": [
-     "b741e92cfbf8"
+     "605fafd6f10c"
     ]
    },
    {
     "articleIds": [
-     "ea012016bab1"
+     "89e6d447ecf4"
+    ]
+   },
+   {
+    "articleIds": [
+     "daf4533fe07f"
+    ]
+   },
+   {
+    "articleIds": [
+     "1440baa40004"
+    ]
+   },
+   {
+    "articleIds": [
+     "9189245040fc"
+    ]
+   },
+   {
+    "articleIds": [
+     "845b0c438582"
     ]
    },
    {
@@ -4119,12 +4167,22 @@
    },
    {
     "articleIds": [
-     "37934f63df06"
+     "6c75d63fc016"
+    ]
+   },
+   {
+    "articleIds": [
+     "1195c37c58f8"
     ]
    },
    {
     "articleIds": [
      "96bce5da8778"
+    ]
+   },
+   {
+    "articleIds": [
+     "fedbe64d59f6"
     ]
    },
    {
@@ -4139,13 +4197,30 @@
    },
    {
     "articleIds": [
-     "c5d44b674bc6"
+     "06a6a214cd76"
     ]
    },
    {
     "articleIds": [
-     "4b6a807ebc17"
+     "b34ba24afcb3"
     ]
+   },
+   {
+    "articleIds": [
+     "c5d44b674bc6",
+     "12bb33c4448e",
+     "59d30d47aab9",
+     "3ce2af9489be",
+     "664645859516",
+     "3bac46b9a7a0"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "4b6a807ebc17"
+    ],
+    "fromRule": true
    },
    {
     "articleIds": [
@@ -4161,11 +4236,7 @@
    },
    {
     "articleIds": [
-     "0602f97caea0",
-     "59d30d47aab9",
-     "3ce2af9489be",
-     "664645859516",
-     "3bac46b9a7a0"
+     "0602f97caea0"
     ],
     "fromRule": true
    },
@@ -4184,12 +4255,6 @@
    {
     "articleIds": [
      "cb7ce322194f"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "12bb33c4448e"
     ],
     "fromRule": true
    },
@@ -4273,34 +4338,16 @@
      "d6957d793a4c"
     ],
     "fromRule": true
-   },
-   {
-    "articleIds": [
-     "938473d76aef"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "1195c37c58f8"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "b0811bb308c8"
-    ],
-    "fromRule": true
    }
   ],
   "aiSummaryKo": [
-   "새벽 연합군이 리야드 향 무인기·미사일을 요격·파괴했다고 국영통신 발표",
-   "동부 담맘·자푸라 관련 새 소식은 기사 없음, 기존 리야드 위협 대응 보도들이 확인됨(국영통신·로이터 보도)",
-   "후티가 홍해·레드씨 항구와 리야드 공격을 주장했다고 후티 발표·알자지라 보도, 미확인 주장도 포함",
-   "사우디 외교부가 파키스탄 작업자 캠프 공격을 강력 규탄했다고 국영통신 보도"
+   "리야드를 겨냥한 미사일·드론 위협과 요격 소식이 연달아 보도됐어요(로이터·국영통신 발표).",
+   "후티가 홍해 인근 사우디 항구에 탄도미사일 공격을 가했다고 주장하는 보도가 있었습니다(후티 주장, 일부 연합 반응 보도).",
+   "에너지 시설 연쇄 피격으로 원유 생산·송유량이 급감했다고 보도됐어요.",
+   "시리아 장교 4명 사망 관련해 후티가 공격을 주장했으나 외부 확인은 엇갈리고 있습니다(후티 주장, 일부 언론 보도)."
   ],
-  "lastAiAt": 1796514032904,
-  "summaryAt": "2026-12-06T01:50:30.547Z",
+  "lastAiAt": 1796529036109,
+  "summaryAt": "2026-12-06T03:50:36.109Z",
   "promptVersion": 4
  }
 }
