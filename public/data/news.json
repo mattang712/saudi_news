@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-06T13:00:43.790Z",
-  "lastAttemptAt": "2026-12-06T13:00:43.790Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-06T13:10:29.132Z",
+  "lastAttemptAt": "2026-12-06T13:10:29.132Z",
   "aiSummary": true,
   "summaryAt": "2026-12-06T12:20:28.877Z",
   "aiError": null,
@@ -20,12 +20,12 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 16
+    "count": 15
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 15
+    "count": 13
    },
    {
     "name": "AFP",
@@ -40,7 +40,7 @@
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 31
+    "count": 32
    },
    {
     "name": "Asharq Al-Awsat",
@@ -50,29 +50,90 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 43
+    "count": 44
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 68
+    "count": 69
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 정유시설 피격 및 인명피해 발생에 따른 신변 유의",
+    "date": "2026-11-27",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "후티 반군의 자잔항, 젯다항 공격 관련 신변 유의",
+    "date": "2026-11-26",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
+    "date": "2026-11-26",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
+  {
+   "id": "35a9c7d7fab4",
+   "articleIds": [
+    "ee20dc8418b1"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디아라비아, 이라크의 후티 공격 규탄에 사의 표해",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-06T13:10:29.132Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Saudi Arabia praises Iraq for condemning Houthi attacks on Kingdom",
+     "titleKo": "사우디아라비아, 이라크의 후티 공격 규탄에 사의 표해",
+     "summary": "",
+     "reportedAt": "2026-12-06T13:04:53.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-praises-iraq-for-condemning-houthi-attacks-on-kingdom-3015457"
+    }
+   ]
+  },
   {
    "id": "458cd6a29718",
    "articleIds": [
@@ -1225,9 +1286,8 @@
    ]
   },
   {
-   "id": "7a3ea2a52bab",
+   "id": "a380e1f0763e",
    "articleIds": [
-    "59d30d47aab9",
     "12bb33c4448e",
     "c5d44b674bc6"
    ],
@@ -1235,7 +1295,7 @@
    "sev": "high",
    "status": "multi",
    "directive": null,
-   "title": "사우디 수도 심장부에 후티 미사일 잔해 충돌…4명 부상(종합)",
+   "title": "사우디 수도에 후티 미사일 잔해 떨어져 4명 부상",
    "titleAuto": false,
    "regions": [
     "riyadh"
@@ -1243,19 +1303,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-03T13:20:38.460Z",
+   "collectedAt": "2026-12-03T13:30:49.929Z",
    "aiNote": null,
    "sources": [
-    {
-     "outlet": "연합뉴스",
-     "cat": "kr",
-     "title": "사우디 수도 심장부에 후티 미사일 잔해 충돌…4명 부상(종합)",
-     "titleKo": null,
-     "summary": "리야드 도심 건물에 미사일 잔해가 떨어져 4명이 부상했다고 보도했어요.",
-     "reportedAt": "2026-12-03T13:04:43.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfTVZXb09GYUdEandEdGxxcEhoMFNHeTBQUlhUUHNTZnV4aUh2VjhtT1VqMjhob0FxRlhEZlItNGdybWFtREo2c3JHUm5jOUVYSVZuV01ZU3lTcDA?oc=5"
-    },
     {
      "outlet": "MBC",
      "cat": "kr",
@@ -1961,6 +2011,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "ee20dc8418b1",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Saudi Arabia praises Iraq for condemning Houthi attacks on Kingdom",
+    "snippet": "RIYADH: Saudi Arabia's Minister of Interior Abdulaziz bin Saud praised Iraq’s condemnation of Houthi attacks and its support for measures taken by the Kingdom to protect its security, residents and resources, he said in a post on X. The Saudi minister received a call from his Iraqi counterpart Yasser al-Maliki who expressed Iraq's rejection of Houthi attacks on the Kingdom. \"I commended His Excell",
+    "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-praises-iraq-for-condemning-houthi-attacks-on-kingdom-3015457",
+    "reportedAt": 1796562293000,
+    "assumeSaudi": false,
+    "firstSeen": 1796562629132
+   },
    {
     "id": "9c7000c971fb",
     "feed": "Saudi Gazette",
@@ -2996,20 +3060,6 @@
     "reportedAt": 1796303822000,
     "assumeSaudi": false,
     "firstSeen": 1796304649929
-   },
-   {
-    "id": "59d30d47aab9",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "연합뉴스",
-    "title": "사우디 수도 심장부에 후티 미사일 잔해 충돌…4명 부상(종합)",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfTVZXb09GYUdEandEdGxxcEhoMFNHeTBQUlhUUHNTZnV4aUh2VjhtT1VqMjhob0FxRlhEZlItNGdybWFtREo2c3JHUm5jOUVYSVZuV01ZU3lTcDA?oc=5",
-    "reportedAt": 1796303083000,
-    "assumeSaudi": false,
-    "firstSeen": 1796304038460
    }
   ],
   "summaries": {
@@ -3017,7 +3067,6 @@
    "9c17647d63b1": "titleKoAlreadyDone",
    "cb7ce322194f": "아랍 의회가 리야드에 대한 후티 공격을 규탄했다고 전했어요.",
    "12bb33c4448e": "리야드에 미사일 잔해가 떨어져 4명이 부상했다고 보도했어요.",
-   "59d30d47aab9": "리야드 도심 건물에 미사일 잔해가 떨어져 4명이 부상했다고 보도했어요.",
    "5dd3b8ec12ea": "후티 공격으로 사우디에서 시리아 장교 등 최소 4명이 사망했다고 보도했어요.",
    "d0f2c046a748": "titleKoAlreadyDone",
    "a195e1af99e6": "사우디 주둔 시리아 장교 4명 사망을 후티 공격 탓으로 보도하는 기사입니다.",
@@ -3110,7 +3159,6 @@
    "09faecd62e19": "KBS: 후티 공격 주장 관련 보도",
    "a195e1af99e6": "사우디 주둔 시리아 장교 4명 사망 보도",
    "12bb33c4448e": "리야드에 미사일 잔해 낙하로 4명 부상",
-   "59d30d47aab9": "리야드 도심 건물에 미사일 잔해 떨어져 4명 부상",
    "763e30fcdba7": "Arab News: 연합군 대변인 후티 공격 브리핑 보도",
    "986a44e0f83d": "MBC: 리야드 미사일 충돌 보도",
    "0297e1c3fbac": "SBS: 후티, 사우디 군기지·송유관·공항 공격 보도",
@@ -3163,7 +3211,8 @@
    "9beccdfcdd12": "국영통신: 리야드 향한 후티 무인기 요격·파괴",
    "456b0f8cfd28": "연합군, 리야드·남부 겨냥 후티 드론 2대 격파",
    "87e7eb17f3e8": "이란 전쟁 실시간: 후티 무인기 격파·호르무즈서 유조선 화재",
-   "9c7000c971fb": "연합군, 리야드·사우디 남부 향한 후티 드론 4대 요격"
+   "9c7000c971fb": "연합군, 리야드·사우디 남부 향한 후티 드론 4대 요격",
+   "ee20dc8418b1": "사우디아라비아, 이라크의 후티 공격 규탄에 사의 표해"
   },
   "aiClusters": [
    {
@@ -3343,8 +3392,7 @@
    {
     "articleIds": [
      "c5d44b674bc6",
-     "12bb33c4448e",
-     "59d30d47aab9"
+     "12bb33c4448e"
     ],
     "fromRule": true
    },
@@ -3399,6 +3447,12 @@
    {
     "articleIds": [
      "1195c37c58f8"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "ee20dc8418b1"
     ],
     "fromRule": true
    }
