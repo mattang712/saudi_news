@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-07T05:50:31.382Z",
-  "lastAttemptAt": "2026-12-07T05:50:31.382Z",
+  "lastSuccessAt": "2026-12-07T06:00:52.821Z",
+  "lastAttemptAt": "2026-12-07T06:00:52.821Z",
   "aiSummary": true,
   "summaryAt": "2026-12-07T04:20:31.168Z",
   "aiError": null,
@@ -15,17 +15,18 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 32
+    "count": 31
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 25
+    "count": 27
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 13
+    "count": 15,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
@@ -35,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 88
+    "count": 89
    },
    {
     "name": "Saudi Gazette",
@@ -102,6 +103,70 @@
   ]
  },
  "events": [
+  {
+   "id": "44432296d1c9",
+   "articleIds": [
+    "0c6581e5446d"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "바레인·MWL·GCC 수장, 후티의 리야드 오피스 타워 공격 규탄…조치 촉구",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-07T06:00:52.821Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Bahrain, MWL and GCC Chief Condemn Houthi Attack on Riyadh Office Tower, Call for Action",
+     "titleKo": "바레인·MWL·GCC 수장, 후티의 리야드 오피스 타워 공격 규탄…조치 촉구",
+     "summary": "",
+     "reportedAt": "2026-12-07T06:00:07.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5349905"
+    }
+   ]
+  },
+  {
+   "id": "d392b681ac51",
+   "articleIds": [
+    "80508282c585"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "유가, 공급 우려·유조선 공격으로 배럴당 1달러 이상 상승",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-07T06:00:52.821Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks",
+     "titleKo": "유가, 공급 우려·유조선 공격으로 배럴당 1달러 이상 상승",
+     "summary": "",
+     "reportedAt": "2026-12-07T05:51:42.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/energy/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509"
+    }
+   ]
+  },
   {
    "id": "10e97cf36e81",
    "articleIds": [
@@ -1427,6 +1492,24 @@
  ],
  "timeline": [
   {
+   "id": "0c6581e5446d",
+   "outlet": "Asharq Al-Awsat",
+   "official": false,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "titleKo": "바레인·MWL·GCC 수장, 후티의 리야드 오피스 타워 공격 규탄…조치 촉구",
+   "title": "Bahrain, MWL and GCC Chief Condemn Houthi Attack on Riyadh Office Tower, Call for Action",
+   "summary": "",
+   "reportedAt": "2026-12-07T06:00:07.000Z",
+   "dateOnly": false,
+   "url": "https://english.aawsat.com/node/5349905"
+  },
+  {
    "id": "c3a1552bd1ad",
    "outlet": "Reuters",
    "official": false,
@@ -1933,6 +2016,34 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "0c6581e5446d",
+    "feed": "Asharq Al-Awsat",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Asharq Al-Awsat",
+    "title": "Bahrain, MWL and GCC Chief Condemn Houthi Attack on Riyadh Office Tower, Call for Action",
+    "snippet": "",
+    "url": "https://english.aawsat.com/node/5349905",
+    "reportedAt": 1796623207000,
+    "assumeSaudi": false,
+    "firstSeen": 1796623252821
+   },
+   {
+    "id": "80508282c585",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks",
+    "snippet": "SINGAPORE/PERTH: Oil prices rose on ​Monday morning by more than $1 a barrel after initially slipping for a third straight session as investors ‌focused on improved supplies and concerns about US economic growth despite the ongoing conflict in the Middle East. Brent crude futures rose $1.42, or 1.55 percent, to $93.05 a barrel at 08:13 a.m. Saudi time after falling 1.4 percent on Friday. US West T",
+    "url": "https://www.arabnews.com/energy/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509",
+    "reportedAt": 1796622702000,
+    "assumeSaudi": false,
+    "firstSeen": 1796623252821
+   },
    {
     "id": "5656f9918e1e",
     "feed": "한국 주요 언론",
@@ -3236,7 +3347,9 @@
    "556339789d2e": "후티, 리야드 랜드마크 초고층 빌딩 정밀 타격 주장",
    "8ae88da96a10": "파이살리아 타워, 후티 드론에 타격",
    "655dfc1a07f3": "리야드 초고층 빌딩 드론 피격으로 폭발음 발생",
-   "31282828de9c": "리야드 랜드마크 파이살리아 타워, 드론 공격 받아"
+   "31282828de9c": "리야드 랜드마크 파이살리아 타워, 드론 공격 받아",
+   "0c6581e5446d": "바레인·MWL·GCC 수장, 후티의 리야드 오피스 타워 공격 규탄…조치 촉구",
+   "80508282c585": "유가, 공급 우려·유조선 공격으로 배럴당 1달러 이상 상승"
   },
   "aiClusters": [
    {
@@ -3426,6 +3539,18 @@
    {
     "articleIds": [
      "5656f9918e1e"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "0c6581e5446d"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "80508282c585"
     ],
     "fromRule": true
    }
