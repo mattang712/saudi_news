@@ -1,28 +1,27 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-08T08:00:56.545Z",
-  "lastAttemptAt": "2026-12-08T08:00:56.545Z",
+  "lastSuccessAt": "2026-12-08T08:10:31.455Z",
+  "lastAttemptAt": "2026-12-08T08:10:31.455Z",
   "aiSummary": true,
-  "summaryAt": "2026-12-08T03:30:42.609Z",
+  "summaryAt": "2026-12-08T08:10:31.455Z",
   "aiError": null,
   "summaryKo": [
-   "리야드 파이살리아 등 랜드마크에 후티 드론이 충돌·피격됐다고 복수 보도(민방위 발표, 제한적 피해).",
-   "후티는 홍해 발전소 등 주요 시설 공격을 주장했다고 보도됩니다(후티 주장, 미확인).",
-   "연합군과 사우디는 리야드 향한 탄도탄·무인기 요격을 발표했습니다.",
-   "걸프 국가들과 아랍기구들이 후티 공격을 규탄했다는 보도가 있습니다."
+   "리야드 파이살리아 타워가 후티 드론 공격으로 타격을 받았다고 로이터와 사우디 당국이 보도했어요.",
+   "후티는 보복이라며 인명 피해를 주장했으나 독립적 확인은 없습니다.",
+   "연합군과 사우디는 리야드·서부를 향한 미사일·무인기 요격을 발표했습니다.",
+   "호르무즈·홍해 위협 소식이 시장에 영향을 미쳤다고 로이터가 전했습니다."
   ],
   "sources": [
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 13,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 22
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 48
+    "count": 51
    },
    {
     "name": "AP",
@@ -37,13 +36,12 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 89
+    "count": 91
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 45,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 45
    },
    {
     "name": "Asharq Al-Awsat",
@@ -53,8 +51,7 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 26,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 26
    },
    {
     "name": "외교부 여행경보",
@@ -69,7 +66,7 @@
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 82
+    "count": 81
    }
   ],
   "mofaLatest": [
@@ -107,21 +104,75 @@
  },
  "events": [
   {
+   "id": "af4a95b9ba63",
+   "articleIds": [
+    "6b5eb2a85ff5",
+    "dccadfe3e265",
+    "74915114a0cd"
+   ],
+   "type": "energy",
+   "sev": "high",
+   "status": "official",
+   "directive": null,
+   "title": "해운·금융시장 영향 보도: 호르무즈·홍해 위협과 연계",
+   "titleAuto": true,
+   "regions": [
+    "eastern"
+   ],
+   "inferred": true,
+   "inferNote": "호르무즈·홍해 위협이 사우디 동부 항로와 연관돼 동부 지역과 연결해 추정했어요.",
+   "occurredAt": null,
+   "collectedAt": "2026-12-07T09:30:41.291Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Kuwait Strongly Condemns Continued Terrorist Houthi Attacks Against Saudi Arabia",
+     "titleKo": "쿠웨이트, 후티의 사우디 공격 지속 강력 규탄",
+     "summary": "쿠웨이트가 계속되는 후티의 사우디 공격을 강력히 규탄했습니다.",
+     "reportedAt": "2026-12-07T09:28:35.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tYVR4bjdhTkZCb2NMOVZRTWYtQUtQWXJhZE5UTWtFUC1HTExpdWhKWUVneVJ6cVNRejlKNDdhWXpSREx1d2lRNWdR?oc=5"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Bahrain and Greece launch UN group to defend maritime freedom amid Hormuz and Red Sea threats",
+     "titleKo": "바레인·그리스, 유엔서 항해자유 방어 그룹 출범",
+     "summary": "바레인과 그리스가 유엔에서 항해의 자유를 지키기 위한 연합체를 출범시켰습니다.",
+     "reportedAt": "2026-12-07T23:35:02.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/middle-east/bahrain-and-greece-launch-un-group-to-defend-maritime-freedom-amid-hormuz-and-red-sea-threats-3015591"
+    },
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Major Gulf stocks subdued as Saudi-Houthi clashes, Hormuz disruptions weigh",
+     "titleKo": "걸프 주요 증시, 사우디-후티 충돌과 호르무즈 교란에 침체",
+     "summary": "걸프 주요 증시는 사우디-후티 충돌과 호르무즈 항로 교란 영향으로 침체됐어요.",
+     "reportedAt": "2026-12-08T08:01:59.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcm5DSnAtLXVhcWhvdGg5UjRBM1RfQXY0anVfSGh4YjdUNS1qbzhuTEx0NVRtM2pFTl82QXFadzVjcUZBdjF2RVZYZWV3djlCQzZVVUFfdTg2WjVkSEl2YjdvQVVwV1N4VWhqUHV5Wm5tUkFmdVYxTWQ2WGt1X2JFWjQwcjdjOWJmeDg3aDlaeEg4aFhwOGh1TVZxQXg3eF9iVzViVTMySEh5OVFXdnBONXBmOWtFVk5GMk5KX1lPWjZPeUE?oc=5"
+    }
+   ]
+  },
+  {
    "id": "a6547df77555",
    "articleIds": [
     "11306242d128"
    ],
    "type": "drone",
    "sev": "high",
-   "status": "claim",
+   "status": "single",
    "directive": null,
    "title": "초고층 빌딩에 자폭 드론 ‘펑’…후티 폭격에 난리 난 사우디 [현장영상]",
    "titleAuto": false,
    "regions": [
-    "riyadh"
+    "all"
    ],
-   "inferred": true,
-   "inferNote": "기사 제목에 리야드 등 지명이 직접 없어서 주변 보도 맥락으로 리야드를 추정했어요.",
+   "inferred": false,
+   "inferNote": null,
    "occurredAt": null,
    "collectedAt": "2026-12-08T03:30:42.609Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
@@ -131,7 +182,7 @@
      "cat": "kr",
      "title": "초고층 빌딩에 자폭 드론 ‘펑’…후티 폭격에 난리 난 사우디 [현장영상]",
      "titleKo": null,
-     "summary": "초고층 빌딩에 자폭 드론이 충돌했다고 보도합니다.",
+     "summary": "초고층 빌딩에 자폭 드론이 충돌해 폭발이 났다는 현장 영상 보도가 있었습니다.",
      "reportedAt": "2026-12-08T03:07:00.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtRllRSUhPSHZyel8tV3hpYzdZYlFIZUtOdDVPRG1ldU1wOTdXWklTaXNIX05makl4RDMzS0NSOVVPcm5iZGZPcWNXYndoa2k5SUhMM1RPOS1CWEJXc3fSAWNBVV95cUxPemZXSkR0RmhCUE9LUktwajV1TkNBNkpkYXRwX09PelpLNnFNU3ppdkNaQWY3RW9FVElCTmJ6MHFETVk2TFByTGtfdmdCY0V3UWdjeG9hck9SaC13SXZ3ZlVoSmc?oc=5"
@@ -139,110 +190,34 @@
    ]
   },
   {
-   "id": "4554254e3ec0",
+   "id": "86eeb2698f1b",
    "articleIds": [
-    "8cb179a1b267",
-    "6b5eb2a85ff5",
-    "6d9047a61f94",
-    "9e78189fffd8",
     "02ff67b611fb"
    ],
-   "type": "missile",
-   "sev": "high",
-   "status": "official",
+   "type": "korean",
+   "sev": "mid",
+   "status": "single",
    "directive": null,
-   "title": "후티 반군, 사우디 랜드마크에 드론 공격…상징적 시설 타격 지속",
-   "titleAuto": false,
+   "title": "이란 고위 외교관, '실질적 평화' 촉구·리야드 상공 미사일 요격 보도",
+   "titleAuto": true,
    "regions": [
     "riyadh"
    ],
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-07T09:10:31.823Z",
+   "collectedAt": "2026-12-08T00:30:37.294Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "한겨레",
-     "cat": "kr",
-     "title": "후티 반군, 사우디 랜드마크에 드론 공격…상징적 시설 타격 지속",
-     "titleKo": null,
-     "summary": "후티가 사우디 랜드마크에 드론을 가했다고 보도합니다.",
-     "reportedAt": "2026-12-07T09:02:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPblN4T3dPOGNPaFJzUkVJM212bUxBR0JzcVRndWxVUmNoRUw0Z1AxM2c1VnEtclBPX3ZjSzVrYW5YOExuZG9hZFFoR0E2d2dGLUg5VHJGRjkwaDZRYlZuV3daNHZKbC1FUTlsR2dDU2M2SGE4OEpZSDIwc1FGMUNQVzdR?oc=5"
-    },
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Kuwait Strongly Condemns Continued Terrorist Houthi Attacks Against Saudi Arabia",
-     "titleKo": "쿠웨이트, 계속되는 후티의 사우디 공격 강력 규탄",
-     "summary": "쿠웨이트가 계속되는 후티의 사우디 공격을 강력히 규탄했다고 보도합니다.",
-     "reportedAt": "2026-12-07T09:28:35.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tYVR4bjdhTkZCb2NMOVZRTWYtQUtQWXJhZE5UTWtFUC1HTExpdWhKWUVneVJ6cVNRejlKNDdhWXpSREx1d2lRNWdR?oc=5"
-    },
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Most Gulf markets gain as traders weigh US-Iran talks against Saudi-Houthi clashes",
-     "titleKo": "걸프 시장, 미·이란 대화와 사우디-후티 충돌을 따져가며 혼조세",
-     "summary": "걸프 시장이 미·이란 대화와 사우디-후티 충돌을 저울질하며 혼조세를 보였다고 보도합니다.",
-     "reportedAt": "2026-12-07T13:41:02.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZE1kemRCSnF2dWRvNElCckVFeDZtRkdRM0tXWlVxNXQ2OGRFdm5DaTV6LW5pbTBDaTFmQ1UzMEdYUWFIQUc1VndPQW1LSkxDdWJaVjktZUZ6bXlHVkR5ZDE5cmxQSkRrNWVNX25ma0dzMjNiVG9tVUw2Z3F0cWd4cktDV21NNE9oeFJiSHBJWU5OMEg4Mk04NjNxT0dRc1lqRzk2NTNzUGE4UU41V1M1SnFDLUs1NWV6blJSTWNkVW8?oc=5"
-    },
-    {
-     "outlet": "AFP",
-     "cat": "wire",
-     "title": "Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit",
-     "titleKo": "예멘 후티, 리야드 마천루 피격 뒤 사상자 발생 주장",
-     "summary": "후티는 리야드 공격으로 사상자가 발생했다고 주장한다고 보도합니다.",
-     "reportedAt": "2026-12-07T21:27:21.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2VyU2oyVHRSTWVSZVExR2VNaWRKc2NEa2hLNkM4S3kyd18tTnFnaVE0cTFBcWlhM3pvb3BXWWIxU0g0MzBMRzhxOFFUaFB1dnN0OHRkYzJOWlFTSkhvNmhvcl85U2VQOUZoZHU3Tm9GWW1SWDdZNE5yY3lYaFA2N1FPZkFvWW94cEZTdVphVlNCWFVPQm5OenR3YTNyZWdVaFBsNXozNUc1RlF3QjJqMWhBaUJsdw?oc=5"
-    },
     {
      "outlet": "Al Jazeera",
      "cat": "local",
      "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-     "titleKo": "이란 전쟁 속보: 테헤란이 '진정한 평화' 촉구; 리야드 상공에서 미사일 격추",
-     "summary": "이란 외교장관이 평화안을 촉구하는 가운데 리야드 상공에서 미사일이 격추됐다고 보도합니다.",
+     "titleKo": "이란 전쟁 실황: 테헤란, '실질적 평화' 원해; 리야드 상공 미사일 요격 보도",
+     "summary": "이란 외교관이 '실질적 평화' 협상을 촉구했고 리야드 상공에서 미사일이 요격됐다고 보도됐습니다.",
      "reportedAt": "2026-12-08T00:00:00.000Z",
      "dateOnly": false,
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "id": "7850b7396946",
-   "articleIds": [
-    "dccadfe3e265"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "바레인·그리스, 호르무즈·홍해 위협 속 유엔 해상자유 수호 그룹 출범",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-07T23:40:31.406Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Bahrain and Greece launch UN group to defend maritime freedom amid Hormuz and Red Sea threats",
-     "titleKo": "바레인·그리스, 호르무즈·홍해 위협 속 유엔 해상자유 수호 그룹 출범",
-     "summary": "바레인과 그리스가 유엔에서 해상 항행 자유를 수호하는 그룹을 결성했다고 보도합니다.",
-     "reportedAt": "2026-12-07T23:35:02.000Z",
-     "dateOnly": false,
-     "url": "https://www.arabnews.com/middle-east/bahrain-and-greece-launch-un-group-to-defend-maritime-freedom-amid-hormuz-and-red-sea-threats-3015591"
     }
    ]
   },
@@ -252,17 +227,17 @@
     "d91bf2daf92c",
     "fed8d8fd9835"
    ],
-   "type": "security",
-   "sev": "mid",
+   "type": "missile",
+   "sev": "high",
    "status": "official",
    "directive": null,
-   "title": "사우디·연합군이 드론·탄도탄 요격했다고 발표",
+   "title": "연합군·사우디 발표: 후티가 리야드·서부 향해 발사한 미사일·무인기 요격했다고 발표",
    "titleAuto": true,
    "regions": [
     "riyadh"
    ],
-   "inferred": true,
-   "inferNote": "일부 보도는 '서부'나 리야드를 명시하지만 기사별로 달라 통합해 추정했어요.",
+   "inferred": false,
+   "inferNote": null,
    "occurredAt": null,
    "collectedAt": "2026-12-07T16:10:35.198Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
@@ -271,8 +246,8 @@
      "outlet": "Saudi Gazette",
      "cat": "local",
      "title": "Saudi air defenses intercept Houthi drone fired toward western region",
-     "titleKo": "사우디 방공, 서부 지역 향한 후티 드론 요격 발표",
-     "summary": "사우디 공군 방공이 서부 지역으로 발사된 후티 드론을 요격했다고 전합니다.",
+     "titleKo": "사우디 공군, 서부 향한 후티 드론 요격 발표",
+     "summary": "사우디 공군이 서부 지역을 향한 후티 드론을 요격했다고 연합 대변인이 밝혔습니다.",
      "reportedAt": "2026-12-07T16:03:14.000Z",
      "dateOnly": false,
      "url": "https://saudigazette.com.sa/article/666794/saudi-arabia/saudi-air-defenses-intercept-houthi-drone-fired-toward-western-region"
@@ -281,11 +256,65 @@
      "outlet": "SPA (사우디 국영통신)",
      "cat": "local",
      "title": "Coalition: Air Defense Intercepts and Destroys Ballistic Missile Launched by Terrorist Houthi Militia toward Riyadh",
-     "titleKo": "연합군: 리야드를 향한 탄도탄을 요격·파괴했다고 발표",
-     "summary": "연합군이 리야드를 향한 탄도탄을 요격·파괴했다고 발표합니다.",
+     "titleKo": "연합군: 리야드 향한 탄도미사일 요격·파괴",
+     "summary": "연합군은 리야드를 향한 탄도미사일을 요격·파괴했다고 사우디 국영통신이 보도했습니다.",
      "reportedAt": "2026-12-07T21:40:46.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBlWHZmcGVjdEo3M0RfUDJPUnBlWmZnajJYUVVSdjhvNzlnOENtQmJMcnNHYnVxSWpRVG9KWXRjN1ZsNmFaaTMyNWN3?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "5a9df6213f1f",
+   "articleIds": [
+    "b18221c76a81",
+    "6d9047a61f94",
+    "9e78189fffd8"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "claim",
+   "directive": null,
+   "title": "사우디 수도 랜드마크 ‘파이살리아 타워’ 드론 피격",
+   "titleAuto": false,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-07T06:30:38.287Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "세계일보",
+     "cat": "kr",
+     "title": "사우디 수도 랜드마크 ‘파이살리아 타워’ 드론 피격",
+     "titleKo": null,
+     "summary": "리야드의 파이살리아 타워가 드론에 피격됐다고 전했어요.",
+     "reportedAt": "2026-12-06T16:36:46.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UeVdpWWQ2cUtXSHVIZ0FmZHM2elBNWjhwaUNfcTRac2I0Qmw5cy1NYml2NVFoU3RuUnY3YjY5OEd3dHIydFExVkNRcjVWdi1CSEpYQtIBVEFVX3lxTE1UeVdpWWQ2cUtXSHVIZ0FmZHM2elBNWjhwaUNfcTRac2I0Qmw5cy1NYml2NVFoU3RuUnY3YjY5OEd3dHIydFExVkNRcjVWdi1CSEpYQg?oc=5"
+    },
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Most Gulf markets gain as traders weigh US-Iran talks against Saudi-Houthi clashes",
+     "titleKo": "미·이란 외교 기대 vs 사우디-후티 충돌로 시장 혼조",
+     "summary": "걸프 시장 반응을 전하며 사우디-후티 충돌 상황을 보도했습니다.",
+     "reportedAt": "2026-12-07T13:41:02.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZE1kemRCSnF2dWRvNElCckVFeDZtRkdRM0tXWlVxNXQ2OGRFdm5DaTV6LW5pbTBDaTFmQ1UzMEdYUWFIQUc1VndPQW1LSkxDdWJaVjktZUZ6bXlHVkR5ZDE5cmxQSkRrNWVNX25ma0dzMjNiVG9tVUw2Z3F0cWd4cktDV21NNE9oeFJiSHBJWU5OMEg4Mk04NjNxT0dRc1lqRzk2NTNzUGE4UU41V1M1SnFDLUs1NWV6blJSTWNkVW8?oc=5"
+    },
+    {
+     "outlet": "AFP",
+     "cat": "wire",
+     "title": "Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit",
+     "titleKo": "예멘 후티, 리야드 마천루 타격 뒤 사우디 공습으로 9명 사망 주장",
+     "summary": "후티는 사우디 공습으로 9명이 사망했다고 주장했습니다.",
+     "reportedAt": "2026-12-07T21:27:21.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2VyU2oyVHRSTWVSZVExR2VNaWRKc2NEa2hLNkM4S3kyd18tTnFnaVE0cTFBcWlhM3pvb3BXWWIxU0g0MzBMRzhxOFFUaFB1dnN0OHRkYzJOWlFTSkhvNmhvcl85U2VQOUZoZHU3Tm9GWW1SWDdZNE5yY3lYaFA2N1FPZkFvWW94cEZTdVphVlNCWFVPQm5OenR3YTNyZWdVaFBsNXozNUc1RlF3QjJqMWhBaUJsdw?oc=5"
     }
    ]
   },
@@ -298,7 +327,7 @@
    "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "예멘 검토팀, 여러 의혹 공격에서 민간시설 미타격 결론",
+   "title": "예멘 검토단, 과거 공습 일부는 농민·주택·진료소 비적중 결론",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -307,14 +336,14 @@
    "inferNote": null,
    "occurredAt": null,
    "collectedAt": "2026-12-07T18:30:50.025Z",
-   "aiNote": null,
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
     {
      "outlet": "Arab News",
      "cat": "local",
      "title": "Yemen’s review panel says coalition did not hit farmers, homes or clinic",
-     "titleKo": "예멘 검토팀, 여러 의혹 공격에서 민간시설 미타격 결론",
-     "summary": "예전 의혹 공격들을 검토한 패널이 농민·주택·진료소를 타격하지 않았다고 결론지었다고 보도합니다.",
+     "titleKo": "예멘 검토단, 과거 공습 일부는 농민·주택·진료소 비적중 결론",
+     "summary": "예멘 검토단은 과거 일부 공습 의혹에서 민간인 피해가 없었다고 결론 냈습니다.",
      "reportedAt": "2026-12-07T18:25:42.000Z",
      "dateOnly": false,
      "url": "https://www.arabnews.com/middle-east/yemens-review-panel-says-coalition-did-not-hit-farmers-homes-or-clinic-3015574"
@@ -346,7 +375,7 @@
      "cat": "kr",
      "title": "후티 반군, 사우디 ‘상징’ 정조준…이번은 리야드 최초 마천루 드론 공격",
      "titleKo": null,
-     "summary": "후티가 리야드의 상징적 시설을 겨냥했다고 보도합니다.",
+     "summary": "후티가 리야드의 상징적 목표를 정조준해 최초로 마천루 드론 공격을 감행했다고 보도됐습니다.",
      "reportedAt": "2026-12-07T15:38:00.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPblN4T3dPOGNPaFJzUkVJM212bUxBR0JzcVRndWxVUmNoRUw0Z1AxM2c1VnEtclBPX3ZjSzVrYW5YOExuZG9hZFFoR0E2d2dGLUg5VHJGRjkwaDZRYlZuV3daNHZKbC1FUTlsR2dDU2M2SGE4OEpZSDIwc1FGMUNQVzdR?oc=5"
@@ -354,17 +383,253 @@
    ]
   },
   {
-   "id": "a2c96137b108",
+   "id": "87ebb22ced57",
    "articleIds": [
-    "c0e5b792e9f4",
+    "f2d6bdb17951",
+    "8872354d5d0d",
+    "0c6581e5446d",
+    "2c3c592693b8",
+    "48d45a6187e5",
+    "5410721ebdf3",
+    "286a2eac38f7",
+    "cf21002aaee0"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "official",
+   "directive": null,
+   "title": "호르무즈 이어 홍해까지 타격전…후티 \"사우디 핵심 무역항 공격\"",
+   "titleAuto": false,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-06T17:00:43.205Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "MWL Condemns Houthi Militia Attack on Riyadh Office Tower",
+     "titleKo": "MWL, 리야드 타워에 대한 후티 공격 규탄",
+     "summary": "MWL이 리야드 타워에 대한 후티 공격을 규탄했습니다.",
+     "reportedAt": "2026-12-06T23:07:22.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9va2tGVGtmQW4yTkZ1cTZmZGt5RHZFN0JXQTNnY1YyTjFETlRzYTNxUENjU2JRVUFnemJLa2daLUI4ZDI0RkRuX2p3?oc=5"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Bahrain Condemns Houthi Attack on Riyadh Office Tower, Urges UN Security Council Action",
+     "titleKo": "바레인, 리야드 오피스 타워 공격 규탄·유엔행동 촉구",
+     "summary": "바레인이 리야드 오피스 타워에 대한 후티 공격을 규탄하며 유엔 안보리 행동을 촉구했습니다.",
+     "reportedAt": "2026-12-06T23:44:58.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9MelJxbTU1WnN2c3lFZ3UxR1AwR21PT25vTjdwSGI4M2toenFiaDRkdV9ocS11SUxBSDFNYzV5dzJIdmwybmxQUnR3?oc=5"
+    },
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Bahrain, MWL and GCC Chief Condemn Houthi Attack on Riyadh Office Tower, Call for Action",
+     "titleKo": "바레인·MWL·GCC 수장, 리야드 타워 공격 규탄·조치 촉구",
+     "summary": "바레인·MWL·GCC 수장이 리야드 사무용 타워 공격을 규탄하며 조치 요구를 표명했습니다.",
+     "reportedAt": "2026-12-07T06:00:07.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5349905"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Muslim World League, GCC condemn Houthi strike on Riyadh tower",
+     "titleKo": "무슬림월드리그·GCC, 리야드 타워에 대한 후티 공격 규탄",
+     "summary": "이슬람세계연맹과 GCC가 리야드 타워에 대한 후티 공격을 규탄했습니다.",
+     "reportedAt": "2026-12-07T07:26:22.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX1VpeVZWNk9meDJPLTI4V3NXcEdYTXA2MGc0S0lFZ2VRU19yRjdCc0pKLTNnbUE3amZrd0pBTjFoU09XclE4U05saUdvLS13Yk45OW9Ca21OZkdPVHlFVEFhYktUUFZDQXVUMGhBNzBTckVabldIbTFZa0FyazVsaEpreDZ1RG15SzJaWDhzT0Jub0ZsMEZUMTQyNWxoM0N1SE1xdGg3QU5sNkk?oc=5"
+    },
+    {
+     "outlet": "JTBC",
+     "cat": "kr",
+     "title": "호르무즈 이어 홍해까지 타격전…후티 \"사우디 핵심 무역항 공격\"",
+     "titleKo": null,
+     "summary": "후티는 사우디 핵심 무역항을 공격했다고 주장하며 호르무즈·홍해 공격을 보도했습니다.",
+     "reportedAt": "2026-12-07T10:25:42.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80U3BVQTVsRG9oNUVMS3FjNmxzQzUyRUszcnBmQ2FhNDVET1FGMnVUWmVyaThCLTBIX0kxckpPV2hwOHpNcVVtZ1hRM2Z4aklNYUE?oc=5"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Arab Parliament Condemns Houthi Militia's Attack on Riyadh Office Tower",
+     "titleKo": "아랍 의회, 리야드 오피스 타워 공격 규탄",
+     "summary": "아랍 의회가 리야드 사무용 타워에 대한 후티 공격을 규탄했습니다.",
+     "reportedAt": "2026-12-07T12:12:22.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iRERCTHY3MVNlLW1oeFNVb3JDeWNHTHFRZXU5alNVN2FoU1FPSXc3RlpYZThYd0IwLTd2ZHZpc1Vta1Q2aV81Q2d3?oc=5"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Civil Defense: Houthi UAV Strike Targets Office Tower in Riyadh, Causes Limited Damage with No Injuries",
+     "titleKo": "시민안전국: 후티 UAV가 리야드 오피스 타워를 타격, 경미한 피해·부상 無",
+     "summary": "시민안전국은 리야드의 사무용 타워가 드론에 타격을 받았으나 경미한 피해와 부상 없음을 발표했습니다.",
+     "reportedAt": "2026-12-07T15:09:56.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WeU55Q0R5LWsyaVlQb2RCYTBsYm1zV25sbERPbVNQMzNlOFQyUXZfQVVlRDk5UEd4d1ZiQ2MwSDVpeWJveS1fMjNR?oc=5"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Arab League Condemns Houthi Terrorist Attacks on Civilian Facilities in Saudi Arabia",
+     "titleKo": "아랍연맹, 사우디 민간시설 공격 규탄",
+     "summary": "아랍연맹이 사우디의 민간시설에 대한 후티 공격을 규탄했습니다.",
+     "reportedAt": "2026-12-07T15:22:59.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RLVZkVTFsRlZ3Zl9lemNUcVg2Q3FrVHVNV2RVaU9RMUlvWDBGeEJONkdjb3lQcl9zZjItNWpQWTZxOERYV1Q5Ykd3?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "f2c1e14866ee",
+   "articleIds": [
+    "8cb179a1b267"
+   ],
+   "type": "drone",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "후티 반군, 사우디 랜드마크에 드론 공격…상징적 시설 타격 지속",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-07T09:10:31.823Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "cat": "kr",
+     "title": "후티 반군, 사우디 랜드마크에 드론 공격…상징적 시설 타격 지속",
+     "titleKo": null,
+     "summary": "후티가 사우디의 상징적 시설들을 지속적으로 타격하고 있다고 보도됐습니다.",
+     "reportedAt": "2026-12-07T09:02:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPblN4T3dPOGNPaFJzUkVJM212bUxBR0JzcVRndWxVUmNoRUw0Z1AxM2c1VnEtclBPX3ZjSzVrYW5YOExuZG9hZFFoR0E2d2dGLUg5VHJGRjkwaDZRYlZuV3daNHZKbC1FUTlsR2dDU2M2SGE4OEpZSDIwc1FGMUNQVzdR?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "19fe51b75e18",
+   "articleIds": [
+    "bf3bf831b3b6"
+   ],
+   "type": "evacuation",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "사우디가 사나 대피령 내리자…후티, 리야드 랜드마크에 드론 날렸다",
+   "titleAuto": false,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-07T08:50:33.763Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "뉴시스",
+     "cat": "kr",
+     "title": "사우디가 사나 대피령 내리자…후티, 리야드 랜드마크에 드론 날렸다",
+     "titleKo": null,
+     "summary": "사우디의 사나 대피령 발표 직후 후티가 리야드 랜드마크에 드론을 발사했다고 보도됐습니다.",
+     "reportedAt": "2026-12-07T08:37:41.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XQU82T2hpTEJiY2FHanI1cGtvaVdNZ3VzSE9NQURKcTg5blRSZTE3T3V5OENUemhabzNabHlaNWN6eWpDcTlQQ3JnWXBqQnE0cGI5QmY5VDVXakhQMURYS9IBeEFVX3lxTE1ZazFzUFl2MFRYUEQ1OHlmdE9uNGh5eGxhYjk4UWlOUHVTUUVxaTdlX3ZqUEg0azFtSURiZlZLdjBaa1prZnhIVVlycmR0Ukh1UFFkZkE5X3hvV3dpcnZ0SlJna25sTldGQW8tZzM5ckRHQ1RIR3RTXw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "d0a6837eb01d",
+   "articleIds": [
+    "9b570b4c42ae"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "걸프 시장, 미-이란 외교와 사우디-후티 교전 소식에 혼조세",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-07T09:00:46.691Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Gulf markets mixed amid Saudi-Houthi fighting, Iran-US diplomacy hopes",
+     "titleKo": "걸프 시장, 미-이란 외교와 사우디-후티 교전 소식에 혼조세",
+     "summary": "걸프 시장은 미-이란 외교와 사우디-후티 교전 소식에 혼조세를 보였다고 보도됐습니다.",
+     "reportedAt": "2026-12-07T08:34:52.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZE1kemRCSnF2dWRvNElCckVFeDZtRkdRM0tXWlVxNXQ2OGRFdm5DaTV6LW5pbTBDaTFmQ1UzMEdYUWFIQUc1VndPQW1LSkxDdWJaVjktZUZ6bXlHVkR5ZDE5cmxQSkRrNWVNX25ma0dzMjNiVG9tVUw2Z3F0cWd4cktDV21NNE9oeFJiSHBJWU5OMEg4Mk04NjNxT0dRc1lqRzk2NTNzUGE4UU41V1M1SnFDLUs1NWV6blJSTWNkVW8?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "10e97cf36e81",
+   "articleIds": [
+    "5656f9918e1e"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 수도 랜드마크도 뚫렸다…후티, 리야드 심장부 연쇄 타격",
+   "titleAuto": false,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-07T05:30:37.833Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "머니투데이",
+     "cat": "kr",
+     "title": "사우디 수도 랜드마크도 뚫렸다…후티, 리야드 심장부 연쇄 타격",
+     "titleKo": null,
+     "summary": "후티가 리야드 심장부를 연속 타격했다고 보도됐습니다.",
+     "reportedAt": "2026-12-07T05:22:16.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XTWd1czlZcnlUUUNHYVRyME5YZ1NPenozc3l0aWl0N3JuWFdGX3hPanZWeDF1VkxPNE5hTW1GVFNuSDZ6d1pXUEI5QWxhNEN0RVJqZ19BeWNibGE1Q3NCWEU0WDBBX1lK0gFuQVVfeXFMTjd1WlNFU0xkbGpLcUlSbFR5bkZRZjFWajdrMlRlVldGLUNWQWZDMG5GdV9WaXNRSEs3M0pyd3RIdmluMmlTNGpWem5fclh5aUNmcmw2SDBsOG9DWkhUTnZGRDR4T1FlQUdXOXljakE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "f9f9dbf071a9",
+   "articleIds": [
     "13b5c29ef18e",
     "2cbd2d9810cb",
     "0d0213bab914",
     "9eafefb71b8e",
+    "7815abc93da7",
     "dafdd54c2756",
     "18affce18b0a",
     "d5973c8d0fb4",
-    "1747642c4409",
     "d0631565fd0f",
     "4bf900a46208",
     "d35bee18ac4b",
@@ -374,24 +639,20 @@
     "42d104b8608c",
     "2df7f9c3d93c",
     "815a6c12dd42",
-    "0149c1fd7ccb",
-    "89cd6332a130",
     "ffb3f4da40ed",
     "655dfc1a07f3",
     "556339789d2e",
     "b8f5bc2e8bd1",
     "4ca9cd9e0041",
     "279d51d7affc",
-    "79e0862acc56",
     "28445f1aaa75",
     "b3b89910c560",
     "1da2d189434d",
     "3d095b39a260",
     "40faccef7643",
+    "c3a1552bd1ad",
     "fb01116688fa",
-    "5410721ebdf3",
-    "286a2eac38f7",
-    "cf21002aaee0"
+    "2f75ef167ab9"
    ],
    "type": "drone",
    "sev": "high",
@@ -408,16 +669,6 @@
    "collectedAt": "2026-12-06T06:00:46.921Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "AP",
-     "cat": "wire",
-     "title": "A skyscraper in Saudi Arabia’s capital hit by Yemen’s Houthi rebels",
-     "titleKo": "리야드의 파이살리아 타워가 드론에 타격을 받다",
-     "summary": "파이살리아 타워가 드론에 맞았다고 보도됐고, 관련 사진과 보도가 나왔어요.",
-     "reportedAt": "2026-12-06T15:58:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5"
-    },
     {
      "outlet": "연합뉴스",
      "cat": "kr",
@@ -452,11 +703,21 @@
      "outlet": "Reuters",
      "cat": "wire",
      "title": "Drone strikes Riyadh's Faisaliah Tower, no injuries reported",
-     "titleKo": "파이살리아 타워 드론 타격, 인명피해 보고 없음",
-     "summary": "리야드 파이살리아 타워에 드론이 명중했고 부상자는 없다고 전했어요.",
+     "titleKo": "파이살리아 타워 드론 피격, 부상자 없음 보도",
+     "summary": "로이터는 타워 피격에 부상자가 없었다고 전했습니다.",
      "reportedAt": "2026-12-06T16:11:44.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
+    },
+    {
+     "outlet": "KBS",
+     "cat": "kr",
+     "title": "사우디 수도 랜드마크 초고층빌딩 드론 피격…“큰 폭발음”",
+     "titleKo": null,
+     "summary": "KBS가 큰 폭발음과 함께 타워가 피격됐다고 보도했어요.",
+     "reportedAt": "2026-12-06T16:14:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CUnhqUmtRQUtWclk4bkdkd2VZXzFNcFhaSVVNUkdfWEFQUFlEMnoyRXpUT3o0cU5hVmtOWDl2aUswZmpPMWNURU5jNVhJYzRLMnZfdzlCaUk2V0E?oc=5"
     },
     {
      "outlet": "Saudi Gazette",
@@ -472,8 +733,8 @@
      "outlet": "Reuters",
      "cat": "wire",
      "title": "Riyadh's Faisaliah Tower struck by drone in Houthi attack",
-     "titleKo": "리야드 파이살리아 타워가 후티의 드론 공격을 받다",
-     "summary": "로이터는 파이살리아 타워가 후티 드론 공격을 받았다고 보도했어요.",
+     "titleKo": "리야드 파이살리아 타워, 후티 드론에 피격",
+     "summary": "파이살리아 타워가 후티 드론에 의해 타격을 받았다고 로이터가 보도했습니다.",
      "reportedAt": "2026-12-06T16:50:36.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
@@ -483,20 +744,10 @@
      "cat": "kr",
      "title": "사우디 리야드 랜드마크 '알파이살리야 타워' 드론 피격",
      "titleKo": null,
-     "summary": "알파이살리야 타워가 드론 공격을 받았다고 보도했어요.",
+     "summary": "리야드 랜드마크 '알파이살리야 타워'가 드론에 피격됐다고 보도됐습니다.",
      "reportedAt": "2026-12-06T17:16:34.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Zb2JpbnQzXzZGUjByU0R0a3dvdWItMHZBOWgwVU1IS2R3RzdoRWJHV0tabHg0eWZVV0Q3dVIxLUdnbjhOSm5mekV4c3Q1V1RPZ1AtRDVjdFIwd3RXTFFXNdIBeEFVX3lxTFB3X0swTlBwS0NxejF1d19QNlNhQXlrRERnRXRxWWR1NUpJVzJ3WktWOU5oc1FuZXFFYTFvQVBGTXB6RkJGQVdyQ0EzWGFkbm52Q2lmV2NOY0JQNkJ5TnNNT3A3WVk0eFBVOGxLckVPendlekRESkdRNA?oc=5"
-    },
-    {
-     "outlet": "AP",
-     "cat": "wire",
-     "title": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
-     "titleKo": "후티 반군이 리야드의 마천루를 타격했다고 보도",
-     "summary": "파이살리아 타워가 후티 반군의 공격을 받아 피해를 본 것으로 전해졌어요.",
-     "reportedAt": "2026-12-06T17:27:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5"
     },
     {
      "outlet": "뉴스1",
@@ -589,26 +840,6 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbklkOHBoeXdqaHl1Vkx3QVktVjJvRzlpQzBxYnBidl9SaGpwVHhYUC0tNmhjeGZwUDBWU2MtSGFONlBwTFIyYnhVTDdMUnlRZEotVnV5dldsRWVjQnJWdXNSMm9qNDNaUW9WamlZTmpGdklpSDdtTmZJM1llZlJ4bTFyWXB4RDZVMjEzLTgzNGdXU0tldkRONjdYOW41RDNwWnhNYy1sR1RQelNnMzByaHE5aw?oc=5"
     },
     {
-     "outlet": "AP",
-     "cat": "wire",
-     "title": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
-     "titleKo": "리야드 초고층 빌딩, 후티의 공격으로 피격",
-     "summary": "초고층 빌딩이 후티의 공격을 받았다고 보도합니다.",
-     "reportedAt": "2026-12-06T20:18:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5"
-    },
-    {
-     "outlet": "YTN",
-     "cat": "kr",
-     "title": "사우디 랜드마크 빌딩 피격...이란 \"통제 불능 상황\" 경고",
-     "titleKo": null,
-     "summary": "이란이 통제 불능 상황을 경고했다고 보도합니다.",
-     "reportedAt": "2026-12-06T20:19:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YOFdJNVZhbGFrY3pDeVIzZ0RBczE2VnBxVnZDYmctbHc3TTFZWHhibEF2dFg4SXBNdTBMcmpuMDN6SEpxQ3drQlZXYU1vYU9MbTNFV1A3d1lLd1N2SEE?oc=5"
-    },
-    {
      "outlet": "국민일보",
      "cat": "kr",
      "title": "사우디 랜드마크 파이살리아 타워, 후티 반군에 피격 폭발·화염",
@@ -643,7 +874,7 @@
      "cat": "kr",
      "title": "후티 \"사우디 공격에 사상자 70명 \" .. 사우디는 \" 후티군 무인기 요격\"",
      "titleKo": null,
-     "summary": "후티는 사우디 공격으로 사상자 70명을 주장했고 사우디는 드론을 요격했다고 보도합니다.",
+     "summary": "후티는 사상자 70명을 주장했고 사우디는 무인기 요격을 발표했다고 보도됐습니다.",
      "reportedAt": "2026-12-06T22:03:17.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83ajZjR01vaDh5TF9Eb3RoQmN5X01tM0o2RmRiZ0tSUTNsVjBWa2V4akhNWDFJbGJTSWZpY0xRV24wVFpYbzJMNEFLamFIazZhTnJJbFVKQk5XOUNpNWZJRtIBeEFVX3lxTE9JaTJXaXNiWThwcXpQSnQ2OHpYSURJQV9jQWRnWUhncVFZdGNhcFhQelFKQ0EzQUZTZHJRQ3NqZ2VOQUVEc0dMbk1jQmFJdTFoSVZYVHg3VXZwLVBfaUxIQU50WFhPelZJQkE2OFJPTjUzcjZqb3VuNg?oc=5"
@@ -652,8 +883,8 @@
      "outlet": "Arab News",
      "cat": "local",
      "title": "Houthi drone strike targets office tower in Riyadh, Civil Defense says",
-     "titleKo": "민방위: 리야드 오피스 타워가 후티 드론에 타격",
-     "summary": "사우디 민방위가 리야드의 오피스 타워가 후티 드론에 타격당했다고 발표했다고 보도합니다.",
+     "titleKo": "시민안전국: 후티 드론, 리야드 오피스 타워 표적",
+     "summary": "사우디 시민안전국은 리야드 오피스 타워가 후티 드론의 표적이 됐다고 밝혔습니다.",
      "reportedAt": "2026-12-06T22:51:58.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYlVEQTVKdE1UdFJEVnZ6UFBkMHVDQXVxX2RoQkpyaE9sVmI4dUM5VS1fRFFrb2Q3ZldLc2FNalRNRUowaGU0VmZvOVkxTXBvZ3NkRGZoNHFTQWhocmFZNHhSaGVyblE3S2FLZnQ4dGo5WkhJWXlUVWJBV1lreFJuQVFEMVRaUlhWMXlsWTcyekYwSkw5eGJwc1k3SE54RDk3SkNLTExvSVE5Y0dKaFFpZVBuLU1RQQ?oc=5"
@@ -663,27 +894,17 @@
      "cat": "kr",
      "title": "후티, 사우디 수도 랜드마크 타워·홍해 발전소 공격(종합2보)",
      "titleKo": null,
-     "summary": "후티가 리야드 타워와 홍해 발전소를 공격했다고 종합 보도합니다.",
+     "summary": "후티가 리야드 랜드마크 타워와 홍해 발전소를 공격했다고 종합 보도됐습니다.",
      "reportedAt": "2026-12-07T00:30:27.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwRlhTZUF2R2pNZ0hFM2R0Y3h0VUNlMlVoYTNKaVhVWUZSVUV4b2JqUnEtTEExa2xVRmZwTExlbjVrQnFrc0NnbkJGbm9OeFJiQ3E5bjctVTJsS03SAWBBVV95cUxPQWpiaC1nQzlGOEJxRC1rb1Rmek5vRlBKbUhodi1IVmVsYVRKXy1XeHc1bWstN21GUGtoREJrRXJMUkRrU3NZU2EyNkRwNUczQWtUMFB5Z0ljcmQ2ZWxESmw?oc=5"
-    },
-    {
-     "outlet": "SBS",
-     "cat": "kr",
-     "title": "후티, 사우디 심장 잇따라 공격",
-     "titleKo": null,
-     "summary": "후티가 사우디 심장부를 잇따라 공격했다고 보도합니다.",
-     "reportedAt": "2026-12-07T00:53:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YdXoyUkp3M0ZfdlRZR3hobE4xY3AyaWk5TzJETEQtY09WTHQwSkFTZmFFTFlkdl9VelhJNjFkcWFWS004NkJpZDRLYUVaMnloVlo00gFYQVVfeXFMTXlvS2JIZ0tGZXBNZlJkMWEzQ2VzNXdGcFJiTURGRW9SZks1OXdVdmotd1RHclNlNlg2NHprWFQ2U2s5T2lYbW5uRzFmTUVEREdkemIxN1BfXw?oc=5"
     },
     {
      "outlet": "연합뉴스",
      "cat": "kr",
      "title": "후티, 사우디 수도 초고층 빌딩·홍해 발전소 공격",
      "titleKo": null,
-     "summary": "후티가 리야드 빌딩과 홍해 발전소를 공격했다고 보도합니다.",
+     "summary": "후티가 리야드 초고층 빌딩과 홍해 발전소를 공격했다고 보도됐습니다.",
      "reportedAt": "2026-12-07T01:05:00.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5maWNrNHBlRV92VTVETVY1aDhHSGVtem40U2ZpZXBDZUVUVTNjMEdNMXNaYThIcTAwV0ljT0hPUDJJVjBveGIycWdkMlBGZG1LZXg0SGFDd25rbjc5aU1oM3RlSTBQYzA?oc=5"
@@ -693,7 +914,7 @@
      "cat": "kr",
      "title": "후티, 사우디 수도 랜드마크 초고층 빌딩·홍해 발전소 공격",
      "titleKo": null,
-     "summary": "후티가 리야드 초고층 빌딩과 홍해 발전소를 공격했다고 보도합니다.",
+     "summary": "후티가 리야드의 초고층 빌딩과 홍해 발전소를 공격했다고 보도됐습니다.",
      "reportedAt": "2026-12-07T01:31:54.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BNnJrUVVoOEYyV0tndWUtSy1jZmJjcUdmOUszZTUzWnZMMkl0THRjYUxEYVVKT281cDVZVkpXdDJoYTliTzRwM0pheDg2aFoxN0FWdTh3?oc=5"
@@ -703,7 +924,7 @@
      "cat": "kr",
      "title": "후티, 사우디 수도 '랜드마크'·홍해 발전소 공격",
      "titleKo": null,
-     "summary": "후티가 리야드 랜드마크와 홍해 발전소를 공격했다고 보도합니다.",
+     "summary": "후티가 리야드 랜드마크와 홍해 발전소를 공격했다고 보도됐습니다.",
      "reportedAt": "2026-12-07T01:37:18.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CWXc2MHNLQ09jVVBuY240ZGJBbUlmamVCR3BDS2NjdVNvME5SSGVhWEs4dHBCNTdVZ1p3RENhOGlOejE0bU1DTVZyelN5WGFfblZncDBsRFhZWHNUOXJYMlZHQ3dEZF9WRmc?oc=5"
@@ -712,8 +933,8 @@
      "outlet": "Al Jazeera",
      "cat": "local",
      "title": "Houthi drone strikes iconic Riyadh tower",
-     "titleKo": "후티 드론, 리야드의 상징적 타워 타격",
-     "summary": "후티 드론이 리야드의 상징적 타워를 타격했다고 보도합니다.",
+     "titleKo": "후티, 리야드 랜드마크 드론 타격",
+     "summary": "후티의 드론 공격으로 리야드의 랜드마크가 타격을 받았다고 보도됐습니다.",
      "reportedAt": "2026-12-07T02:40:56.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5"
@@ -723,271 +944,37 @@
      "cat": "kr",
      "title": "[영상] 사우디 수도 267m 타워에 드론 충돌…후티 \"우리가 배후\"",
      "titleKo": null,
-     "summary": "리야드 267m 타워에 드론 충돌이 있었고 후티가 배후를 주장했다고 보도합니다.",
+     "summary": "파이살리아 타워에 드론이 충돌했고 후티가 배후라고 주장했습니다.",
      "reportedAt": "2026-12-07T02:45:51.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3YkxmR2N6bURWNld5WTc1OHV2VTVYRGZsMEFkdkU5VEUyRlJINTl5SU93R2F5eDNtTFZYck5lSmpaTEtoalBoejNOSHEtaUg2djZpNzdrVEMyUlHSAWBBVV95cUxQM0UzdUxnQlB4S2szS2FOeFZ2MDJWbGhYek9fRHRpRmRYRTNYTTVfdkFPb0c0aV9xcHhsSEpfOVpKMl81MlY3QWZKbUFWRm9GOU5iZXozM2VING5wb3g5Xy0?oc=5"
+    },
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
+     "titleKo": "후티 드론이 리야드의 파이살리아 타워를 타격",
+     "summary": "후티의 드론 공격으로 리야드의 상징적 파이살리아 타워가 타격을 받았다고 보도됐습니다.",
+     "reportedAt": "2026-12-07T03:43:30.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
     },
     {
      "outlet": "연합뉴스",
      "cat": "kr",
      "title": "[쇼츠] \"내일 타격한다\" 예고 후 '쾅'…사우디 랜드마크에 드론 공격",
      "titleKo": null,
-     "summary": "후티가 공격을 예고한 뒤 리야드 랜드마크에서 폭발이 발생했다고 보도합니다.",
+     "summary": "후티가 타격을 예고한 뒤 리야드 랜드마크에 드론 공격이 있었다고 보도됐습니다.",
      "reportedAt": "2026-12-07T04:49:22.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04Mjc0aHRMRVhQc1h6cEtyaDVtLVVRWFJLOHp1aTNjeDdtN1V1MEJzcmxyMG9uTGNsbnktekpERWVxcHJJeXh3Smlhbkx6Y3RMSkZwdmxmOEx2UzTSAWBBVV95cUxQaVNvLTVTY3VOSWh6dEljMEF4UDkyOXJzaGliWnNyVWQ2T0l5U2ZPaWpuV2ZaUkpIYmV6LTl6UDZLQUo1aUpPQlZDeDY3T1EyLUhHUGRrV05VV2xDUkhmVnI?oc=5"
     },
     {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Arab Parliament Condemns Houthi Militia's Attack on Riyadh Office Tower",
-     "titleKo": "아랍 의회, 리야드 타워 공격 규탄",
-     "summary": "아랍 의회가 리야드 오피스 타워 공격을 규탄했다고 보도합니다.",
-     "reportedAt": "2026-12-07T12:12:22.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iRERCTHY3MVNlLW1oeFNVb3JDeWNHTHFRZXU5alNVN2FoU1FPSXc3RlpYZThYd0IwLTd2ZHZpc1Vta1Q2aV81Q2d3?oc=5"
-    },
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Civil Defense: Houthi UAV Strike Targets Office Tower in Riyadh, Causes Limited Damage with No Injuries",
-     "titleKo": "민방위: 리야드 오피스 타워가 후티 UAV에 피격돼 제한적 피해",
-     "summary": "민방위 발표(중복): 제한적 피해, 인명 피해 없음",
-     "reportedAt": "2026-12-07T15:09:56.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WeU55Q0R5LWsyaVlQb2RCYTBsYm1zV25sbERPbVNQMzNlOFQyUXZfQVVlRDk5UEd4d1ZiQ2MwSDVpeWJveS1fMjNR?oc=5"
-    },
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Arab League Condemns Houthi Terrorist Attacks on Civilian Facilities in Saudi Arabia",
-     "titleKo": "아랍연맹, 사우디 민간시설 공격 규탄",
-     "summary": "아랍연맹이 사우디의 민간시설 공격을 규탄했다고 보도합니다.",
-     "reportedAt": "2026-12-07T15:22:59.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RLVZkVTFsRlZ3Zl9lemNUcVg2Q3FrVHVNV2RVaU9RMUlvWDBGeEJONkdjb3lQcl9zZjItNWpQWTZxOERYV1Q5Ykd3?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "69b3ed1c8520",
-   "articleIds": [
-    "48d45a6187e5"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "호르무즈 이어 홍해까지 타격전…후티 \"사우디 핵심 무역항 공격\"",
-   "titleAuto": false,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-07T13:40:28.735Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "JTBC",
-     "cat": "kr",
-     "title": "호르무즈 이어 홍해까지 타격전…후티 \"사우디 핵심 무역항 공격\"",
-     "titleKo": null,
-     "summary": "후티가 사우디 핵심 무역항 등을 공격했다고 주장했다고 보도합니다.",
-     "reportedAt": "2026-12-07T10:25:42.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80U3BVQTVsRG9oNUVMS3FjNmxzQzUyRUszcnBmQ2FhNDVET1FGMnVUWmVyaThCLTBIX0kxckpPV2hwOHpNcVVtZ1hRM2Z4aklNYUE?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "19fe51b75e18",
-   "articleIds": [
-    "bf3bf831b3b6"
-   ],
-   "type": "evacuation",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "사우디가 사나 대피령 내리자…후티, 리야드 랜드마크에 드론 날렸다",
-   "titleAuto": false,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-07T08:50:33.763Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "뉴시스",
-     "cat": "kr",
-     "title": "사우디가 사나 대피령 내리자…후티, 리야드 랜드마크에 드론 날렸다",
-     "titleKo": null,
-     "summary": "사우디가 사나 대피령을 내리자 후티가 리야드 랜드마크에 드론을 보냈다고 보도합니다.",
-     "reportedAt": "2026-12-07T08:37:41.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XQU82T2hpTEJiY2FHanI1cGtvaVdNZ3VzSE9NQURKcTg5blRSZTE3T3V5OENUemhabzNabHlaNWN6eWpDcTlQQ3JnWXBqQnE0cGI5QmY5VDVXakhQMURYS9IBeEFVX3lxTE1ZazFzUFl2MFRYUEQ1OHlmdE9uNGh5eGxhYjk4UWlOUHVTUUVxaTdlX3ZqUEg0azFtSURiZlZLdjBaa1prZnhIVVlycmR0Ukh1UFFkZkE5X3hvV3dpcnZ0SlJna25sTldGQW8tZzM5ckRHQ1RIR3RTXw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "d0a6837eb01d",
-   "articleIds": [
-    "9b570b4c42ae"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "걸프 시장 혼조세 속 거래 심리 영향",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-07T09:00:46.691Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Gulf markets mixed amid Saudi-Houthi fighting, Iran-US diplomacy hopes",
-     "titleKo": "걸프 시장 혼조세 속 거래 심리 영향",
-     "summary": "걸프 시장이 사우디-후티 충돌 속 혼조세를 보였다고 보도합니다.",
-     "reportedAt": "2026-12-07T08:34:52.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZE1kemRCSnF2dWRvNElCckVFeDZtRkdRM0tXWlVxNXQ2OGRFdm5DaTV6LW5pbTBDaTFmQ1UzMEdYUWFIQUc1VndPQW1LSkxDdWJaVjktZUZ6bXlHVkR5ZDE5cmxQSkRrNWVNX25ma0dzMjNiVG9tVUw2Z3F0cWd4cktDV21NNE9oeFJiSHBJWU5OMEg4Mk04NjNxT0dRc1lqRzk2NTNzUGE4UU41V1M1SnFDLUs1NWV6blJSTWNkVW8?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "d76d9ee105d1",
-   "articleIds": [
-    "2c3c592693b8"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "무슬림 월드 리그·GCC, 리야드 타워 공격 규탄",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-07T06:40:31.144Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Muslim World League, GCC condemn Houthi strike on Riyadh tower",
-     "titleKo": "무슬림 월드 리그·GCC, 리야드 타워 공격 규탄",
-     "summary": "무슬림 월드 리그와 GCC가 리야드 타워 공격을 규탄했다고 보도합니다.",
-     "reportedAt": "2026-12-07T07:26:22.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX1VpeVZWNk9meDJPLTI4V3NXcEdYTXA2MGc0S0lFZ2VRU19yRjdCc0pKLTNnbUE3amZrd0pBTjFoU09XclE4U05saUdvLS13Yk45OW9Ca21OZkdPVHlFVEFhYktUUFZDQXVUMGhBNzBTckVabldIbTFZa0FyazVsaEpreDZ1RG15SzJaWDhzT0Jub0ZsMEZUMTQyNWxoM0N1SE1xdGg3QU5sNkk?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "44432296d1c9",
-   "articleIds": [
-    "0c6581e5446d"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "바레인·MWL·GCC 수장들, 리야드 오피스 타워 공격 규탄",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-07T06:00:52.821Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Asharq Al-Awsat",
-     "cat": "local",
-     "title": "Bahrain, MWL and GCC Chief Condemn Houthi Attack on Riyadh Office Tower, Call for Action",
-     "titleKo": "바레인·MWL·GCC 수장들, 리야드 오피스 타워 공격 규탄",
-     "summary": "바레인·MWL·GCC 리더가 리야드 오피스 타워 공격을 규탄하고 조치를 촉구했다고 보도합니다.",
-     "reportedAt": "2026-12-07T06:00:07.000Z",
-     "dateOnly": false,
-     "url": "https://english.aawsat.com/node/5349905"
-    }
-   ]
-  },
-  {
-   "id": "10e97cf36e81",
-   "articleIds": [
-    "5656f9918e1e"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "사우디 수도 랜드마크도 뚫렸다…후티, 리야드 심장부 연쇄 타격",
-   "titleAuto": false,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-07T05:30:37.833Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "머니투데이",
-     "cat": "kr",
-     "title": "사우디 수도 랜드마크도 뚫렸다…후티, 리야드 심장부 연쇄 타격",
-     "titleKo": null,
-     "summary": "후티가 리야드 심장부를 연쇄 타격했다고 보도합니다.",
-     "reportedAt": "2026-12-07T05:22:16.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XTWd1czlZcnlUUUNHYVRyME5YZ1NPenozc3l0aWl0N3JuWFdGX3hPanZWeDF1VkxPNE5hTW1GVFNuSDZ6d1pXUEI5QWxhNEN0RVJqZ19BeWNibGE1Q3NCWEU0WDBBX1lK0gFuQVVfeXFMTjd1WlNFU0xkbGpLcUlSbFR5bkZRZjFWajdrMlRlVldGLUNWQWZDMG5GdV9WaXNRSEs3M0pyd3RIdmluMmlTNGpWem5fclh5aUNmcmw2SDBsOG9DWkhUTnZGRDR4T1FlQUdXOXljakE?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "80cc799ce62d",
-   "articleIds": [
-    "2f75ef167ab9"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "국부펀드 본부 이어 마천루까지…후티, 리야드 한복판 때렸다",
-   "titleAuto": false,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-07T15:20:39.819Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
      "outlet": "중앙일보",
      "cat": "kr",
      "title": "국부펀드 본부 이어 마천루까지…후티, 리야드 한복판 때렸다",
      "titleKo": null,
-     "summary": "후티가 리야드 랜드마크와 홍해 발전소를 공격했다고 보도합니다.",
+     "summary": "여러 매체가 후티가 리야드의 랜드마크와 홍해 발전소를 공격했다고 보도했습니다.",
      "reportedAt": "2026-12-07T04:51:40.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSMTBxNTl6Z21yWHdmOUttMTBNWlN2dW04MTJGcDFNQ0tYMG8tWjQ3ZUFHSkdQZllrMUJvQm1aTk5xa01od0NfdlZiM0c4LTdXTGdlQlFR?oc=5"
@@ -995,98 +982,34 @@
    ]
   },
   {
-   "id": "8e5583e26da3",
+   "id": "10a0aa2dfcd5",
    "articleIds": [
-    "c3a1552bd1ad"
+    "79e0862acc56"
    ],
-   "type": "drone",
-   "sev": "high",
+   "type": "security",
+   "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "후티 드론, 리야드의 상징적 파이살리아 타워 타격",
-   "titleAuto": true,
+   "title": "후티, 사우디 심장 잇따라 공격",
+   "titleAuto": false,
    "regions": [
-    "riyadh"
+    "all"
    ],
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-06T21:40:28.413Z",
+   "collectedAt": "2026-12-07T03:10:29.113Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
     {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
-     "titleKo": "후티 드론, 리야드의 상징적 파이살리아 타워 타격",
-     "summary": "로이터는 리야드의 파이살리아 타워가 후티의 드론에 맞았다고 보도했어요.",
-     "reportedAt": "2026-12-07T03:43:30.000Z",
+     "outlet": "SBS",
+     "cat": "kr",
+     "title": "후티, 사우디 심장 잇따라 공격",
+     "titleKo": null,
+     "summary": "후티가 사우디 심장부를 잇따라 공격했다고 보도합니다.",
+     "reportedAt": "2026-12-07T00:53:00.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "c018de583d8a",
-   "articleIds": [
-    "8872354d5d0d"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "official",
-   "directive": null,
-   "title": "바레인, 리야드 오피스 타워에 대한 후티 공격 규탄",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-06T23:20:30.925Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Bahrain Condemns Houthi Attack on Riyadh Office Tower, Urges UN Security Council Action",
-     "titleKo": "바레인, 리야드 오피스 타워에 대한 후티 공격 규탄",
-     "summary": "바레인이 리야드 오피스 타워에 대한 후티 공격을 규탄하고 유엔 조치를 촉구했다고 보도합니다.",
-     "reportedAt": "2026-12-06T23:44:58.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9MelJxbTU1WnN2c3lFZ3UxR1AwR21PT25vTjdwSGI4M2toenFiaDRkdV9ocS11SUxBSDFNYzV5dzJIdmwybmxQUnR3?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "831c04db7ba8",
-   "articleIds": [
-    "f2d6bdb17951"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "official",
-   "directive": null,
-   "title": "MWL, 후티의 리야드 오피스 타워 공격 규탄",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-06T20:00:42.905Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "MWL Condemns Houthi Militia Attack on Riyadh Office Tower",
-     "titleKo": "MWL, 후티의 리야드 오피스 타워 공격 규탄",
-     "summary": "무슬림 월드 리그가 리야드 오피스 타워에 대한 후티 공격을 규탄했다고 보도합니다.",
-     "reportedAt": "2026-12-06T23:07:22.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9va2tGVGtmQW4yTkZ1cTZmZGt5RHZFN0JXQTNnY1YyTjFETlRzYTNxUENjU2JRVUFnemJLa2daLUI4ZDI0RkRuX2p3?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YdXoyUkp3M0ZfdlRZR3hobE4xY3AyaWk5TzJETEQtY09WTHQwSkFTZmFFTFlkdl9VelhJNjFkcWFWS004NkJpZDRLYUVaMnloVlo00gFYQVVfeXFMTXlvS2JIZ0tGZXBNZlJkMWEzQ2VzNXdGcFJiTURGRW9SZks1OXdVdmotd1RHclNlNlg2NHprWFQ2U2s5T2lYbW5uRzFmTUVEREdkemIxN1BfXw?oc=5"
     }
    ]
   },
@@ -1123,15 +1046,15 @@
    ]
   },
   {
-   "id": "19461466715a",
+   "id": "397d91afa47d",
    "articleIds": [
-    "b18221c76a81"
+    "89cd6332a130"
    ],
-   "type": "drone",
-   "sev": "high",
+   "type": "security",
+   "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "사우디 수도 랜드마크 ‘파이살리아 타워’ 드론 피격",
+   "title": "사우디 랜드마크 빌딩 피격...이란 \"통제 불능 상황\" 경고",
    "titleAuto": false,
    "regions": [
     "all"
@@ -1139,50 +1062,114 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-07T06:30:38.287Z",
+   "collectedAt": "2026-12-06T20:50:31.065Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
     {
-     "outlet": "세계일보",
+     "outlet": "YTN",
      "cat": "kr",
-     "title": "사우디 수도 랜드마크 ‘파이살리아 타워’ 드론 피격",
+     "title": "사우디 랜드마크 빌딩 피격...이란 \"통제 불능 상황\" 경고",
      "titleKo": null,
-     "summary": "리야드의 파이살리아 타워가 드론에 피격됐다고 전했어요.",
-     "reportedAt": "2026-12-06T16:36:46.000Z",
+     "summary": "이란이 통제 불능 상황을 경고했다고 보도합니다.",
+     "reportedAt": "2026-12-06T20:19:00.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UeVdpWWQ2cUtXSHVIZ0FmZHM2elBNWjhwaUNfcTRac2I0Qmw5cy1NYml2NVFoU3RuUnY3YjY5OEd3dHIydFExVkNRcjVWdi1CSEpYQtIBVEFVX3lxTE1UeVdpWWQ2cUtXSHVIZ0FmZHM2elBNWjhwaUNfcTRac2I0Qmw5cy1NYml2NVFoU3RuUnY3YjY5OEd3dHIydFExVkNRcjVWdi1CSEpYQg?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YOFdJNVZhbGFrY3pDeVIzZ0RBczE2VnBxVnZDYmctbHc3TTFZWHhibEF2dFg4SXBNdTBMcmpuMDN6SEpxQ3drQlZXYU1vYU9MbTNFV1A3d1lLd1N2SEE?oc=5"
     }
    ]
   },
   {
-   "id": "77baa2f3b625",
+   "id": "b64c6258c57a",
    "articleIds": [
-    "7815abc93da7"
+    "0149c1fd7ccb"
    ],
-   "type": "drone",
-   "sev": "high",
+   "type": "security",
+   "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "사우디 수도 랜드마크 초고층빌딩 드론 피격…“큰 폭발음”",
-   "titleAuto": false,
+   "title": "리야드 초고층 빌딩, 후티의 공격으로 피격",
+   "titleAuto": true,
    "regions": [
     "all"
    ],
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-06T16:40:31.457Z",
+   "collectedAt": "2026-12-06T22:00:41.121Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
     {
-     "outlet": "KBS",
-     "cat": "kr",
-     "title": "사우디 수도 랜드마크 초고층빌딩 드론 피격…“큰 폭발음”",
-     "titleKo": null,
-     "summary": "KBS가 큰 폭발음과 함께 타워가 피격됐다고 보도했어요.",
-     "reportedAt": "2026-12-06T16:14:00.000Z",
+     "outlet": "AP",
+     "cat": "wire",
+     "title": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
+     "titleKo": "리야드 초고층 빌딩, 후티의 공격으로 피격",
+     "summary": "초고층 빌딩이 후티의 공격을 받았다고 보도합니다.",
+     "reportedAt": "2026-12-06T20:18:00.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CUnhqUmtRQUtWclk4bkdkd2VZXzFNcFhaSVVNUkdfWEFQUFlEMnoyRXpUT3o0cU5hVmtOWDl2aUswZmpPMWNURU5jNVhJYzRLMnZfdzlCaUk2V0E?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "97ed8d7086fd",
+   "articleIds": [
+    "1747642c4409"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "후티 반군이 리야드의 마천루를 타격했다고 보도",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-06T19:10:35.341Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "AP",
+     "cat": "wire",
+     "title": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
+     "titleKo": "후티 반군이 리야드의 마천루를 타격했다고 보도",
+     "summary": "파이살리아 타워가 후티 반군의 공격을 받아 피해를 본 것으로 전해졌어요.",
+     "reportedAt": "2026-12-06T17:27:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "83b29261bc61",
+   "articleIds": [
+    "c0e5b792e9f4"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "리야드의 파이살리아 타워가 드론에 타격을 받다",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-06T16:00:39.990Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "AP",
+     "cat": "wire",
+     "title": "A skyscraper in Saudi Arabia’s capital hit by Yemen’s Houthi rebels",
+     "titleKo": "리야드의 파이살리아 타워가 드론에 타격을 받다",
+     "summary": "파이살리아 타워가 드론에 맞았다고 보도됐고, 관련 사진과 보도가 나왔어요.",
+     "reportedAt": "2026-12-06T15:58:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5"
     }
    ]
   },
@@ -1928,6 +1915,24 @@
  ],
  "timeline": [
   {
+   "id": "74915114a0cd",
+   "outlet": "Reuters",
+   "official": false,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "걸프 주요 증시, 사우디-후티 충돌과 호르무즈 교란에 침체",
+   "title": "Major Gulf stocks subdued as Saudi-Houthi clashes, Hormuz disruptions weigh",
+   "summary": "걸프 주요 증시는 사우디-후티 충돌과 호르무즈 항로 교란 영향으로 침체됐어요.",
+   "reportedAt": "2026-12-08T08:01:59.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcm5DSnAtLXVhcWhvdGg5UjRBM1RfQXY0anVfSGh4YjdUNS1qbzhuTEx0NVRtM2pFTl82QXFadzVjcUZBdjF2RVZYZWV3djlCQzZVVUFfdTg2WjVkSEl2YjdvQVVwV1N4VWhqUHV5Wm5tUkFmdVYxTWQ2WGt1X2JFWjQwcjdjOWJmeDg3aDlaeEg4aFhwOGh1TVZxQXg3eF9iVzViVTMySEh5OVFXdnBONXBmOWtFVk5GMk5KX1lPWjZPeUE?oc=5"
+  },
+  {
    "id": "02ff67b611fb",
    "outlet": "Al Jazeera",
    "official": false,
@@ -1938,9 +1943,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "이란 전쟁 속보: 테헤란이 '진정한 평화' 촉구; 리야드 상공에서 미사일 격추",
+   "titleKo": "이란 전쟁 실황: 테헤란, '실질적 평화' 원해; 리야드 상공 미사일 요격 보도",
    "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-   "summary": "이란 외교장관이 평화안을 촉구하는 가운데 리야드 상공에서 미사일이 격추됐다고 보도합니다.",
+   "summary": "이란 외교관이 '실질적 평화' 협상을 촉구했고 리야드 상공에서 미사일이 요격됐다고 보도됐습니다.",
    "reportedAt": "2026-12-08T00:00:00.000Z",
    "dateOnly": false,
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss"
@@ -1956,9 +1961,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "연합군: 리야드를 향한 탄도탄을 요격·파괴했다고 발표",
+   "titleKo": "연합군: 리야드 향한 탄도미사일 요격·파괴",
    "title": "Coalition: Air Defense Intercepts and Destroys Ballistic Missile Launched by Terrorist Houthi Militia toward Riyadh",
-   "summary": "연합군이 리야드를 향한 탄도탄을 요격·파괴했다고 발표합니다.",
+   "summary": "연합군은 리야드를 향한 탄도미사일을 요격·파괴했다고 사우디 국영통신이 보도했습니다.",
    "reportedAt": "2026-12-07T21:40:46.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBlWHZmcGVjdEo3M0RfUDJPUnBlWmZnajJYUVVSdjhvNzlnOENtQmJMcnNHYnVxSWpRVG9KWXRjN1ZsNmFaaTMyNWN3?oc=5"
@@ -1976,7 +1981,7 @@
    "inferred": false,
    "titleKo": "아랍연맹, 사우디 민간시설 공격 규탄",
    "title": "Arab League Condemns Houthi Terrorist Attacks on Civilian Facilities in Saudi Arabia",
-   "summary": "아랍연맹이 사우디의 민간시설 공격을 규탄했다고 보도합니다.",
+   "summary": "아랍연맹이 사우디의 민간시설에 대한 후티 공격을 규탄했습니다.",
    "reportedAt": "2026-12-07T15:22:59.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RLVZkVTFsRlZ3Zl9lemNUcVg2Q3FrVHVNV2RVaU9RMUlvWDBGeEJONkdjb3lQcl9zZjItNWpQWTZxOERYV1Q5Ykd3?oc=5"
@@ -1992,9 +1997,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "민방위: 리야드 오피스 타워가 후티 UAV에 피격돼 제한적 피해",
+   "titleKo": "시민안전국: 후티 UAV가 리야드 오피스 타워를 타격, 경미한 피해·부상 無",
    "title": "Civil Defense: Houthi UAV Strike Targets Office Tower in Riyadh, Causes Limited Damage with No Injuries",
-   "summary": "민방위 발표(중복): 제한적 피해, 인명 피해 없음",
+   "summary": "시민안전국은 리야드의 사무용 타워가 드론에 타격을 받았으나 경미한 피해와 부상 없음을 발표했습니다.",
    "reportedAt": "2026-12-07T15:09:56.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WeU55Q0R5LWsyaVlQb2RCYTBsYm1zV25sbERPbVNQMzNlOFQyUXZfQVVlRDk5UEd4d1ZiQ2MwSDVpeWJveS1fMjNR?oc=5"
@@ -2010,9 +2015,9 @@
     "all"
    ],
    "inferred": false,
-   "titleKo": "걸프 시장, 미·이란 대화와 사우디-후티 충돌을 따져가며 혼조세",
+   "titleKo": "미·이란 외교 기대 vs 사우디-후티 충돌로 시장 혼조",
    "title": "Most Gulf markets gain as traders weigh US-Iran talks against Saudi-Houthi clashes",
-   "summary": "걸프 시장이 미·이란 대화와 사우디-후티 충돌을 저울질하며 혼조세를 보였다고 보도합니다.",
+   "summary": "걸프 시장 반응을 전하며 사우디-후티 충돌 상황을 보도했습니다.",
    "reportedAt": "2026-12-07T13:41:02.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZE1kemRCSnF2dWRvNElCckVFeDZtRkdRM0tXWlVxNXQ2OGRFdm5DaTV6LW5pbTBDaTFmQ1UzMEdYUWFIQUc1VndPQW1LSkxDdWJaVjktZUZ6bXlHVkR5ZDE5cmxQSkRrNWVNX25ma0dzMjNiVG9tVUw2Z3F0cWd4cktDV21NNE9oeFJiSHBJWU5OMEg4Mk04NjNxT0dRc1lqRzk2NTNzUGE4UU41V1M1SnFDLUs1NWV6blJSTWNkVW8?oc=5"
@@ -2028,9 +2033,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "아랍 의회, 리야드 타워 공격 규탄",
+   "titleKo": "아랍 의회, 리야드 오피스 타워 공격 규탄",
    "title": "Arab Parliament Condemns Houthi Militia's Attack on Riyadh Office Tower",
-   "summary": "아랍 의회가 리야드 오피스 타워 공격을 규탄했다고 보도합니다.",
+   "summary": "아랍 의회가 리야드 사무용 타워에 대한 후티 공격을 규탄했습니다.",
    "reportedAt": "2026-12-07T12:12:22.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iRERCTHY3MVNlLW1oeFNVb3JDeWNHTHFRZXU5alNVN2FoU1FPSXc3RlpYZThYd0IwLTd2ZHZpc1Vta1Q2aV81Q2d3?oc=5"
@@ -2046,9 +2051,9 @@
     "all"
    ],
    "inferred": false,
-   "titleKo": "쿠웨이트, 계속되는 후티의 사우디 공격 강력 규탄",
+   "titleKo": "쿠웨이트, 후티의 사우디 공격 지속 강력 규탄",
    "title": "Kuwait Strongly Condemns Continued Terrorist Houthi Attacks Against Saudi Arabia",
-   "summary": "쿠웨이트가 계속되는 후티의 사우디 공격을 강력히 규탄했다고 보도합니다.",
+   "summary": "쿠웨이트가 계속되는 후티의 사우디 공격을 강력히 규탄했습니다.",
    "reportedAt": "2026-12-07T09:28:35.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tYVR4bjdhTkZCb2NMOVZRTWYtQUtQWXJhZE5UTWtFUC1HTExpdWhKWUVneVJ6cVNRejlKNDdhWXpSREx1d2lRNWdR?oc=5"
@@ -2064,9 +2069,9 @@
     "all"
    ],
    "inferred": false,
-   "titleKo": "걸프 시장 혼조세 속 거래 심리 영향",
+   "titleKo": "걸프 시장, 미-이란 외교와 사우디-후티 교전 소식에 혼조세",
    "title": "Gulf markets mixed amid Saudi-Houthi fighting, Iran-US diplomacy hopes",
-   "summary": "걸프 시장이 사우디-후티 충돌 속 혼조세를 보였다고 보도합니다.",
+   "summary": "걸프 시장은 미-이란 외교와 사우디-후티 교전 소식에 혼조세를 보였다고 보도됐습니다.",
    "reportedAt": "2026-12-07T08:34:52.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZE1kemRCSnF2dWRvNElCckVFeDZtRkdRM0tXWlVxNXQ2OGRFdm5DaTV6LW5pbTBDaTFmQ1UzMEdYUWFIQUc1VndPQW1LSkxDdWJaVjktZUZ6bXlHVkR5ZDE5cmxQSkRrNWVNX25ma0dzMjNiVG9tVUw2Z3F0cWd4cktDV21NNE9oeFJiSHBJWU5OMEg4Mk04NjNxT0dRc1lqRzk2NTNzUGE4UU41V1M1SnFDLUs1NWV6blJSTWNkVW8?oc=5"
@@ -2082,9 +2087,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "바레인·MWL·GCC 수장들, 리야드 오피스 타워 공격 규탄",
+   "titleKo": "바레인·MWL·GCC 수장, 리야드 타워 공격 규탄·조치 촉구",
    "title": "Bahrain, MWL and GCC Chief Condemn Houthi Attack on Riyadh Office Tower, Call for Action",
-   "summary": "바레인·MWL·GCC 리더가 리야드 오피스 타워 공격을 규탄하고 조치를 촉구했다고 보도합니다.",
+   "summary": "바레인·MWL·GCC 수장이 리야드 사무용 타워 공격을 규탄하며 조치 요구를 표명했습니다.",
    "reportedAt": "2026-12-07T06:00:07.000Z",
    "dateOnly": false,
    "url": "https://english.aawsat.com/node/5349905"
@@ -2100,9 +2105,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "후티 드론, 리야드의 상징적 파이살리아 타워 타격",
+   "titleKo": "후티 드론이 리야드의 파이살리아 타워를 타격",
    "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
-   "summary": "로이터는 리야드의 파이살리아 타워가 후티의 드론에 맞았다고 보도했어요.",
+   "summary": "후티의 드론 공격으로 리야드의 상징적 파이살리아 타워가 타격을 받았다고 보도됐습니다.",
    "reportedAt": "2026-12-07T03:43:30.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
@@ -2118,9 +2123,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "후티 드론, 리야드의 상징적 타워 타격",
+   "titleKo": "후티, 리야드 랜드마크 드론 타격",
    "title": "Houthi drone strikes iconic Riyadh tower",
-   "summary": "후티 드론이 리야드의 상징적 타워를 타격했다고 보도합니다.",
+   "summary": "후티의 드론 공격으로 리야드의 랜드마크가 타격을 받았다고 보도됐습니다.",
    "reportedAt": "2026-12-07T02:40:56.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5"
@@ -2136,9 +2141,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "바레인, 리야드 오피스 타워에 대한 후티 공격 규탄",
+   "titleKo": "바레인, 리야드 오피스 타워 공격 규탄·유엔행동 촉구",
    "title": "Bahrain Condemns Houthi Attack on Riyadh Office Tower, Urges UN Security Council Action",
-   "summary": "바레인이 리야드 오피스 타워에 대한 후티 공격을 규탄하고 유엔 조치를 촉구했다고 보도합니다.",
+   "summary": "바레인이 리야드 오피스 타워에 대한 후티 공격을 규탄하며 유엔 안보리 행동을 촉구했습니다.",
    "reportedAt": "2026-12-06T23:44:58.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9MelJxbTU1WnN2c3lFZ3UxR1AwR21PT25vTjdwSGI4M2toenFiaDRkdV9ocS11SUxBSDFNYzV5dzJIdmwybmxQUnR3?oc=5"
@@ -2154,9 +2159,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "MWL, 후티의 리야드 오피스 타워 공격 규탄",
+   "titleKo": "MWL, 리야드 타워에 대한 후티 공격 규탄",
    "title": "MWL Condemns Houthi Militia Attack on Riyadh Office Tower",
-   "summary": "무슬림 월드 리그가 리야드 오피스 타워에 대한 후티 공격을 규탄했다고 보도합니다.",
+   "summary": "MWL이 리야드 타워에 대한 후티 공격을 규탄했습니다.",
    "reportedAt": "2026-12-06T23:07:22.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9va2tGVGtmQW4yTkZ1cTZmZGt5RHZFN0JXQTNnY1YyTjFETlRzYTNxUENjU2JRVUFnemJLa2daLUI4ZDI0RkRuX2p3?oc=5"
@@ -2208,9 +2213,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "리야드 파이살리아 타워가 후티의 드론 공격을 받다",
+   "titleKo": "리야드 파이살리아 타워, 후티 드론에 피격",
    "title": "Riyadh's Faisaliah Tower struck by drone in Houthi attack",
-   "summary": "로이터는 파이살리아 타워가 후티 드론 공격을 받았다고 보도했어요.",
+   "summary": "파이살리아 타워가 후티 드론에 의해 타격을 받았다고 로이터가 보도했습니다.",
    "reportedAt": "2026-12-06T16:50:36.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
@@ -2226,9 +2231,9 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "파이살리아 타워 드론 타격, 인명피해 보고 없음",
+   "titleKo": "파이살리아 타워 드론 피격, 부상자 없음 보도",
    "title": "Drone strikes Riyadh's Faisaliah Tower, no injuries reported",
-   "summary": "리야드 파이살리아 타워에 드론이 명중했고 부상자는 없다고 전했어요.",
+   "summary": "로이터는 타워 피격에 부상자가 없었다고 전했습니다.",
    "reportedAt": "2026-12-06T16:11:44.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
@@ -2452,6 +2457,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "74915114a0cd",
+    "feed": "Reuters",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "Reuters",
+    "title": "Major Gulf stocks subdued as Saudi-Houthi clashes, Hormuz disruptions weigh",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcm5DSnAtLXVhcWhvdGg5UjRBM1RfQXY0anVfSGh4YjdUNS1qbzhuTEx0NVRtM2pFTl82QXFadzVjcUZBdjF2RVZYZWV3djlCQzZVVUFfdTg2WjVkSEl2YjdvQVVwV1N4VWhqUHV5Wm5tUkFmdVYxTWQ2WGt1X2JFWjQwcjdjOWJmeDg3aDlaeEg4aFhwOGh1TVZxQXg3eF9iVzViVTMySEh5OVFXdnBONXBmOWtFVk5GMk5KX1lPWjZPeUE?oc=5",
+    "reportedAt": 1796716919000,
+    "assumeSaudi": false,
+    "firstSeen": 1796717431455
+   },
    {
     "id": "11306242d128",
     "feed": "한국 주요 언론",
@@ -3730,65 +3749,66 @@
    "d5d020296e1b": "사우디-후티 적대가 대부분 걸프 시장에 부담을 주고 있다고 전했어요.",
    "ee20dc8418b1": "사우디가 이라크의 후티 공격 규탄을 평가했다고 보도했어요.",
    "d0631565fd0f": "사우디 민방위가 리야드의 사무용 타워가 무인기 공격을 받아 제한적 물적 피해가 발생했지만 부상자는 없었다고 밝혔어요.",
-   "d5973c8d0fb4": "알파이살리야 타워가 드론 공격을 받았다고 보도했어요.",
-   "286a2eac38f7": "민방위 발표(중복): 제한적 피해, 인명 피해 없음",
-   "18affce18b0a": "로이터는 파이살리아 타워가 후티 드론 공격을 받았다고 보도했어요.",
+   "d5973c8d0fb4": "리야드 랜드마크 '알파이살리야 타워'가 드론에 피격됐다고 보도됐습니다.",
+   "286a2eac38f7": "시민안전국은 리야드의 사무용 타워가 드론에 타격을 받았으나 경미한 피해와 부상 없음을 발표했습니다.",
+   "18affce18b0a": "파이살리아 타워가 후티 드론에 의해 타격을 받았다고 로이터가 보도했습니다.",
    "7815abc93da7": "KBS가 큰 폭발음과 함께 타워가 피격됐다고 보도했어요.",
-   "9eafefb71b8e": "리야드 파이살리아 타워에 드론이 명중했고 부상자는 없다고 전했어요.",
+   "9eafefb71b8e": "로이터는 타워 피격에 부상자가 없었다고 전했습니다.",
    "0d0213bab914": "리야드에서 큰 폭발음과 함께 초고층 빌딩 드론 공격이 발생했다고 전했어요.",
    "2cbd2d9810cb": "파이살리아 타워가 드론에 피격됐다고 보도했어요.",
    "13b5c29ef18e": "리야드 랜드마크가 드론에 피격돼 큰 폭발음이 났다고 보도했어요.",
    "c0e5b792e9f4": "파이살리아 타워가 드론에 맞았다고 보도됐고, 관련 사진과 보도가 나왔어요.",
-   "4ca9cd9e0041": "사우디 민방위가 리야드의 오피스 타워가 후티 드론에 타격당했다고 발표했다고 보도합니다.",
-   "f2d6bdb17951": "무슬림 월드 리그가 리야드 오피스 타워에 대한 후티 공격을 규탄했다고 보도합니다.",
+   "4ca9cd9e0041": "사우디 시민안전국은 리야드 오피스 타워가 후티 드론의 표적이 됐다고 밝혔습니다.",
+   "f2d6bdb17951": "MWL이 리야드 타워에 대한 후티 공격을 규탄했습니다.",
    "815a6c12dd42": "무슬림 월드 리그와 걸프 블록이 파이살리아 타워 공격을 규탄했다고 보도합니다.",
    "2df7f9c3d93c": "GCC 총재가 리야드 오피스 타워 공격을 테러 행위로 규정했다고 보도합니다.",
    "0a070f8888f1": "알파이살리야 타워 드론 피격에 대해 후티가 배후를 자처했다고 전했어요.",
    "4bf900a46208": "리야드 파이살리아 타워 드론 피격을 종합 보도합니다.",
    "1747642c4409": "파이살리아 타워가 후티 반군의 공격을 받아 피해를 본 것으로 전해졌어요.",
    "dafdd54c2756": "시민방위가 리야드의 오피스 타워가 드론에 맞아 제한적 피해가 났고 인명피해는 없었다고 발표했어요.",
-   "b8f5bc2e8bd1": "후티는 사우디 공격으로 사상자 70명을 주장했고 사우디는 드론을 요격했다고 보도합니다.",
+   "b8f5bc2e8bd1": "후티는 사상자 70명을 주장했고 사우디는 무인기 요격을 발표했다고 보도됐습니다.",
    "8ae88da96a10": "파이살리아 타워가 후티 드론에 타격당했다고 보도합니다.",
    "655dfc1a07f3": "리야드 초고층 빌딩에 드론이 피격돼 폭발음이 났다고 보도합니다.",
-   "c3a1552bd1ad": "로이터는 리야드의 파이살리아 타워가 후티의 드론에 맞았다고 보도했어요.",
-   "3d095b39a260": "후티 드론이 리야드의 상징적 타워를 타격했다고 보도합니다.",
+   "c3a1552bd1ad": "후티의 드론 공격으로 리야드의 상징적 파이살리아 타워가 타격을 받았다고 보도됐습니다.",
+   "3d095b39a260": "후티의 드론 공격으로 리야드의 랜드마크가 타격을 받았다고 보도됐습니다.",
    "ffb3f4da40ed": "파이살리아 타워에 드론이 피격돼 폭발과 화염이 발생했다고 보도합니다.",
    "89cd6332a130": "이란이 통제 불능 상황을 경고했다고 보도합니다.",
    "0149c1fd7ccb": "초고층 빌딩이 후티의 공격을 받았다고 보도합니다.",
    "42d104b8608c": "파이살리아 타워가 후티 드론에 피격됐다고 MBC가 보도했어요.",
    "805c4fd010ce": "리야드의 파이살리아 타워가 드론 공격을 받았다고 보도했어요.",
-   "b3b89910c560": "후티가 리야드 초고층 빌딩과 홍해 발전소를 공격했다고 보도합니다.",
-   "279d51d7affc": "후티가 리야드 타워와 홍해 발전소를 공격했다고 종합 보도합니다.",
-   "8872354d5d0d": "바레인이 리야드 오피스 타워에 대한 후티 공격을 규탄하고 유엔 조치를 촉구했다고 보도합니다.",
+   "b3b89910c560": "후티가 리야드의 초고층 빌딩과 홍해 발전소를 공격했다고 보도됐습니다.",
+   "279d51d7affc": "후티가 리야드 랜드마크 타워와 홍해 발전소를 공격했다고 종합 보도됐습니다.",
+   "8872354d5d0d": "바레인이 리야드 오피스 타워에 대한 후티 공격을 규탄하며 유엔 안보리 행동을 촉구했습니다.",
    "556339789d2e": "후티가 리야드 타워를 정밀 타격했다고 주장했다고 보도합니다.",
-   "40faccef7643": "리야드 267m 타워에 드론 충돌이 있었고 후티가 배후를 주장했다고 보도합니다.",
-   "1da2d189434d": "후티가 리야드 랜드마크와 홍해 발전소를 공격했다고 보도합니다.",
-   "28445f1aaa75": "후티가 리야드 빌딩과 홍해 발전소를 공격했다고 보도합니다.",
+   "40faccef7643": "파이살리아 타워에 드론이 충돌했고 후티가 배후라고 주장했습니다.",
+   "1da2d189434d": "후티가 리야드 랜드마크와 홍해 발전소를 공격했다고 보도됐습니다.",
+   "28445f1aaa75": "후티가 리야드 초고층 빌딩과 홍해 발전소를 공격했다고 보도됐습니다.",
    "79e0862acc56": "후티가 사우디 심장부를 잇따라 공격했다고 보도합니다.",
    "31282828de9c": "파이살리아 타워가 드론에 피격되었다고 보도했어요.",
    "b18221c76a81": "리야드의 파이살리아 타워가 드론에 피격됐다고 전했어요.",
-   "bf3bf831b3b6": "사우디가 사나 대피령을 내리자 후티가 리야드 랜드마크에 드론을 보냈다고 보도합니다.",
-   "0c6581e5446d": "바레인·MWL·GCC 리더가 리야드 오피스 타워 공격을 규탄하고 조치를 촉구했다고 보도합니다.",
-   "5656f9918e1e": "후티가 리야드 심장부를 연쇄 타격했다고 보도합니다.",
-   "fb01116688fa": "후티가 공격을 예고한 뒤 리야드 랜드마크에서 폭발이 발생했다고 보도합니다.",
-   "2c3c592693b8": "무슬림 월드 리그와 GCC가 리야드 타워 공격을 규탄했다고 보도합니다.",
+   "bf3bf831b3b6": "사우디의 사나 대피령 발표 직후 후티가 리야드 랜드마크에 드론을 발사했다고 보도됐습니다.",
+   "0c6581e5446d": "바레인·MWL·GCC 수장이 리야드 사무용 타워 공격을 규탄하며 조치 요구를 표명했습니다.",
+   "5656f9918e1e": "후티가 리야드 심장부를 연속 타격했다고 보도됐습니다.",
+   "fb01116688fa": "후티가 타격을 예고한 뒤 리야드 랜드마크에 드론 공격이 있었다고 보도됐습니다.",
+   "2c3c592693b8": "이슬람세계연맹과 GCC가 리야드 타워에 대한 후티 공격을 규탄했습니다.",
    "d35bee18ac4b": "후티의 예고 후 실제로 리야드 초고층 빌딩이 드론에 맞았다고 보도했어요.",
-   "6b5eb2a85ff5": "쿠웨이트가 계속되는 후티의 사우디 공격을 강력히 규탄했다고 보도합니다.",
-   "f0084d4a69c6": "후티가 리야드의 상징적 시설을 겨냥했다고 보도합니다.",
-   "8cb179a1b267": "후티가 사우디 랜드마크에 드론을 가했다고 보도합니다.",
-   "9b570b4c42ae": "걸프 시장이 사우디-후티 충돌 속 혼조세를 보였다고 보도합니다.",
-   "cf21002aaee0": "아랍연맹이 사우디의 민간시설 공격을 규탄했다고 보도합니다.",
-   "6d9047a61f94": "걸프 시장이 미·이란 대화와 사우디-후티 충돌을 저울질하며 혼조세를 보였다고 보도합니다.",
-   "2f75ef167ab9": "후티가 리야드 랜드마크와 홍해 발전소를 공격했다고 보도합니다.",
-   "d91bf2daf92c": "사우디 공군 방공이 서부 지역으로 발사된 후티 드론을 요격했다고 전합니다.",
-   "64696ea50c98": "예전 의혹 공격들을 검토한 패널이 농민·주택·진료소를 타격하지 않았다고 결론지었다고 보도합니다.",
-   "9e78189fffd8": "후티는 리야드 공격으로 사상자가 발생했다고 주장한다고 보도합니다.",
-   "5410721ebdf3": "아랍 의회가 리야드 오피스 타워 공격을 규탄했다고 보도합니다.",
-   "48d45a6187e5": "후티가 사우디 핵심 무역항 등을 공격했다고 주장했다고 보도합니다.",
-   "02ff67b611fb": "이란 외교장관이 평화안을 촉구하는 가운데 리야드 상공에서 미사일이 격추됐다고 보도합니다.",
-   "dccadfe3e265": "바레인과 그리스가 유엔에서 해상 항행 자유를 수호하는 그룹을 결성했다고 보도합니다.",
-   "fed8d8fd9835": "연합군이 리야드를 향한 탄도탄을 요격·파괴했다고 발표합니다.",
-   "11306242d128": "초고층 빌딩에 자폭 드론이 충돌했다고 보도합니다."
+   "6b5eb2a85ff5": "쿠웨이트가 계속되는 후티의 사우디 공격을 강력히 규탄했습니다.",
+   "f0084d4a69c6": "후티가 리야드의 상징적 목표를 정조준해 최초로 마천루 드론 공격을 감행했다고 보도됐습니다.",
+   "8cb179a1b267": "후티가 사우디의 상징적 시설들을 지속적으로 타격하고 있다고 보도됐습니다.",
+   "9b570b4c42ae": "걸프 시장은 미-이란 외교와 사우디-후티 교전 소식에 혼조세를 보였다고 보도됐습니다.",
+   "cf21002aaee0": "아랍연맹이 사우디의 민간시설에 대한 후티 공격을 규탄했습니다.",
+   "6d9047a61f94": "걸프 시장 반응을 전하며 사우디-후티 충돌 상황을 보도했습니다.",
+   "2f75ef167ab9": "여러 매체가 후티가 리야드의 랜드마크와 홍해 발전소를 공격했다고 보도했습니다.",
+   "d91bf2daf92c": "사우디 공군이 서부 지역을 향한 후티 드론을 요격했다고 연합 대변인이 밝혔습니다.",
+   "64696ea50c98": "예멘 검토단은 과거 일부 공습 의혹에서 민간인 피해가 없었다고 결론 냈습니다.",
+   "9e78189fffd8": "후티는 사우디 공습으로 9명이 사망했다고 주장했습니다.",
+   "5410721ebdf3": "아랍 의회가 리야드 사무용 타워에 대한 후티 공격을 규탄했습니다.",
+   "48d45a6187e5": "후티는 사우디 핵심 무역항을 공격했다고 주장하며 호르무즈·홍해 공격을 보도했습니다.",
+   "02ff67b611fb": "이란 외교관이 '실질적 평화' 협상을 촉구했고 리야드 상공에서 미사일이 요격됐다고 보도됐습니다.",
+   "dccadfe3e265": "바레인과 그리스가 유엔에서 항해의 자유를 지키기 위한 연합체를 출범시켰습니다.",
+   "fed8d8fd9835": "연합군은 리야드를 향한 탄도미사일을 요격·파괴했다고 사우디 국영통신이 보도했습니다.",
+   "11306242d128": "초고층 빌딩에 자폭 드론이 충돌해 폭발이 났다는 현장 영상 보도가 있었습니다.",
+   "74915114a0cd": "걸프 주요 증시는 사우디-후티 충돌과 호르무즈 항로 교란 영향으로 침체됐어요."
   },
   "titlesKo": {
    "b741e92cfbf8": "사우디, 리야드 향한 탄도미사일 파괴",
@@ -3821,12 +3841,12 @@
    "d5d020296e1b": "사우디-후티 적대가 걸프 시장에 부담",
    "78a0965cf2f4": "파이살리아 타워가 드론에 피격되다",
    "c0e5b792e9f4": "리야드의 파이살리아 타워가 드론에 타격을 받다",
-   "9eafefb71b8e": "파이살리아 타워 드론 타격, 인명피해 보고 없음",
-   "286a2eac38f7": "민방위: 리야드 오피스 타워가 후티 UAV에 피격돼 제한적 피해",
-   "4ca9cd9e0041": "민방위: 리야드 오피스 타워가 후티 드론에 타격",
-   "18affce18b0a": "리야드 파이살리아 타워가 후티의 드론 공격을 받다",
+   "9eafefb71b8e": "파이살리아 타워 드론 피격, 부상자 없음 보도",
+   "286a2eac38f7": "시민안전국: 후티 UAV가 리야드 오피스 타워를 타격, 경미한 피해·부상 無",
+   "4ca9cd9e0041": "시민안전국: 후티 드론, 리야드 오피스 타워 표적",
+   "18affce18b0a": "리야드 파이살리아 타워, 후티 드론에 피격",
    "d0631565fd0f": "리야드 사무용 타워, 후티 무인기 공격으로 제한적 피해",
-   "d5973c8d0fb4": "알파이살리야 타워 드론 피격",
+   "d5973c8d0fb4": "리야드 '알파이살리야 타워' 드론 피격",
    "7815abc93da7": "파이살리아 타워 근처에서 큰 폭발음",
    "0d0213bab914": "리야드서 초고층 빌딩 드론 공격, 큰 폭발음",
    "2cbd2d9810cb": "파이살리아 타워 드론 피격",
@@ -3835,63 +3855,64 @@
    "1747642c4409": "후티 반군이 리야드의 마천루를 타격했다고 보도",
    "2df7f9c3d93c": "GCC 총재, 파이살리아 타워 공격을 테러로 규정",
    "815a6c12dd42": "무슬림 월드 리그·걸프 블록, 파이살리아 타워 공격 규탄",
-   "f2d6bdb17951": "MWL, 후티의 리야드 오피스 타워 공격 규탄",
-   "3d095b39a260": "후티 드론, 리야드의 상징적 타워 타격",
-   "c3a1552bd1ad": "후티 드론, 리야드의 상징적 파이살리아 타워 타격",
+   "f2d6bdb17951": "MWL, 리야드 타워에 대한 후티 공격 규탄",
+   "3d095b39a260": "후티, 리야드 랜드마크 드론 타격",
+   "c3a1552bd1ad": "후티 드론이 리야드의 파이살리아 타워를 타격",
    "0149c1fd7ccb": "리야드 초고층 빌딩, 후티의 공격으로 피격",
-   "b8f5bc2e8bd1": "후티 '사상자 70명' 주장…사우디는 무인기 요격 발표",
-   "8872354d5d0d": "바레인, 리야드 오피스 타워에 대한 후티 공격 규탄",
-   "279d51d7affc": "후티, 리야드 랜드마크·홍해 발전소 공격(종합)",
-   "b3b89910c560": "후티, 리야드 초고층 빌딩·홍해 발전소 공격",
+   "b8f5bc2e8bd1": "후티 '사상자 70명' 주장·사우디 '무인기 요격' 발표",
+   "8872354d5d0d": "바레인, 리야드 오피스 타워 공격 규탄·유엔행동 촉구",
+   "279d51d7affc": "후티, 리야드 랜드마크 타워·홍해 발전소 공격(종합)",
+   "b3b89910c560": "후티, 리야드 랜드마크 초고층 빌딩·홍해 발전소 공격",
    "ffb3f4da40ed": "파이살리아 타워에 드론 피격, 폭발·화염 발생",
    "4bf900a46208": "파이살리아 타워 드론 피격 종합 보도",
    "556339789d2e": "후티, 리야드 랜드마크 정밀 타격 주장",
    "8ae88da96a10": "파이살리아 타워, 후티 드론에 타격",
    "655dfc1a07f3": "리야드 초고층 빌딩 드론 피격…폭발음 보고",
    "31282828de9c": "리야드 랜드마크 파이살리아 타워 드론 피격",
-   "0c6581e5446d": "바레인·MWL·GCC 수장들, 리야드 오피스 타워 공격 규탄",
+   "0c6581e5446d": "바레인·MWL·GCC 수장, 리야드 타워 공격 규탄·조치 촉구",
    "b18221c76a81": "파이살리아 타워 드론 피격 보도",
    "89cd6332a130": "이란 '통제 불능 상황' 경고 보도",
-   "2c3c592693b8": "무슬림 월드 리그·GCC, 리야드 타워 공격 규탄",
-   "bf3bf831b3b6": "사우디가 사나 대피령 내리자 후티가 리야드 랜드마크에 드론 발사",
-   "5656f9918e1e": "후티, 리야드 심장부 연쇄 타격 보도",
-   "fb01116688fa": "후티 예고 뒤 리야드 랜드마크에서 폭발",
-   "40faccef7643": "[영상] 리야드 267m 타워에 드론 충돌…후티가 배후 주장",
-   "1da2d189434d": "후티, 리야드 랜드마크·홍해 발전소 공격",
+   "2c3c592693b8": "무슬림월드리그·GCC, 리야드 타워에 대한 후티 공격 규탄",
+   "bf3bf831b3b6": "사우디가 사나 대피령 내리자…후티, 리야드 랜드마크에 드론 날렸다",
+   "5656f9918e1e": "사우디 수도 랜드마크도 뚫렸다…후티, 리야드 심장부 연쇄 타격",
+   "fb01116688fa": "예고 뒤 '쾅'…사우디 랜드마크에 드론 공격",
+   "40faccef7643": "사우디 수도 267m 타워에 드론 충돌…후티 '우리가 배후'",
+   "1da2d189434d": "후티, 리야드 '랜드마크'·홍해 발전소 공격",
    "28445f1aaa75": "후티, 리야드 초고층 빌딩·홍해 발전소 공격",
    "805c4fd010ce": "리야드 랜드마크 빌딩 드론 피격",
    "42d104b8608c": "파이살리아 타워, 후티 드론에 피격",
    "d35bee18ac4b": "예고 뒤 이틀 만에 리야드 초고층 빌딩 드론 피격",
-   "9b570b4c42ae": "걸프 시장 혼조세 속 거래 심리 영향",
-   "6b5eb2a85ff5": "쿠웨이트, 계속되는 후티의 사우디 공격 강력 규탄",
+   "9b570b4c42ae": "걸프 시장, 미-이란 외교와 사우디-후티 교전 소식에 혼조세",
+   "6b5eb2a85ff5": "쿠웨이트, 후티의 사우디 공격 지속 강력 규탄",
    "79e0862acc56": "후티, 사우디 심장 잇따라 공격",
-   "5410721ebdf3": "아랍 의회, 리야드 타워 공격 규탄",
-   "6d9047a61f94": "걸프 시장, 미·이란 대화와 사우디-후티 충돌을 따져가며 혼조세",
+   "5410721ebdf3": "아랍 의회, 리야드 오피스 타워 공격 규탄",
+   "6d9047a61f94": "미·이란 외교 기대 vs 사우디-후티 충돌로 시장 혼조",
    "cf21002aaee0": "아랍연맹, 사우디 민간시설 공격 규탄",
-   "2f75ef167ab9": "후티, 리야드 타워·홍해 발전소 공격 보도",
-   "d91bf2daf92c": "사우디 방공, 서부 지역 향한 후티 드론 요격 발표",
-   "64696ea50c98": "예멘 검토팀, 여러 의혹 공격에서 민간시설 미타격 결론",
-   "9e78189fffd8": "예멘 후티, 리야드 마천루 피격 뒤 사상자 발생 주장",
-   "f0084d4a69c6": "후티 반군, 사우디 '상징' 겨냥…리야드 마천루 드론 공격",
-   "48d45a6187e5": "후티 '사우디 핵심 무역항 공격' 주장",
-   "8cb179a1b267": "후티, 사우디 랜드마크에 드론 공격 지속",
-   "fed8d8fd9835": "연합군: 리야드를 향한 탄도탄을 요격·파괴했다고 발표",
-   "dccadfe3e265": "바레인·그리스, 호르무즈·홍해 위협 속 유엔 해상자유 수호 그룹 출범",
-   "02ff67b611fb": "이란 전쟁 속보: 테헤란이 '진정한 평화' 촉구; 리야드 상공에서 미사일 격추",
-   "11306242d128": "초고층 빌딩에 자폭 드론 ‘펑’…후티 폭격에 난리 난 사우디"
+   "2f75ef167ab9": "후티, 리야드 초고층 빌딩·홍해 발전소 공격 보도",
+   "d91bf2daf92c": "사우디 공군, 서부 향한 후티 드론 요격 발표",
+   "64696ea50c98": "예멘 검토단, 과거 공습 일부는 농민·주택·진료소 비적중 결론",
+   "9e78189fffd8": "예멘 후티, 리야드 마천루 타격 뒤 사우디 공습으로 9명 사망 주장",
+   "f0084d4a69c6": "후티 반군, 사우디 ‘상징’ 정조준…이번은 리야드 최초 마천루 드론 공격",
+   "48d45a6187e5": "후티, 사우디 핵심 무역항 공격 주장…호르무즈·홍해까지 타격 보도",
+   "8cb179a1b267": "후티 반군, 사우디 랜드마크에 드론 공격…상징적 시설 타격 지속",
+   "fed8d8fd9835": "연합군: 리야드 향한 탄도미사일 요격·파괴",
+   "dccadfe3e265": "바레인·그리스, 유엔서 항해자유 방어 그룹 출범",
+   "02ff67b611fb": "이란 전쟁 실황: 테헤란, '실질적 평화' 원해; 리야드 상공 미사일 요격 보도",
+   "11306242d128": "초고층 빌딩에 자폭 드론 ‘펑’…후티 폭격에 난리 난 사우디 [현장영상]",
+   "74915114a0cd": "걸프 주요 증시, 사우디-후티 충돌과 호르무즈 교란에 침체"
   },
   "aiClusters": [
    {
     "articleIds": [
-     "c0e5b792e9f4",
-     "13b5c29ef18e",
-     "2cbd2d9810cb",
-     "0d0213bab914",
+     "18affce18b0a",
      "9eafefb71b8e",
      "dafdd54c2756",
-     "18affce18b0a",
-     "d5973c8d0fb4",
-     "1747642c4409",
+     "2cbd2d9810cb",
+     "0d0213bab914",
+     "13b5c29ef18e",
+     "7815abc93da7",
+     "ffb3f4da40ed",
+     "655dfc1a07f3",
      "d0631565fd0f",
      "4bf900a46208",
      "d35bee18ac4b",
@@ -3899,29 +3920,112 @@
      "9beccdfcdd12",
      "0a070f8888f1",
      "42d104b8608c",
-     "815a6c12dd42",
-     "0149c1fd7ccb",
-     "89cd6332a130",
-     "ffb3f4da40ed",
-     "655dfc1a07f3",
      "556339789d2e",
      "b8f5bc2e8bd1",
-     "4ca9cd9e0041",
-     "2df7f9c3d93c",
-     "cf21002aaee0",
-     "5410721ebdf3",
-     "286a2eac38f7",
-     "fb01116688fa",
+     "d5973c8d0fb4",
+     "c3a1552bd1ad",
      "40faccef7643",
      "3d095b39a260",
      "1da2d189434d",
      "b3b89910c560",
      "28445f1aaa75",
-     "79e0862acc56",
-     "279d51d7affc"
+     "279d51d7affc",
+     "fb01116688fa",
+     "4ca9cd9e0041",
+     "2df7f9c3d93c",
+     "815a6c12dd42",
+     "2f75ef167ab9"
     ],
-    "titleKo": "후티가 리야드 랜드마크 파이살리아 타워 드론 공격을 자처",
+    "titleKo": "후티 반군이 리야드 파이살리아 타워 드론 공격을 자처",
     "type": "drone",
+    "regions": [
+     "riyadh"
+    ],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": "2026-12-06T18:15:00.000Z"
+   },
+   {
+    "articleIds": [
+     "9e78189fffd8",
+     "b18221c76a81",
+     "6d9047a61f94"
+    ],
+    "titleKo": "후티, 사우디 공습 보복이라며 인명 피해 주장",
+    "type": "security",
+    "regions": [
+     "riyadh"
+    ],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": true,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "fed8d8fd9835",
+     "d91bf2daf92c"
+    ],
+    "titleKo": "연합군·사우디 발표: 후티가 리야드·서부 향해 발사한 미사일·무인기 요격했다고 발표",
+    "type": "missile",
+    "regions": [
+     "riyadh",
+     "western"
+    ],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "48d45a6187e5",
+     "286a2eac38f7",
+     "cf21002aaee0",
+     "5410721ebdf3",
+     "0c6581e5446d",
+     "f2d6bdb17951",
+     "8872354d5d0d",
+     "2c3c592693b8"
+    ],
+    "titleKo": "각국·국제기구들이 후티의 사우디 시설 공격을 규탄",
+    "type": "security",
+    "regions": [
+     "riyadh"
+    ],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "74915114a0cd",
+     "6b5eb2a85ff5",
+     "dccadfe3e265"
+    ],
+    "titleKo": "해운·금융시장 영향 보도: 호르무즈·홍해 위협과 연계",
+    "type": "energy",
+    "regions": [
+     "eastern"
+    ],
+    "regionInferred": true,
+    "inferNote": "호르무즈·홍해 위협이 사우디 동부 항로와 연관돼 동부 지역과 연결해 추정했어요.",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "02ff67b611fb"
+    ],
+    "titleKo": "이란 고위 외교관, '실질적 평화' 촉구·리야드 상공 미사일 요격 보도",
+    "type": "korean",
     "regions": [
      "riyadh"
     ],
@@ -3934,53 +4038,12 @@
    {
     "articleIds": [
      "11306242d128"
-    ],
-    "titleKo": "초고층 빌딩에 자폭 드론 ‘펑’…후티 폭격에 난리 난 사우디 라고 주장",
-    "type": "drone",
-    "regions": [
-     "riyadh"
-    ],
-    "regionInferred": true,
-    "inferNote": "기사 제목에 리야드 등 지명이 직접 없어서 주변 보도 맥락으로 리야드를 추정했어요.",
-    "claimOnly": true,
-    "evacuationOrder": false,
-    "occurredAt": null
+    ]
    },
    {
     "articleIds": [
-     "fed8d8fd9835",
-     "d91bf2daf92c"
-    ],
-    "titleKo": "사우디·연합군이 드론·탄도탄 요격했다고 발표",
-    "type": "security",
-    "regions": [
-     "riyadh",
-     "western"
-    ],
-    "regionInferred": true,
-    "inferNote": "일부 보도는 '서부'나 리야드를 명시하지만 기사별로 달라 통합해 추정했어요.",
-    "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "02ff67b611fb",
-     "9e78189fffd8",
-     "6d9047a61f94",
-     "6b5eb2a85ff5",
-     "8cb179a1b267"
-    ],
-    "titleKo": "리야드 상공에서 미사일이 요격됐다고 보도",
-    "type": "missile",
-    "regions": [
-     "riyadh"
-    ],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
+     "64696ea50c98"
+    ]
    },
    {
     "articleIds": [
@@ -3989,7 +4052,7 @@
    },
    {
     "articleIds": [
-     "48d45a6187e5"
+     "8cb179a1b267"
     ]
    },
    {
@@ -4004,37 +4067,12 @@
    },
    {
     "articleIds": [
-     "2c3c592693b8"
-    ]
-   },
-   {
-    "articleIds": [
-     "0c6581e5446d"
-    ]
-   },
-   {
-    "articleIds": [
      "5656f9918e1e"
     ]
    },
    {
     "articleIds": [
-     "2f75ef167ab9"
-    ]
-   },
-   {
-    "articleIds": [
-     "c3a1552bd1ad"
-    ]
-   },
-   {
-    "articleIds": [
-     "8872354d5d0d"
-    ]
-   },
-   {
-    "articleIds": [
-     "f2d6bdb17951"
+     "79e0862acc56"
     ]
    },
    {
@@ -4044,13 +4082,24 @@
    },
    {
     "articleIds": [
-     "b18221c76a81"
+     "89cd6332a130"
     ]
    },
    {
     "articleIds": [
-     "7815abc93da7"
+     "0149c1fd7ccb"
     ]
+   },
+   {
+    "articleIds": [
+     "1747642c4409"
+    ]
+   },
+   {
+    "articleIds": [
+     "c0e5b792e9f4"
+    ],
+    "fromRule": true
    },
    {
     "articleIds": [
@@ -4180,28 +4229,16 @@
      "9da23c8171ef"
     ],
     "fromRule": true
-   },
-   {
-    "articleIds": [
-     "dccadfe3e265"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "64696ea50c98"
-    ],
-    "fromRule": true
    }
   ],
   "aiSummaryKo": [
-   "리야드 파이살리아 등 랜드마크에 후티 드론이 충돌·피격됐다고 복수 보도(민방위 발표, 제한적 피해).",
-   "후티는 홍해 발전소 등 주요 시설 공격을 주장했다고 보도됩니다(후티 주장, 미확인).",
-   "연합군과 사우디는 리야드 향한 탄도탄·무인기 요격을 발표했습니다.",
-   "걸프 국가들과 아랍기구들이 후티 공격을 규탄했다는 보도가 있습니다."
+   "리야드 파이살리아 타워가 후티 드론 공격으로 타격을 받았다고 로이터와 사우디 당국이 보도했어요.",
+   "후티는 보복이라며 인명 피해를 주장했으나 독립적 확인은 없습니다.",
+   "연합군과 사우디는 리야드·서부를 향한 미사일·무인기 요격을 발표했습니다.",
+   "호르무즈·홍해 위협 소식이 시장에 영향을 미쳤다고 로이터가 전했습니다."
   ],
-  "lastAiAt": 1796700642609,
-  "summaryAt": "2026-12-08T03:30:42.609Z",
+  "lastAiAt": 1796717431455,
+  "summaryAt": "2026-12-08T08:10:31.455Z",
   "promptVersion": 4
  }
 }
