@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-09T05:11:17.275Z",
-  "lastAttemptAt": "2026-12-09T05:11:17.275Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-09T05:20:37.993Z",
+  "lastAttemptAt": "2026-12-09T05:20:37.993Z",
   "aiSummary": true,
   "summaryAt": "2026-12-09T04:10:46.314Z",
   "aiError": null,
@@ -15,17 +15,19 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 21
+    "count": 22
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 140
+    "count": 112,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 16
+    "count": 15,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
@@ -40,7 +42,7 @@
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 45
+    "count": 46
    },
    {
     "name": "Asharq Al-Awsat",
@@ -50,17 +52,20 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 66
+    "count": 63,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -68,38 +73,7 @@
     "count": 85
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 정유시설 피격 및 인명피해 발생에 따른 신변 유의",
-    "date": "2026-11-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 자잔항, 젯다항 공격 관련 신변 유의",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -853,6 +827,38 @@
      "reportedAt": "2026-12-08T21:44:50.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE85M1BkU2xvVXItMWVrcWZGeGMtMEpjdjFkVkNpTm84QWpnMjk2V2RhUzctM256Z01TZzVtR18td0Y4WVNRMHR1QVFB?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "b8a0d9b30ac2",
+   "articleIds": [
+    "1b8073e077bf"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 연합군 \"후티 반군이 민간 주유소 공격…4명 다쳐\"",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-09T05:20:37.993Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SBS",
+     "cat": "kr",
+     "title": "사우디 연합군 \"후티 반군이 민간 주유소 공격…4명 다쳐\"",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-08T12:42:25.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzS0VUWXk0UWYxbVowSzdINFZhMmdRUlQ1eWhxZlZyTUUwRXJDVUR2TENfaGpweTdqWHNnMGZ4RFBlNW94S0NvOHAyZm95b1h0S2ZWY1hGX043V2pFdzN3ZmZ2NFRMamtDU3c?oc=5"
     }
    ]
   },
@@ -3909,6 +3915,20 @@
     "firstSeen": 1796734230599
    },
    {
+    "id": "1b8073e077bf",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "SBS",
+    "title": "사우디 연합군 \"후티 반군이 민간 주유소 공격…4명 다쳐\"",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzS0VUWXk0UWYxbVowSzdINFZhMmdRUlQ1eWhxZlZyTUUwRXJDVUR2TENfaGpweTdqWHNnMGZ4RFBlNW94S0NvOHAyZm95b1h0S2ZWY1hGX043V2pFdzN3ZmZ2NFRMamtDU3c?oc=5",
+    "reportedAt": 1796733745000,
+    "assumeSaudi": false,
+    "firstSeen": 1796793637993
+   },
+   {
     "id": "471a09076fdb",
     "feed": "한국 주요 언론",
     "cat": "kr",
@@ -5562,6 +5582,12 @@
    {
     "articleIds": [
      "246b7dae825d"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "1b8073e077bf"
     ],
     "fromRule": true
    }
