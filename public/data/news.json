@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-09T21:50:34.218Z",
-  "lastAttemptAt": "2026-12-09T21:50:34.218Z",
+  "lastSuccessAt": "2026-12-09T22:00:52.442Z",
+  "lastAttemptAt": "2026-12-09T22:00:52.442Z",
   "aiSummary": true,
   "summaryAt": "2026-12-09T21:30:43.479Z",
   "aiError": null,
@@ -15,32 +15,34 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 29
+    "count": 30
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 129
+    "count": 115
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 162
+    "count": 161
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 53
+    "count": 55
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 114
+    "count": 114,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 56
+    "count": 41,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Asharq Al-Awsat",
@@ -50,7 +52,7 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 69
+    "count": 68
    },
    {
     "name": "외교부 여행경보",
@@ -131,6 +133,38 @@
      "reportedAt": "2026-12-09T21:45:01.000Z",
      "dateOnly": false,
      "url": "https://www.arabnews.com/saudi-arabia/rubio-says-us-committed-to-saudi-defense-after-riyadh-attack-3015873"
+    }
+   ]
+  },
+  {
+   "id": "14b9cb1cffdb",
+   "articleIds": [
+    "6dcfaa63aa53"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 상징 '킹덤타워' 공습...랜드마크 집중 타격하는 후티",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-09T22:00:52.442Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "YTN",
+     "cat": "kr",
+     "title": "사우디 상징 '킹덤타워' 공습...랜드마크 집중 타격하는 후티",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-09T21:37:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iZTZmTnZpcVJOY3NBcDJBdUFiMHNjN2ZxTFdJSG9LM25SRDZMS3lUOHRydlEwTW4tVHdyeU8xVzk1a1pfSV9DUnpRU2k5RDYtUUpDbU9IWlBEUmtsbkE?oc=5"
     }
    ]
   },
@@ -4371,6 +4405,20 @@
     "firstSeen": 1796853034218
    },
    {
+    "id": "6dcfaa63aa53",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "YTN",
+    "title": "사우디 상징 '킹덤타워' 공습...랜드마크 집중 타격하는 후티",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iZTZmTnZpcVJOY3NBcDJBdUFiMHNjN2ZxTFdJSG9LM25SRDZMS3lUOHRydlEwTW4tVHdyeU8xVzk1a1pfSV9DUnpRU2k5RDYtUUpDbU9IWlBEUmtsbkE?oc=5",
+    "reportedAt": 1796852220000,
+    "assumeSaudi": false,
+    "firstSeen": 1796853652442
+   },
+   {
     "id": "929edabe966e",
     "feed": "한국 주요 언론",
     "cat": "kr",
@@ -7021,6 +7069,12 @@
    {
     "articleIds": [
      "2aa2900ebbc4"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "6dcfaa63aa53"
     ],
     "fromRule": true
    }
