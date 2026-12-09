@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-09T17:20:31.059Z",
-  "lastAttemptAt": "2026-12-09T17:20:31.059Z",
+  "lastSuccessAt": "2026-12-09T17:30:47.083Z",
+  "lastAttemptAt": "2026-12-09T17:30:47.083Z",
   "aiSummary": true,
   "summaryAt": "2026-12-09T16:30:48.016Z",
   "aiError": null,
@@ -16,42 +16,43 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 26
+    "count": 27
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 113
+    "count": 116,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 114
+    "count": 166
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 40
+    "count": 42
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 120
+    "count": 118
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 59
+    "count": 58
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 172
+    "count": 171
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 71
+    "count": 72
    },
    {
     "name": "외교부 여행경보",
@@ -66,7 +67,8 @@
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 92
+    "count": 85,
+    "note": "일부 주소 실패: HTTP 429"
    }
   ],
   "mofaLatest": [
@@ -103,6 +105,38 @@
   ]
  },
  "events": [
+  {
+   "id": "fe3f39551e53",
+   "articleIds": [
+    "93496ece3887"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "상징적 건물들에 대한 공격에도 사우디인들 동요하나 위축되지는 않아",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-09T17:30:47.083Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "AFP",
+     "cat": "wire",
+     "title": "Saudis rattled but not deterred by attacks on iconic buildings",
+     "titleKo": "상징적 건물들에 대한 공격에도 사우디인들 동요하나 위축되지는 않아",
+     "summary": "",
+     "reportedAt": "2026-12-09T17:21:27.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0YzVU9Kbi1JNEdIS09UT1Zra0hhV3dzcW95UWlJdTVMYk9ROXVROVhhbFNPRjhHTm8zOERHRWx5YVRaRzFtQWtnT2ZwSnFveDF2S1plVkVGZk9SeHVISzFOeTlGeUh3RnN1ckhIaVlKV3pnU3hqSGxkY1RyNlNkbENqV0R2OVVPUVVxZjVyblZjYVBHRmxGa0ZXMmNMbTJIM09CTk5hQUtwaG9TV3c?oc=5"
+    }
+   ]
+  },
   {
    "id": "86d5ea089308",
    "articleIds": [
@@ -268,6 +302,7 @@
    "articleIds": [
     "19c97e99bed1",
     "009fbaf81751",
+    "c0fe4c023607",
     "d08ed5126c44",
     "199ad2b6edbd",
     "b4e5cb573d70",
@@ -303,7 +338,6 @@
     "531662a8d875",
     "f5aa61e59d10",
     "6719264cb14c",
-    "c0fe4c023607",
     "8f6975a14fce",
     "e7ebd8b5a88f",
     "3e1c6e712da8",
@@ -349,6 +383,16 @@
      "reportedAt": "2026-12-08T21:31:34.000Z",
      "dateOnly": false,
      "url": "https://www.arabnews.com/saudi-arabia/attack-on-gas-facility-in-saudi-arabias-khamis-mushayt-injures-4-workers-3015658"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Coalition: Air Defenses Intercept and Destroy Two UAVs Launched by Terrorist Houthi Militia toward Southern Saudi Arabia",
+     "titleKo": "연합군: 방공시설, 테러 후티 민병대가 사우디 남부를 향해 발사한 무인기 2대 요격·파괴",
+     "summary": "연합군이 남부로 향한 무인기 두 대를 요격했다고 보도했어요.",
+     "reportedAt": "2026-12-08T21:44:50.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE85M1BkU2xvVXItMWVrcWZGeGMtMEpjdjFkVkNpTm84QWpnMjk2V2RhUzctM256Z01TZzVtR18td0Y4WVNRMHR1QVFB?oc=5"
     },
     {
      "outlet": "SPA (사우디 국영통신)",
@@ -701,16 +745,6 @@
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM0VZMFVYR2g1dFItZ0ktTTdRVzNidDFmOG1uS1dRdVZuSzZSdUE0a1pPZVowNGJTbWJ3enpxbVNWbjd4eUppTllrOE1WWmJZY053QXNobnpaMDBQZGVGZHM5T21CMDVrcnRSRG1HZW1QTGhFZTdrYW4wdDFoUld4RlJFdF9HUW9uNXZRdXVsMHdSVXBSN3lLdVFaSGV4SUhmLVd0aUIzeWt0cTQ?oc=5"
     },
     {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Coalition: Air Defenses Intercept and Destroy Two UAVs Launched by Terrorist Houthi Militia toward Southern Saudi Arabia",
-     "titleKo": "연합군: 방공시설, 테러 후티 민병대가 사우디 남부를 향해 발사한 무인기 2대 요격·파괴",
-     "summary": "연합군이 남부로 향한 무인기 두 대를 요격했다고 보도했어요.",
-     "reportedAt": "2026-12-09T14:09:03.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE85M1BkU2xvVXItMWVrcWZGeGMtMEpjdjFkVkNpTm84QWpnMjk2V2RhUzctM256Z01TZzVtR18td0Y4WVNRMHR1QVFB?oc=5"
-    },
-    {
      "outlet": "뉴스1",
      "cat": "kr",
      "title": "예멘 후티 \"사우디 랜드마크 '킹덤타워' 표적 공격\"…13명 부상(종합)",
@@ -1012,7 +1046,7 @@
      "summary": "",
      "reportedAt": "2026-12-09T09:13:23.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HZzhDWkZIc01LWWN5SGJ0QzZJdS1penYzemJSb21EN2tiQUNGZnlnVlJyUzhXb1JwRzVVdk1QeVJCQmFwSWc1aG1WVkljRHcyQzhjcdIBVEFVX3lxTE1HZzhDWkZIc01LWWN5SGJ0QzZJdS1penYzemJSb21EN2tiQUNGZnlnVlJyUzhXb1JwRzVVdk1QeVJCQmFwSWc1aG1WVkljRHcyQzhjcQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xSUx1bExRZ1VnQ0RxTFdJTFU4ZkxjN1FVbDBua092bWc5WXRncXhBOE1pVGVqU1VnM2RrS1lzMFRpOGU5cmZyQlozMU56RnMwVC03M2JDNFU1UnZmWW9OUDJEdDFrY1ZNemFV0gFUQVVfeXFMTUdnOENaRkhzTUtZY3lIYnRDNkl1LWl6djN6YlJvbUQ3a2JBQ0ZmeWdWUnJTOFdvUnBHNVV2TVB5UkJCYXBJZzVobVZWSWNEdzJDOGNx?oc=5"
     }
    ]
   },
@@ -2868,16 +2902,15 @@
    ]
   },
   {
-   "id": "c83ebd48625f",
+   "id": "b64c6258c57a",
    "articleIds": [
-    "1747642c4409",
     "0149c1fd7ccb"
    ],
    "type": "security",
    "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "후티 반군이 리야드의 마천루를 타격했다고 보도",
+   "title": "AP: 리야드 고층 빌딩 피격, 지역 긴장 고조",
    "titleAuto": true,
    "regions": [
     "all"
@@ -2885,19 +2918,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-06T19:10:35.341Z",
+   "collectedAt": "2026-12-06T22:00:41.121Z",
    "aiNote": null,
    "sources": [
-    {
-     "outlet": "AP",
-     "cat": "wire",
-     "title": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
-     "titleKo": "후티 반군이 리야드의 마천루를 타격했다고 보도",
-     "summary": "파이살리아 타워가 후티 반군의 공격을 받아 피해를 본 것으로 전해졌어요.",
-     "reportedAt": "2026-12-06T17:27:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5"
-    },
     {
      "outlet": "AP",
      "cat": "wire",
@@ -3179,24 +3202,6 @@
    "reportedAt": "2026-12-09T15:24:41.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54WF9yakp0c1JndHAtN0NmcHVhRy0zT1JSR2dmWk1FQjV5Z3Z5eEdyOTMzRnlMMkFyZXoyYmZwZmItWDNmVXhDU1Jn?oc=5"
-  },
-  {
-   "id": "c0fe4c023607",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "drone",
-   "sev": "high",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "연합군: 방공시설, 테러 후티 민병대가 사우디 남부를 향해 발사한 무인기 2대 요격·파괴",
-   "title": "Coalition: Air Defenses Intercept and Destroy Two UAVs Launched by Terrorist Houthi Militia toward Southern Saudi Arabia",
-   "summary": "연합군이 남부로 향한 무인기 두 대를 요격했다고 보도했어요.",
-   "reportedAt": "2026-12-09T14:09:03.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE85M1BkU2xvVXItMWVrcWZGeGMtMEpjdjFkVkNpTm84QWpnMjk2V2RhUzctM256Z01TZzVtR18td0Y4WVNRMHR1QVFB?oc=5"
   },
   {
    "id": "6719264cb14c",
@@ -3611,6 +3616,24 @@
    "reportedAt": "2026-12-08T22:21:05.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56U1AzQlFKLTg5MENPTmhaWHZfaUpWc3Y2VTdMaW5NZHp5a1lWT3pTR2l3VXZoRk56eWhtY2xFNlRvcHNaVGtjUk53?oc=5"
+  },
+  {
+   "id": "c0fe4c023607",
+   "outlet": "SPA (사우디 국영통신)",
+   "official": true,
+   "claim": false,
+   "type": "drone",
+   "sev": "high",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "연합군: 방공시설, 테러 후티 민병대가 사우디 남부를 향해 발사한 무인기 2대 요격·파괴",
+   "title": "Coalition: Air Defenses Intercept and Destroy Two UAVs Launched by Terrorist Houthi Militia toward Southern Saudi Arabia",
+   "summary": "연합군이 남부로 향한 무인기 두 대를 요격했다고 보도했어요.",
+   "reportedAt": "2026-12-08T21:44:50.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE85M1BkU2xvVXItMWVrcWZGeGMtMEpjdjFkVkNpTm84QWpnMjk2V2RhUzctM256Z01TZzVtR18td0Y4WVNRMHR1QVFB?oc=5"
   },
   {
    "id": "19c97e99bed1",
@@ -4102,6 +4125,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "93496ece3887",
+    "feed": "AFP",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "AFP",
+    "title": "Saudis rattled but not deterred by attacks on iconic buildings",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0YzVU9Kbi1JNEdIS09UT1Zra0hhV3dzcW95UWlJdTVMYk9ROXVROVhhbFNPRjhHTm8zOERHRWx5YVRaRzFtQWtnT2ZwSnFveDF2S1plVkVGZk9SeHVISzFOeTlGeUh3RnN1ckhIaVlKV3pnU3hqSGxkY1RyNlNkbENqV0R2OVVPUVVxZjVyblZjYVBHRmxGa0ZXMmNMbTJIM09CTk5hQUtwaG9TV3c?oc=5",
+    "reportedAt": 1796836887000,
+    "assumeSaudi": false,
+    "firstSeen": 1796837447083
+   },
+   {
     "id": "bfe84ae2128c",
     "feed": "Asharq Al-Awsat",
     "cat": "local",
@@ -4326,20 +4363,6 @@
     "firstSeen": 1796826639046
    },
    {
-    "id": "c0fe4c023607",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "Coalition: Air Defenses Intercept and Destroy Two UAVs Launched by Terrorist Houthi Militia toward Southern Saudi Arabia",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE85M1BkU2xvVXItMWVrcWZGeGMtMEpjdjFkVkNpTm84QWpnMjk2V2RhUzctM256Z01TZzVtR18td0Y4WVNRMHR1QVFB?oc=5",
-    "reportedAt": 1796825343000,
-    "assumeSaudi": false,
-    "firstSeen": 1796766633046
-   },
-   {
     "id": "d0b04e3b7de6",
     "feed": "AP",
     "cat": "wire",
@@ -4558,7 +4581,7 @@
     "outlet": "세계일보",
     "title": "후티 공격 받은 사우디 킹덤타워",
     "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HZzhDWkZIc01LWWN5SGJ0QzZJdS1penYzemJSb21EN2tiQUNGZnlnVlJyUzhXb1JwRzVVdk1QeVJCQmFwSWc1aG1WVkljRHcyQzhjcdIBVEFVX3lxTE1HZzhDWkZIc01LWWN5SGJ0QzZJdS1penYzemJSb21EN2tiQUNGZnlnVlJyUzhXb1JwRzVVdk1QeVJCQmFwSWc1aG1WVkljRHcyQzhjcQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xSUx1bExRZ1VnQ0RxTFdJTFU4ZkxjN1FVbDBua092bWc5WXRncXhBOE1pVGVqU1VnM2RrS1lzMFRpOGU5cmZyQlozMU56RnMwVC03M2JDNFU1UnZmWW9OUDJEdDFrY1ZNemFV0gFUQVVfeXFMTUdnOENaRkhzTUtZY3lIYnRDNkl1LWl6djN6YlJvbUQ3a2JBQ0ZmeWdWUnJTOFdvUnBHNVV2TVB5UkJCYXBJZzVobVZWSWNEdzJDOGNx?oc=5",
     "reportedAt": 1796807603000,
     "assumeSaudi": false,
     "firstSeen": 1796831439081
@@ -4968,6 +4991,20 @@
     "reportedAt": 1796768465000,
     "assumeSaudi": false,
     "firstSeen": 1796769037734
+   },
+   {
+    "id": "c0fe4c023607",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "Coalition: Air Defenses Intercept and Destroy Two UAVs Launched by Terrorist Houthi Militia toward Southern Saudi Arabia",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE85M1BkU2xvVXItMWVrcWZGeGMtMEpjdjFkVkNpTm84QWpnMjk2V2RhUzctM256Z01TZzVtR18td0Y4WVNRMHR1QVFB?oc=5",
+    "reportedAt": 1796766290000,
+    "assumeSaudi": false,
+    "firstSeen": 1796766633046
    },
    {
     "id": "009fbaf81751",
@@ -5962,20 +5999,6 @@
     "reportedAt": 1796578339000,
     "assumeSaudi": false,
     "firstSeen": 1796579435000
-   },
-   {
-    "id": "1747642c4409",
-    "feed": "AP",
-    "cat": "wire",
-    "official": false,
-    "lang": "en",
-    "outlet": "AP",
-    "title": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5",
-    "reportedAt": 1796578020000,
-    "assumeSaudi": false,
-    "firstSeen": 1796584235341
    }
   ],
   "summaries": {
@@ -5988,7 +6011,6 @@
    "2df7f9c3d93c": "(요약 이미 제공됨)",
    "0a070f8888f1": "연합군 발표를 인용해 리야드 타워 드론 피격을 보도했어요.",
    "4bf900a46208": "(요약 이미 제공됨)",
-   "1747642c4409": "파이살리아 타워가 후티 반군의 공격을 받아 피해를 본 것으로 전해졌어요.",
    "b8f5bc2e8bd1": "후티는 사상자 70명을 주장했고 사우디는 무인기 요격을 발표했다고 보도했어요.",
    "8ae88da96a10": "(원문 제목이 이미 한국어로 처리되었습니다)",
    "655dfc1a07f3": "(원문 제목이 이미 한국어로 처리되었습니다)",
@@ -6109,7 +6131,6 @@
    "286a2eac38f7": "민방위: 리야드 사무용 타워에 후티 UAV 타격, 제한적 피해",
    "4ca9cd9e0041": "민방위, 리야드 오피스 타워 표적 드론 공격 확인",
    "d0631565fd0f": "(제목 이미 번역됨)",
-   "1747642c4409": "후티 반군이 리야드의 마천루를 타격했다고 보도",
    "2df7f9c3d93c": "(제목 이미 번역됨)",
    "815a6c12dd42": "무슬림 세계연맹·걸프 연합, 리야드 타워 공격 규탄",
    "f2d6bdb17951": "리야드 사무용 타워 공격에 대해 세계이슬람연맹 비난",
@@ -6229,7 +6250,8 @@
    "81aa0ed36550": "리야드 부총재, 후티 테러 공격으로 타격받은 타워 점검",
    "edd34c163cb8": "바레인, 지속되는 후티 공격과 리야드 타워 표적화 규탄",
    "bfe84ae2128c": "리야드 부지사, 테러리스트 후티가 표적으로 삼은 타워 점검…비난 쇄도",
-   "81b1a9f4e680": "모리타니아, 리야드 타워에 대한 후티 공격 강력 규탄"
+   "81b1a9f4e680": "모리타니아, 리야드 타워에 대한 후티 공격 강력 규탄",
+   "93496ece3887": "상징적 건물들에 대한 공격에도 사우디인들 동요하나 위축되지는 않아"
   },
   "aiClusters": [
    {
@@ -6685,8 +6707,7 @@
    },
    {
     "articleIds": [
-     "0149c1fd7ccb",
-     "1747642c4409"
+     "0149c1fd7ccb"
     ],
     "fromRule": true
    },
@@ -6747,6 +6768,12 @@
    {
     "articleIds": [
      "81b1a9f4e680"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "93496ece3887"
     ],
     "fromRule": true
    }
