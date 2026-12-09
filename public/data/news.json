@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-09T12:40:36.162Z",
-  "lastAttemptAt": "2026-12-09T12:40:36.162Z",
+  "lastSuccessAt": "2026-12-09T12:50:32.014Z",
+  "lastAttemptAt": "2026-12-09T12:50:32.014Z",
   "aiSummary": true,
   "summaryAt": "2026-12-09T12:20:31.168Z",
   "aiError": null,
@@ -15,17 +15,18 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 19
+    "count": 20
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 108
+    "count": 112,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 31
+    "count": 30
    },
    {
     "name": "AFP",
@@ -35,12 +36,13 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 114
+    "count": 82,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 51
+    "count": 52
    },
    {
     "name": "Asharq Al-Awsat",
@@ -50,7 +52,7 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 88
+    "count": 92
    },
    {
     "name": "외교부 여행경보",
@@ -65,7 +67,7 @@
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 86
+    "count": 87
    }
   ],
   "mofaLatest": [
@@ -102,6 +104,38 @@
   ]
  },
  "events": [
+  {
+   "id": "ca5b182de081",
+   "articleIds": [
+    "82f504e8ec4c"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "official",
+   "directive": null,
+   "title": "카타르, 후티의 리야드 타워 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-09T12:50:32.014Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Qatar Condemns Houthi Attack on Riyadh Tower",
+     "titleKo": "카타르, 후티의 리야드 타워 공격 규탄",
+     "summary": "",
+     "reportedAt": "2026-12-09T12:47:21.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBaT1pnaHpQSjdPeF9RN2pYSFJGd0pxMVpoby11akJlMXlRR2tnRWFvczhPYWhJQ0RhWVV2cVNKZ21FWXZhOUdndFVB?oc=5"
+    }
+   ]
+  },
   {
    "id": "c6a0cc6f4b57",
    "articleIds": [
@@ -2901,6 +2935,24 @@
  ],
  "timeline": [
   {
+   "id": "82f504e8ec4c",
+   "outlet": "SPA (사우디 국영통신)",
+   "official": true,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "titleKo": "카타르, 후티의 리야드 타워 공격 규탄",
+   "title": "Qatar Condemns Houthi Attack on Riyadh Tower",
+   "summary": "",
+   "reportedAt": "2026-12-09T12:47:21.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBaT1pnaHpQSjdPeF9RN2pYSFJGd0pxMVpoby11akJlMXlRR2tnRWFvczhPYWhJQ0RhWVV2cVNKZ21FWXZhOUdndFVB?oc=5"
+  },
+  {
    "id": "3c121c70a336",
    "outlet": "Al Jazeera",
    "official": false,
@@ -3839,6 +3891,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "82f504e8ec4c",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "Qatar Condemns Houthi Attack on Riyadh Tower",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBaT1pnaHpQSjdPeF9RN2pYSFJGd0pxMVpoby11akJlMXlRR2tnRWFvczhPYWhJQ0RhWVV2cVNKZ21FWXZhOUdndFVB?oc=5",
+    "reportedAt": 1796820441000,
+    "assumeSaudi": false,
+    "firstSeen": 1796820632014
+   },
    {
     "id": "f5aa61e59d10",
     "feed": "Arab News",
@@ -5850,7 +5916,8 @@
    "f5aa61e59d10": "걸프·아랍·무슬림 국가들, 후티의 사우디아라비아 공격 규탄",
    "531662a8d875": "후티가 사우디 고층건물을 타격했다고 AP 보도",
    "5f47773e05c8": "이란 지원 후티, 사우디 마천루 공격·트럼프, 금리 인하 압박 위해 연방준비제도 이사들에 직접 이메일 보냈다고 전해져·대선 출마할 수 있는 진보 진영 인사들",
-   "585a45fdc3ca": "후티 반군이 리야드 고층건물 공격해 13명 부상"
+   "585a45fdc3ca": "후티 반군이 리야드 고층건물 공격해 13명 부상",
+   "82f504e8ec4c": "카타르, 후티의 리야드 타워 공격 규탄"
   },
   "aiClusters": [
    {
@@ -6338,6 +6405,12 @@
    {
     "articleIds": [
      "dd489227b155"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "82f504e8ec4c"
     ],
     "fromRule": true
    }
