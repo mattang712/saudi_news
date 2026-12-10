@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-10T12:50:28.487Z",
-  "lastAttemptAt": "2026-12-10T12:50:28.487Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-10T13:01:10.440Z",
+  "lastAttemptAt": "2026-12-10T13:01:10.440Z",
   "aiSummary": true,
   "summaryAt": "2026-12-10T11:30:41.221Z",
   "aiError": null,
@@ -15,28 +15,30 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 24
+    "count": 25
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 51,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 105
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 185
+    "count": 157,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 30
+    "count": 28,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 120
+    "count": 121,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
@@ -51,7 +53,7 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 54
+    "count": 52
    },
    {
     "name": "외교부 여행경보",
@@ -65,8 +67,9 @@
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": true,
-    "count": 93
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 429"
    }
   ],
   "mofaLatest": [
@@ -349,38 +352,6 @@
      "reportedAt": "2026-12-10T09:53:24.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RLVZkVTFsRlZ3Zl9lemNUcVg2Q3FrVHVNV2RVaU9RMUlvWDBGeEJONkdjb3lQcl9zZjItNWpQWTZxOERYV1Q5Ykd3?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "5addbada843e",
-   "articleIds": [
-    "906b2b53d00a"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "후티, 일주일 내 세 번째 랜드마크 타격",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-09T18:20:31.438Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Houthi attack hits third Saudi landmark in a week as conflict intensifies",
-     "titleKo": "후티, 일주일 내 세 번째 랜드마크 타격",
-     "summary": "(요약 이미 완료됨)",
-     "reportedAt": "2026-12-10T07:41:15.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45S0NwdUU4RDU0dnNDZHRuQlprdUVQZzVQVlBpN1VmeTdvOG5xU1FheDFuMGpURC1FWHhuLTR4OGFFV1o0M2FfVFUzVkI1S3JGcXc5RzJnMl94MjZpd05VMU5KdlF1cTllamxmTE1DcXlTQQ?oc=5"
     }
    ]
   },
@@ -936,6 +907,38 @@
      "reportedAt": "2026-12-09T18:46:48.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9mMndiZUhoNzRTeUJLeUF0ZTRxU0IxcEVTaXRZR1J0Wmk2bE5obzlPa2REaTJ0RWx3NjZGaDkxbFZTNE1iRGg0YjJR?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "5addbada843e",
+   "articleIds": [
+    "906b2b53d00a"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "후티, 일주일 내 세 번째 랜드마크 타격",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-09T18:20:31.438Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Houthi attack hits third Saudi landmark in a week as conflict intensifies",
+     "titleKo": "후티, 일주일 내 세 번째 랜드마크 타격",
+     "summary": "(요약 이미 완료됨)",
+     "reportedAt": "2026-12-09T18:11:15.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zeUxsbVZuMmVvTjdiYVUzX3VJay11bUJUSmVoZmRpeGY3X0I0bmNNTnFMZnV5QmxsbHVoQmxEMElvRlZqbmgyQ2dLNk1ZZm1IZVptSmd0eHl5eTMxdjJOQjl6MURfRVFuMllDX0F2UERJanhQbDRBcV9n?oc=5"
     }
    ]
   },
@@ -3007,24 +3010,6 @@
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RLVZkVTFsRlZ3Zl9lemNUcVg2Q3FrVHVNV2RVaU9RMUlvWDBGeEJONkdjb3lQcl9zZjItNWpQWTZxOERYV1Q5Ykd3?oc=5"
   },
   {
-   "id": "906b2b53d00a",
-   "outlet": "Reuters",
-   "official": false,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "후티, 일주일 내 세 번째 랜드마크 타격",
-   "title": "Houthi attack hits third Saudi landmark in a week as conflict intensifies",
-   "summary": "(요약 이미 완료됨)",
-   "reportedAt": "2026-12-10T07:41:15.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45S0NwdUU4RDU0dnNDZHRuQlprdUVQZzVQVlBpN1VmeTdvOG5xU1FheDFuMGpURC1FWHhuLTR4OGFFV1o0M2FfVFUzVkI1S3JGcXc5RzJnMl94MjZpd05VMU5KdlF1cTllamxmTE1DcXlTQQ?oc=5"
-  },
-  {
    "id": "ac8cbe35e48f",
    "outlet": "SPA (사우디 국영통신)",
    "official": true,
@@ -3149,6 +3134,24 @@
    "reportedAt": "2026-12-09T18:46:48.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9mMndiZUhoNzRTeUJLeUF0ZTRxU0IxcEVTaXRZR1J0Wmk2bE5obzlPa2REaTJ0RWx3NjZGaDkxbFZTNE1iRGg0YjJR?oc=5"
+  },
+  {
+   "id": "906b2b53d00a",
+   "outlet": "Reuters",
+   "official": false,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "후티, 일주일 내 세 번째 랜드마크 타격",
+   "title": "Houthi attack hits third Saudi landmark in a week as conflict intensifies",
+   "summary": "(요약 이미 완료됨)",
+   "reportedAt": "2026-12-09T18:11:15.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zeUxsbVZuMmVvTjdiYVUzX3VJay11bUJUSmVoZmRpeGY3X0I0bmNNTnFMZnV5QmxsbHVoQmxEMElvRlZqbmgyQ2dLNk1ZZm1IZVptSmd0eHl5eTMxdjJOQjl6MURfRVFuMllDX0F2UERJanhQbDRBcV9n?oc=5"
   },
   {
    "id": "4caeff93e11c",
@@ -4088,20 +4091,6 @@
     "firstSeen": 1796891438007
    },
    {
-    "id": "906b2b53d00a",
-    "feed": "Reuters",
-    "cat": "wire",
-    "official": false,
-    "lang": "en",
-    "outlet": "Reuters",
-    "title": "Houthi attack hits third Saudi landmark in a week as conflict intensifies",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45S0NwdUU4RDU0dnNDZHRuQlprdUVQZzVQVlBpN1VmeTdvOG5xU1FheDFuMGpURC1FWHhuLTR4OGFFV1o0M2FfVFUzVkI1S3JGcXc5RzJnMl94MjZpd05VMU5KdlF1cTllamxmTE1DcXlTQQ?oc=5",
-    "reportedAt": 1796888475000,
-    "assumeSaudi": false,
-    "firstSeen": 1796840431438
-   },
-   {
     "id": "ac8cbe35e48f",
     "feed": "SPA (사우디 국영통신)",
     "cat": "local",
@@ -4436,6 +4425,20 @@
     "reportedAt": 1796842008000,
     "assumeSaudi": false,
     "firstSeen": 1796842691499
+   },
+   {
+    "id": "906b2b53d00a",
+    "feed": "Reuters",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "Reuters",
+    "title": "Houthi attack hits third Saudi landmark in a week as conflict intensifies",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zeUxsbVZuMmVvTjdiYVUzX3VJay11bUJUSmVoZmRpeGY3X0I0bmNNTnFMZnV5QmxsbHVoQmxEMElvRlZqbmgyQ2dLNk1ZZm1IZVptSmd0eHl5eTMxdjJOQjl6MURfRVFuMllDX0F2UERJanhQbDRBcV9n?oc=5",
+    "reportedAt": 1796839875000,
+    "assumeSaudi": false,
+    "firstSeen": 1796840431438
    },
    {
     "id": "4caeff93e11c",
