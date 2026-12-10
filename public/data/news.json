@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-10T10:40:30.054Z",
-  "lastAttemptAt": "2026-12-10T10:40:30.054Z",
+  "lastSuccessAt": "2026-12-10T10:50:36.195Z",
+  "lastAttemptAt": "2026-12-10T10:50:36.195Z",
   "aiSummary": true,
   "summaryAt": "2026-12-10T08:30:38.007Z",
   "aiError": null,
@@ -21,7 +21,7 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 108
+    "count": 107
    },
    {
     "name": "AP",
@@ -41,17 +41,18 @@
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 66
+    "count": 48,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 164
+    "count": 165
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 51
+    "count": 50
    },
    {
     "name": "외교부 여행경보",
@@ -103,6 +104,38 @@
   ]
  },
  "events": [
+  {
+   "id": "46d3f3992056",
+   "articleIds": [
+    "cf21002aaee0"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "official",
+   "directive": null,
+   "title": "아랍연맹, 사우디 민간시설 공격 강력 규탄",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-07T15:40:36.104Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Arab League Condemns Houthi Terrorist Attacks on Civilian Facilities in Saudi Arabia",
+     "titleKo": "아랍연맹, 사우디 민간시설 공격 강력 규탄",
+     "summary": "사우디 국영통신은 아랍연맹이 사우디 민간시설에 대한 후티 공격을 규탄했다고 전했어요.",
+     "reportedAt": "2026-12-10T09:53:24.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RLVZkVTFsRlZ3Zl9lemNUcVg2Q3FrVHVNV2RVaU9RMUlvWDBGeEJONkdjb3lQcl9zZjItNWpQWTZxOERYV1Q5Ykd3?oc=5"
+    }
+   ]
+  },
   {
    "id": "c6fc3f4297e5",
    "articleIds": [
@@ -2697,38 +2730,6 @@
    ]
   },
   {
-   "id": "46d3f3992056",
-   "articleIds": [
-    "cf21002aaee0"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "official",
-   "directive": null,
-   "title": "아랍연맹, 사우디 민간시설 공격 강력 규탄",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-07T15:40:36.104Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Arab League Condemns Houthi Terrorist Attacks on Civilian Facilities in Saudi Arabia",
-     "titleKo": "아랍연맹, 사우디 민간시설 공격 강력 규탄",
-     "summary": "사우디 국영통신은 아랍연맹이 사우디 민간시설에 대한 후티 공격을 규탄했다고 전했어요.",
-     "reportedAt": "2026-12-07T15:22:59.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RLVZkVTFsRlZ3Zl9lemNUcVg2Q3FrVHVNV2RVaU9RMUlvWDBGeEJONkdjb3lQcl9zZjItNWpQWTZxOERYV1Q5Ykd3?oc=5"
-    }
-   ]
-  },
-  {
    "id": "9a4d56583244",
    "articleIds": [
     "286a2eac38f7"
@@ -2826,6 +2827,24 @@
   }
  ],
  "timeline": [
+  {
+   "id": "cf21002aaee0",
+   "outlet": "SPA (사우디 국영통신)",
+   "official": true,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "아랍연맹, 사우디 민간시설 공격 강력 규탄",
+   "title": "Arab League Condemns Houthi Terrorist Attacks on Civilian Facilities in Saudi Arabia",
+   "summary": "사우디 국영통신은 아랍연맹이 사우디 민간시설에 대한 후티 공격을 규탄했다고 전했어요.",
+   "reportedAt": "2026-12-10T09:53:24.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RLVZkVTFsRlZ3Zl9lemNUcVg2Q3FrVHVNV2RVaU9RMUlvWDBGeEJONkdjb3lQcl9zZjItNWpQWTZxOERYV1Q5Ykd3?oc=5"
+  },
   {
    "id": "906b2b53d00a",
    "outlet": "Reuters",
@@ -3799,24 +3818,6 @@
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBlWHZmcGVjdEo3M0RfUDJPUnBlWmZnajJYUVVSdjhvNzlnOENtQmJMcnNHYnVxSWpRVG9KWXRjN1ZsNmFaaTMyNWN3?oc=5"
   },
   {
-   "id": "cf21002aaee0",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "아랍연맹, 사우디 민간시설 공격 강력 규탄",
-   "title": "Arab League Condemns Houthi Terrorist Attacks on Civilian Facilities in Saudi Arabia",
-   "summary": "사우디 국영통신은 아랍연맹이 사우디 민간시설에 대한 후티 공격을 규탄했다고 전했어요.",
-   "reportedAt": "2026-12-07T15:22:59.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RLVZkVTFsRlZ3Zl9lemNUcVg2Q3FrVHVNV2RVaU9RMUlvWDBGeEJONkdjb3lQcl9zZjItNWpQWTZxOERYV1Q5Ykd3?oc=5"
-  },
-  {
    "id": "286a2eac38f7",
    "outlet": "SPA (사우디 국영통신)",
    "official": true,
@@ -3873,6 +3874,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "cf21002aaee0",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "Arab League Condemns Houthi Terrorist Attacks on Civilian Facilities in Saudi Arabia",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RLVZkVTFsRlZ3Zl9lemNUcVg2Q3FrVHVNV2RVaU9RMUlvWDBGeEJONkdjb3lQcl9zZjItNWpQWTZxOERYV1Q5Ykd3?oc=5",
+    "reportedAt": 1796896404000,
+    "assumeSaudi": false,
+    "firstSeen": 1796658036104
+   },
    {
     "id": "7b69ea92a936",
     "feed": "한국 주요 언론",
@@ -5566,20 +5581,6 @@
     "reportedAt": 1796657880000,
     "assumeSaudi": false,
     "firstSeen": 1796640039912
-   },
-   {
-    "id": "cf21002aaee0",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "Arab League Condemns Houthi Terrorist Attacks on Civilian Facilities in Saudi Arabia",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RLVZkVTFsRlZ3Zl9lemNUcVg2Q3FrVHVNV2RVaU9RMUlvWDBGeEJONkdjb3lQcl9zZjItNWpQWTZxOERYV1Q5Ykd3?oc=5",
-    "reportedAt": 1796656979000,
-    "assumeSaudi": false,
-    "firstSeen": 1796658036104
    },
    {
     "id": "286a2eac38f7",
