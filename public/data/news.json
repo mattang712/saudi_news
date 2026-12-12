@@ -1,15 +1,15 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-12T06:20:29.551Z",
-  "lastAttemptAt": "2026-12-12T06:20:29.551Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-12T06:30:43.227Z",
+  "lastAttemptAt": "2026-12-12T06:30:43.227Z",
   "aiSummary": false,
   "summaryAt": null,
   "aiError": "실시간 요약 실패: GPT HTTP 401: {\n  \"error\": {\n    \"message\": \"Your API key has expired. Create a new API key to continue.\",\n    \"type\": \"invalid_request_error\",\n    \"c",
   "summaryKo": [
-   "최근 24시간 동안 사우디 안전 관련 소식 16건을 모았어요.",
+   "최근 24시간 동안 사우디 안전 관련 소식 15건을 모았어요.",
    "그중 담맘·자푸라·동부주 관련은 0건이에요.",
-   "확인 정도: 공식 확인 5건 · 여러 언론 1건 · 한 곳만 보도 10건 · 공격 주체 주장 0건",
+   "확인 정도: 공식 확인 5건 · 여러 언론 2건 · 한 곳만 보도 8건 · 공격 주체 주장 0건",
    "자세한 내용은 아래 카드를 눌러 원문으로 확인해요."
   ],
   "sources": [
@@ -21,7 +21,7 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 49
+    "count": 48
    },
    {
     "name": "AP",
@@ -46,7 +46,7 @@
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 163
+    "count": 164
    },
    {
     "name": "Al Jazeera",
@@ -55,52 +55,23 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 64
+    "count": 65
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 정유시설 피격 및 인명피해 발생에 따른 신변 유의",
-    "date": "2026-11-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 자잔항, 젯다항 공격 관련 신변 유의",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -168,47 +139,17 @@
    ]
   },
   {
-   "id": "2b4c141adc67",
+   "id": "75ca1818330b",
    "articleIds": [
+    "a57c84489018",
+    "f679dbb54c0c",
     "49ccce78379c"
    ],
    "type": "missile",
    "sev": "high",
-   "status": "single",
+   "status": "multi",
    "directive": null,
-   "title": "Coalition intercepts Houthi drones, missiles fired toward Riyadh and western Saudi Arabia",
-   "titleAuto": false,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-12T03:30:33.002Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Coalition intercepts Houthi drones, missiles fired toward Riyadh and western Saudi Arabia",
-     "titleKo": null,
-     "summary": "",
-     "reportedAt": "2026-12-12T03:23:52.000Z",
-     "dateOnly": false,
-     "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drones-missiles-fired-toward-riyadh-and-western-saudi-arabia-3016175"
-    }
-   ]
-  },
-  {
-   "id": "915094e901a1",
-   "articleIds": [
-    "f679dbb54c0c"
-   ],
-   "type": "missile",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "Saudi-led coalition intercepts two Houthi missiles fired at Riyadh",
+   "title": "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh",
    "titleAuto": false,
    "regions": [
     "riyadh"
@@ -222,12 +163,32 @@
     {
      "outlet": "AFP",
      "cat": "wire",
+     "title": "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-12T00:05:27.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb252Qk01Z1JEOGZFbXZHRXZ6OF9WOHVQTndfaHJSTVFWU0JQVVRTYXpDNUlRSGR2Q2FZelBrQkdEeF9yS3p2Q0FOUDJraVJ0V1VqZTRwZFNmWEQ5NmlENmZHNmJfX1RIVm9MQnc1SzZkc3dQS1VJUjE2RmFMQUcxVmdzem9zbnpLaFhsT2l4YTVHQmhNR3AzU2U5OWVLeS1hSk8xa0J4YWRtdHRpZHRhQlc0SQ?oc=5"
+    },
+    {
+     "outlet": "AFP",
+     "cat": "wire",
      "title": "Saudi-led coalition intercepts two Houthi missiles fired at Riyadh",
      "titleKo": null,
      "summary": "",
      "reportedAt": "2026-12-12T00:05:27.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb252Qk01Z1JEOGZFbXZHRXZ6OF9WOHVQTndfaHJSTVFWU0JQVVRTYXpDNUlRSGR2Q2FZelBrQkdEeF9yS3p2Q0FOUDJraVJ0V1VqZTRwZFNmWEQ5NmlENmZHNmJfX1RIVm9MQnc1SzZkc3dQS1VJUjE2RmFMQUcxVmdzem9zbnpLaFhsT2l4YTVHQmhNR3AzU2U5OWVLeS1hSk8xa0J4YWRtdHRpZHRhQlc0SQ?oc=5"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Coalition intercepts Houthi drones, missiles fired toward Riyadh and western Saudi Arabia",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-12T03:23:52.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drones-missiles-fired-toward-riyadh-and-western-saudi-arabia-3016175"
     }
    ]
   },
@@ -356,7 +317,7 @@
      "summary": "",
      "reportedAt": "2026-12-11T21:15:00.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LcWJGenUwcGQ5VDlBYV85NWQ0NjhCR2hGcDVTcVMzQmdDQnBwdU1tNVg3RV9XZWZya3FDeFcxRTZxMXkwc1FzY2RkbmxqaFcxM3FsdWdfODhOVzc0Q2tzd3F6TnQ4d3R1LWFseEJDQS1WSjMxVnc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XYVlISFBkeTYtc3h1d3d6ZmU2TmJidjJwTDM1UHMtd2hLU0RONnFWWE5fU2JsdWlVbmpkTEp2c0ludm1pYnd3aTFnTlVRY1JjbTVpU3J6RUd6RllGUTdabVU0cGhfYU1uYy0yWE9BSQ?oc=5"
     }
    ]
   },
@@ -3593,6 +3554,20 @@
     "firstSeen": 1797046233002
    },
    {
+    "id": "a57c84489018",
+    "feed": "AFP",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "AFP",
+    "title": "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb252Qk01Z1JEOGZFbXZHRXZ6OF9WOHVQTndfaHJSTVFWU0JQVVRTYXpDNUlRSGR2Q2FZelBrQkdEeF9yS3p2Q0FOUDJraVJ0V1VqZTRwZFNmWEQ5NmlENmZHNmJfX1RIVm9MQnc1SzZkc3dQS1VJUjE2RmFMQUcxVmdzem9zbnpLaFhsT2l4YTVHQmhNR3AzU2U5OWVLeS1hSk8xa0J4YWRtdHRpZHRhQlc0SQ?oc=5",
+    "reportedAt": 1797033927000,
+    "assumeSaudi": false,
+    "firstSeen": 1797057043227
+   },
+   {
     "id": "f679dbb54c0c",
     "feed": "AFP",
     "cat": "wire",
@@ -3657,7 +3632,7 @@
     "outlet": "YTN",
     "title": "사우디 공습에 후티 보복 경고...이란은 가스난에 또 '셧다운'",
     "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LcWJGenUwcGQ5VDlBYV85NWQ0NjhCR2hGcDVTcVMzQmdDQnBwdU1tNVg3RV9XZWZya3FDeFcxRTZxMXkwc1FzY2RkbmxqaFcxM3FsdWdfODhOVzc0Q2tzd3F6TnQ4d3R1LWFseEJDQS1WSjMxVnc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XYVlISFBkeTYtc3h1d3d6ZmU2TmJidjJwTDM1UHMtd2hLU0RONnFWWE5fU2JsdWlVbmpkTEp2c0ludm1pYnd3aTFnTlVRY1JjbTVpU3J6RUd6RllGUTdabVU0cGhfYU1uYy0yWE9BSQ?oc=5",
     "reportedAt": 1797023700000,
     "assumeSaudi": false,
     "firstSeen": 1797024639676
