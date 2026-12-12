@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-12T00:40:30.570Z",
-  "lastAttemptAt": "2026-12-12T00:40:30.570Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-12T00:50:27.538Z",
+  "lastAttemptAt": "2026-12-12T00:50:27.538Z",
   "aiSummary": false,
   "summaryAt": null,
   "aiError": "실시간 요약 실패: GPT HTTP 401: {\n  \"error\": {\n    \"message\": \"Your API key has expired. Create a new API key to continue.\",\n    \"type\": \"invalid_request_error\",\n    \"c",
@@ -31,12 +31,12 @@
    {
     "name": "AFP",
     "ok": true,
-    "count": 21
+    "count": 20
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 117
+    "count": 114
    },
    {
     "name": "Saudi Gazette",
@@ -51,56 +51,27 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 37
+    "count": 38
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 65
+    "count": 64
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 정유시설 피격 및 인명피해 발생에 따른 신변 유의",
-    "date": "2026-11-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 자잔항, 젯다항 공격 관련 신변 유의",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -271,7 +242,7 @@
      "summary": "",
      "reportedAt": "2026-12-11T21:15:00.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LcWJGenUwcGQ5VDlBYV85NWQ0NjhCR2hGcDVTcVMzQmdDQnBwdU1tNVg3RV9XZWZya3FDeFcxRTZxMXkwc1FzY2RkbmxqaFcxM3FsdWdfODhOVzc0Q2tzd3F6TnQ4d3R1LWFseEJDQS1WSjMxVnc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XYVlISFBkeTYtc3h1d3d6ZmU2TmJidjJwTDM1UHMtd2hLU0RONnFWWE5fU2JsdWlVbmpkTEp2c0ludm1pYnd3aTFnTlVRY1JjbTVpU3J6RUd6RllGUTdabVU0cGhfYU1uYy0yWE9BSQ?oc=5"
     }
    ]
   },
@@ -3130,38 +3101,6 @@
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB4ZjhPNlc0ZFZlVjlWWVRIdm9UazVGZzNOYTdIbWdiYnFldGFJYXdzX1ZRbnZRS1lEZkZMcmgwS3BnQkdUQ1VuYWF3?oc=5"
     }
    ]
-  },
-  {
-   "id": "d8ff0c761aeb",
-   "articleIds": [
-    "96f56498a8e2"
-   ],
-   "type": "missile",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "목격자: 중심부 리야드로 향하는 미사일 포착",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-08T23:50:32.456Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Missile hits central Riyadh after Houthis threaten to attack tower, Reuters witness says",
-     "titleKo": "목격자: 중심부 리야드로 향하는 미사일 포착",
-     "summary": "리야드 중심에 미사일이 떨어졌다고 목격자가 보도했다고 전했어요.",
-     "reportedAt": "2026-12-09T00:41:01.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5"
-    }
-   ]
   }
  ],
  "timeline": [
@@ -4011,24 +3950,6 @@
    "reportedAt": "2026-12-09T01:02:19.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB4ZjhPNlc0ZFZlVjlWWVRIdm9UazVGZzNOYTdIbWdiYnFldGFJYXdzX1ZRbnZRS1lEZkZMcmgwS3BnQkdUQ1VuYWF3?oc=5"
-  },
-  {
-   "id": "96f56498a8e2",
-   "outlet": "Reuters",
-   "official": false,
-   "claim": false,
-   "type": "missile",
-   "sev": "high",
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "titleKo": "목격자: 중심부 리야드로 향하는 미사일 포착",
-   "title": "Missile hits central Riyadh after Houthis threaten to attack tower, Reuters witness says",
-   "summary": "리야드 중심에 미사일이 떨어졌다고 목격자가 보도했다고 전했어요.",
-   "reportedAt": "2026-12-09T00:41:01.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5"
   }
  ],
  "_cache": {
@@ -4098,7 +4019,7 @@
     "outlet": "YTN",
     "title": "사우디 공습에 후티 보복 경고...이란은 가스난에 또 '셧다운'",
     "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LcWJGenUwcGQ5VDlBYV85NWQ0NjhCR2hGcDVTcVMzQmdDQnBwdU1tNVg3RV9XZWZya3FDeFcxRTZxMXkwc1FzY2RkbmxqaFcxM3FsdWdfODhOVzc0Q2tzd3F6TnQ4d3R1LWFseEJDQS1WSjMxVnc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XYVlISFBkeTYtc3h1d3d6ZmU2TmJidjJwTDM1UHMtd2hLU0RONnFWWE5fU2JsdWlVbmpkTEp2c0ludm1pYnd3aTFnTlVRY1JjbTVpU3J6RUd6RllGUTdabVU0cGhfYU1uYy0yWE9BSQ?oc=5",
     "reportedAt": 1797023700000,
     "assumeSaudi": false,
     "firstSeen": 1797024639676
@@ -5586,20 +5507,6 @@
     "reportedAt": 1796778139000,
     "assumeSaudi": false,
     "firstSeen": 1796767248537
-   },
-   {
-    "id": "96f56498a8e2",
-    "feed": "Reuters",
-    "cat": "wire",
-    "official": false,
-    "lang": "en",
-    "outlet": "Reuters",
-    "title": "Missile hits central Riyadh after Houthis threaten to attack tower, Reuters witness says",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
-    "reportedAt": 1796776861000,
-    "assumeSaudi": false,
-    "firstSeen": 1796773832456
    }
   ],
   "summaries": {
@@ -5608,7 +5515,6 @@
    "9425131c9a02": "연합군은 남부를 향한 UAV를 요격했다고 발표했어요.",
    "46a5df733bea": "이 기사는 연합군이 리야드를 향한 순항미사일 2발을 요격·파괴했다고 보도합니다.",
    "c0fe4c023607": "연합군은 후티가 남부 사우디로 발사한 UAV 2대를 요격·파괴했다고 발표했어요.",
-   "96f56498a8e2": "리야드 중심에 미사일이 떨어졌다고 목격자가 보도했다고 전했어요.",
    "38e489c9f40e": "리야드에서 폭발이 발생했고 사우디가 후티 미사일을 요격했다고 보도했어요.",
    "f1c602854e68": "연합군이 리야드로 향한 탄도미사일 두 발을 요격했다고 발표했어요.",
    "f053f8d01542": "Al Jazeera는 킹덤타워 타격으로 피해가 발생했다고 보도했어요.",
@@ -5712,7 +5618,6 @@
    "46a5df733bea": "연합군, 리야드 향한 순항미사일 2발 요격·파괴",
    "c0fe4c023607": "연합군: 남부 향한 UAV 2대 요격·파괴",
    "9425131c9a02": "연합군: 남부 향한 무인기 요격 발표",
-   "96f56498a8e2": "목격자: 중심부 리야드로 향하는 미사일 포착",
    "f1c602854e68": "연합군: 리야드를 향한 발사체 2발 요격·파괴",
    "38e489c9f40e": "리야드 폭발, 사우디가 후티 미사일 요격",
    "04f833ca10d8": "후티, 경고 후 리야드 랜드마크 타격 보도",
