@@ -1,53 +1,47 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-12T03:40:30.487Z",
-  "lastAttemptAt": "2026-12-12T03:40:30.487Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-12T03:50:29.590Z",
+  "lastAttemptAt": "2026-12-12T03:50:29.590Z",
   "aiSummary": false,
   "summaryAt": null,
   "aiError": "실시간 요약 실패: GPT HTTP 401: {\n  \"error\": {\n    \"message\": \"Your API key has expired. Create a new API key to continue.\",\n    \"type\": \"invalid_request_error\",\n    \"c",
   "summaryKo": [
-   "최근 24시간 동안 사우디 안전 관련 소식 16건을 모았어요.",
+   "최근 24시간 동안 사우디 안전 관련 소식 17건을 모았어요.",
    "그중 담맘·자푸라·동부주 관련은 0건이에요.",
-   "확인 정도: 공식 확인 4건 · 여러 언론 1건 · 한 곳만 보도 11건 · 공격 주체 주장 0건",
+   "확인 정도: 공식 확인 5건 · 여러 언론 1건 · 한 곳만 보도 11건 · 공격 주체 주장 0건",
    "자세한 내용은 아래 카드를 눌러 원문으로 확인해요."
   ],
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 11
    },
    {
     "name": "Reuters",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 429"
+    "ok": true,
+    "count": 49
    },
    {
     "name": "AP",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 429"
+    "ok": true,
+    "count": 10
    },
    {
     "name": "AFP",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 20
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 50,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 110
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 32,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 53
    },
    {
     "name": "Asharq Al-Awsat",
@@ -57,8 +51,7 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 25,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 61
    },
    {
     "name": "외교부 여행경보",
@@ -72,9 +65,8 @@
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 63
    }
   ],
   "mofaLatest": [
@@ -111,6 +103,38 @@
   ]
  },
  "events": [
+  {
+   "id": "0c73611abcae",
+   "articleIds": [
+    "efdb5c9670c6"
+   ],
+   "type": "drone",
+   "sev": "high",
+   "status": "official",
+   "directive": null,
+   "title": "Coalition: Air Defense Intercepts, Destroys Two UAVs Launched by Terrorist Houthi Militia toward Riyadh Region, Western Saudi Arabia",
+   "titleAuto": false,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-12T03:50:29.590Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Coalition: Air Defense Intercepts, Destroys Two UAVs Launched by Terrorist Houthi Militia toward Riyadh Region, Western Saudi Arabia",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-12T03:43:34.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ObVdZcFYzVFJrNjVQU0U5NWxGRzJIazM4V0RXbnVHVkhTSTN1NTJjQzNsWWJEM3JuRmNYN3YzYzM3ckFIS2JmLXNn?oc=5"
+    }
+   ]
+  },
   {
    "id": "2b4c141adc67",
    "articleIds": [
@@ -208,49 +232,6 @@
    ]
   },
   {
-   "id": "b6f14b459763",
-   "articleIds": [
-    "e1bf3b0c42f4",
-    "bbcdf26c5df2"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "multi",
-   "directive": null,
-   "title": "사우디·후티 충돌 격화…빈살만, G20 참석 취소",
-   "titleAuto": false,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-11T18:20:34.914Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "연합뉴스",
-     "cat": "kr",
-     "title": "사우디·후티 충돌 격화…빈살만, G20 참석 취소",
-     "titleKo": null,
-     "summary": "",
-     "reportedAt": "2026-12-11T18:12:28.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83cExvQ01UU3Rlb2psRzZQdFRuNU5hQk91ZzZwZkFrYlVhV1V2UzlidGhvRkNpaVEzQktnZTJjZlA1ZDd1ZkhWYWlwMnByUE5Qb2hfeDZtSTNYUmfSAWBBVV95cUxNOWZQenJ4MGlHb2xNTEtGa1czQmZvMV9xU2tqbXpOMmtzWjI1amxaX05UN29zRGgxdi1YRWg3NDJSNzd6RnV1QlNvYlpGQl90Ty1KWEZZWjcxWHJVQTlJZUE?oc=5"
-    },
-    {
-     "outlet": "MBC",
-     "cat": "kr",
-     "title": "사우디·후티 충돌 격화‥빈살만, G20 참석 취소",
-     "titleKo": null,
-     "summary": "",
-     "reportedAt": "2026-12-11T22:14:45.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hbGUyYUFrdE9IdDRqTDFldEZlZVNEbVhNSzNqVGpPSzM5SFJRdUJhaTdJbXBTTlRNVWxZVmp4QklDdDRmSjg5bEFQNkZDeXJvVk1TWGtMS1FfOHNLRGNpMlFnSGZPVzVabUZJRVBTUDV3X1pyMjk5WnNVSdIBe0FVX3lxTE5yX2l2eUx1bnN5X1ZHQy1KTW9STjVkaURsUHp4c19aRG5JZDRRQV9vT2UwNWg2UTRkeEt5TDZpV19paG82ZGZndEhDSHdRZC1Sb2dNTmc2eGlYSDB2dlllMWZQSVRaQ2p3MnVlR0NRNk5POXpWNVJLS2JXQQ?oc=5"
-    }
-   ]
-  },
-  {
    "id": "ee440b336ce5",
    "articleIds": [
     "a6ba20bf2f03"
@@ -343,7 +324,50 @@
      "summary": "",
      "reportedAt": "2026-12-11T21:15:00.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XYVlISFBkeTYtc3h1d3d6ZmU2TmJidjJwTDM1UHMtd2hLU0RONnFWWE5fU2JsdWlVbmpkTEp2c0ludm1pYnd3aTFnTlVRY1JjbTVpU3J6RUd6RllGUTdabVU0cGhfYU1uYy0yWE9BSQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LcWJGenUwcGQ5VDlBYV85NWQ0NjhCR2hGcDVTcVMzQmdDQnBwdU1tNVg3RV9XZWZya3FDeFcxRTZxMXkwc1FzY2RkbmxqaFcxM3FsdWdfODhOVzc0Q2tzd3F6TnQ4d3R1LWFseEJDQS1WSjMxVnc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "b6f14b459763",
+   "articleIds": [
+    "e1bf3b0c42f4",
+    "bbcdf26c5df2"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "multi",
+   "directive": null,
+   "title": "사우디·후티 충돌 격화…빈살만, G20 참석 취소",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-11T18:20:34.914Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "cat": "kr",
+     "title": "사우디·후티 충돌 격화…빈살만, G20 참석 취소",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-11T18:12:28.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83cExvQ01UU3Rlb2psRzZQdFRuNU5hQk91ZzZwZkFrYlVhV1V2UzlidGhvRkNpaVEzQktnZTJjZlA1ZDd1ZkhWYWlwMnByUE5Qb2hfeDZtSTNYUmfSAWBBVV95cUxNOWZQenJ4MGlHb2xNTEtGa1czQmZvMV9xU2tqbXpOMmtzWjI1amxaX05UN29zRGgxdi1YRWg3NDJSNzd6RnV1QlNvYlpGQl90Ty1KWEZZWjcxWHJVQTlJZUE?oc=5"
+    },
+    {
+     "outlet": "MBC",
+     "cat": "kr",
+     "title": "사우디·후티 충돌 격화‥빈살만, G20 참석 취소",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-11T19:57:25.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kRmlOWmUzYWplYkFhRUNMTmtmcnNURFFBOGdtQzVfZmVYUHc0M3pWQmFTOHdkbmlpMld3X0k5Z0pwNEV0YmxxWmN5Yk9KWHE2aTRjVmdIZzZhYmlvWUZzSE1ELWVPbVFQYlFnZ3Q4SkE2RW9CMkHSAXZBVV95cUxQaEt6QVZFdFA5QjRjWk8wSFBFYzl1cVQ4UFBzMkRneHZEalBhVTFpZE9WalNfcnhWaDZLOGpkQ2wtNjlmNnNraDlOc3pqazA2M1g2aEMzeWxqNk1aSEZOaW82cmJ6M3M3ek1kWVpielQzWVlJcTd3?oc=5"
     }
    ]
   },
@@ -2971,6 +2995,24 @@
  ],
  "timeline": [
   {
+   "id": "efdb5c9670c6",
+   "outlet": "SPA (사우디 국영통신)",
+   "official": true,
+   "claim": false,
+   "type": "drone",
+   "sev": "high",
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "titleKo": null,
+   "title": "Coalition: Air Defense Intercepts, Destroys Two UAVs Launched by Terrorist Houthi Militia toward Riyadh Region, Western Saudi Arabia",
+   "summary": "",
+   "reportedAt": "2026-12-12T03:43:34.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ObVdZcFYzVFJrNjVQU0U5NWxGRzJIazM4V0RXbnVHVkhTSTN1NTJjQzNsWWJEM3JuRmNYN3YzYzM3ckFIS2JmLXNn?oc=5"
+  },
+  {
    "id": "c768ba8a8d1b",
    "outlet": "Al Jazeera",
    "official": false,
@@ -3731,6 +3773,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "efdb5c9670c6",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "Coalition: Air Defense Intercepts, Destroys Two UAVs Launched by Terrorist Houthi Militia toward Riyadh Region, Western Saudi Arabia",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ObVdZcFYzVFJrNjVQU0U5NWxGRzJIazM4V0RXbnVHVkhTSTN1NTJjQzNsWWJEM3JuRmNYN3YzYzM3ckFIS2JmLXNn?oc=5",
+    "reportedAt": 1797047014000,
+    "assumeSaudi": false,
+    "firstSeen": 1797047429590
+   },
+   {
     "id": "49ccce78379c",
     "feed": "Arab News",
     "cat": "local",
@@ -3773,20 +3829,6 @@
     "firstSeen": 1797034829938
    },
    {
-    "id": "bbcdf26c5df2",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "MBC",
-    "title": "사우디·후티 충돌 격화‥빈살만, G20 참석 취소",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hbGUyYUFrdE9IdDRqTDFldEZlZVNEbVhNSzNqVGpPSzM5SFJRdUJhaTdJbXBTTlRNVWxZVmp4QklDdDRmSjg5bEFQNkZDeXJvVk1TWGtMS1FfOHNLRGNpMlFnSGZPVzVabUZJRVBTUDV3X1pyMjk5WnNVSdIBe0FVX3lxTE5yX2l2eUx1bnN5X1ZHQy1KTW9STjVkaURsUHp4c19aRG5JZDRRQV9vT2UwNWg2UTRkeEt5TDZpV19paG82ZGZndEhDSHdRZC1Sb2dNTmc2eGlYSDB2dlllMWZQSVRaQ2p3MnVlR0NRNk5POXpWNVJLS2JXQQ?oc=5",
-    "reportedAt": 1797027285000,
-    "assumeSaudi": false,
-    "firstSeen": 1797022847864
-   },
-   {
     "id": "a6ba20bf2f03",
     "feed": "Reuters",
     "cat": "wire",
@@ -3823,10 +3865,24 @@
     "outlet": "YTN",
     "title": "사우디 공습에 후티 보복 경고...이란은 가스난에 또 '셧다운'",
     "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XYVlISFBkeTYtc3h1d3d6ZmU2TmJidjJwTDM1UHMtd2hLU0RONnFWWE5fU2JsdWlVbmpkTEp2c0ludm1pYnd3aTFnTlVRY1JjbTVpU3J6RUd6RllGUTdabVU0cGhfYU1uYy0yWE9BSQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LcWJGenUwcGQ5VDlBYV85NWQ0NjhCR2hGcDVTcVMzQmdDQnBwdU1tNVg3RV9XZWZya3FDeFcxRTZxMXkwc1FzY2RkbmxqaFcxM3FsdWdfODhOVzc0Q2tzd3F6TnQ4d3R1LWFseEJDQS1WSjMxVnc?oc=5",
     "reportedAt": 1797023700000,
     "assumeSaudi": false,
     "firstSeen": 1797024639676
+   },
+   {
+    "id": "bbcdf26c5df2",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "MBC",
+    "title": "사우디·후티 충돌 격화‥빈살만, G20 참석 취소",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kRmlOWmUzYWplYkFhRUNMTmtmcnNURFFBOGdtQzVfZmVYUHc0M3pWQmFTOHdkbmlpMld3X0k5Z0pwNEV0YmxxWmN5Yk9KWHE2aTRjVmdIZzZhYmlvWUZzSE1ELWVPbVFQYlFnZ3Q4SkE2RW9CMkHSAXZBVV95cUxQaEt6QVZFdFA5QjRjWk8wSFBFYzl1cVQ4UFBzMkRneHZEalBhVTFpZE9WalNfcnhWaDZLOGpkQ2wtNjlmNnNraDlOc3pqazA2M1g2aEMzeWxqNk1aSEZOaW82cmJ6M3M3ek1kWVpielQzWVlJcTd3?oc=5",
+    "reportedAt": 1797019045000,
+    "assumeSaudi": false,
+    "firstSeen": 1797022847864
    },
    {
     "id": "84f2838dc094",
