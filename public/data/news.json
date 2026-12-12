@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-12T23:20:29.503Z",
-  "lastAttemptAt": "2026-12-12T23:20:29.503Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-12T23:30:39.586Z",
+  "lastAttemptAt": "2026-12-12T23:30:39.586Z",
   "aiSummary": false,
   "summaryAt": null,
   "aiError": "실시간 요약 실패: GPT HTTP 401: {\n  \"error\": {\n    \"message\": \"Your API key has expired. Create a new API key to continue.\",\n    \"type\": \"invalid_request_error\",\n    \"c",
@@ -15,33 +15,39 @@
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": true,
-    "count": 4
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Reuters",
-    "ok": true,
-    "count": 47
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AP",
-    "ok": true,
-    "count": 10
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AFP",
-    "ok": true,
-    "count": 11
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 88
+    "count": 50,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 32
+    "count": 25,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Asharq Al-Awsat",
@@ -51,7 +57,8 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 32
+    "count": 25,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "외교부 여행경보",
@@ -65,8 +72,9 @@
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": true,
-    "count": 53
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    }
   ],
   "mofaLatest": [
@@ -1835,38 +1843,6 @@
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWVFRicUZGZm9Sdk1RVEZybW4zVlc4ZXV1UkdzTDFVa2Z2ZzdYLV9Ra1NITjR1REVLRFo3WmtpdVd3MS04X2hQRm9CNA?oc=5"
     }
    ]
-  },
-  {
-   "id": "5e180e515549",
-   "articleIds": [
-    "221b0fc36b4c"
-   ],
-   "type": "missile",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "리야드 '킹덤타워'에 뚫린 큰 구멍...후티 미사일 공격에 13명 부상 [자막뉴스]",
-   "titleAuto": false,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-10T00:10:39.034Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "YTN",
-     "cat": "kr",
-     "title": "리야드 '킹덤타워'에 뚫린 큰 구멍...후티 미사일 공격에 13명 부상 [자막뉴스]",
-     "titleKo": null,
-     "summary": "(요약 이미 있음)",
-     "reportedAt": "2026-12-09T23:22:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5halYzM3pIdGxuellXbDRWaVh4VGRFWEtfOGJpWXE2VnNMZENpUXdxMm83aWtFbGQyVnpycWRnLTJFZWozbWdnM0UzY3lrOVlfdEt2b21vejcxOGZKZXFGWXExQzhGN0x4TTBoLXhqT0dTNEVpa2c?oc=5"
-    }
-   ]
   }
  ],
  "timeline": [
@@ -3227,20 +3203,6 @@
     "reportedAt": 1796859091000,
     "assumeSaudi": false,
     "firstSeen": 1796838631216
-   },
-   {
-    "id": "221b0fc36b4c",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "YTN",
-    "title": "리야드 '킹덤타워'에 뚫린 큰 구멍...후티 미사일 공격에 13명 부상 [자막뉴스]",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5halYzM3pIdGxuellXbDRWaVh4VGRFWEtfOGJpWXE2VnNMZENpUXdxMm83aWtFbGQyVnpycWRnLTJFZWozbWdnM0UzY3lrOVlfdEt2b21vejcxOGZKZXFGWXExQzhGN0x4TTBoLXhqT0dTNEVpa2c?oc=5",
-    "reportedAt": 1796858520000,
-    "assumeSaudi": false,
-    "firstSeen": 1796861439034
    }
   ],
   "summaries": {
@@ -3251,7 +3213,6 @@
    "e93da79e523a": "(요약 이미 있음)",
    "906b2b53d00a": "후티가 랜드마크를 연속 타격했다고 전했어요.",
    "27ead4143652": "(요약 이미 있음)",
-   "221b0fc36b4c": "(요약 이미 있음)",
    "35e3c10038cf": "(요약 이미 있음)",
    "996335313e11": "(요약 이미 있음)",
    "dba27fb89195": "(요약 이미 있음)",
@@ -3289,7 +3250,6 @@
    "906b2b53d00a": "후티가 일주일 새 세 번째 랜드마크를 타격했다고 보도",
    "140b9d3dd659": "로이터 업데이트: 사우디 공격 관련 소식",
    "27ead4143652": "후티 미사일이 민간 인프라에 피해를 줬다고 분석",
-   "221b0fc36b4c": "킹덤타워 외벽에 큰 구멍…후티 미사일에 13명 부상",
    "69cd7df042d1": "후티 주장: 사우디 공습 68회로 16명 사망·95명 부상",
    "35e3c10038cf": "사우디-후티 간 공습과 보복 공습 격화",
    "996335313e11": "사우디와 후티 간 공중전 격화",
