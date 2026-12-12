@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-12T15:20:28.073Z",
-  "lastAttemptAt": "2026-12-12T15:20:28.073Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-12T15:30:40.259Z",
+  "lastAttemptAt": "2026-12-12T15:30:40.259Z",
   "aiSummary": false,
   "summaryAt": null,
   "aiError": "실시간 요약 실패: GPT HTTP 401: {\n  \"error\": {\n    \"message\": \"Your API key has expired. Create a new API key to continue.\",\n    \"type\": \"invalid_request_error\",\n    \"c",
@@ -21,12 +21,12 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 23
+    "count": 25
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 12
+    "count": 11
    },
    {
     "name": "AFP",
@@ -36,12 +36,13 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 88
+    "count": 86
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 32
+    "count": 31,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Asharq Al-Awsat",
@@ -55,52 +56,23 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 54
+    "count": 55
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 정유시설 피격 및 인명피해 발생에 따른 신변 유의",
-    "date": "2026-11-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 자잔항, 젯다항 공격 관련 신변 유의",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -421,7 +393,7 @@
      "summary": "",
      "reportedAt": "2026-12-11T21:15:00.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LcWJGenUwcGQ5VDlBYV85NWQ0NjhCR2hGcDVTcVMzQmdDQnBwdU1tNVg3RV9XZWZya3FDeFcxRTZxMXkwc1FzY2RkbmxqaFcxM3FsdWdfODhOVzc0Q2tzd3F6TnQ4d3R1LWFseEJDQS1WSjMxVnc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uQXlaVlNzODlZWXdLQ0N4LTA2bVpfaTh3czhoOXIwNTBOUkx1TWtSbzFrUHNiWDdwSU9zR3JwMXF0QklDYm9nSHZSOG5zSU1IY05OQnlaZ0VHcHhwNGc?oc=5"
     }
    ]
   },
@@ -2094,17 +2066,16 @@
    ]
   },
   {
-   "id": "4815a4ee6f9f",
+   "id": "673df0f07f8e",
    "articleIds": [
-    "db814b235da7",
     "0a98c704794c",
     "bfe84ae2128c"
    ],
    "type": "security",
    "sev": "mid",
-   "status": "official",
+   "status": "multi",
    "directive": null,
-   "title": "리야드 부지사, 표적 타워 시찰 보도",
+   "title": "리야드 부지사, 후티 타격받은 타워 시찰 - Arab News",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -2112,19 +2083,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-09T15:31:38.993Z",
+   "collectedAt": "2026-12-09T16:10:33.972Z",
    "aiNote": null,
    "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Riyadh Deputy Governor Inspects Towers Targeted by Terrorist Houthi Militia",
-     "titleKo": "리야드 부지사, 표적 타워 시찰 보도",
-     "summary": "사우디 국영통신도 리야드 부지사의 시찰을 전했어요.",
-     "reportedAt": "2026-12-09T15:24:41.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54WF9yakp0c1JndHAtN0NmcHVhRy0zT1JSR2dmWk1FQjV5Z3Z5eEdyOTMzRnlMMkFyZXoyYmZwZmItWDNmVXhDU1Jn?oc=5"
-    },
     {
      "outlet": "Arab News",
      "cat": "local",
@@ -2304,38 +2265,6 @@
      "reportedAt": "2026-12-09T16:05:18.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM0VZMFVYR2g1dFItZ0ktTTdRVzNidDFmOG1uS1dRdVZuSzZSdUE0a1pPZVowNGJTbWJ3enpxbVNWbjd4eUppTllrOE1WWmJZY053QXNobnpaMDBQZGVGZHM5T21CMDVrcnRSRG1HZW1QTGhFZTdrYW4wdDFoUld4RlJFdF9HUW9uNXZRdXVsMHdSVXBSN3lLdVFaSGV4SUhmLVd0aUIzeWt0cTQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "cf25d302035d",
-   "articleIds": [
-    "3b64433b1f88"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "킹덤타워 손상, 후티 공격으로 13명 부상 - 로이터",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-09T14:30:39.046Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark",
-     "titleKo": "킹덤타워 손상, 후티 공격으로 13명 부상 - 로이터",
-     "summary": "로이터는 킹덤타워가 피해를 입고 13명이 다쳤다고 보도했어요.",
-     "reportedAt": "2026-12-09T15:24:41.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5"
     }
    ]
   }
@@ -2917,42 +2846,6 @@
    "reportedAt": "2026-12-09T15:57:45.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBOaTBFVWxzVFdadlF0TFBpTEY2UTRVeGU4R0dISmNjRERQZzJ0bGt5dVNWM0VwMFJqeTlZaVpGdlZKLUQ5OUlwSTVR?oc=5"
-  },
-  {
-   "id": "db814b235da7",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "titleKo": "리야드 부지사, 표적 타워 시찰 보도",
-   "title": "Riyadh Deputy Governor Inspects Towers Targeted by Terrorist Houthi Militia",
-   "summary": "사우디 국영통신도 리야드 부지사의 시찰을 전했어요.",
-   "reportedAt": "2026-12-09T15:24:41.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54WF9yakp0c1JndHAtN0NmcHVhRy0zT1JSR2dmWk1FQjV5Z3Z5eEdyOTMzRnlMMkFyZXoyYmZwZmItWDNmVXhDU1Jn?oc=5"
-  },
-  {
-   "id": "3b64433b1f88",
-   "outlet": "Reuters",
-   "official": false,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "titleKo": "킹덤타워 손상, 후티 공격으로 13명 부상 - 로이터",
-   "title": "Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark",
-   "summary": "로이터는 킹덤타워가 피해를 입고 13명이 다쳤다고 보도했어요.",
-   "reportedAt": "2026-12-09T15:24:41.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5"
   }
  ],
  "_cache": {
@@ -3120,7 +3013,7 @@
     "outlet": "YTN",
     "title": "사우디 공습에 후티 보복 경고...이란은 가스난에 또 '셧다운'",
     "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LcWJGenUwcGQ5VDlBYV85NWQ0NjhCR2hGcDVTcVMzQmdDQnBwdU1tNVg3RV9XZWZya3FDeFcxRTZxMXkwc1FzY2RkbmxqaFcxM3FsdWdfODhOVzc0Q2tzd3F6TnQ4d3R1LWFseEJDQS1WSjMxVnc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uQXlaVlNzODlZWXdLQ0N4LTA2bVpfaTh3czhoOXIwNTBOUkx1TWtSbzFrUHNiWDdwSU9zR3JwMXF0QklDYm9nSHZSOG5zSU1IY05OQnlaZ0VHcHhwNGc?oc=5",
     "reportedAt": 1797023700000,
     "assumeSaudi": false,
     "firstSeen": 1797024639676
@@ -4062,34 +3955,6 @@
     "reportedAt": 1796831865000,
     "assumeSaudi": false,
     "firstSeen": 1796832633972
-   },
-   {
-    "id": "db814b235da7",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "Riyadh Deputy Governor Inspects Towers Targeted by Terrorist Houthi Militia",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54WF9yakp0c1JndHAtN0NmcHVhRy0zT1JSR2dmWk1FQjV5Z3Z5eEdyOTMzRnlMMkFyZXoyYmZwZmItWDNmVXhDU1Jn?oc=5",
-    "reportedAt": 1796829881000,
-    "assumeSaudi": false,
-    "firstSeen": 1796830298993
-   },
-   {
-    "id": "3b64433b1f88",
-    "feed": "Reuters",
-    "cat": "wire",
-    "official": false,
-    "lang": "en",
-    "outlet": "Reuters",
-    "title": "Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
-    "reportedAt": 1796829881000,
-    "assumeSaudi": false,
-    "firstSeen": 1796826639046
    }
   ],
   "summaries": {
@@ -4102,8 +3967,6 @@
    "0b370cfc522b": "AP는 예멘 후티가 사우디 수도의 고층 빌딩을 타격했다고 보도했어요.",
    "0a98c704794c": "Arab News는 리야드 부지사가 타격된 타워를 시찰했다고 보도했어요.",
    "01419b4da46b": "아랍 의회가 후티의 공격을 규탄했다고 보도했어요.",
-   "3b64433b1f88": "로이터는 킹덤타워가 피해를 입고 13명이 다쳤다고 보도했어요.",
-   "db814b235da7": "사우디 국영통신도 리야드 부지사의 시찰을 전했어요.",
    "dd49f09e44fc": "시리아가 후티 공격을 규탄했다고 보도했어요.",
    "5d7d5a2ec1a5": "Al Jazeera는 연합군과 예멘 정부가 후티를 공격했다고 보도했어요.",
    "e93da79e523a": "(요약 이미 있음)",
@@ -4163,9 +4026,7 @@
    "ac8cbe35e48f": "민방위: 후티 탄환이 리야드 타워를 명중해 13명 부상",
    "3e1c6e712da8": "후티, 리야드 초고층 건물 공격 보도",
    "6719264cb14c": "후티 공격 소식에 대부분 걸프 시장 하락 - 로이터",
-   "3b64433b1f88": "킹덤타워 손상, 후티 공격으로 13명 부상 - 로이터",
    "0b370cfc522b": "예멘 후티, 리야드 두 번째 초고층 빌딩 타격 - AP",
-   "db814b235da7": "리야드 부지사, 표적 타워 시찰 보도",
    "0a98c704794c": "리야드 부지사, 후티 타격받은 타워 시찰 - Arab News",
    "01419b4da46b": "아랍 의회, 후티의 테러 공격 규탄",
    "81aa0ed36550": "사우디 관리, 킹덤타워 피해 점검",
