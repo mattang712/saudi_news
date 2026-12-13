@@ -1,15 +1,15 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-13T14:10:29.068Z",
-  "lastAttemptAt": "2026-12-13T14:10:29.068Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-13T14:20:31.104Z",
+  "lastAttemptAt": "2026-12-13T14:20:31.104Z",
   "aiSummary": false,
   "summaryAt": null,
   "aiError": "실시간 요약 실패: GPT HTTP 401: {\n  \"error\": {\n    \"message\": \"Your API key has expired. Create a new API key to continue.\",\n    \"type\": \"invalid_request_error\",\n    \"c",
   "summaryKo": [
    "최근 24시간 동안 사우디 안전 관련 소식 14건을 모았어요.",
    "그중 담맘·자푸라·동부주 관련은 0건이에요.",
-   "확인 정도: 공식 확인 3건 · 여러 언론 0건 · 한 곳만 보도 9건 · 공격 주체 주장 2건",
+   "확인 정도: 공식 확인 3건 · 여러 언론 0건 · 한 곳만 보도 8건 · 공격 주체 주장 3건",
    "자세한 내용은 아래 카드를 눌러 원문으로 확인해요."
   ],
   "sources": [
@@ -21,7 +21,7 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 19
+    "count": 18
    },
    {
     "name": "AP",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 100
+    "count": 103
    },
    {
     "name": "Saudi Gazette",
@@ -51,56 +51,27 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 28
+    "count": 30
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 55
+    "count": 57
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 정유시설 피격 및 인명피해 발생에 따른 신변 유의",
-    "date": "2026-11-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 자잔항, 젯다항 공격 관련 신변 유의",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -110,7 +81,7 @@
    ],
    "type": "drone",
    "sev": "high",
-   "status": "single",
+   "status": "claim",
    "directive": null,
    "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
    "titleAuto": false,
@@ -129,9 +100,9 @@
      "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
      "titleKo": null,
      "summary": "",
-     "reportedAt": "2026-12-13T13:55:24.000Z",
+     "reportedAt": "2026-12-13T13:54:56.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSGRiVkZjR09sb1lOYzZyNzVYM1lnSWU0ZnY0MVJLQ1l3bXlxaE53b3V6Nm5XT2lxM2F4emFtWFh4cmFWek1OODkxVGN1UWlZSXZvclpxZFZhM2FVdkFlaXNUMXZMQkRTV2hFZWZhLWI1WkxNTEFNMFNWYkc1dlctdTRWWG9UMEg4VnRjaVF1YkpNWU9XNGFRaDkydmRzSHBELVZFUzV3TlRpRjlyR0NkMWdR0gG3AUFVX3lxTFBFM0Zmcmg5V19DYmpJcVNtWFdycUR0QUE4TmJSLVliVTh0eTJPVkVKazJ4SnRYaVpGSjhrV0t0Ymc5d2swNXFyQ3Z5X1dtLWpHZ3pMMDMtUDVTVFVWNm1CVjBuMnA5ZXZBSkdjLVdlSmpMalM5ZmxPb1AtOWhGdjlIQlpfOG45NjNLQVdXaENZUkxVUDdCbjUtcURzVUVwc21WWk1JdFBPUWZIRGxGZWh1YTc5M1dMNA?oc=5"
+     "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss"
     }
    ]
   },
@@ -1564,7 +1535,7 @@
    "id": "8f07619f22f4",
    "outlet": "Al Jazeera",
    "official": false,
-   "claim": false,
+   "claim": true,
    "type": "drone",
    "sev": "high",
    "regions": [
@@ -1574,9 +1545,9 @@
    "titleKo": null,
    "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
    "summary": "",
-   "reportedAt": "2026-12-13T13:55:24.000Z",
+   "reportedAt": "2026-12-13T13:54:56.000Z",
    "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSGRiVkZjR09sb1lOYzZyNzVYM1lnSWU0ZnY0MVJLQ1l3bXlxaE53b3V6Nm5XT2lxM2F4emFtWFh4cmFWek1OODkxVGN1UWlZSXZvclpxZFZhM2FVdkFlaXNUMXZMQkRTV2hFZWZhLWI1WkxNTEFNMFNWYkc1dlctdTRWWG9UMEg4VnRjaVF1YkpNWU9XNGFRaDkydmRzSHBELVZFUzV3TlRpRjlyR0NkMWdR0gG3AUFVX3lxTFBFM0Zmcmg5V19DYmpJcVNtWFdycUR0QUE4TmJSLVliVTh0eTJPVkVKazJ4SnRYaVpGSjhrV0t0Ymc5d2swNXFyQ3Z5X1dtLWpHZ3pMMDMtUDVTVFVWNm1CVjBuMnA5ZXZBSkdjLVdlSmpMalM5ZmxPb1AtOWhGdjlIQlpfOG45NjNLQVdXaENZUkxVUDdCbjUtcURzVUVwc21WWk1JdFBPUWZIRGxGZWh1YTc5M1dMNA?oc=5"
+   "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss"
   },
   {
    "id": "8f6d7f1302b2",
@@ -2058,9 +2029,9 @@
     "lang": "en",
     "outlet": "Al Jazeera",
     "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSGRiVkZjR09sb1lOYzZyNzVYM1lnSWU0ZnY0MVJLQ1l3bXlxaE53b3V6Nm5XT2lxM2F4emFtWFh4cmFWek1OODkxVGN1UWlZSXZvclpxZFZhM2FVdkFlaXNUMXZMQkRTV2hFZWZhLWI1WkxNTEFNMFNWYkc1dlctdTRWWG9UMEg4VnRjaVF1YkpNWU9XNGFRaDkydmRzSHBELVZFUzV3TlRpRjlyR0NkMWdR0gG3AUFVX3lxTFBFM0Zmcmg5V19DYmpJcVNtWFdycUR0QUE4TmJSLVliVTh0eTJPVkVKazJ4SnRYaVpGSjhrV0t0Ymc5d2swNXFyQ3Z5X1dtLWpHZ3pMMDMtUDVTVFVWNm1CVjBuMnA5ZXZBSkdjLVdlSmpMalM5ZmxPb1AtOWhGdjlIQlpfOG45NjNLQVdXaENZUkxVUDdCbjUtcURzVUVwc21WWk1JdFBPUWZIRGxGZWh1YTc5M1dMNA?oc=5",
-    "reportedAt": 1797170124000,
+    "snippet": "Yemen&#039;s armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
+    "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
+    "reportedAt": 1797170096000,
     "assumeSaudi": false,
     "firstSeen": 1797170446601
    },
