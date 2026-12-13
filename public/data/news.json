@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-13T11:50:26.959Z",
-  "lastAttemptAt": "2026-12-13T11:50:26.959Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-13T12:00:49.189Z",
+  "lastAttemptAt": "2026-12-13T12:00:49.189Z",
   "aiSummary": false,
   "summaryAt": null,
   "aiError": "실시간 요약 실패: GPT HTTP 401: {\n  \"error\": {\n    \"message\": \"Your API key has expired. Create a new API key to continue.\",\n    \"type\": \"invalid_request_error\",\n    \"c",
@@ -21,22 +21,23 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 24
+    "count": 23
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 8
+    "count": 8,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 23
+    "count": 24
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 92
+    "count": 94
    },
    {
     "name": "Saudi Gazette",
@@ -46,7 +47,7 @@
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 132
+    "count": 133
    },
    {
     "name": "Al Jazeera",
@@ -55,52 +56,23 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 49
+    "count": 48
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 정유시설 피격 및 인명피해 발생에 따른 신변 유의",
-    "date": "2026-11-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 자잔항, 젯다항 공격 관련 신변 유의",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -1493,38 +1465,6 @@
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVUpqdC1UV3hwUk1Nd0NvN0g3WldEQjg0U2N1VHdXZUhaUGxCZ3FqT3VDWm0tVmdYYnlNRVZ1Y0M1eWZXWGRJWmxPRXpXakJfOXp1YVJWZUptWlB0WGVrc1hHTFV2enZmSkxtcnczandGaksyREtfU2o0VXpqdldST0FGRU5qNTRvV3dwcVJfYnkzTE91NDEtdGYwSllOZw?oc=5"
     }
    ]
-  },
-  {
-   "id": "86993dda95ab",
-   "articleIds": [
-    "9b33ee0d6f94"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "[포토뉴스]후티, ‘사우디 랜드마크’ 킹덤타워 공격…13명 부상",
-   "titleAuto": false,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-10T12:00:45.907Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "경향신문",
-     "cat": "kr",
-     "title": "[포토뉴스]후티, ‘사우디 랜드마크’ 킹덤타워 공격…13명 부상",
-     "titleKo": null,
-     "summary": "후티 공격으로 킹덤타워에서 13명이 다쳤다고 사진기사로 전했어요.",
-     "reportedAt": "2026-12-10T11:51:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TVkNnY21zM1FkRHp0bWJ4VzVzWWV3MmtSNkg4VzRJZFl6RmdYckdnZVlmeHpOSlRBUC1qbk9TVC02ZE9VMVVfUmtUSXNHVEVQNWRYZFNqUndTUQ?oc=5"
-    }
-   ]
   }
  ],
  "timeline": [
@@ -2681,20 +2621,6 @@
     "reportedAt": 1796918450000,
     "assumeSaudi": false,
     "firstSeen": 1796918452048
-   },
-   {
-    "id": "9b33ee0d6f94",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "경향신문",
-    "title": "[포토뉴스]후티, ‘사우디 랜드마크’ 킹덤타워 공격…13명 부상",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TVkNnY21zM1FkRHp0bWJ4VzVzWWV3MmtSNkg4VzRJZFl6RmdYckdnZVlmeHpOSlRBUC1qbk9TVC02ZE9VMVVfUmtUSXNHVEVQNWRYZFNqUndTUQ?oc=5",
-    "reportedAt": 1796903460000,
-    "assumeSaudi": false,
-    "firstSeen": 1796904045907
    }
   ],
   "summaries": {
@@ -2702,7 +2628,6 @@
    "ed1ad11e78e9": "(요약 없음)",
    "f1c602854e68": "연합군이 리야드로 향한 탄도미사일 두 발을 요격했다고 발표했어요.",
    "b003e4da3cc9": "후티가 사우디의 랜드마크들을 계속 공격하고 있다고 보도했어요.",
-   "9b33ee0d6f94": "후티 공격으로 킹덤타워에서 13명이 다쳤다고 사진기사로 전했어요.",
    "1ba21bf29630": "후티가 공격한 킹덤타워 관련 보도를 전했어요.",
    "1b96206ea02e": "후티의 반복 공격으로 리야드에 긴장이 높아졌다고 전했어요.",
    "0a2e4e9e297b": "알왈리드 왕자가 후티 공격을 조롱하는 발언을 했다고 전했어요.",
@@ -2722,7 +2647,6 @@
    "ed1ad11e78e9": "(원제 한글 제목 없음)",
    "f1c602854e68": "연합군: 리야드를 향한 발사체 2발 요격·파괴",
    "b003e4da3cc9": "후티, 사우디 마천루 계속 타격",
-   "9b33ee0d6f94": "후티, 킹덤타워 공격으로 13명 부상(포토뉴스)",
    "0a2e4e9e297b": "알왈리드 왕자, 후티 공격 조롱 발언",
    "1b96206ea02e": "후티의 반복 공격으로 리야드 긴장 고조",
    "1ba21bf29630": "후티가 공격한 사우디 킹덤타워 보도",
