@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-13T23:30:41.176Z",
-  "lastAttemptAt": "2026-12-13T23:30:41.176Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-13T23:40:35.747Z",
+  "lastAttemptAt": "2026-12-13T23:40:35.747Z",
   "aiSummary": false,
   "summaryAt": null,
   "aiError": "실시간 요약 실패: GPT HTTP 404: {\n    \"error\": {\n        \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/depre",
@@ -15,39 +15,33 @@
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 15
    },
    {
     "name": "Reuters",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 429"
+    "ok": true,
+    "count": 20
    },
    {
     "name": "AP",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 8
    },
    {
     "name": "AFP",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 16
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 50,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 96
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 23,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 32
    },
    {
     "name": "Asharq Al-Awsat",
@@ -57,29 +51,56 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 25,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 36
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 86
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 정유시설 피격 및 인명피해 발생에 따른 신변 유의",
+    "date": "2026-11-27",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "후티 반군의 자잔항, 젯다항 공격 관련 신변 유의",
+    "date": "2026-11-26",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
+    "date": "2026-11-26",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
   {
@@ -1569,38 +1590,6 @@
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE02c0dxdVpRajFmSlJFMlVuRG53Qk9yY0Rucll2WG9NOVljZ2VtSHhNLV9VdzhMNDZrcFdMZ1Vya1hLem5meTVJREd3?oc=5"
     }
    ]
-  },
-  {
-   "id": "0144fbccce00",
-   "articleIds": [
-    "b7a140711f8c"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "사우디 연합군, 후티군 훈련소와 군사기지 폭격 ·완파 발표",
-   "titleAuto": false,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-10T23:40:32.100Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "뉴시스",
-     "cat": "kr",
-     "title": "사우디 연합군, 후티군 훈련소와 군사기지 폭격 ·완파 발표",
-     "titleKo": null,
-     "summary": "사우디 연합군이 후티 훈련소와 군사기지를 폭격·완파했다고 발표했다고 보도했어요.",
-     "reportedAt": "2026-12-10T23:31:15.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zdkJST0dQYkZHRS1TekFQUzN1NXF6R21SM05SQkU5SmtPaWxQUjBNNjB4S3V1ajNjaGxzLW9SRHlRRDAtNkkySlBMNHVJZ0RuSGFjTzNXNEFuU0pTWnNjVdIBeEFVX3lxTE5hXzhCRGhhU1lVRkZObnFDcWpia1o2eTJLNE15eFRjeGlPU1ZrVTJGaERCUXJvQW9EQ0RCaGd5c2VYZHQtUE9SQW5zRVRpMUlPMFZyaFlmRUk4cVhtc1FyLXp2dFFRVW9IMUpiZXU0RjN6SE5ibmJFaA?oc=5"
-    }
-   ]
   }
  ],
  "timeline": [
@@ -2845,20 +2834,6 @@
     "reportedAt": 1796946227000,
     "assumeSaudi": false,
     "firstSeen": 1796946632237
-   },
-   {
-    "id": "b7a140711f8c",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "뉴시스",
-    "title": "사우디 연합군, 후티군 훈련소와 군사기지 폭격 ·완파 발표",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zdkJST0dQYkZHRS1TekFQUzN1NXF6R21SM05SQkU5SmtPaWxQUjBNNjB4S3V1ajNjaGxzLW9SRHlRRDAtNkkySlBMNHVJZ0RuSGFjTzNXNEFuU0pTWnNjVdIBeEFVX3lxTE5hXzhCRGhhU1lVRkZObnFDcWpia1o2eTJLNE15eFRjeGlPU1ZrVTJGaERCUXJvQW9EQ0RCaGd5c2VYZHQtUE9SQW5zRVRpMUlPMFZyaFlmRUk4cVhtc1FyLXp2dFFRVW9IMUpiZXU0RjN6SE5ibmJFaA?oc=5",
-    "reportedAt": 1796945475000,
-    "assumeSaudi": false,
-    "firstSeen": 1796946032100
    }
   ],
   "summaries": {
@@ -2868,7 +2843,6 @@
    "3883c3a123eb": "연합군이 리야드 지역과 남부로 향한 두 대의 UAV를 요격·파괴했다고 발표했어요.",
    "15c1774d1beb": "사우디 왕세자가 플로리다 G20 정상회의 불참을 결정했다고 보도했어요.",
    "18cf71620b6d": "아랍 경찰·안보 지도자들이 사우디와 예멘 내 후티 공격을 규탄했다고 보도했어요.",
-   "b7a140711f8c": "사우디 연합군이 후티 훈련소와 군사기지를 폭격·완파했다고 발표했다고 보도했어요.",
    "16252f61a0eb": "사우디의 방공망이 리야드와 남부를 향한 드론 두 대를 격추했다고 전했어요.",
    "174de23ff918": "사우디 주도 연합군이 리야드와 남부를 향해 발사된 후티 드론 두 대를 요격·파괴했다고 보고했어요.",
    "0a00e37edd09": "연합군이 리야드를 겨냥한 두 대의 후티 드론을 요격했다고 보도했어요.",
@@ -2883,7 +2857,6 @@
    "18cf71620b6d": "아랍 경찰·안보 지도자들, 후티의 민간공격 규탄",
    "f52f0831b5c3": "연합군, 사나아 대학 타격 주장 부인·후티의 민간시설 공격 경고",
    "3883c3a123eb": "연합군: 리야드·남부로 향한 후티 UAV 2대를 요격·파괴했다고 발표",
-   "b7a140711f8c": "사우디 연합군, 후티 훈련소·기지 폭격·완파 발표",
    "3ce03fd75c4c": "사우디 연합군이 리야드 향한 두 대의 후티 드론을 파괴했다고 보도",
    "0a00e37edd09": "연합군이 리야드를 겨냥한 두 대의 후티 드론을 요격·파괴했다고 발표",
    "174de23ff918": "연합군이 리야드와 남부 향한 후티 드론 두 대를 격추했다고 발표",
