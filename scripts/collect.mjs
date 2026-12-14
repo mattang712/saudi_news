@@ -21,7 +21,11 @@ const H = 3600 * 1000;
 const OPENAI_KEY = process.env.OPENAI_API_KEY || "";
 const ANTHROPIC_KEY = process.env.ANTHROPIC_API_KEY || "";
 const AI_KEY = OPENAI_KEY || ANTHROPIC_KEY;
-const AI_MODEL = process.env.AI_MODEL || (OPENAI_KEY ? "gpt-5-mini" : "claude-haiku-5-5");
+// GPT 모델은 OpenAI가 주기적으로 없애므로 여러 개를 순서대로 시도한다 (없어진 모델이면 다음 것으로).
+// gpt-6-luna: 가장 저렴 / gpt-6.1-terra: gpt-5-mini 후속(더 비쌈) / gpt-4.1-mini: 예비
+const GPT_MODELS = (process.env.AI_MODEL ? [process.env.AI_MODEL] : []).concat(["gpt-6-luna", "gpt-6.1-terra", "gpt-4.1-mini"]);
+let gptModelIdx = 0;
+const AI_MODEL = OPENAI_KEY ? GPT_MODELS[0] : process.env.AI_MODEL || "claude-haiku-5-5";
 const MAX_AI_ARTICLES = 60;
 const PROMPT_VERSION = 4; // AI 지시문을 고치면 숫자를 올린다
 const SUMMARY_EVERY_MIN = Number(process.env.SUMMARY_EVERY_MIN || 120); // 상황 요약 갱신 최소 간격(분)
@@ -353,22 +357,38 @@ ${JSON.stringify(batch)}`;
 }
 
 async function callOpenAI(prompt) {
-  const res = await fetch("https://api.openai.com/v1/chat/completions", {
-    method: "POST",
-    headers: { "content-type": "application/json", authorization: `Bearer ${OPENAI_KEY}` },
-    body: JSON.stringify({
-      model: AI_MODEL,
-      messages: [{ role: "user", content: prompt }],
-      response_format: { type: "json_object" },
-      max_completion_tokens: 16000,
-      // gpt-5 계열은 '생각' 토큰도 요금이 붙어서 최소로
-      ...(AI_MODEL.startsWith("gpt-5") ? { reasoning_effort: "minimal" } : {}),
-    }),
-    signal: AbortSignal.timeout(180000),
-  });
-  if (!res.ok) throw new Error(`GPT HTTP ${res.status}: ${(await res.text()).slice(0, 200)}`);
-  const body = await res.json();
-  return body.choices?.[0]?.message?.content || "";
+  let lastErr;
+  while (gptModelIdx < GPT_MODELS.length) {
+    const model = GPT_MODELS[gptModelIdx];
+    for (const withEffort of [true, false]) {
+      const res = await fetch("https://api.openai.com/v1/chat/completions", {
+        method: "POST",
+        headers: { "content-type": "application/json", authorization: `Bearer ${OPENAI_KEY}` },
+        body: JSON.stringify({
+          model,
+          messages: [{ role: "user", content: prompt }],
+          response_format: { type: "json_object" },
+          max_completion_tokens: 16000,
+          // '생각' 토큰에도 요금이 붙어서 가능하면 최소로 (지원 안 하는 모델이면 빼고 다시 시도)
+          ...(withEffort ? { reasoning_effort: "minimal" } : {}),
+        }),
+        signal: AbortSignal.timeout(180000),
+      });
+      if (res.ok) {
+        const body = await res.json();
+        return body.choices?.[0]?.message?.content || "";
+      }
+      const text = await res.text();
+      lastErr = new Error(`GPT(${model}) HTTP ${res.status}: ${text.slice(0, 160)}`);
+      // reasoning_effort 값을 모르는 모델이면 빼고 한 번 더
+      if (res.status === 400 && withEffort && /reasoning|effort|minimal/i.test(text)) continue;
+      break;
+    }
+    // 모델이 없어졌거나 접근 불가면 다음 모델로, 그 밖의 오류(키·잔액 등)는 바로 실패
+    if (/HTTP 404|model_not_found|does not exist|deprecated/i.test(lastErr.message)) { console.error(lastErr.message, "→ 다음 모델"); gptModelIdx++; continue; }
+    throw lastErr;
+  }
+  throw lastErr || new Error("쓸 수 있는 GPT 모델 없음");
 }
 
 async function callClaude(prompt) {
