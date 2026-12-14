@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-14T14:50:29.453Z",
-  "lastAttemptAt": "2026-12-14T14:50:29.453Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-14T15:00:56.314Z",
+  "lastAttemptAt": "2026-12-14T15:00:56.314Z",
   "aiSummary": true,
   "summaryAt": "2026-12-14T14:30:39.097Z",
   "aiError": null,
@@ -16,17 +16,17 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 24
+    "count": 25
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 57
+    "count": 56
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 33
+    "count": 28
    },
    {
     "name": "AFP",
@@ -36,13 +36,12 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 108
+    "count": 110
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 20,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 38
    },
    {
     "name": "Asharq Al-Awsat",
@@ -52,17 +51,19 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 75
+    "count": 74
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -70,38 +71,7 @@
     "count": 87
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 정유시설 피격 및 인명피해 발생에 따른 신변 유의",
-    "date": "2026-11-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 자잔항, 젯다항 공격 관련 신변 유의",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -1183,9 +1153,8 @@
    ]
   },
   {
-   "id": "9ec147ad5b85",
+   "id": "58a1dca79121",
    "articleIds": [
-    "c2f7f3393d1c",
     "923f36286c98",
     "a6ba20bf2f03"
    ],
@@ -1202,19 +1171,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-11T14:40:35.197Z",
+   "collectedAt": "2026-12-11T21:30:39.676Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Yemen's Houthis threaten Saudi capital's towers, Jeddah port",
-     "titleKo": "예멘의 후티, 사우디 수도 타워들과 제다 항구 위협",
-     "summary": "후티는 사우디 수도의 고층 건물과 제다항을 공격하겠다고 위협했어요.",
-     "reportedAt": "2026-12-11T14:51:20.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5"
-    },
     {
      "outlet": "YTN",
      "cat": "kr",
@@ -1735,24 +1694,6 @@
    "reportedAt": "2026-12-11T21:29:27.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5yZEtDVW1PRV95VldxOEdDak1XUHNNcjJDMWtZV3NxM24ta3dWV0dkenVqY2tMSWVibS1RQkNMNTF1Q00tNWE2NXpB?oc=5"
-  },
-  {
-   "id": "c2f7f3393d1c",
-   "outlet": "Reuters",
-   "official": false,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "jeddah"
-   ],
-   "inferred": false,
-   "titleKo": "예멘의 후티, 사우디 수도 타워들과 제다 항구 위협",
-   "title": "Yemen's Houthis threaten Saudi capital's towers, Jeddah port",
-   "summary": "후티는 사우디 수도의 고층 건물과 제다항을 공격하겠다고 위협했어요.",
-   "reportedAt": "2026-12-11T14:51:20.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5"
   }
  ],
  "_cache": {
@@ -2568,20 +2509,6 @@
     "reportedAt": 1797012748000,
     "assumeSaudi": false,
     "firstSeen": 1797013234914
-   },
-   {
-    "id": "c2f7f3393d1c",
-    "feed": "Reuters",
-    "cat": "wire",
-    "official": false,
-    "lang": "en",
-    "outlet": "Reuters",
-    "title": "Yemen's Houthis threaten Saudi capital's towers, Jeddah port",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5",
-    "reportedAt": 1797000680000,
-    "assumeSaudi": false,
-    "firstSeen": 1797000035197
    }
   ],
   "summaries": {
@@ -2633,7 +2560,6 @@
    "84f2838dc094": "사우디와 후티의 충돌이 심화하는 가운데 빈살만 왕세자가 G20에 불참한다고 보도했어요.",
    "c3297bfaeca2": "사우디와 후티의 충돌이 격화해 빈살만 왕세자가 G20 참석을 취소했어요.",
    "e1bf3b0c42f4": "사우디와 후티의 충돌이 격화해 빈살만 왕세자가 G20 참석을 취소했어요.",
-   "c2f7f3393d1c": "후티는 사우디 수도의 고층 건물과 제다항을 공격하겠다고 위협했어요.",
    "2a1d7baad7ea": "후티는 사우디의 호데이다 병원 공습으로 7명이 숨졌다고 주장했어요.",
    "9ab34691bbc1": "후티의 추가 공격 우려가 커지면서 국제유가가 4개월 저점에서 반등했어요.",
    "412e99baaa68": "사우디가 쿠웨이트에 대한 이란의 공격을 규탄했어요.",
@@ -2646,7 +2572,6 @@
   },
   "titlesKo": {
    "f1c602854e68": "연합군: 리야드를 향한 발사체 2발 요격·파괴",
-   "c2f7f3393d1c": "예멘의 후티, 사우디 수도 타워들과 제다 항구 위협",
    "f929c9d1a1e9": "사우디 방공망, 리야드 겨냥해 발사된 후티 드론 격추",
    "39998de659ba": "트럼프, 국방장관과 회동 중 사우디아라비아를 겨냥한 후티 공격에 불만 표명",
    "3b9964631af8": "후티 공격으로 사우디 경제가 타격을 입은 가운데 사우디 왕세자, 플로리다 G20 불참",
@@ -2848,7 +2773,6 @@
    {
     "articleIds": [
      "a6ba20bf2f03",
-     "c2f7f3393d1c",
      "923f36286c98"
     ],
     "titleKo": "후티는 리야드 금융지구와 제다항 등을 공격하겠다고 위협",
