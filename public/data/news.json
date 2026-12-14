@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-14T06:20:41.747Z",
-  "lastAttemptAt": "2026-12-14T06:20:41.747Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-14T06:30:38.633Z",
+  "lastAttemptAt": "2026-12-14T06:30:38.633Z",
   "aiSummary": true,
   "summaryAt": "2026-12-14T06:18:58.222Z",
   "aiError": null,
@@ -15,22 +15,22 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 24
+    "count": 25
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 29
+    "count": 30
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 19
+    "count": 20
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 26
+    "count": 27
    },
    {
     "name": "Arab News",
@@ -45,7 +45,7 @@
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 128
+    "count": 129
    },
    {
     "name": "Al Jazeera",
@@ -54,54 +54,68 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 81
+    "count": 80
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 정유시설 피격 및 인명피해 발생에 따른 신변 유의",
-    "date": "2026-11-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 자잔항, 젯다항 공격 관련 신변 유의",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "c5e9baf1c7a9",
+   "articleIds": [
+    "b0ccea64d83a",
+    "39998de659ba"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "multi",
+   "directive": null,
+   "title": "트럼프, 후티의 사우디 공격에 불만 표명",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T04:00:42.954Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+     "titleKo": "트럼프 “후티의 사우디아라비아 공격에 불만”",
+     "summary": "트럼프 대통령이 후티의 사우디 공격에 만족하지 않는다고 말했어요.",
+     "reportedAt": "2026-12-14T03:52:09.000Z",
+     "dateOnly": false,
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Trump voices displeasure over Houthi attacks on Saudi Arabia during meeting with defense minister",
+     "titleKo": "트럼프, 국방장관과 회동 중 사우디아라비아를 겨냥한 후티 공격에 불만 표명",
+     "summary": "트럼프 대통령이 사우디 국방장관과 만난 자리에서 후티의 사우디 공격에 불만을 나타냈어요.",
+     "reportedAt": "2026-12-14T06:23:37.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/trump-voices-displeasure-over-houthi-attacks-on-saudi-arabia-during-meeting-with-defense-minister-3016383"
+    }
+   ]
+  },
   {
    "id": "448558aa315d",
    "articleIds": [
@@ -186,49 +200,6 @@
      "reportedAt": "2026-12-14T05:19:15.000Z",
      "dateOnly": false,
      "url": "https://english.aawsat.com/node/5352387"
-    }
-   ]
-  },
-  {
-   "id": "c5e9baf1c7a9",
-   "articleIds": [
-    "b0ccea64d83a",
-    "39998de659ba"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "multi",
-   "directive": null,
-   "title": "트럼프, 후티의 사우디 공격에 불만 표명",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-14T04:00:42.954Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "cat": "local",
-     "title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
-     "titleKo": "트럼프 “후티의 사우디아라비아 공격에 불만”",
-     "summary": "트럼프 대통령이 후티의 사우디 공격에 만족하지 않는다고 말했어요.",
-     "reportedAt": "2026-12-14T03:52:09.000Z",
-     "dateOnly": false,
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss"
-    },
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Trump voices displeasure over Houthi attacks on Saudi Arabia during meeting with defense minister",
-     "titleKo": "트럼프, 국방장관과 회동 중 사우디아라비아를 겨냥한 후티 공격에 불만 표명",
-     "summary": "트럼프 대통령이 사우디 국방장관과 만난 자리에서 후티의 사우디 공격에 불만을 나타냈어요.",
-     "reportedAt": "2026-12-14T05:08:07.000Z",
-     "dateOnly": false,
-     "url": "https://www.arabnews.com/saudi-arabia/trump-voices-displeasure-over-houthi-attacks-on-saudi-arabia-during-meeting-with-defense-minister-3016383"
     }
    ]
   },
@@ -478,7 +449,7 @@
      "summary": "사우디와 후티의 충돌이 격화하는 가운데 사우디가 대이란 긴장 완화를 촉구했다는 내용이에요.",
      "reportedAt": "2026-12-14T01:51:00.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CM3Z6dFpUd2FrNjlZcEY3U19pazFGbWNvUE9ZXzdhM1RZNUNyS1NGdTdvNTV3TjZLNFJERWg4T21RTmF5Vnd3dG13bG9DZVVYTU9xLTlUVlRvZVlMN1E?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qWkVuZzdVMVIydVRuNTNINnFoQlNhYUNoV3FQR1NXdGxpMjJfMTdMQmtTWkZLYTFaRjYtWlR0aGJySTY1TG8tbUwtYTNnaXpkRkVmd1M1SkJ1QmpudGtyWGphNVpaek5IcWhVbUJraDhzRU1aRGc?oc=5"
     }
    ]
   },
@@ -1723,6 +1694,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "39998de659ba",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Trump voices displeasure over Houthi attacks on Saudi Arabia during meeting with defense minister",
+    "snippet": "DUBAI: US President Donald Trump met Saudi Defense Minister Prince Khalid bin Salman on Sunday on the sidelines of the G20 summit in Miami, expressing displeasure over Houthi attacks on the kingdom and stressing the need to end the war with Iran. Prince Khalid praised the strategic relationship between Saudi Arabia and the United States, saying the two countries were focused, under the guidance of",
+    "url": "https://www.arabnews.com/saudi-arabia/trump-voices-displeasure-over-houthi-attacks-on-saudi-arabia-during-meeting-with-defense-minister-3016383",
+    "reportedAt": 1797229417000,
+    "assumeSaudi": false,
+    "firstSeen": 1797225032015
+   },
+   {
     "id": "f929c9d1a1e9",
     "feed": "Asharq Al-Awsat",
     "cat": "local",
@@ -1735,20 +1720,6 @@
     "reportedAt": 1797225555000,
     "assumeSaudi": false,
     "firstSeen": 1797225633691
-   },
-   {
-    "id": "39998de659ba",
-    "feed": "Arab News",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Arab News",
-    "title": "Trump voices displeasure over Houthi attacks on Saudi Arabia during meeting with defense minister",
-    "snippet": "DUBAI: US President Donald Trump met Saudi Defense Minister Prince Khalid bin Salman on Sunday on the sidelines of the G20 summit in Miami, expressing displeasure over Houthi attacks on the kingdom and stressing the need to end the war with Iran. Prince Khalid praised the strategic relationship between Saudi Arabia and the United States, saying the two countries were focused, under the guidance of",
-    "url": "https://www.arabnews.com/saudi-arabia/trump-voices-displeasure-over-houthi-attacks-on-saudi-arabia-during-meeting-with-defense-minister-3016383",
-    "reportedAt": 1797224887000,
-    "assumeSaudi": false,
-    "firstSeen": 1797225032015
    },
    {
     "id": "3b9964631af8",
@@ -1815,7 +1786,7 @@
     "outlet": "YTN",
     "title": "후티·사우디 충돌 격화...\"사우디, 트럼프에 대이란 긴장 완화 촉구\"",
     "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CM3Z6dFpUd2FrNjlZcEY3U19pazFGbWNvUE9ZXzdhM1RZNUNyS1NGdTdvNTV3TjZLNFJERWg4T21RTmF5Vnd3dG13bG9DZVVYTU9xLTlUVlRvZVlMN1E?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qWkVuZzdVMVIydVRuNTNINnFoQlNhYUNoV3FQR1NXdGxpMjJfMTdMQmtTWkZLYTFaRjYtWlR0aGJySTY1TG8tbUwtYTNnaXpkRkVmd1M1SkJ1QmpudGtyWGphNVpaek5IcWhVbUJraDhzRU1aRGc?oc=5",
     "reportedAt": 1797213060000,
     "assumeSaudi": false,
     "firstSeen": 1797216030466
