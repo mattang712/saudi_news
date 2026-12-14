@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-14T18:00:48.284Z",
-  "lastAttemptAt": "2026-12-14T18:00:48.284Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-14T18:10:30.339Z",
+  "lastAttemptAt": "2026-12-14T18:10:30.339Z",
   "aiSummary": true,
   "summaryAt": "2026-12-14T16:40:38.612Z",
   "aiError": null,
@@ -16,12 +16,12 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 24
+    "count": 23
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 96
+    "count": 98
    },
    {
     "name": "AP",
@@ -31,17 +31,17 @@
    {
     "name": "AFP",
     "ok": true,
-    "count": 66
+    "count": 67
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 110
+    "count": 111
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 40
+    "count": 42
    },
    {
     "name": "Asharq Al-Awsat",
@@ -55,54 +55,57 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 86
+    "count": 85
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 정유시설 피격 및 인명피해 발생에 따른 신변 유의",
-    "date": "2026-11-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 자잔항, 젯다항 공격 관련 신변 유의",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-11-26",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "48a03456be2e",
+   "articleIds": [
+    "03d63cde5c47"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "워싱턴은 왜 후티의 위협에 직접 대응하지 않는가?",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T18:10:30.339Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Why isn't Washington engaging directly against Houthi threats?",
+     "titleKo": "워싱턴은 왜 후티의 위협에 직접 대응하지 않는가?",
+     "summary": "",
+     "reportedAt": "2026-12-14T18:07:25.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/middle-east/why-isnt-washington-engaging-directly-against-houthi-threats-3016466"
+    }
+   ]
+  },
   {
    "id": "ffc0bebbca1c",
    "articleIds": [
@@ -2026,6 +2029,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "03d63cde5c47",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Why isn't Washington engaging directly against Houthi threats?",
+    "snippet": "RIYADH: Saudi analysts attribute the United States' reluctance to engage directly against Houthi threats to the complexities of the broader regional conflict and Washington's unresolved confrontation with Iran. At the same time, they do not rule out the US increasing its military backing for the Coalition to Restore Legitimacy in Yemen in one form or another. Speaking to Asharq Al-Awsat, the analy",
+    "url": "https://www.arabnews.com/middle-east/why-isnt-washington-engaging-directly-against-houthi-threats-3016466",
+    "reportedAt": 1797271645000,
+    "assumeSaudi": false,
+    "firstSeen": 1797271830339
+   },
+   {
     "id": "55ed84b157b8",
     "feed": "Asharq Al-Awsat",
     "cat": "local",
@@ -3108,7 +3125,8 @@
    "48bb45a466dc": "연합군, 리야드 민간 시설 겨냥한 후티 공격 시도 저지",
    "2e9eaa107bc8": "사우디 주도 연합군, 리야드 민간 시설 겨냥한 후티 드론 공격 저지했다고 밝혀",
    "3644539dd4b4": "사우디아라비아, 쿠웨이트에 대한 이란의 공격 규탄",
-   "55ed84b157b8": "연합군, 리야드 민간 시설 겨냥한 후티 테러리스트의 드론 공격 저지"
+   "55ed84b157b8": "연합군, 리야드 민간 시설 겨냥한 후티 테러리스트의 드론 공격 저지",
+   "03d63cde5c47": "워싱턴은 왜 후티의 위협에 직접 대응하지 않는가?"
   },
   "aiClusters": [
    {
@@ -3450,6 +3468,12 @@
    {
     "articleIds": [
      "55ed84b157b8"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "03d63cde5c47"
     ],
     "fromRule": true
    }
