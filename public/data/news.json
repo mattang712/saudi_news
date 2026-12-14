@@ -1,15 +1,15 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-14T05:00:51.070Z",
-  "lastAttemptAt": "2026-12-14T05:00:51.070Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-14T05:10:32.015Z",
+  "lastAttemptAt": "2026-12-14T05:10:32.015Z",
   "aiSummary": false,
   "summaryAt": null,
   "aiError": "실시간 요약 실패: GPT HTTP 404: {\n    \"error\": {\n        \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/depre",
   "summaryKo": [
-   "최근 24시간 동안 사우디 안전 관련 소식 13건을 모았어요.",
+   "최근 24시간 동안 사우디 안전 관련 소식 15건을 모았어요.",
    "그중 담맘·자푸라·동부주 관련은 0건이에요.",
-   "확인 정도: 공식 확인 1건 · 여러 언론 1건 · 한 곳만 보도 11건 · 공격 주체 주장 0건",
+   "확인 정도: 공식 확인 1건 · 여러 언론 1건 · 한 곳만 보도 13건 · 공격 주체 주장 0건",
    "자세한 내용은 아래 카드를 눌러 원문으로 확인해요."
   ],
   "sources": [
@@ -26,17 +26,17 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 16
+    "count": 18
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 24
+    "count": 25
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 94
+    "count": 95
    },
    {
     "name": "Saudi Gazette",
@@ -51,19 +51,17 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 43
+    "count": 44
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -71,9 +69,104 @@
     "count": 84
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 정유시설 피격 및 인명피해 발생에 따른 신변 유의",
+    "date": "2026-11-27",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "후티 반군의 자잔항, 젯다항 공격 관련 신변 유의",
+    "date": "2026-11-26",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
+    "date": "2026-11-26",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
+  {
+   "id": "3c68a781e3d8",
+   "articleIds": [
+    "39998de659ba"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "Trump voices displeasure over Houthi attacks on Saudi Arabia during meeting with defense minister",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T05:10:32.015Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Trump voices displeasure over Houthi attacks on Saudi Arabia during meeting with defense minister",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-14T05:08:07.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/trump-voices-displeasure-over-houthi-attacks-on-saudi-arabia-during-meeting-with-defense-minister-3016383"
+    }
+   ]
+  },
+  {
+   "id": "fa0c3a459c91",
+   "articleIds": [
+    "3b9964631af8"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T05:10:32.015Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "AP",
+     "cat": "wire",
+     "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-14T05:00:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3hFaUNtaGV6OExnZVh2bWZVMzItMDYtSU5OWHdrRW4tSFd4V3BsMFh4UDd5SVRkcVFBRnJwWGs0MThSaXVoWDZIWEZKYzR1Rlg5RzN2ODMtNnZjYzlZVVd1c2pLRFNVMEpjclhIS3NNa0hWU0I0TE1uQll0c3lMUnV6VURZN0JTcHlSSTB1cklBSHNzbHZJMG9jUm5FOWtHZ0E?oc=5"
+    }
+   ]
+  },
   {
    "id": "d3b6fc6d5fc3",
    "articleIds": [
@@ -1966,6 +2059,34 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "39998de659ba",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Trump voices displeasure over Houthi attacks on Saudi Arabia during meeting with defense minister",
+    "snippet": "DUBAI: US President Donald Trump met Saudi Defense Minister Prince Khalid bin Salman on Sunday on the sidelines of the G20 summit in Miami, expressing displeasure over Houthi attacks on the kingdom and stressing the need to end the war with Iran. Prince Khalid praised the strategic relationship between Saudi Arabia and the United States, saying the two countries were focused, under the guidance of",
+    "url": "https://www.arabnews.com/saudi-arabia/trump-voices-displeasure-over-houthi-attacks-on-saudi-arabia-during-meeting-with-defense-minister-3016383",
+    "reportedAt": 1797224887000,
+    "assumeSaudi": false,
+    "firstSeen": 1797225032015
+   },
+   {
+    "id": "3b9964631af8",
+    "feed": "AP",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "AP",
+    "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3hFaUNtaGV6OExnZVh2bWZVMzItMDYtSU5OWHdrRW4tSFd4V3BsMFh4UDd5SVRkcVFBRnJwWGs0MThSaXVoWDZIWEZKYzR1Rlg5RzN2ODMtNnZjYzlZVVd1c2pLRFNVMEpjclhIS3NNa0hWU0I0TE1uQll0c3lMUnV6VURZN0JTcHlSSTB1cklBSHNzbHZJMG9jUm5FOWtHZ0E?oc=5",
+    "reportedAt": 1797224400000,
+    "assumeSaudi": false,
+    "firstSeen": 1797225032015
+   },
    {
     "id": "f9bc32df75a2",
     "feed": "한국 주요 언론",
