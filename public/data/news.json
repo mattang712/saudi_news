@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-15T12:10:39.989Z",
-  "lastAttemptAt": "2026-12-15T12:10:39.989Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-15T12:20:30.107Z",
+  "lastAttemptAt": "2026-12-15T12:20:30.107Z",
   "aiSummary": true,
   "summaryAt": "2026-12-15T10:50:30.519Z",
   "aiError": null,
@@ -26,22 +26,22 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 29
+    "count": 26
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 82
+    "count": 85
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 99
+    "count": 96
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 52
+    "count": 53
    },
    {
     "name": "Asharq Al-Awsat",
@@ -51,58 +51,61 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 49
+    "count": 50
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 84
+    "count": 86
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "리야드 시내 주요 시설 피격 관련 재외국민 안전공지(12.9.)",
-    "date": "2026-12-09",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 남부 인명피해 발생 관련 신변 유의",
-    "date": "2026-12-08",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-12-07",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "f8d79b41e96f",
+   "articleIds": [
+    "83c2390948d4"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 방공망, 리야드와 서부 지역을 향해 발사된 후티 미사일 1발과 드론 6대 요격",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-15T12:20:30.107Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Saudi air defenses intercept Houthi missile, 6 drones launched toward Riyadh, western region",
+     "titleKo": "사우디 방공망, 리야드와 서부 지역을 향해 발사된 후티 미사일 1발과 드론 6대 요격",
+     "summary": "",
+     "reportedAt": "2026-12-15T12:05:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkNMRHBaYzQ0dUxHZ1JDLWVUYndnQjJZM3FIY2tiMnp6ME9mUk9jSTZlY2dlUHlTMl9vVmhVN2wzZ2h1bENnN3Nwb1FZVS1tbHhTYktfNUduQW1ZV3R3cEl6QkVzaFlsenZQVy1pakh0UVZyMUd0YmM4OG14bXBBQmhLLXdTYTAwU0NKUGNiYlUwRU56US10VnFQcWowT1RmUjFIcTRtQVgxMEhWejVyaXY4WnI4dUFrM1ZvaXNhMjVsa3o4N0xyVFlGQzlfNHFfWXU4cVpYYVlpUXNucUlJ?oc=5"
+    }
+   ]
+  },
   {
    "id": "74838b1f4780",
    "articleIds": [
@@ -2103,6 +2106,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "83c2390948d4",
+    "feed": "Saudi Gazette",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Saudi Gazette",
+    "title": "Saudi air defenses intercept Houthi missile, 6 drones launched toward Riyadh, western region",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkNMRHBaYzQ0dUxHZ1JDLWVUYndnQjJZM3FIY2tiMnp6ME9mUk9jSTZlY2dlUHlTMl9vVmhVN2wzZ2h1bENnN3Nwb1FZVS1tbHhTYktfNUduQW1ZV3R3cEl6QkVzaFlsenZQVy1pakh0UVZyMUd0YmM4OG14bXBBQmhLLXdTYTAwU0NKUGNiYlUwRU56US10VnFQcWowT1RmUjFIcTRtQVgxMEhWejVyaXY4WnI4dUFrM1ZvaXNhMjVsa3o4N0xyVFlGQzlfNHFfWXU4cVpYYVlpUXNucUlJ?oc=5",
+    "reportedAt": 1797336300000,
+    "assumeSaudi": false,
+    "firstSeen": 1797337230107
+   },
+   {
     "id": "a4ce4865638d",
     "feed": "Arab News",
     "cat": "local",
@@ -3218,7 +3235,8 @@
    "a450dacac33b": "연합군, 리야드 향해 발사된 후티 탄도미사일 요격",
    "fb8362b7f6da": "사우디아라비아, 리야드 향하던 후티 미사일 요격… 중동 다른 소식",
    "3435af5e1216": "연합군: 방공망, 테러 후티 민병대가 사우디아라비아 서부와 리야드 지역을 향해 발사한 무인기 6대 요격",
-   "a4ce4865638d": "연합군, 후티가 사우디아라비아 향해 발사한 드론 6대 요격했다고 밝혀"
+   "a4ce4865638d": "연합군, 후티가 사우디아라비아 향해 발사한 드론 6대 요격했다고 밝혀",
+   "83c2390948d4": "사우디 방공망, 리야드와 서부 지역을 향해 발사된 후티 미사일 1발과 드론 6대 요격"
   },
   "aiClusters": [
    {
@@ -3550,6 +3568,12 @@
    {
     "articleIds": [
      "ab9c99db7c13"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "83c2390948d4"
     ],
     "fromRule": true
    }
