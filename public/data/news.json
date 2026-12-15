@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-15T10:50:30.519Z",
-  "lastAttemptAt": "2026-12-15T10:50:30.519Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-15T11:00:46.781Z",
+  "lastAttemptAt": "2026-12-15T11:00:46.781Z",
   "aiSummary": true,
   "summaryAt": "2026-12-15T10:50:30.519Z",
   "aiError": null,
@@ -15,43 +15,50 @@
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": true,
-    "count": 23
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Reuters",
-    "ok": true,
-    "count": 103
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 429"
    },
    {
     "name": "AP",
-    "ok": true,
-    "count": 30
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AFP",
-    "ok": true,
-    "count": 85
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 429"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 101
+    "count": 50,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 52
+    "count": 34,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 146
+    "count": 148
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 50
+    "count": 25,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
@@ -65,8 +72,9 @@
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": true,
-    "count": 87
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    }
   ],
   "mofaLatest": [
@@ -103,6 +111,38 @@
   ]
  },
  "events": [
+  {
+   "id": "74838b1f4780",
+   "articleIds": [
+    "a4ce4865638d"
+   ],
+   "type": "drone",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "연합군, 후티가 사우디아라비아 향해 발사한 드론 6대 요격했다고 밝혀",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-15T11:00:46.781Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Coalition says forces intercept 6 drones fired by Houthis toward Saudi Arabia",
+     "titleKo": "연합군, 후티가 사우디아라비아 향해 발사한 드론 6대 요격했다고 밝혀",
+     "summary": "",
+     "reportedAt": "2026-12-15T10:57:13.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/coalition-says-forces-intercept-6-drones-fired-by-houthis-toward-saudi-arabia-3016535"
+    }
+   ]
+  },
   {
    "id": "6a3a0b3f34fe",
    "articleIds": [
@@ -273,6 +313,104 @@
      "reportedAt": "2026-12-15T00:34:15.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWVFWT2hWQVpGSzFNZ3pOQTBjeFFxbFEtSkV6R21KZnRBN0VNV1V5NDRUcGRiV3U2WWhRbWZWbTR4YV9mYzl4eDEzUzRBLVdhczlEMUZMVFFIQl9kZGM1d0dnbXl4YTdQQXlLQmhROFZqUGJFUGRNc1JnbHEyR00tR0pDMU5pUXgySnZFOVp6LTl5TUZrMlE4VGd5ZFR2MkJOTnVLcFQ5V2NIdDU4MFHSAbMBQVVfeXFMUGt1ZFhjVHNQQW5oU0NLX3BISkFTdXpnS1gxRWN4UlBIVHNIbEh3S1pVakNjYk9HUzZhZGd5UjBDWGVLM2tzOFp6dDRkNzVXYzJfLWFIUGNHSFNyRGxsT1hid3hfZms2Q01UMW5vd0djUlVhY29UaVBpTEV0OHZ6cmFoUzFSN25oRTBjcDg3WlRlMEVweUdJMWMyY3BjR3VlTkkta2hBUllfdTRjX2JjZHZSSWc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ec0f4179e413",
+   "articleIds": [
+    "a759a561e5c3"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "후티는 어떻게 사우디아라비아를 계속 공격하는가?",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T21:40:26.983Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "How do the Houthis keep attacking Saudi Arabia?",
+     "titleKo": "후티는 어떻게 사우디아라비아를 계속 공격하는가?",
+     "summary": "예멘 후티가 사우디를 향한 공격을 점점 더 자주, 강도 높게 하고 있다고 보도해요.",
+     "reportedAt": "2026-12-14T21:31:04.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXBybkZudjlmb0hkX2dTUmNpNEZuMEZkaGJSVDM3N3YzbFFXSWJlaDRaeTBHUWxFRHBxeWpUd3BxVVdKcC1RZmRnQlZYT0tyMXJ3NExfdnM1b3VUSDF6X2JfSTBYNUZua0RPZXdBMUlmdldkZzlXSF9BMF81UEpwMUJ3Z3ZOUE93TWNBc1NiQ2pRRDhEaFNwdl9yODJSZDjSAaQBQVVfeXFMTi1JM2ZWZ1dfWGEwbmgwRUk3UjBNZlk0UUZlMVZlM2hEU2Uyc2xlSDNwQjNyWHFrMHNlY0pfSGlTVk1RVlV3N0VRekhIRGZKM19aZzJQMGs0ajlxMU9TVXdkanM5RjhxTS01NEVxQU9UOG5UNVlURF96QUpkQWUtc3gwUWlxdjY5ZFZMelpFMGgtdDJmX0RFeDdCbjFoVlZIZmFJMVo?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "cf704962a7a8",
+   "articleIds": [
+    "69137b363f92"
+   ],
+   "type": "fire",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "유가 4개월 만에 최저치서 반등…호르무즈 유조선 화재·사우디 감산",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T20:20:38.547Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "뉴스1",
+     "cat": "kr",
+     "title": "유가 4개월 만에 최저치서 반등…호르무즈 유조선 화재·사우디 감산",
+     "titleKo": null,
+     "summary": "호르무즈 해협 유조선 화재와 사우디 감산 소식에 유가가 4개월 만의 저점에서 반등했다고 전해요.",
+     "reportedAt": "2026-12-14T20:12:20.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5M1hITGpyS1lDeW9SeFMtSkpDdzNtSlpJdjdzUG9HNV9QSnlJcGJmMGlXb1p6ODViVXdqUC03OVZuYmdDRFNuTVIyVUpwUWNoX25QZUpDVXE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "d7232f078b07",
+   "articleIds": [
+    "8dc424f9f1e2"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "공항 공격 이후, 사우디 청년 3명은 새로운 목적의식을 갖고 삶을 재건한다",
+   "titleAuto": true,
+   "regions": [
+    "riyadh",
+    "jeddah",
+    "airport"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T20:10:31.885Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "After airport attack, 3 young Saudis rebuild their lives with renewed purpose",
+     "titleKo": "공항 공격 이후, 사우디 청년 3명은 새로운 목적의식을 갖고 삶을 재건한다",
+     "summary": "리야드 공항 공격 당시 승객을 도운 사우디 직원 세 명이 사건 이후 새로운 목적을 찾으며 삶을 재건하고 있다고 보도해요.",
+     "reportedAt": "2026-12-14T20:03:10.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/after-airport-attack-3-young-saudis-rebuild-their-lives-with-renewed-purpose-3016430"
     }
    ]
   },
@@ -550,6 +688,38 @@
    ]
   },
   {
+   "id": "37deb34d769e",
+   "articleIds": [
+    "3b3cfa957628"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디, 지난달 원유 생산 12% 급감…이란 유조선 공격 여파｜Global Money Club",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T14:50:29.453Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "cat": "kr",
+     "title": "사우디, 지난달 원유 생산 12% 급감…이란 유조선 공격 여파｜Global Money Club",
+     "titleKo": null,
+     "summary": "사우디의 지난달 원유 생산이 12% 감소했고, 이란의 유조선 공격 여파라는 제목이에요.",
+     "reportedAt": "2026-12-14T14:43:56.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xQS0wb1pkYlFIR292RlJaTHdiaTVyQVVpY1VhUEVBcGRnNEJYOVR4REt6WEZTTS1EV0RyaUhmQWEzMS13R2tfLXZFb1J0d1U5eXhFRmFOT0FVb0E?oc=5"
+    }
+   ]
+  },
+  {
    "id": "d61105d2ef5e",
    "articleIds": [
     "6711eedf9972",
@@ -589,6 +759,38 @@
      "reportedAt": "2026-12-14T13:56:23.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNl8yck5IT3JpTWh2MWJCRXI5NFhvUVVSbzlGYkxfU2QwdWJNQzNCU0trYzFBa3daWGZ1S1dxdjNsbEF6dWp1eEkyWWhQTTdoOHhMWHUzUlJYWXZJeDByX2tzcVVvM2RMN0dUUkNyNzQyMDFIczd4QnI1Y005MkVnZWhKM2tXbm9MeTJ6b2xVSzBPcldWQmxwTGVSVmlNRGQ5a3ZTckNsRzNvU2RWcHZYa25ZSGkxdXRUMVE5bHBnUEZIcDg?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "0105ad7786c8",
+   "articleIds": [
+    "fab0be3a18df"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "외교 기대감에 걸프 증시 대부분 상승…후티 리스크에 사우디 증시 하락",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T08:50:27.793Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Most Gulf stocks gain on diplomacy hopes; Saudi slips on Houthi risks",
+     "titleKo": "외교 기대감에 걸프 증시 대부분 상승…후티 리스크에 사우디 증시 하락",
+     "summary": "외교 기대감에 걸프 증시는 대체로 올랐고, 후티 위험 우려 속에 사우디 증시는 하락했어요.",
+     "reportedAt": "2026-12-14T13:21:54.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmlITGdic0pKZC1WVEtxT3JOelFqUUxobXI0Vmt1Y0ItNW9xN2dTaUtoM082cU1TM2lsSUlXUC1YX2VjSGpJRWRyQVF1Z1JTRHVMTFNsanVobXdtX3Vqc3VvVFRIamdsZ1cwc3JHRWkyM1BHd1BYLV95SHlLWWdFR2NsS2Q0YWhnalhHN09rbUpkSUk2Z1Q3VFkyZTdVb0YzNkp1QURIUnYzNGtSX1ZIMkNEUVJQNE0?oc=5"
     }
    ]
   },
@@ -643,6 +845,38 @@
      "reportedAt": "2026-12-14T12:35:57.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQb1VEVm0tVG0yZDBmeXAzRFRiVkZLLWFQMjF0SjkybnhlUVFaVUVwUGcxTVNkenFRZW1BRDZvcWEyZFAwak8tLVJhNm9DTXhLekl5TFQzY3B2U0tDYVhtdXM5Wm1aYkczOFZlOUdmRE5mQk1kUkVWakQwSEFiYW5Cb1IzRy0wVWU0ekNCQ2FHQ3h5UzNhNUd2RE5ZNGVBcDVQbEpObTE2NG1LQ2dsOEJyWWdsS01LcXVQNEVoZkRPX1E5MW1OTno2VC1ta2E4VUdYNWNKUGxSVlZ1RGc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "936567f6105d",
+   "articleIds": [
+    "b429a03bbc95"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "official",
+   "directive": null,
+   "title": "사우디아라비아·아랍·이슬람 국가 외무장관들, 이스라엘의 최근 가자지구 공습 가장 강력한 어조로 규탄",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T20:00:44.111Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Foreign Ministers of Saudi Arabia, Arab and Islamic Countries Condemn in Strongest Terms Latest Israeli Airstrike on Gaza Strip",
+     "titleKo": "사우디아라비아·아랍·이슬람 국가 외무장관들, 이스라엘의 최근 가자지구 공습 가장 강력한 어조로 규탄",
+     "summary": "사우디와 아랍·이슬람 국가 외교장관들이 가자지구에 대한 이스라엘 공습을 강하게 규탄했어요.",
+     "reportedAt": "2026-12-14T11:44:55.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9IWk5hSlR3aGZOSWppOGJtNTZ2OENPSEVCS0dHajZTNV9iNEhWamoyVTI1V0xCbnY2RTNFUUtod3JBQ2xvaFZqcUpB?oc=5"
     }
    ]
   },
@@ -816,6 +1050,70 @@
      "reportedAt": "2026-12-14T01:51:00.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qWkVuZzdVMVIydVRuNTNINnFoQlNhYUNoV3FQR1NXdGxpMjJfMTdMQmtTWkZLYTFaRjYtWlR0aGJySTY1TG8tbUwtYTNnaXpkRkVmd1M1SkJ1QmpudGtyWGphNVpaek5IcWhVbUJraDhzRU1aRGc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "3af4a1abad92",
+   "articleIds": [
+    "6ba1b9e606fb"
+   ],
+   "type": "drone",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "애스턴 마틴 F1팀, 공격 드론 제조업체 온다스와 결별",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-13T23:30:41.176Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Aston Martin F1 team ends relationship with attack drone maker Ondas Inc.",
+     "titleKo": "애스턴 마틴 F1팀, 공격 드론 제조업체 온다스와 결별",
+     "summary": "애스턴마틴 F1팀이 공격 드론 제조사 온다스와의 관계를 종료했어요.",
+     "reportedAt": "2026-12-13T23:25:12.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/motorsport/aston-martin-f1-team-ends-relationship-with-attack-drone-maker-ondas-inc-3016370"
+    }
+   ]
+  },
+  {
+   "id": "5bcbc90feff4",
+   "articleIds": [
+    "53ed760e0391"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "주요 아랍·이슬람 국가들, 가자지구에 대한 이스라엘의 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-13T20:00:41.174Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Major Arab, Islamic countries slam Israeli aggression on Gaza",
+     "titleKo": "주요 아랍·이슬람 국가들, 가자지구에 대한 이스라엘의 공격 규탄",
+     "summary": "사우디 등 아랍·이슬람 국가들이 가자지구 공습을 규탄하고 휴전을 촉구했어요.",
+     "reportedAt": "2026-12-13T19:33:19.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/666934/saudi-arabia/major-arab-islamic-countries-slam-israeli-aggression-on-gaza"
     }
    ]
   },
@@ -1234,38 +1532,6 @@
      "reportedAt": "2026-12-12T12:23:19.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONXA3YVAxdUI3c2hOWEJ6YUpFbmZsa0ZvZmtEV2NPckdlWVJOU2ZJTU5ublU4c3FhRWxOa0ViQk1fTmNmU0psTktZb2hiZE5URndVMmt2cGhzbXN6RS1tSGhtckllTzkta01xTzY0RS12Vno0ZFhDZXFJZ0I1OWZjbGRGcEVDSUNuXzNpbzRLRW5aVWdhc0k0dFNlWnhDQWppMEdraVdRakxadTJGYW5JWEw4NW1iVGp5dk9PWm10bzRRX1pwSnhhWU83Snh4Z2tZYk5F?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "2b4c141adc67",
-   "articleIds": [
-    "49ccce78379c"
-   ],
-   "type": "missile",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "연합군, 리야드와 사우디 서부를 향해 발사된 후티 드론·미사일 요격",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-12T03:30:33.002Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Coalition intercepts Houthi drones, missiles fired toward Riyadh and western Saudi Arabia",
-     "titleKo": "연합군, 리야드와 사우디 서부를 향해 발사된 후티 드론·미사일 요격",
-     "summary": "연합군이 리야드와 사우디 서부 방면으로 발사된 후티 드론과 미사일을 요격했다고 보도했어요.",
-     "reportedAt": "2026-12-12T10:52:47.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTGtCazhtNzdLU2oza3djeTNaV3M1VUhlTWFyOTg2RDhpZUtTZ0JxUTlnYjJ0bUszTENpMXBsODEzaG1uanpQQ0hXQUM5ZmR1LTFOVUZpdHZ3X0NQODZ2R1U3QkRtYUFPcG9mVkk2Y1k0dWRkQjVVd1lneGRMVVBFVWFfNDVBMlowYVZTOXNIU1ptRUVPRWIyOEdyYWJaME1oY1B5SDMycS1ob21CdmZvV0tXM0tBVWd1Y2ljc0lRdl9UTDFOclBza0NJd25tb28?oc=5"
     }
    ]
   }
@@ -1814,6 +2080,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "a4ce4865638d",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Coalition says forces intercept 6 drones fired by Houthis toward Saudi Arabia",
+    "snippet": "The Saudi-led coalition reported intercepting six drones launched by the Houthis toward Saudi Arabia, targeting both the capital Riyadh and the western region.",
+    "url": "https://www.arabnews.com/saudi-arabia/coalition-says-forces-intercept-6-drones-fired-by-houthis-toward-saudi-arabia-3016535",
+    "reportedAt": 1797332233000,
+    "assumeSaudi": false,
+    "firstSeen": 1797332446781
+   },
    {
     "id": "3435af5e1216",
     "feed": "SPA (사우디 국영통신)",
@@ -2779,20 +3059,6 @@
     "reportedAt": 1797078199000,
     "assumeSaudi": false,
     "firstSeen": 1797087646443
-   },
-   {
-    "id": "49ccce78379c",
-    "feed": "Arab News",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Arab News",
-    "title": "Coalition intercepts Houthi drones, missiles fired toward Riyadh and western Saudi Arabia",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTGtCazhtNzdLU2oza3djeTNaV3M1VUhlTWFyOTg2RDhpZUtTZ0JxUTlnYjJ0bUszTENpMXBsODEzaG1uanpQQ0hXQUM5ZmR1LTFOVUZpdHZ3X0NQODZ2R1U3QkRtYUFPcG9mVkk2Y1k0dWRkQjVVd1lneGRMVVBFVWFfNDVBMlowYVZTOXNIU1ptRUVPRWIyOEdyYWJaME1oY1B5SDMycS1ob21CdmZvV0tXM0tBVWd1Y2ljc0lRdl9UTDFOclBza0NJd25tb28?oc=5",
-    "reportedAt": 1797072767000,
-    "assumeSaudi": false,
-    "firstSeen": 1797046233002
    }
   ],
   "summaries": {
@@ -2830,7 +3096,6 @@
    "01419b4da46b": "아랍 의회가 후티의 사우디 공격을 규탄했어요.",
    "4e29bbce0208": "사우디 방공망이 리야드와 서부 지역 방면의 후티 미사일과 드론을 요격했다고 밝혔어요.",
    "9c497ac0799a": "알자지라는 후티 미사일이 리야드를 겨냥했다고 보도했어요.",
-   "49ccce78379c": "연합군이 리야드와 사우디 서부 방면으로 발사된 후티 드론과 미사일을 요격했다고 보도했어요.",
    "2a1d7baad7ea": "후티는 사우디의 호데이다 병원 공습으로 7명이 숨졌다고 주장했어요.",
    "412e99baaa68": "사우디가 쿠웨이트에 대한 이란의 공격을 규탄했어요.",
    "d0c5a83c1aeb": "트럼프 대통령은 후티에 사우디 공격을 계속하지 말라고 경고하고, 공격이 이어지면 미국이 대응할 수 있다고 밝혔어요. 사우디 국방장관과 마이애미에서 만난 자리에서 나온 발언이에요.",
@@ -2894,7 +3159,6 @@
    "01419b4da46b": "아랍 의회, 테러리스트 후티 민병대의 사우디아라비아 공격 규탄",
    "4e29bbce0208": "사우디 방공망, 리야드와 서부 지역을 향해 발사된 후티 미사일·드론 요격",
    "9c497ac0799a": "후티 미사일, 리야드 겨냥 - 알자지라",
-   "49ccce78379c": "연합군, 리야드와 사우디 서부를 향해 발사된 후티 드론·미사일 요격",
    "2a1d7baad7ea": "예멘 후티 반군, 사우디의 호데이다 병원 공습으로 7명 사망했다고 밝혀",
    "fab0be3a18df": "외교 기대감에 걸프 증시 대부분 상승…후티 리스크에 사우디 증시 하락",
    "d0c5a83c1aeb": "트럼프, 사우디아라비아 공격하지 말라고 후티에 경고…미국의 대응 가능성 시사",
@@ -2917,7 +3181,8 @@
    "33d8268f1639": "이란 전쟁 실시간: 호르무즈 해협서 카타르 선박 피격… 리야드 인근서 후티 미사일 격추",
    "a450dacac33b": "연합군, 리야드 향해 발사된 후티 탄도미사일 요격",
    "fb8362b7f6da": "사우디아라비아, 리야드 향하던 후티 미사일 요격… 중동 다른 소식",
-   "3435af5e1216": "연합군: 방공망, 테러 후티 민병대가 사우디아라비아 서부와 리야드 지역을 향해 발사한 무인기 6대 요격"
+   "3435af5e1216": "연합군: 방공망, 테러 후티 민병대가 사우디아라비아 서부와 리야드 지역을 향해 발사한 무인기 6대 요격",
+   "a4ce4865638d": "연합군, 후티가 사우디아라비아 향해 발사한 드론 6대 요격했다고 밝혀"
   },
   "aiClusters": [
    {
@@ -3194,7 +3459,55 @@
    },
    {
     "articleIds": [
-     "49ccce78379c"
+     "a4ce4865638d"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "a759a561e5c3"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "69137b363f92"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "8dc424f9f1e2"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "3b3cfa957628"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "fab0be3a18df"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "b429a03bbc95"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "6ba1b9e606fb"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "53ed760e0391"
     ],
     "fromRule": true
    }
