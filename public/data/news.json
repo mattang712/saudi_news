@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-16T20:50:30.987Z",
-  "lastAttemptAt": "2026-12-16T20:50:30.987Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-16T21:00:50.138Z",
+  "lastAttemptAt": "2026-12-16T21:00:50.138Z",
   "aiSummary": true,
   "summaryAt": "2026-12-16T20:50:30.987Z",
   "aiError": null,
@@ -21,12 +21,14 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 91
+    "count": 58,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 17
+    "count": 17,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
@@ -36,12 +38,13 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 126
+    "count": 111,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 59
+    "count": 60
    },
    {
     "name": "Asharq Al-Awsat",
@@ -51,56 +54,28 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 63
+    "count": 64,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 110
+    "count": 108
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
-    "date": "2026-12-15",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "리야드 시내 주요 시설 피격 관련 재외국민 안전공지(12.9.)",
-    "date": "2026-12-09",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 남부 인명피해 발생 관련 신변 유의",
-    "date": "2026-12-08",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -132,6 +107,92 @@
      "reportedAt": "2026-12-16T20:43:53.000Z",
      "dateOnly": false,
      "url": "https://www.arabnews.com/saudi-arabia/houthis-fired-projectile-at-jazan-power-plant-coalition-3016765"
+    }
+   ]
+  },
+  {
+   "id": "39d802c37009",
+   "articleIds": [
+    "772b92c5a737",
+    "6beaed48a32a",
+    "f37a90970be3"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "official",
+   "directive": null,
+   "title": "사우디아라비아, 파키스탄 테러 공격 강력 규탄",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-16T14:40:36.991Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Saudi Arabia Strongly Condemns Terrorist Attack in Pakistan",
+     "titleKo": "사우디아라비아, 파키스탄 테러 공격 강력 규탄",
+     "summary": "사우디가 파키스탄에서 발생한 테러 공격을 강하게 규탄했어요.",
+     "reportedAt": "2026-12-16T14:45:36.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5353438"
+    },
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Saudi Arabia strongly condemns terrorist attacks in Pakistan’s Sindh and Balochistan",
+     "titleKo": "사우디아라비아, 파키스탄 신드주와 발루치스탄주 테러 공격 강력 규탄",
+     "summary": "사우디 외교부가 파키스탄 발루치스탄주 테러와 신드주 경찰서 인근 폭탄 사건을 강하게 규탄했어요.",
+     "reportedAt": "2026-12-16T14:55:09.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/667016/saudi-arabia/saudi-arabia-strongly-condemns-terrorist-attacks-in-pakistans-sindh-and-balochistan"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Foreign Ministry: Saudi Arabia Strongly Condemns Terrorist Attack in Balochistan, Bombing in Sindh Province, Pakistan",
+     "titleKo": "외교부: 사우디아라비아, 파키스탄 발루치스탄 테러 공격과 신드주 폭탄 테러 강력 규탄",
+     "summary": "사우디 외교부가 파키스탄 발루치스탄주 테러와 신드주 폭탄 사건을 강하게 규탄했어요.",
+     "reportedAt": "2026-12-16T15:20:06.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0zbmZEWEszR05laFVSSmt1YTB3Xy1zWGNTbmJmTF9PX2JpZ1BlWVJHMDhKN0tOc2duekllQWJPWGdFT0tx?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "3f8c8590e09d",
+   "articleIds": [
+    "887ebe049acc"
+   ],
+   "type": "fire",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디아라비아, 파키스탄 발루치스탄주·신드주에서 발생한 치명적 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-16T15:10:52.169Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Saudi Arabia denounces deadly attacks in Pakistan’s Balochistan, Sindh provinces",
+     "titleKo": "사우디아라비아, 파키스탄 발루치스탄주·신드주에서 발생한 치명적 공격 규탄",
+     "summary": "사우디는 파키스탄 발루치스탄주와 신드주에서 발생해 사상자를 낸 공격을 규탄했어요. 외교부는 이를 인간적 가치를 훼손한 범죄 행위라고 밝혔어요.",
+     "reportedAt": "2026-12-16T15:03:54.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-denounces-deadly-attacks-in-pakistans-balochistan-sindh-provinces-3016711"
     }
    ]
   },
@@ -197,6 +258,38 @@
      "reportedAt": "2026-12-16T14:40:21.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iYWNkYjZyT1pTeTViZW5EZWpuUzNNb1FleHJCbEJidE9CcmtaemZSV1pvTy1xRUI1VWpSZDZwOFR6NkIxVzlZQjF0MEdCYzhYRzJUU3o5UVk5cnJCMnRHaTd3?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "9caf54c6671f",
+   "articleIds": [
+    "f06adb8366dd"
+   ],
+   "type": "korean",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "리야드·서울, 부패 척결 논의",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-16T13:20:28.603Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Riyadh, Seoul discuss fighting corruption",
+     "titleKo": "리야드·서울, 부패 척결 논의",
+     "summary": "사우디 반부패청장이 서울에서 한국 검찰 관계자를 만나 양국 관계와 반부패 협력 방안을 논의했어요.",
+     "reportedAt": "2026-12-16T13:15:01.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/riyadh-seoul-discuss-fighting-corruption-3016700"
     }
    ]
   },
@@ -485,6 +578,102 @@
    ]
   },
   {
+   "id": "9305d16d276a",
+   "articleIds": [
+    "87e3736ad433"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "official",
+   "directive": null,
+   "title": "시리아, 사우디아라비아에 대한 후티 민병대의 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-15T16:20:31.094Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Syria Condemns Houthi Militia Attacks on Saudi Arabia",
+     "titleKo": "시리아, 사우디아라비아에 대한 후티 민병대의 공격 규탄",
+     "summary": "시리아가 후티 민병대의 사우디 공격을 규탄했어요.",
+     "reportedAt": "2026-12-15T14:42:47.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Yel8wbWNUd0tpcmFCb0JKQ09kNGlCZWlwR1VaQ1F4Z0ctQVRJeG1sMk9HWnJSMDhqbVNuUWI3ajBkUkJGckxJaXpn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "3fd6b1e1cbfe",
+   "articleIds": [
+    "e8b51f10e269"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "‘안전을 우선시하는 국가’: 사우디 국민과 거주민들, 왕국의 방어 조치에 찬사",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-15T14:30:38.415Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "‘A nation that prioritizes safety’: Saudis, residents praise Kingdom’s defense measures",
+     "titleKo": "‘안전을 우선시하는 국가’: 사우디 국민과 거주민들, 왕국의 방어 조치에 찬사",
+     "summary": "사우디 시민과 거주자들은 미사일 위협이 이어지는 가운데 왕국의 방위와 긴급 대응 조치에 신뢰를 보였어요. 일상은 계속되고 있다고 전했어요.",
+     "reportedAt": "2026-12-15T13:27:01.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/a-nation-that-prioritizes-safety-saudis-residents-praise-kingdoms-defense-measures-3016547"
+    }
+   ]
+  },
+  {
+   "id": "71e89038a0ec",
+   "articleIds": [
+    "b6f7e6a4105d"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "삶은 계속된다: 계속되는 위협 속 사우디인과 거주민들, 안전을 돌아보다",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-15T13:30:41.986Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Life goes on: Saudis and residents reflect on safety amid ongoing threats",
+     "titleKo": "삶은 계속된다: 계속되는 위협 속 사우디인과 거주민들, 안전을 돌아보다",
+     "summary": "사우디 시민과 거주자들은 미사일 위협 속에서도 방위 조치에 신뢰를 보였어요. 일상은 계속되고 있다고 전했어요.",
+     "reportedAt": "2026-12-15T13:27:01.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/life-goes-on-saudis-and-residents-reflect-on-safety-amid-ongoing-threats-3016547"
+    }
+   ]
+  },
+  {
    "id": "bb62a769cacb",
    "articleIds": [
     "2484da536592"
@@ -615,6 +804,134 @@
    ]
   },
   {
+   "id": "ec0f4179e413",
+   "articleIds": [
+    "a759a561e5c3"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "후티는 어떻게 사우디아라비아를 계속 공격하는가?",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T21:40:26.983Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "How do the Houthis keep attacking Saudi Arabia?",
+     "titleKo": "후티는 어떻게 사우디아라비아를 계속 공격하는가?",
+     "summary": "예멘 후티가 사우디를 향한 공격을 점점 더 자주, 강도 높게 하고 있다고 보도해요.",
+     "reportedAt": "2026-12-14T21:31:04.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXBybkZudjlmb0hkX2dTUmNpNEZuMEZkaGJSVDM3N3YzbFFXSWJlaDRaeTBHUWxFRHBxeWpUd3BxVVdKcC1RZmRnQlZYT0tyMXJ3NExfdnM1b3VUSDF6X2JfSTBYNUZua0RPZXdBMUlmdldkZzlXSF9BMF81UEpwMUJ3Z3ZOUE93TWNBc1NiQ2pRRDhEaFNwdl9yODJSZDjSAaQBQVVfeXFMTi1JM2ZWZ1dfWGEwbmgwRUk3UjBNZlk0UUZlMVZlM2hEU2Uyc2xlSDNwQjNyWHFrMHNlY0pfSGlTVk1RVlV3N0VRekhIRGZKM19aZzJQMGs0ajlxMU9TVXdkanM5RjhxTS01NEVxQU9UOG5UNVlURF96QUpkQWUtc3gwUWlxdjY5ZFZMelpFMGgtdDJmX0RFeDdCbjFoVlZIZmFJMVo?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "cf704962a7a8",
+   "articleIds": [
+    "69137b363f92"
+   ],
+   "type": "fire",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "유가 4개월 만에 최저치서 반등…호르무즈 유조선 화재·사우디 감산",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T20:20:38.547Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "뉴스1",
+     "cat": "kr",
+     "title": "유가 4개월 만에 최저치서 반등…호르무즈 유조선 화재·사우디 감산",
+     "titleKo": null,
+     "summary": "호르무즈 해협 유조선 화재와 사우디 감산 소식에 유가가 4개월 만의 저점에서 반등했다고 전해요.",
+     "reportedAt": "2026-12-14T20:12:20.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5M1hITGpyS1lDeW9SeFMtSkpDdzNtSlpJdjdzUG9HNV9QSnlJcGJmMGlXb1p6ODViVXdqUC03OVZuYmdDRFNuTVIyVUpwUWNoX25QZUpDVXE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "d7232f078b07",
+   "articleIds": [
+    "8dc424f9f1e2"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "공항 공격 이후, 사우디 청년 3명은 새로운 목적의식을 갖고 삶을 재건한다",
+   "titleAuto": true,
+   "regions": [
+    "airport"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T20:10:31.885Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "After airport attack, 3 young Saudis rebuild their lives with renewed purpose",
+     "titleKo": "공항 공격 이후, 사우디 청년 3명은 새로운 목적의식을 갖고 삶을 재건한다",
+     "summary": "리야드 공항 공격 당시 승객을 도운 사우디 직원 세 명이 사건 이후 새로운 목적을 찾으며 삶을 재건하고 있다고 보도해요.",
+     "reportedAt": "2026-12-14T20:03:10.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUE9SYnpPcGdvd2lfY3Vod1N6S0tMLThkdzFRdDdPRlZKYU1yalZhOFRCUlB4MGJEREhuUEhsNkFNcGl0ZHpEcHM4MXFseW9CZVlUMFlUOHltVTRiU1NQT2pVb1l1a1lyOUlHNUF2dm90cjFWWEcxMTNpbUh4YzZHbzlvamlJRE80QndjSTIwd0dtX1lZd2pMR2QtenJadThadTM3ZkpoMTh0bmhDVHQzLWktZXJHemROa1dkZ1JuRQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "fa0c3a459c91",
+   "articleIds": [
+    "3b9964631af8"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "후티 공격으로 사우디 경제가 타격을 입은 가운데 사우디 왕세자, 플로리다 G20 불참",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T05:10:32.015Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "AP",
+     "cat": "wire",
+     "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy",
+     "titleKo": "후티 공격으로 사우디 경제가 타격을 입은 가운데 사우디 왕세자, 플로리다 G20 불참",
+     "summary": "후티 공격이 사우디 경제에 타격을 주는 가운데 왕세자가 G20에 불참했다는 내용이에요.",
+     "reportedAt": "2026-12-14T17:30:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3hFaUNtaGV6OExnZVh2bWZVMzItMDYtSU5OWHdrRW4tSFd4V3BsMFh4UDd5SVRkcVFBRnJwWGs0MThSaXVoWDZIWEZKYzR1Rlg5RzN2ODMtNnZjYzlZVVd1c2pLRFNVMEpjclhIS3NNa0hWU0I0TE1uQll0c3lMUnV6VURZN0JTcHlSSTB1cklBSHNzbHZJMG9jUm5FOWtHZ0E?oc=5"
+    }
+   ]
+  },
+  {
    "id": "dbc5779f396e",
    "articleIds": [
     "729835fc5beb",
@@ -702,6 +1019,70 @@
    ]
   },
   {
+   "id": "5bfd3d39cc75",
+   "articleIds": [
+    "3644539dd4b4"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디아라비아, 쿠웨이트에 대한 이란의 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T17:00:48.062Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Saudi Arabia Condemns Iranian Attacks on Kuwait",
+     "titleKo": "사우디아라비아, 쿠웨이트에 대한 이란의 공격 규탄",
+     "summary": "사우디가 쿠웨이트를 겨냥한 이란의 공격을 규탄했다고 전해요.",
+     "reportedAt": "2026-12-14T16:55:21.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5352655"
+    }
+   ]
+  },
+  {
+   "id": "829d3ca5cfcd",
+   "articleIds": [
+    "b2baef9a3272"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "[마이애미 G20] 사우디 빈 살만 왕세자, 후티 반군 공격 대응으로 G20 불참",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T15:40:26.443Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "뉴시스",
+     "cat": "kr",
+     "title": "[마이애미 G20] 사우디 빈 살만 왕세자, 후티 반군 공격 대응으로 G20 불참",
+     "titleKo": null,
+     "summary": "빈 살만 사우디 왕세자가 후티 반군 공격 대응을 이유로 G20에 참석하지 않는다는 제목이에요.",
+     "reportedAt": "2026-12-14T15:32:05.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtcmxOeGo5dTAxX00wNEFYZUs2QlhFQTIwVzVtN2p2bVN2T2N0VENUX3Q1Wmg4N1FNc3dvSGN0MU9tcHJneWkzQXlWUXN4XzFjQzlMWm44ZTFFQTdIcjRvMdIBeEFVX3lxTE9jclN3Z3h1dWdYd3hCYXZnRXhDc1gxXy11RlFPX2RSNWtiWEU5MFJOeFlZWmtuT2ZsNHkycHpsdWV6cTJJV1dFbER3WjlkZFhxZWl5V3k2a241UGc1QXRWSHNEUnk2eHBSc3JUV1JJRDZ5T1BXVE5tNw?oc=5"
+    }
+   ]
+  },
+  {
    "id": "03ba851ad2db",
    "articleIds": [
     "3f1277375209"
@@ -731,6 +1112,38 @@
      "reportedAt": "2026-12-14T15:00:00.000Z",
      "dateOnly": true,
      "url": "https://www.0404.go.kr"
+    }
+   ]
+  },
+  {
+   "id": "37deb34d769e",
+   "articleIds": [
+    "3b3cfa957628"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디, 지난달 원유 생산 12% 급감…이란 유조선 공격 여파｜Global Money Club",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T14:50:29.453Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "cat": "kr",
+     "title": "사우디, 지난달 원유 생산 12% 급감…이란 유조선 공격 여파｜Global Money Club",
+     "titleKo": null,
+     "summary": "사우디의 지난달 원유 생산이 12% 감소했고, 이란의 유조선 공격 여파라는 제목이에요.",
+     "reportedAt": "2026-12-14T14:43:56.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xQS0wb1pkYlFIR292RlJaTHdiaTVyQVVpY1VhUEVBcGRnNEJYOVR4REt6WEZTTS1EV0RyaUhmQWEzMS13R2tfLXZFb1J0d1U5eXhFRmFOT0FVb0E?oc=5"
     }
    ]
   },
@@ -774,6 +1187,102 @@
      "reportedAt": "2026-12-14T13:56:23.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNl8yck5IT3JpTWh2MWJCRXI5NFhvUVVSbzlGYkxfU2QwdWJNQzNCU0trYzFBa3daWGZ1S1dxdjNsbEF6dWp1eEkyWWhQTTdoOHhMWHUzUlJYWXZJeDByX2tzcVVvM2RMN0dUUkNyNzQyMDFIczd4QnI1Y005MkVnZWhKM2tXbm9MeTJ6b2xVSzBPcldWQmxwTGVSVmlNRGQ5a3ZTckNsRzNvU2RWcHZYa25ZSGkxdXRUMVE5bHBnUEZIcDg?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "0105ad7786c8",
+   "articleIds": [
+    "fab0be3a18df"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "외교 기대감에 걸프 증시 대부분 상승…후티 리스크에 사우디 증시 하락",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T08:50:27.793Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Most Gulf stocks gain on diplomacy hopes; Saudi slips on Houthi risks",
+     "titleKo": "외교 기대감에 걸프 증시 대부분 상승…후티 리스크에 사우디 증시 하락",
+     "summary": "외교 기대감에 걸프 증시는 대체로 올랐고, 후티 위험 우려 속에 사우디 증시는 하락했어요.",
+     "reportedAt": "2026-12-14T13:21:54.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmlITGdic0pKZC1WVEtxT3JOelFqUUxobXI0Vmt1Y0ItNW9xN2dTaUtoM082cU1TM2lsSUlXUC1YX2VjSGpJRWRyQVF1Z1JTRHVMTFNsanVobXdtX3Vqc3VvVFRIamdsZ1cwc3JHRWkyM1BHd1BYLV95SHlLWWdFR2NsS2Q0YWhnalhHN09rbUpkSUk2Z1Q3VFkyZTdVb0YzNkp1QURIUnYzNGtSX1ZIMkNEUVJQNE0?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "3c68a781e3d8",
+   "articleIds": [
+    "39998de659ba"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "트럼프, 국방장관과 회동 중 사우디아라비아를 겨냥한 후티 공격에 불만 표명",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T05:10:32.015Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Trump voices displeasure over Houthi attacks on Saudi Arabia during meeting with defense minister",
+     "titleKo": "트럼프, 국방장관과 회동 중 사우디아라비아를 겨냥한 후티 공격에 불만 표명",
+     "summary": "트럼프 대통령이 사우디 국방장관과 만난 자리에서 후티의 사우디 공격에 불만을 나타냈어요.",
+     "reportedAt": "2026-12-14T12:35:57.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQb1VEVm0tVG0yZDBmeXAzRFRiVkZLLWFQMjF0SjkybnhlUVFaVUVwUGcxTVNkenFRZW1BRDZvcWEyZFAwak8tLVJhNm9DTXhLekl5TFQzY3B2U0tDYVhtdXM5Wm1aYkczOFZlOUdmRE5mQk1kUkVWakQwSEFiYW5Cb1IzRy0wVWU0ekNCQ2FHQ3h5UzNhNUd2RE5ZNGVBcDVQbEpObTE2NG1LQ2dsOEJyWWdsS01LcXVQNEVoZkRPX1E5MW1OTno2VC1ta2E4VUdYNWNKUGxSVlZ1RGc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "6aa291caad53",
+   "articleIds": [
+    "597e14bc8f4f"
+   ],
+   "type": "drone",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "사우디아라비아, 쿠웨이트에 대한 이란의 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T12:20:27.934Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Saudi Arabia condemns Iranian attacks on Kuwait",
+     "titleKo": "사우디아라비아, 쿠웨이트에 대한 이란의 공격 규탄",
+     "summary": "사우디 외무부는 쿠웨이트를 겨냥한 이란의 드론 공격을 규탄했어요. 사우디는 이를 쿠웨이트 주권과 안정을 위협하는 행위라고 밝혔어요.",
+     "reportedAt": "2026-12-14T12:13:31.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/666938/saudi-arabia/saudi-arabia-condemns-iranian-attacks-on-kuwait"
     }
    ]
   },
@@ -3070,6 +3579,104 @@
    {
     "articleIds": [
      "6ba1b9e606fb"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "f37a90970be3",
+     "6beaed48a32a",
+     "772b92c5a737"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "887ebe049acc"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "f06adb8366dd"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "87e3736ad433"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "e8b51f10e269"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "b6f7e6a4105d"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "a759a561e5c3"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "69137b363f92"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "8dc424f9f1e2"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "3b9964631af8"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "3644539dd4b4"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "b2baef9a3272"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "3b3cfa957628"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "fab0be3a18df"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "39998de659ba"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "597e14bc8f4f"
     ],
     "fromRule": true
    }
