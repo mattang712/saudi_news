@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-17T13:40:29.374Z",
-  "lastAttemptAt": "2026-12-17T13:40:29.374Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-17T13:42:03.616Z",
+  "lastAttemptAt": "2026-12-17T13:42:03.616Z",
   "aiSummary": true,
   "summaryAt": "2026-12-17T13:40:29.374Z",
   "aiError": null,
@@ -16,12 +16,13 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 16
+    "count": 17
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 109
+    "count": 101,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
@@ -36,12 +37,13 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 120
+    "count": 118
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 69
+    "count": 66,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Asharq Al-Awsat",
@@ -51,56 +53,28 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 47
+    "count": 47,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 104
+    "count": 103
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
-    "date": "2026-12-15",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "리야드 시내 주요 시설 피격 관련 재외국민 안전공지(12.9.)",
-    "date": "2026-12-09",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 남부 인명피해 발생 관련 신변 유의",
-    "date": "2026-12-08",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -438,6 +412,38 @@
    ]
   },
   {
+   "id": "d7b11420ac9d",
+   "articleIds": [
+    "445e2328710e"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "중동 유조선 공격으로 공급 우려 커지며 유가 상승세 이어져",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-17T07:20:28.872Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+     "titleKo": "중동 유조선 공격으로 공급 우려 커지며 유가 상승세 이어져",
+     "summary": "중동에서 유조선 공격이 잇따르며 주요 산유 지역의 공급 차질 우려가 커져 국제유가가 상승했어요.",
+     "reportedAt": "2026-12-17T07:20:21.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/energy/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns-3016796"
+    }
+   ]
+  },
+  {
    "id": "9a4d56583244",
    "articleIds": [
     "286a2eac38f7"
@@ -632,6 +638,38 @@
    ]
   },
   {
+   "id": "9caf54c6671f",
+   "articleIds": [
+    "f06adb8366dd"
+   ],
+   "type": "korean",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "리야드·서울, 부패 척결 논의",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-16T13:20:28.603Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Riyadh, Seoul discuss fighting corruption",
+     "titleKo": "리야드·서울, 부패 척결 논의",
+     "summary": "사우디 반부패청장이 서울에서 한국 검찰 관계자를 만나 양국 관계와 반부패 협력 방안을 논의했어요.",
+     "reportedAt": "2026-12-16T13:15:01.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/riyadh-seoul-discuss-fighting-corruption-3016700"
+    }
+   ]
+  },
+  {
    "id": "1a9d62066ac0",
    "articleIds": [
     "f5c8ac014aec",
@@ -715,6 +753,38 @@
      "reportedAt": "2026-12-16T13:06:00.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcklyZ2R6NzEtcVNITzJBMzdjdUtTcGxqd0lJdFN1Vl9oelR1NnFqaUxmVS1hZXdRZzZoa3Q0WUNPanpRdkpmVWtSTXZkQ1FTNi1pUWpfOEtleUQ4TE0xR3gwQjhQSVlzcDlUQVRKQnl4YnFXQUhwdFhoY29ZZW93Z09sLWJVU0xycU9xbjNmUUhwdGg3TlZManlEUEtjdFRCa3FB?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "4412859dad40",
+   "articleIds": [
+    "41f0123e55bc"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디가 후티 공격을 요격하는 가운데 알알리미, 알루와일리와 ‘예멘의 새벽’ 전개 상황 검토",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-16T07:20:30.015Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Al-Alimi Reviews 'Dawn of Yemen' Developments with Al-Ruwaili as Saudi Arabia Intercepts Houthi Attacks",
+     "titleKo": "사우디가 후티 공격을 요격하는 가운데 알알리미, 알루와일리와 ‘예멘의 새벽’ 전개 상황 검토",
+     "summary": "알알리미와 알루와일리가 ‘예멘의 새벽’ 관련 상황을 논의했어요. 연합군 대변인은 리야드 겨냥 탄도미사일 1발과 드론 3대를 요격했고, 추가 드론 3대도 겨냥됐다고 발표했어요.",
+     "reportedAt": "2026-12-16T07:11:52.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLXZpTlR3M1d1UkdBenJaenRNdmxVdDh5T1EtQWZITVV4cXA0RGRZTlJ2YXJ4ZXczaEdjYVZFMnI0cUZ1T2JIZ28xSl9Mejg0c2FVcGVhYUhqVDhaQkpWVmh3WVBrSWF0SFBjWUZSdGhIcHZPUlhCZVplSzlaSkplM3VrZzU2NlZwcjY2QUJLUXVHaHNNY3hEWjQybUtjTExIbzlnU0RhbzJ2bzAtR1JLOVBuWU43NS1yczN6aVpJazFiMDlUYXI5dmZkVVFOQlZxZ2RZRzByamtWbWE3RWtQRw?oc=5"
     }
    ]
   },
@@ -828,6 +898,49 @@
    ]
   },
   {
+   "id": "f2658fbfe0b3",
+   "articleIds": [
+    "1d32164a762c",
+    "aa2ea86ef08a"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "알알리미, 알루와일리와 ‘예멘의 새벽’ 전개 상황 점검…사우디, 후티 공격 요격",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-15T15:20:29.286Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Al-Alimi Reviews 'Dawn of Yemen' Developments with Al-Ruwaili as Saudi Arabia Intercepts Houthi Attacks",
+     "titleKo": "알알리미, 알루와일리와 ‘예멘의 새벽’ 전개 상황 점검…사우디, 후티 공격 요격",
+     "summary": "알알리미가 알루와일리와 ‘예멘의 새벽’ 상황을 논의했어요. 사우디가 후티 공격을 요격했다는 내용도 제목에 담겼어요.",
+     "reportedAt": "2026-12-15T15:12:47.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5353028"
+    },
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Al-Alimi Reviews &#039;Dawn of Yemen&#039; Developments with Al-Ruwaili as Saudi Arabia Intercepts Houthi Attacks",
+     "titleKo": "알알리미, 알루와일리와 ‘예멘의 새벽’ 전개 상황 검토… 사우디아라비아, 후티 공격 요격",
+     "summary": "알알리미와 알루와일리가 ‘예멘의 새벽’ 관련 상황을 논의했어요. 사우디가 후티 공격을 요격했다는 내용도 제목에 담겼어요.",
+     "reportedAt": "2026-12-15T15:12:47.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5353028"
+    }
+   ]
+  },
+  {
    "id": "9305d16d276a",
    "articleIds": [
     "87e3736ad433"
@@ -856,6 +969,70 @@
      "reportedAt": "2026-12-15T14:42:47.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Yel8wbWNUd0tpcmFCb0JKQ09kNGlCZWlwR1VaQ1F4Z0ctQVRJeG1sMk9HWnJSMDhqbVNuUWI3ajBkUkJGckxJaXpn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "3fd6b1e1cbfe",
+   "articleIds": [
+    "e8b51f10e269"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "‘안전을 우선시하는 국가’: 사우디 국민과 거주민들, 왕국의 방어 조치에 찬사",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-15T14:30:38.415Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "‘A nation that prioritizes safety’: Saudis, residents praise Kingdom’s defense measures",
+     "titleKo": "‘안전을 우선시하는 국가’: 사우디 국민과 거주민들, 왕국의 방어 조치에 찬사",
+     "summary": "사우디 시민과 거주자들은 미사일 위협이 이어지는 가운데 왕국의 방위와 긴급 대응 조치에 신뢰를 보였어요. 일상은 계속되고 있다고 전했어요.",
+     "reportedAt": "2026-12-15T13:27:01.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/a-nation-that-prioritizes-safety-saudis-residents-praise-kingdoms-defense-measures-3016547"
+    }
+   ]
+  },
+  {
+   "id": "71e89038a0ec",
+   "articleIds": [
+    "b6f7e6a4105d"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "삶은 계속된다: 계속되는 위협 속 사우디인과 거주민들, 안전을 돌아보다",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-15T13:30:41.986Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Life goes on: Saudis and residents reflect on safety amid ongoing threats",
+     "titleKo": "삶은 계속된다: 계속되는 위협 속 사우디인과 거주민들, 안전을 돌아보다",
+     "summary": "사우디 시민과 거주자들은 미사일 위협 속에서도 방위 조치에 신뢰를 보였어요. 일상은 계속되고 있다고 전했어요.",
+     "reportedAt": "2026-12-15T13:27:01.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/life-goes-on-saudis-and-residents-reflect-on-safety-amid-ongoing-threats-3016547"
     }
    ]
   },
@@ -1039,6 +1216,198 @@
      "reportedAt": "2026-12-15T00:00:00.000Z",
      "dateOnly": false,
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "id": "ec0f4179e413",
+   "articleIds": [
+    "a759a561e5c3"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "후티는 어떻게 사우디아라비아를 계속 공격하는가?",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T21:40:26.983Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "How do the Houthis keep attacking Saudi Arabia?",
+     "titleKo": "후티는 어떻게 사우디아라비아를 계속 공격하는가?",
+     "summary": "예멘 후티가 사우디를 향한 공격을 점점 더 자주, 강도 높게 하고 있다고 보도해요.",
+     "reportedAt": "2026-12-14T21:31:04.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXBybkZudjlmb0hkX2dTUmNpNEZuMEZkaGJSVDM3N3YzbFFXSWJlaDRaeTBHUWxFRHBxeWpUd3BxVVdKcC1RZmRnQlZYT0tyMXJ3NExfdnM1b3VUSDF6X2JfSTBYNUZua0RPZXdBMUlmdldkZzlXSF9BMF81UEpwMUJ3Z3ZOUE93TWNBc1NiQ2pRRDhEaFNwdl9yODJSZDjSAaQBQVVfeXFMTi1JM2ZWZ1dfWGEwbmgwRUk3UjBNZlk0UUZlMVZlM2hEU2Uyc2xlSDNwQjNyWHFrMHNlY0pfSGlTVk1RVlV3N0VRekhIRGZKM19aZzJQMGs0ajlxMU9TVXdkanM5RjhxTS01NEVxQU9UOG5UNVlURF96QUpkQWUtc3gwUWlxdjY5ZFZMelpFMGgtdDJmX0RFeDdCbjFoVlZIZmFJMVo?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "cf704962a7a8",
+   "articleIds": [
+    "69137b363f92"
+   ],
+   "type": "fire",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "유가 4개월 만에 최저치서 반등…호르무즈 유조선 화재·사우디 감산",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T20:20:38.547Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "뉴스1",
+     "cat": "kr",
+     "title": "유가 4개월 만에 최저치서 반등…호르무즈 유조선 화재·사우디 감산",
+     "titleKo": null,
+     "summary": "호르무즈 해협 유조선 화재와 사우디 감산 소식에 유가가 4개월 만의 저점에서 반등했다고 전해요.",
+     "reportedAt": "2026-12-14T20:12:20.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5M1hITGpyS1lDeW9SeFMtSkpDdzNtSlpJdjdzUG9HNV9QSnlJcGJmMGlXb1p6ODViVXdqUC03OVZuYmdDRFNuTVIyVUpwUWNoX25QZUpDVXE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "d7232f078b07",
+   "articleIds": [
+    "8dc424f9f1e2"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "공항 공격 이후, 사우디 청년 3명은 새로운 목적의식을 갖고 삶을 재건한다",
+   "titleAuto": true,
+   "regions": [
+    "airport"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T20:10:31.885Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "After airport attack, 3 young Saudis rebuild their lives with renewed purpose",
+     "titleKo": "공항 공격 이후, 사우디 청년 3명은 새로운 목적의식을 갖고 삶을 재건한다",
+     "summary": "리야드 공항 공격 당시 승객을 도운 사우디 직원 세 명이 사건 이후 새로운 목적을 찾으며 삶을 재건하고 있다고 보도해요.",
+     "reportedAt": "2026-12-14T20:03:10.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUE9SYnpPcGdvd2lfY3Vod1N6S0tMLThkdzFRdDdPRlZKYU1yalZhOFRCUlB4MGJEREhuUEhsNkFNcGl0ZHpEcHM4MXFseW9CZVlUMFlUOHltVTRiU1NQT2pVb1l1a1lyOUlHNUF2dm90cjFWWEcxMTNpbUh4YzZHbzlvamlJRE80QndjSTIwd0dtX1lZd2pMR2QtenJadThadTM3ZkpoMTh0bmhDVHQzLWktZXJHemROa1dkZ1JuRQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "fa0c3a459c91",
+   "articleIds": [
+    "3b9964631af8"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "후티 공격으로 사우디 경제가 타격을 입은 가운데 사우디 왕세자, 플로리다 G20 불참",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T05:10:32.015Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "AP",
+     "cat": "wire",
+     "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy",
+     "titleKo": "후티 공격으로 사우디 경제가 타격을 입은 가운데 사우디 왕세자, 플로리다 G20 불참",
+     "summary": "후티 공격이 사우디 경제에 타격을 주는 가운데 왕세자가 G20에 불참했다는 내용이에요.",
+     "reportedAt": "2026-12-14T17:30:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3hFaUNtaGV6OExnZVh2bWZVMzItMDYtSU5OWHdrRW4tSFd4V3BsMFh4UDd5SVRkcVFBRnJwWGs0MThSaXVoWDZIWEZKYzR1Rlg5RzN2ODMtNnZjYzlZVVd1c2pLRFNVMEpjclhIS3NNa0hWU0I0TE1uQll0c3lMUnV6VURZN0JTcHlSSTB1cklBSHNzbHZJMG9jUm5FOWtHZ0E?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ffc0bebbca1c",
+   "articleIds": [
+    "55ed84b157b8"
+   ],
+   "type": "drone",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "연합군, 리야드 민간 시설 겨냥한 후티 테러리스트의 드론 공격 저지",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T17:10:39.568Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Coalition Thwarts Terrorist Houthi Drone Attack on Civilian Object in Riyadh",
+     "titleKo": "연합군, 리야드 민간 시설 겨냥한 후티 테러리스트의 드론 공격 저지",
+     "summary": "연합군이 리야드의 민간 시설을 겨냥한 후티 드론 공격을 저지했다고 보도해요.",
+     "reportedAt": "2026-12-14T17:01:26.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5352660"
+    }
+   ]
+  },
+  {
+   "id": "5bfd3d39cc75",
+   "articleIds": [
+    "3644539dd4b4"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디아라비아, 쿠웨이트에 대한 이란의 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-14T17:00:48.062Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Saudi Arabia Condemns Iranian Attacks on Kuwait",
+     "titleKo": "사우디아라비아, 쿠웨이트에 대한 이란의 공격 규탄",
+     "summary": "사우디가 쿠웨이트를 겨냥한 이란의 공격을 규탄했다고 전해요.",
+     "reportedAt": "2026-12-14T16:55:21.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5352655"
     }
    ]
   },
@@ -3426,6 +3795,79 @@
    {
     "articleIds": [
      "2a1d7baad7ea"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "445e2328710e"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "f06adb8366dd"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "41f0123e55bc"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "1d32164a762c",
+     "aa2ea86ef08a"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "e8b51f10e269"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "b6f7e6a4105d"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "a759a561e5c3"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "69137b363f92"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "8dc424f9f1e2"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "3b9964631af8"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "55ed84b157b8"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "3644539dd4b4"
     ],
     "fromRule": true
    }
