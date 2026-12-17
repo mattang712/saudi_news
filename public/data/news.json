@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-17T11:40:37.339Z",
-  "lastAttemptAt": "2026-12-17T11:40:37.339Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-17T11:50:45.764Z",
+  "lastAttemptAt": "2026-12-17T11:50:45.764Z",
   "aiSummary": true,
   "summaryAt": "2026-12-17T10:20:38.599Z",
   "aiError": null,
@@ -21,12 +21,12 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 103
+    "count": 105
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 18
+    "count": 17
    },
    {
     "name": "AFP",
@@ -41,7 +41,7 @@
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 65
+    "count": 66
    },
    {
     "name": "Asharq Al-Awsat",
@@ -51,17 +51,19 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 51
+    "count": 54
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -69,38 +71,7 @@
     "count": 108
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
-    "date": "2026-12-15",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "리야드 시내 주요 시설 피격 관련 재외국민 안전공지(12.9.)",
-    "date": "2026-12-09",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 남부 인명피해 발생 관련 신변 유의",
-    "date": "2026-12-08",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -1832,70 +1803,6 @@
      "url": "https://saudigazette.com.sa/article/666938/saudi-arabia/saudi-arabia-condemns-iranian-attacks-on-kuwait"
     }
    ]
-  },
-  {
-   "id": "771d556372f0",
-   "articleIds": [
-    "412e99baaa68"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "official",
-   "directive": null,
-   "title": "사우디아라비아, 쿠웨이트에 대한 이란의 공격 규탄",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-14T12:00:48.934Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Saudi Arabia Condemns Iranian Attacks on Kuwait",
-     "titleKo": "사우디아라비아, 쿠웨이트에 대한 이란의 공격 규탄",
-     "summary": "사우디가 쿠웨이트에 대한 이란의 공격을 규탄했어요.",
-     "reportedAt": "2026-12-14T11:49:15.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5yaDhxLXNCQU92eTBGd1MwdGxtV2hEV2NreDFYYWRtWWc0dUkwWXFWMVNuSk0wOGVtMFJtRWwtU05EeENvd0Q4T2V3?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "936567f6105d",
-   "articleIds": [
-    "b429a03bbc95"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "official",
-   "directive": null,
-   "title": "사우디아라비아·아랍·이슬람 국가 외무장관들, 이스라엘의 최근 가자지구 공습 가장 강력한 어조로 규탄",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-14T20:00:44.111Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Foreign Ministers of Saudi Arabia, Arab and Islamic Countries Condemn in Strongest Terms Latest Israeli Airstrike on Gaza Strip",
-     "titleKo": "사우디아라비아·아랍·이슬람 국가 외무장관들, 이스라엘의 최근 가자지구 공습 가장 강력한 어조로 규탄",
-     "summary": "사우디와 아랍·이슬람 국가 외교장관들이 가자지구에 대한 이스라엘 공습을 강하게 규탄했어요.",
-     "reportedAt": "2026-12-14T11:44:55.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9IWk5hSlR3aGZOSWppOGJtNTZ2OENPSEVCS0dHajZTNV9iNEhWamoyVTI1V0xCbnY2RTNFUUtod3JBQ2xvaFZqcUpB?oc=5"
-    }
-   ]
   }
  ],
  "timeline": [
@@ -2438,42 +2345,6 @@
    "reportedAt": "2026-12-14T13:21:54.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmlITGdic0pKZC1WVEtxT3JOelFqUUxobXI0Vmt1Y0ItNW9xN2dTaUtoM082cU1TM2lsSUlXUC1YX2VjSGpJRWRyQVF1Z1JTRHVMTFNsanVobXdtX3Vqc3VvVFRIamdsZ1cwc3JHRWkyM1BHd1BYLV95SHlLWWdFR2NsS2Q0YWhnalhHN09rbUpkSUk2Z1Q3VFkyZTdVb0YzNkp1QURIUnYzNGtSX1ZIMkNEUVJQNE0?oc=5"
-  },
-  {
-   "id": "412e99baaa68",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "사우디아라비아, 쿠웨이트에 대한 이란의 공격 규탄",
-   "title": "Saudi Arabia Condemns Iranian Attacks on Kuwait",
-   "summary": "사우디가 쿠웨이트에 대한 이란의 공격을 규탄했어요.",
-   "reportedAt": "2026-12-14T11:49:15.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5yaDhxLXNCQU92eTBGd1MwdGxtV2hEV2NreDFYYWRtWWc0dUkwWXFWMVNuSk0wOGVtMFJtRWwtU05EeENvd0Q4T2V3?oc=5"
-  },
-  {
-   "id": "b429a03bbc95",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "사우디아라비아·아랍·이슬람 국가 외무장관들, 이스라엘의 최근 가자지구 공습 가장 강력한 어조로 규탄",
-   "title": "Foreign Ministers of Saudi Arabia, Arab and Islamic Countries Condemn in Strongest Terms Latest Israeli Airstrike on Gaza Strip",
-   "summary": "사우디와 아랍·이슬람 국가 외교장관들이 가자지구에 대한 이스라엘 공습을 강하게 규탄했어요.",
-   "reportedAt": "2026-12-14T11:44:55.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9IWk5hSlR3aGZOSWppOGJtNTZ2OENPSEVCS0dHajZTNV9iNEhWamoyVTI1V0xCbnY2RTNFUUtod3JBQ2xvaFZqcUpB?oc=5"
   }
  ],
  "_cache": {
@@ -3529,41 +3400,12 @@
     "reportedAt": 1797250411000,
     "assumeSaudi": false,
     "firstSeen": 1797250827934
-   },
-   {
-    "id": "412e99baaa68",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "Saudi Arabia Condemns Iranian Attacks on Kuwait",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5yaDhxLXNCQU92eTBGd1MwdGxtV2hEV2NreDFYYWRtWWc0dUkwWXFWMVNuSk0wOGVtMFJtRWwtU05EeENvd0Q4T2V3?oc=5",
-    "reportedAt": 1797248955000,
-    "assumeSaudi": false,
-    "firstSeen": 1797249648934
-   },
-   {
-    "id": "b429a03bbc95",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "Foreign Ministers of Saudi Arabia, Arab and Islamic Countries Condemn in Strongest Terms Latest Israeli Airstrike on Gaza Strip",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9IWk5hSlR3aGZOSWppOGJtNTZ2OENPSEVCS0dHajZTNV9iNEhWamoyVTI1V0xCbnY2RTNFUUtod3JBQ2xvaFZqcUpB?oc=5",
-    "reportedAt": 1797248695000,
-    "assumeSaudi": false,
-    "firstSeen": 1797278444111
    }
   ],
   "summaries": {
    "39998de659ba": "트럼프 대통령이 사우디 국방장관과 만난 자리에서 후티의 사우디 공격에 불만을 나타냈어요.",
    "3b9964631af8": "후티 공격이 사우디 경제에 타격을 주는 가운데 왕세자가 G20에 불참했다는 내용이에요.",
    "2a1d7baad7ea": "후티는 사우디의 호데이다 병원 공습으로 7명이 숨졌다고 주장했어요.",
-   "412e99baaa68": "사우디가 쿠웨이트에 대한 이란의 공격을 규탄했어요.",
    "fab0be3a18df": "외교 기대감에 걸프 증시는 대체로 올랐고, 후티 위험 우려 속에 사우디 증시는 하락했어요.",
    "6711eedf9972": "후티 반군은 사우디가 호데이다 병원을 공습해 7명이 숨지고 9명이 다쳤다고 주장해요.",
    "597e14bc8f4f": "사우디 외무부는 쿠웨이트를 겨냥한 이란의 드론 공격을 규탄했어요. 사우디는 이를 쿠웨이트 주권과 안정을 위협하는 행위라고 밝혔어요.",
@@ -3593,7 +3435,6 @@
    "3435af5e1216": "연합군은 후티 민병대가 사우디 서부와 리야드 지역을 향해 발사한 무인기 6대를 방공망으로 요격했다고 밝혔어요.",
    "fb8362b7f6da": "AP는 사우디가 리야드로 향하던 후티 미사일을 요격했다고 보도했어요.",
    "a450dacac33b": "연합군은 리야드를 향해 발사된 후티 탄도미사일을 요격했다고 밝혔어요.",
-   "b429a03bbc95": "사우디와 아랍·이슬람 국가 외교장관들이 가자지구에 대한 이스라엘 공습을 강하게 규탄했어요.",
    "83c2390948d4": "사우디 연합군 대변인은 리야드로 향한 탄도미사일을 방공망이 요격했다고 밝혔어요. 서부 지역과 리야드 방향으로 발사된 드론도 요격했다고 전했어요.",
    "aec85078285c": "사우디가 리야드로 향하던 후티 미사일과 드론을 요격했다는 소식이에요.",
    "a4ce4865638d": "연합군은 후티가 사우디를 향해 발사한 드론 6대를 요격했다고 밝혔어요. 표적 방향은 리야드와 서부 지역이라고 전했어요.",
@@ -3640,7 +3481,6 @@
    "3b9964631af8": "후티 공격으로 사우디 경제가 타격을 입은 가운데 사우디 왕세자, 플로리다 G20 불참",
    "2a1d7baad7ea": "예멘 후티 반군, 사우디의 호데이다 병원 공습으로 7명 사망했다고 밝혀",
    "fab0be3a18df": "외교 기대감에 걸프 증시 대부분 상승…후티 리스크에 사우디 증시 하락",
-   "412e99baaa68": "사우디아라비아, 쿠웨이트에 대한 이란의 공격 규탄",
    "597e14bc8f4f": "사우디아라비아, 쿠웨이트에 대한 이란의 공격 규탄",
    "2aa84d8cde39": "연합군, 리야드 향해 발사된 후티 드론 격추",
    "107dc9f5c17e": "연합군: 테러 후티 민병대가 발사한 무인기를 이용한 리야드 민간 시설 공격 시도 저지",
@@ -3649,7 +3489,6 @@
    "2e9eaa107bc8": "사우디 주도 연합군, 리야드 민간 시설 겨냥한 후티 드론 공격 저지했다고 밝혀",
    "3644539dd4b4": "사우디아라비아, 쿠웨이트에 대한 이란의 공격 규탄",
    "55ed84b157b8": "연합군, 리야드 민간 시설 겨냥한 후티 테러리스트의 드론 공격 저지",
-   "b429a03bbc95": "사우디아라비아·아랍·이슬람 국가 외무장관들, 이스라엘의 최근 가자지구 공습 가장 강력한 어조로 규탄",
    "8dc424f9f1e2": "공항 공격 이후, 사우디 청년 3명은 새로운 목적의식을 갖고 삶을 재건한다",
    "a759a561e5c3": "후티는 어떻게 사우디아라비아를 계속 공격하는가?",
    "2484da536592": "후티, 사우디 주도 공습으로 교도소에서 수십 명 사망했다고 주장",
@@ -3978,18 +3817,6 @@
    {
     "articleIds": [
      "597e14bc8f4f"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "412e99baaa68"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "b429a03bbc95"
     ],
     "fromRule": true
    },
