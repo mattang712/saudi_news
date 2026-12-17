@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-17T15:00:48.185Z",
-  "lastAttemptAt": "2026-12-17T15:00:48.185Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-17T15:10:28.292Z",
+  "lastAttemptAt": "2026-12-17T15:10:28.292Z",
   "aiSummary": true,
   "summaryAt": "2026-12-17T13:40:29.374Z",
   "aiError": null,
@@ -21,12 +21,12 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 87
+    "count": 95
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 18
+    "count": 19
    },
    {
     "name": "AFP",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 121
+    "count": 119
    },
    {
     "name": "Saudi Gazette",
@@ -51,17 +51,19 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 46
+    "count": 45
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -69,40 +71,41 @@
     "count": 100
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
-    "date": "2026-12-15",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "리야드 시내 주요 시설 피격 관련 재외국민 안전공지(12.9.)",
-    "date": "2026-12-09",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 남부 인명피해 발생 관련 신변 유의",
-    "date": "2026-12-08",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "9fa21ad76fef",
+   "articleIds": [
+    "00098db9d871"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "후티의 랜드마크 타워 공격 속 전쟁 여파와 씨름하는 사우디 경제",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-17T15:10:28.292Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers",
+     "titleKo": "후티의 랜드마크 타워 공격 속 전쟁 여파와 씨름하는 사우디 경제",
+     "summary": "",
+     "reportedAt": "2026-12-17T14:56:37.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkpCbUJIUWYzaXJ0UGg3SzdfRG1uTWxXbFZEZjFMaGxLeW8zZUpZSl95VHpmMV9PbzdmNFpvSUlaOHlVS3RfTXktQURzMVVnQmw5R0xqTzZfM2N3dmp0b1ZlNTk0ZVQzYk9qejZodDM2dE10dWxHLTA2bHFKVjBkRmtsbUNOUFI5MWRzT3UtX1M3QnB5dkE5MDRZX1RTaHgwUGZLXzFCT2NQYWx0akVySjJWOGpfQUhWTWtDZlN1bw?oc=5"
+    }
+   ]
+  },
   {
    "id": "607b367c3d2a",
    "articleIds": [
@@ -1641,17 +1644,16 @@
    ]
   },
   {
-   "id": "67247817ff63",
+   "id": "67df638dfc7f",
    "articleIds": [
-    "4beb90db3084",
     "ab9c99db7c13",
     "eb51a7107c50"
    ],
    "type": "fire",
    "sev": "mid",
-   "status": "multi",
+   "status": "single",
    "directive": null,
-   "title": "\"사우디 수도 리야드서 폭발음·연기…파이살리야 타워 인근\"",
+   "title": "“사우디 수도 리야드서 폭발음·연기…파이살리야 타워 인근”",
    "titleAuto": false,
    "regions": [
     "riyadh"
@@ -1662,16 +1664,6 @@
    "collectedAt": "2026-12-14T15:20:31.112Z",
    "aiNote": null,
    "sources": [
-    {
-     "outlet": "연합뉴스",
-     "cat": "kr",
-     "title": "\"사우디 수도 리야드서 폭발음·연기…파이살리야 타워 인근\"",
-     "titleKo": null,
-     "summary": "사우디 수도 리야드의 파이살리야 타워 인근에서 폭발음과 연기가 있었다는 보도예요.",
-     "reportedAt": "2026-12-14T15:06:19.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9acVRsWkJGU0VMUFZ2alVCS2Vuem4yTVo3bWE5UklmVkxiSkZkel91dUFIMU5FXzU1MnpSTUc0aHhKMm9aOWxNOHB0Ym9tSWdkQUhCeE5UV2pSTmfSAWBBVV95cUxOMjNieW5XMHJ6cjI2eGFsc2pOQzV3Q05ndXRqdF8zUUZJc3JMejZqZXFzYlQtYzg5NUp4VmJiNmJZVVlpcUtneXBwNVFLeld2MlhRQ1Ntb3ZUQWpydDBaT0E?oc=5"
-    },
     {
      "outlet": "KBS",
      "cat": "kr",
@@ -1696,6 +1688,24 @@
   }
  ],
  "timeline": [
+  {
+   "id": "00098db9d871",
+   "outlet": "Reuters",
+   "official": false,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "후티의 랜드마크 타워 공격 속 전쟁 여파와 씨름하는 사우디 경제",
+   "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers",
+   "summary": "",
+   "reportedAt": "2026-12-17T14:56:37.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkpCbUJIUWYzaXJ0UGg3SzdfRG1uTWxXbFZEZjFMaGxLeW8zZUpZSl95VHpmMV9PbzdmNFpvSUlaOHlVS3RfTXktQURzMVVnQmw5R0xqTzZfM2N3dmp0b1ZlNTk0ZVQzYk9qejZodDM2dE10dWxHLTA2bHFKVjBkRmtsbUNOUFI5MWRzT3UtX1M3QnB5dkE5MDRZX1RTaHgwUGZLXzFCT2NQYWx0akVySjJWOGpfQUhWTWtDZlN1bw?oc=5"
+  },
   {
    "id": "676bc7e4ce95",
    "outlet": "Reuters",
@@ -2221,6 +2231,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "00098db9d871",
+    "feed": "Reuters",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "Reuters",
+    "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkpCbUJIUWYzaXJ0UGg3SzdfRG1uTWxXbFZEZjFMaGxLeW8zZUpZSl95VHpmMV9PbzdmNFpvSUlaOHlVS3RfTXktQURzMVVnQmw5R0xqTzZfM2N3dmp0b1ZlNTk0ZVQzYk9qejZodDM2dE10dWxHLTA2bHFKVjBkRmtsbUNOUFI5MWRzT3UtX1M3QnB5dkE5MDRZX1RTaHgwUGZLXzFCT2NQYWx0akVySjJWOGpfQUhWTWtDZlN1bw?oc=5",
+    "reportedAt": 1797519397000,
+    "assumeSaudi": false,
+    "firstSeen": 1797520228292
+   },
    {
     "id": "676bc7e4ce95",
     "feed": "Reuters",
@@ -3186,20 +3210,6 @@
     "reportedAt": 1797261060000,
     "assumeSaudi": false,
     "firstSeen": 1797261631112
-   },
-   {
-    "id": "4beb90db3084",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "연합뉴스",
-    "title": "\"사우디 수도 리야드서 폭발음·연기…파이살리야 타워 인근\"",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9acVRsWkJGU0VMUFZ2alVCS2Vuem4yTVo3bWE5UklmVkxiSkZkel91dUFIMU5FXzU1MnpSTUc0aHhKMm9aOWxNOHB0Ym9tSWdkQUhCeE5UV2pSTmfSAWBBVV95cUxOMjNieW5XMHJ6cjI2eGFsc2pOQzV3Q05ndXRqdF8zUUZJc3JMejZqZXFzYlQtYzg5NUp4VmJiNmJZVVlpcUtneXBwNVFLeld2MlhRQ1Ntb3ZUQWpydDBaT0E?oc=5",
-    "reportedAt": 1797260779000,
-    "assumeSaudi": false,
-    "firstSeen": 1797261631112
    }
   ],
   "summaries": {
@@ -3212,7 +3222,6 @@
    "729835fc5beb": "연합군은 리야드 민간 시설로 향하던 후티 드론을 방공망이 요격해 파괴했다고 밝혔어요.",
    "2aa84d8cde39": "연합군은 리야드의 민간 구조물로 향하던 후티 드론을 격추했다고 밝혔어요.",
    "eb51a7107c50": "AFP 보도를 인용해 사우디 수도 리야드 파이살리야 타워 인근에서 폭발음과 연기가 있었다고 전해요.",
-   "4beb90db3084": "사우디 수도 리야드의 파이살리야 타워 인근에서 폭발음과 연기가 있었다는 보도예요.",
    "a759a561e5c3": "예멘 후티가 사우디를 향한 공격을 점점 더 자주, 강도 높게 하고 있다고 보도해요.",
    "69137b363f92": "호르무즈 해협 유조선 화재와 사우디 감산 소식에 유가가 4개월 만의 저점에서 반등했다고 전해요.",
    "8dc424f9f1e2": "리야드 공항 공격 당시 승객을 도운 사우디 직원 세 명이 사건 이후 새로운 목적을 찾으며 삶을 재건하고 있다고 보도해요.",
@@ -3324,7 +3333,8 @@
    "d90ee0a5841c": "사우디아라비아, 시리아 남부서 유엔 평화유지군 숨지게 한 이스라엘 공습 규탄",
    "61b63c60d013": "예멘군·후티, 타이즈서 충돌…사우디아라비아 상공서 미사일 격추",
    "5e27409c9e1f": "예멘군과 후티, 타이즈에서 충돌…사우디아라비아 상공서 미사일 격추 - 알자지라",
-   "676bc7e4ce95": "연준 금리 신호와 사우디-후티 간 적대 행위에 부담…대부분 걸프 증시 하락"
+   "676bc7e4ce95": "연준 금리 신호와 사우디-후티 간 적대 행위에 부담…대부분 걸프 증시 하락",
+   "00098db9d871": "후티의 랜드마크 타워 공격 속 전쟁 여파와 씨름하는 사우디 경제"
   },
   "aiClusters": [
    {
@@ -3621,8 +3631,7 @@
    {
     "articleIds": [
      "ab9c99db7c13",
-     "eb51a7107c50",
-     "4beb90db3084"
+     "eb51a7107c50"
     ],
     "fromRule": true
    },
@@ -3696,6 +3705,12 @@
    {
     "articleIds": [
      "3644539dd4b4"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "00098db9d871"
     ],
     "fromRule": true
    }
