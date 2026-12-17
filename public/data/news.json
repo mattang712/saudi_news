@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-17T15:40:30.137Z",
-  "lastAttemptAt": "2026-12-17T15:40:30.137Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-17T15:50:50.193Z",
+  "lastAttemptAt": "2026-12-17T15:50:50.193Z",
   "aiSummary": true,
   "summaryAt": "2026-12-17T15:40:30.137Z",
   "aiError": null,
@@ -16,17 +16,18 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 15
+    "count": 16
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 91
+    "count": 79
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 20
+    "count": 19,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
@@ -36,7 +37,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 116
+    "count": 118
    },
    {
     "name": "Saudi Gazette",
@@ -46,61 +47,32 @@
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 173
+    "count": 175
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 46
+    "count": 44
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 95
+    "count": 96
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
-    "date": "2026-12-15",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "리야드 시내 주요 시설 피격 관련 재외국민 안전공지(12.9.)",
-    "date": "2026-12-09",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 남부 인명피해 발생 관련 신변 유의",
-    "date": "2026-12-08",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -498,38 +470,6 @@
      "reportedAt": "2026-12-17T08:11:31.000Z",
      "dateOnly": false,
      "url": "https://saudigazette.com.sa/article/667034/saudi-arabia/saudi-air-defenses-intercept-2-houthi-missiles-launched-toward-eastern-province"
-    }
-   ]
-  },
-  {
-   "id": "d7b11420ac9d",
-   "articleIds": [
-    "445e2328710e"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "중동 유조선 공격으로 공급 우려 커지며 유가 상승세 이어져",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-17T07:20:28.872Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-     "titleKo": "중동 유조선 공격으로 공급 우려 커지며 유가 상승세 이어져",
-     "summary": "중동에서 유조선 공격이 잇따르며 주요 산유 지역의 공급 차질 우려가 커져 국제유가가 상승했어요.",
-     "reportedAt": "2026-12-17T07:20:21.000Z",
-     "dateOnly": false,
-     "url": "https://www.arabnews.com/energy/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns-3016796"
     }
    ]
   },
@@ -2279,20 +2219,6 @@
     "firstSeen": 1797495627206
    },
    {
-    "id": "445e2328710e",
-    "feed": "Arab News",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Arab News",
-    "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-    "snippet": "TOKYO: Oil prices rose 2 percent in early trade on Thursday, extending the previous day’s gains, ‌as fresh attacks on tankers in the Middle East revived concerns about disruptions to supplies from a key producing region. Brent futures climbed $1.85, or 2.1 percent, to $88.03 a barrel by 08:10 a.m. Saudi time, while US West Texas Intermediate futures rose $1.56, or 2 percent, to $79.90. Both benchm",
-    "url": "https://www.arabnews.com/energy/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns-3016796",
-    "reportedAt": 1797492021000,
-    "assumeSaudi": false,
-    "firstSeen": 1797492028872
-   },
-   {
     "id": "d90ee0a5841c",
     "feed": "Arab News",
     "cat": "local",
@@ -3085,7 +3011,6 @@
    "48d5561838b9": "후티의 발전소 공격으로 사우디 남부에 제한적 정전이 발생했으며, 인명 피해는 없었다고 보도했어요.",
    "d2d77505f219": "사우디 연합군 발표를 인용해 예멘 후티군이 사우디 자잔 지역 발전소를 공습했다고 전했어요.",
    "7a18434263fc": "후티 발사체가 사우디 자잔 지역 발전소를 타격했다는 제목이에요.",
-   "445e2328710e": "중동에서 유조선 공격이 잇따르며 주요 산유 지역의 공급 차질 우려가 커져 국제유가가 상승했어요.",
    "028797694f73": "AP는 사우디가 후티 반군이 발사한 탄도미사일 2발을 요격했다고 보도했어요.",
    "c3af1979483e": "알자지라는 사우디 발전소에 대한 후티 공격을 보도했어요.",
    "286a2eac38f7": "사우디 민방위는 후티 무인기가 리야드의 사무실 타워를 공격해 제한적인 피해가 났으며 부상자는 없었다고 밝혔어요.",
@@ -3138,7 +3063,6 @@
    "7a18434263fc": "후티 발사체, 사우디아라비아 자잔 지역 발전소 타격",
    "286a2eac38f7": "민방위 당국: 후티 무인기, 리야드 오피스 타워 겨냥…경미한 피해, 부상자 없어",
    "45e0c06b1867": "후티의 사우디 발전소 공격으로 제한적 정전 발생 - 알자지라",
-   "445e2328710e": "중동 유조선 공격으로 공급 우려 커지며 유가 상승세 이어져",
    "028797694f73": "사우디아라비아, 후티 반군이 발사한 탄도미사일 2기 요격… 그 밖의 중동 소식",
    "c3af1979483e": "후티의 사우디 발전소 공격 - 알자지라",
    "7c141a79c58e": "사우디 방공망, 동부주 향해 발사된 후티 미사일 2발 요격",
@@ -3421,12 +3345,6 @@
    {
     "articleIds": [
      "2aaabe4b85a6"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "445e2328710e"
     ],
     "fromRule": true
    },
