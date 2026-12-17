@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-17T04:30:38.226Z",
-  "lastAttemptAt": "2026-12-17T04:30:38.226Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-17T04:40:27.776Z",
+  "lastAttemptAt": "2026-12-17T04:40:27.776Z",
   "aiSummary": true,
   "summaryAt": "2026-12-17T03:10:27.941Z",
   "aiError": null,
@@ -21,7 +21,7 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 63
+    "count": 64
    },
    {
     "name": "AP",
@@ -41,7 +41,7 @@
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 66
+    "count": 67
    },
    {
     "name": "Asharq Al-Awsat",
@@ -51,56 +51,27 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 64
+    "count": 67
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 109
+    "count": 108
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
-    "date": "2026-12-15",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "리야드 시내 주요 시설 피격 관련 재외국민 안전공지(12.9.)",
-    "date": "2026-12-09",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 남부 인명피해 발생 관련 신변 유의",
-    "date": "2026-12-08",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -1683,39 +1654,6 @@
      "url": "https://english.aawsat.com/node/5352387"
     }
    ]
-  },
-  {
-   "id": "d3b6fc6d5fc3",
-   "articleIds": [
-    "f9bc32df75a2"
-   ],
-   "type": "missile",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "[영상] 후티 \"리야드·제다 공격\"…사우디 \"후티 미사일·드론 요격\"",
-   "titleAuto": false,
-   "regions": [
-    "riyadh",
-    "jeddah"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-14T04:50:24.947Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "연합뉴스",
-     "cat": "kr",
-     "title": "[영상] 후티 \"리야드·제다 공격\"…사우디 \"후티 미사일·드론 요격\"",
-     "titleKo": null,
-     "summary": "후티는 리야드와 제다 공격을 주장했고, 사우디는 후티의 미사일과 드론을 요격했다고 밝혔어요.",
-     "reportedAt": "2026-12-14T04:37:58.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yaENPV2VqREd5dldmMENqcWFpUklUcDZlOEpwWHJGWnR5X3R5bGczenpOWHVxMmNOaGxRcTRaQksxX1JGYldNUXdHdk90bGVEbGRpRGV1VUhJeVHSAWBBVV95cUxPWkVEYXFPNy1QYTVMM2UyTEtXZjhFV2dGdVZhS1Q0Qi0tZDFaYUtSTEp6cjJGVENEd0ZhdWVlajdGNXdzMHV6bUF1RmJ5cE1uTk9TU0xrSFpBOXVlOHE1VmI?oc=5"
-    }
-   ]
   }
  ],
  "timeline": [
@@ -3203,27 +3141,12 @@
     "reportedAt": 1797225555000,
     "assumeSaudi": false,
     "firstSeen": 1797225633691
-   },
-   {
-    "id": "f9bc32df75a2",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "연합뉴스",
-    "title": "[영상] 후티 \"리야드·제다 공격\"…사우디 \"후티 미사일·드론 요격\"",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yaENPV2VqREd5dldmMENqcWFpUklUcDZlOEpwWHJGWnR5X3R5bGczenpOWHVxMmNOaGxRcTRaQksxX1JGYldNUXdHdk90bGVEbGRpRGV1VUhJeVHSAWBBVV95cUxPWkVEYXFPNy1QYTVMM2UyTEtXZjhFV2dGdVZhS1Q0Qi0tZDFaYUtSTEp6cjJGVENEd0ZhdWVlajdGNXdzMHV6bUF1RmJ5cE1uTk9TU0xrSFpBOXVlOHE1VmI?oc=5",
-    "reportedAt": 1797223078000,
-    "assumeSaudi": false,
-    "firstSeen": 1797223824947
    }
   ],
   "summaries": {
    "f929c9d1a1e9": "사우디 방공망이 리야드 방면으로 발사된 후티 드론을 격추했다고 보도했어요.",
    "39998de659ba": "트럼프 대통령이 사우디 국방장관과 만난 자리에서 후티의 사우디 공격에 불만을 나타냈어요.",
    "3b9964631af8": "후티 공격이 사우디 경제에 타격을 주는 가운데 왕세자가 G20에 불참했다는 내용이에요.",
-   "f9bc32df75a2": "후티는 리야드와 제다 공격을 주장했고, 사우디는 후티의 미사일과 드론을 요격했다고 밝혔어요.",
    "4e40fd61c7f4": "리야드 공격 현장 목격자는 정부가 주민을 지켜줄 것이라고 말했어요. 기사에는 과거 공격으로 사우디인과 외국인 13명이 다쳤다고 나와요.",
    "2a1d7baad7ea": "후티는 사우디의 호데이다 병원 공습으로 7명이 숨졌다고 주장했어요.",
    "412e99baaa68": "사우디가 쿠웨이트에 대한 이란의 공격을 규탄했어요.",
@@ -3670,12 +3593,6 @@
    {
     "articleIds": [
      "f929c9d1a1e9"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "f9bc32df75a2"
     ],
     "fromRule": true
    },
