@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-17T07:40:31.063Z",
-  "lastAttemptAt": "2026-12-17T07:40:31.063Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-17T07:50:26.569Z",
+  "lastAttemptAt": "2026-12-17T07:50:26.569Z",
   "aiSummary": true,
   "summaryAt": "2026-12-17T07:40:31.063Z",
   "aiError": null,
@@ -16,17 +16,17 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 17
+    "count": 16
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 64
+    "count": 66
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 17
+    "count": 18
    },
    {
     "name": "AFP",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 111
+    "count": 113
    },
    {
     "name": "Saudi Gazette",
@@ -51,56 +51,27 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 71
+    "count": 70
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 104
+    "count": 101
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
-    "date": "2026-12-15",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "리야드 시내 주요 시설 피격 관련 재외국민 안전공지(12.9.)",
-    "date": "2026-12-09",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 남부 인명피해 발생 관련 신변 유의",
-    "date": "2026-12-08",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -308,38 +279,6 @@
    ]
   },
   {
-   "id": "7d6fb6d796dd",
-   "articleIds": [
-    "45e0c06b1867"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "후티의 사우디 발전소 공격으로 제한적 정전 발생 - 알자지라",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-17T07:00:46.933Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "cat": "local",
-     "title": "Houthi Attack On Saudi Power Plant Causes Limited Outage - Al Jazeera",
-     "titleKo": "후티의 사우디 발전소 공격으로 제한적 정전 발생 - 알자지라",
-     "summary": "",
-     "reportedAt": "2026-12-17T03:40:54.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVVk0LTZzZWZxaG1ObFhIVElzRkFCOE9mcU9ieEdMSXlERFRSUFF4RWRFYi1PWmVmcW91WTQ2YWZVbjJ6Mks3WEtLWjVSQThzWUtzYThRZUVWQTRrMExjNjZoWjZWVmhNM2pmMS1VOEhRTEtEdGVsZ1B6RkhKNFQtZjQ3cmxobDBWaGNBWVBiNWtWanFPSkpCbWxTYWdvN096d1hxWXN6QWZrc0ZhZjIxbXd1SmxGNGlPcnZGMzJ4WjRpZkU1dk04LU9DU1NIbnoyb2c?oc=5"
-    }
-   ]
-  },
-  {
    "id": "d713c5d72e28",
    "articleIds": [
     "3399d1a344c4"
@@ -368,6 +307,38 @@
      "reportedAt": "2026-12-17T02:47:35.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xVG8wd3NnTGI0ekNza25PbHZ5Zzd3MVQtSTR5UDhILXBOWGNIZVVmTWJRZ2U2c25PN0VXR2pJTEY1S2FrR0hDd2Zn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "7d6fb6d796dd",
+   "articleIds": [
+    "45e0c06b1867"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "후티의 사우디 발전소 공격으로 제한적 정전 발생 - 알자지라",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-17T07:00:46.933Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "Houthi Attack On Saudi Power Plant Causes Limited Outage - Al Jazeera",
+     "titleKo": "후티의 사우디 발전소 공격으로 제한적 정전 발생 - 알자지라",
+     "summary": "",
+     "reportedAt": "2026-12-17T02:20:49.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUF9JOGN4Zk9GVlZSQ3UwbDI4WjJzQUgyajZfSG1ad3M3bUxvRjBFSk5yMWF3YVV6cEl6RTJQTU5YUmMtazEtRWJNUS1ycHczSEFZSHkzdjBVWjlUQy11aXhwdmhkdThKT3hXWU1tODBlLVNWaFNPQ3lNRTNRa2lRY2NIb3JfWFFTelBpLUZDRmVVdGZpajFzUVFnSGkxZkNzS2k0bFBzRFdWYTY2RFMxd2hZNjlQMERQbk1scjhiaEtmRl8xVG9RVFF3ZS1iYVBxWHc?oc=5"
     }
    ]
   },
@@ -1788,24 +1759,6 @@
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lNm5zLVY2WXRmcjVyRjRrMWtwdmNXRDNlYXpaamExU0hJVWxReVlrTV9tZWFhM3pnenpZSjZsekNVcUV3QkY0RFF3?oc=5"
   },
   {
-   "id": "45e0c06b1867",
-   "outlet": "Al Jazeera",
-   "official": false,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "후티의 사우디 발전소 공격으로 제한적 정전 발생 - 알자지라",
-   "title": "Houthi Attack On Saudi Power Plant Causes Limited Outage - Al Jazeera",
-   "summary": "",
-   "reportedAt": "2026-12-17T03:40:54.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVVk0LTZzZWZxaG1ObFhIVElzRkFCOE9mcU9ieEdMSXlERFRSUFF4RWRFYi1PWmVmcW91WTQ2YWZVbjJ6Mks3WEtLWjVSQThzWUtzYThRZUVWQTRrMExjNjZoWjZWVmhNM2pmMS1VOEhRTEtEdGVsZ1B6RkhKNFQtZjQ3cmxobDBWaGNBWVBiNWtWanFPSkpCbWxTYWdvN096d1hxWXN6QWZrc0ZhZjIxbXd1SmxGNGlPcnZGMzJ4WjRpZkU1dk04LU9DU1NIbnoyb2c?oc=5"
-  },
-  {
    "id": "3399d1a344c4",
    "outlet": "SPA (사우디 국영통신)",
    "official": true,
@@ -1822,6 +1775,24 @@
    "reportedAt": "2026-12-17T02:47:35.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xVG8wd3NnTGI0ekNza25PbHZ5Zzd3MVQtSTR5UDhILXBOWGNIZVVmTWJRZ2U2c25PN0VXR2pJTEY1S2FrR0hDd2Zn?oc=5"
+  },
+  {
+   "id": "45e0c06b1867",
+   "outlet": "Al Jazeera",
+   "official": false,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "후티의 사우디 발전소 공격으로 제한적 정전 발생 - 알자지라",
+   "title": "Houthi Attack On Saudi Power Plant Causes Limited Outage - Al Jazeera",
+   "summary": "",
+   "reportedAt": "2026-12-17T02:20:49.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUF9JOGN4Zk9GVlZSQ3UwbDI4WjJzQUgyajZfSG1ad3M3bUxvRjBFSk5yMWF3YVV6cEl6RTJQTU5YUmMtazEtRWJNUS1ycHczSEFZSHkzdjBVWjlUQy11aXhwdmhkdThKT3hXWU1tODBlLVNWaFNPQ3lNRTNRa2lRY2NIb3JfWFFTelBpLUZDRmVVdGZpajFzUVFnSGkxZkNzS2k0bFBzRFdWYTY2RFMxd2hZNjlQMERQbk1scjhiaEtmRl8xVG9RVFF3ZS1iYVBxWHc?oc=5"
   },
   {
    "id": "48d5561838b9",
@@ -2347,20 +2318,6 @@
     "firstSeen": 1797487826332
    },
    {
-    "id": "45e0c06b1867",
-    "feed": "Al Jazeera",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Al Jazeera",
-    "title": "Houthi Attack On Saudi Power Plant Causes Limited Outage - Al Jazeera",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVVk0LTZzZWZxaG1ObFhIVElzRkFCOE9mcU9ieEdMSXlERFRSUFF4RWRFYi1PWmVmcW91WTQ2YWZVbjJ6Mks3WEtLWjVSQThzWUtzYThRZUVWQTRrMExjNjZoWjZWVmhNM2pmMS1VOEhRTEtEdGVsZ1B6RkhKNFQtZjQ3cmxobDBWaGNBWVBiNWtWanFPSkpCbWxTYWdvN096d1hxWXN6QWZrc0ZhZjIxbXd1SmxGNGlPcnZGMzJ4WjRpZkU1dk04LU9DU1NIbnoyb2c?oc=5",
-    "reportedAt": 1797478854000,
-    "assumeSaudi": false,
-    "firstSeen": 1797490846933
-   },
-   {
     "id": "3399d1a344c4",
     "feed": "SPA (사우디 국영통신)",
     "cat": "local",
@@ -2373,6 +2330,20 @@
     "reportedAt": 1797475655000,
     "assumeSaudi": false,
     "firstSeen": 1797477027941
+   },
+   {
+    "id": "45e0c06b1867",
+    "feed": "Al Jazeera",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Al Jazeera",
+    "title": "Houthi Attack On Saudi Power Plant Causes Limited Outage - Al Jazeera",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUF9JOGN4Zk9GVlZSQ3UwbDI4WjJzQUgyajZfSG1ad3M3bUxvRjBFSk5yMWF3YVV6cEl6RTJQTU5YUmMtazEtRWJNUS1ycHczSEFZSHkzdjBVWjlUQy11aXhwdmhkdThKT3hXWU1tODBlLVNWaFNPQ3lNRTNRa2lRY2NIb3JfWFFTelBpLUZDRmVVdGZpajFzUVFnSGkxZkNzS2k0bFBzRFdWYTY2RFMxd2hZNjlQMERQbk1scjhiaEtmRl8xVG9RVFF3ZS1iYVBxWHc?oc=5",
+    "reportedAt": 1797474049000,
+    "assumeSaudi": false,
+    "firstSeen": 1797490846933
    },
    {
     "id": "48d5561838b9",
