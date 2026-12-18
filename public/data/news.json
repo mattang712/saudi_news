@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-18T21:40:47.949Z",
-  "lastAttemptAt": "2026-12-18T21:40:47.949Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-18T21:50:29.549Z",
+  "lastAttemptAt": "2026-12-18T21:50:29.549Z",
   "aiSummary": true,
   "summaryAt": "2026-12-18T20:20:34.695Z",
   "aiError": null,
@@ -16,18 +16,17 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 10
+    "count": 9
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 73,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 109
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 14
+    "count": 16
    },
    {
     "name": "AFP",
@@ -37,12 +36,12 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 130
+    "count": 136
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 58
+    "count": 57
    },
    {
     "name": "Asharq Al-Awsat",
@@ -52,29 +51,90 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 72
+    "count": 71
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 1
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 73
+    "count": 75
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
+    "date": "2026-12-16",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
+    "date": "2026-12-15",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
+  {
+   "id": "f9f576a6527f",
+   "articleIds": [
+    "0ac109811878"
+   ],
+   "type": "fire",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "후티, 자잔의 두 번째 발전소 공격",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-18T21:50:29.549Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Houthis attack second power station in Jazan",
+     "titleKo": "후티, 자잔의 두 번째 발전소 공격",
+     "summary": "",
+     "reportedAt": "2026-12-18T21:08:51.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/667073/saudi-arabia/houthis-attack-second-power-station-in-jazan"
+    }
+   ]
+  },
   {
    "id": "53e6338c3abc",
    "articleIds": [
@@ -1453,6 +1513,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "0ac109811878",
+    "feed": "Saudi Gazette",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Saudi Gazette",
+    "title": "Houthis attack second power station in Jazan",
+    "snippet": "RIYADH — The Saudi Ministry of Energy announced that an electrical load distribution station in Al-Madaya in the southern Jazan region was targeted in an attack by the terrorist Houthi militia on Friday. According to an official source at the ministry, a hostile aerial projectile struck the station, triggering a fire in one of its transformers. “The attack resulted in a power outage affecting a ve",
+    "url": "https://saudigazette.com.sa/article/667073/saudi-arabia/houthis-attack-second-power-station-in-jazan",
+    "reportedAt": 1797628131000,
+    "assumeSaudi": false,
+    "firstSeen": 1797630629549
+   },
+   {
     "id": "ec28541a0f22",
     "feed": "Arab News",
     "cat": "local",
@@ -2214,7 +2288,8 @@
    "1d654ae5818c": "독일, 후티 공격에 맞서는 사우디아라비아와 전적인 연대 표명",
    "21f960c42c7c": "예멘 후티 반군, 사우디아라비아 전역의 에너지 시설 겨냥했다고 밝혀",
    "88f0d4c89b9a": "후티, 사우디아라비아 자잔 지역의 두 번째 전력 시설 공격",
-   "ec28541a0f22": "후티, 사우디아라비아 자잔 지역 발전 시설 사흘 사이 두 번째 공격"
+   "ec28541a0f22": "후티, 사우디아라비아 자잔 지역 발전 시설 사흘 사이 두 번째 공격",
+   "0ac109811878": "후티, 자잔의 두 번째 발전소 공격"
   },
   "aiClusters": [
    {
@@ -2498,6 +2573,12 @@
    {
     "articleIds": [
      "ec28541a0f22"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "0ac109811878"
     ],
     "fromRule": true
    }
