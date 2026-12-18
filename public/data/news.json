@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-18T10:40:37.582Z",
-  "lastAttemptAt": "2026-12-18T10:40:37.582Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-18T10:50:36.850Z",
+  "lastAttemptAt": "2026-12-18T10:50:36.850Z",
   "aiSummary": true,
   "summaryAt": "2026-12-18T10:00:45.673Z",
   "aiError": null,
@@ -16,17 +16,17 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 7
+    "count": 6
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 65
+    "count": 64
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 16
+    "count": 15
    },
    {
     "name": "AFP",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 121
+    "count": 120
    },
    {
     "name": "Saudi Gazette",
@@ -46,7 +46,7 @@
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 162
+    "count": 161
    },
    {
     "name": "Al Jazeera",
@@ -55,23 +55,52 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 2
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 99
+    "count": 98
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
+    "date": "2026-12-16",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
+    "date": "2026-12-15",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
   {
@@ -905,16 +934,15 @@
    ]
   },
   {
-   "id": "39276f5e88ad",
+   "id": "1994a1dc2ac6",
    "articleIds": [
-    "3435af5e1216",
     "a4ce4865638d",
     "83c2390948d4",
     "aec85078285c"
    ],
    "type": "missile",
    "sev": "high",
-   "status": "official",
+   "status": "multi",
    "directive": null,
    "title": "리야드와 사우디 서부 방면 미사일·드론을 요격했다고 보도됐어요",
    "titleAuto": true,
@@ -924,19 +952,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-15T10:50:30.519Z",
+   "collectedAt": "2026-12-15T11:00:46.781Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Coalition: Air Defenses Intercept Six UAVs Launched by Terrorist Houthi Militia Toward Western Saudi Arabia, Riyadh Region",
-     "titleKo": "연합군: 방공망, 테러 후티 민병대가 사우디아라비아 서부와 리야드 지역을 향해 발사한 무인기 6대 요격",
-     "summary": "연합군은 후티 민병대가 사우디 서부와 리야드 지역을 향해 발사한 무인기 6대를 방공망으로 요격했다고 밝혔어요.",
-     "reportedAt": "2026-12-15T10:42:27.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmZVR0N08teWFlUmsyS3ZmSDVHNDdXZ3dGUHpzZ3FLczQ3Tlc1THNIYVJNSmJqYjZCTHdoYjJIWlM2elpySWZpSGhR?oc=5"
-    },
     {
      "outlet": "Arab News",
      "cat": "local",
@@ -1519,24 +1537,6 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkhXWXBRdUNNSHVreDV2UjBUaWxpRk9sOHRRRkNHY0FDM1hpcG43VTl3SmV1VFUtaFFBbzlKWDludDhmNldyN1dSMTQ1N0RtWU1XM1ZZa2VZbG5YR2s2ZE9LRWxpYWlOVWNEdVhJZ3hrb2xtaGV0VVl6MlU0QnBLakVqcnUtQXExWndWaUxVQTd1cWQyMm1LVXB3UDRoRGdmeGRPVkZrRW1WQUNVRE4tVzJTSjR2alptZ2Viclk3bUdadnZOS3k5M2JTc2RYVjg?oc=5"
   },
   {
-   "id": "1d32164a762c",
-   "outlet": "Asharq Al-Awsat",
-   "official": false,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "알알리미, 알루와일리와 ‘예멘의 새벽’ 전개 상황 점검…사우디, 후티 공격 요격",
-   "title": "Al-Alimi Reviews 'Dawn of Yemen' Developments with Al-Ruwaili as Saudi Arabia Intercepts Houthi Attacks",
-   "summary": "알알리미가 알루와일리와 ‘예멘의 새벽’ 상황을 논의했어요. 사우디가 후티 공격을 요격했다는 내용도 제목에 담겼어요.",
-   "reportedAt": "2026-12-15T15:12:47.000Z",
-   "dateOnly": false,
-   "url": "https://english.aawsat.com/node/5353028"
-  },
-  {
    "id": "aa2ea86ef08a",
    "outlet": "Asharq Al-Awsat",
    "official": false,
@@ -1550,6 +1550,24 @@
    "titleKo": "알알리미, 알루와일리와 ‘예멘의 새벽’ 전개 상황 검토… 사우디아라비아, 후티 공격 요격",
    "title": "Al-Alimi Reviews &#039;Dawn of Yemen&#039; Developments with Al-Ruwaili as Saudi Arabia Intercepts Houthi Attacks",
    "summary": "알알리미와 알루와일리가 ‘예멘의 새벽’ 관련 상황을 논의했어요. 사우디가 후티 공격을 요격했다는 내용도 제목에 담겼어요.",
+   "reportedAt": "2026-12-15T15:12:47.000Z",
+   "dateOnly": false,
+   "url": "https://english.aawsat.com/node/5353028"
+  },
+  {
+   "id": "1d32164a762c",
+   "outlet": "Asharq Al-Awsat",
+   "official": false,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "알알리미, 알루와일리와 ‘예멘의 새벽’ 전개 상황 점검…사우디, 후티 공격 요격",
+   "title": "Al-Alimi Reviews 'Dawn of Yemen' Developments with Al-Ruwaili as Saudi Arabia Intercepts Houthi Attacks",
+   "summary": "알알리미가 알루와일리와 ‘예멘의 새벽’ 상황을 논의했어요. 사우디가 후티 공격을 요격했다는 내용도 제목에 담겼어요.",
    "reportedAt": "2026-12-15T15:12:47.000Z",
    "dateOnly": false,
    "url": "https://english.aawsat.com/node/5353028"
@@ -1589,24 +1607,6 @@
    "reportedAt": "2026-12-15T14:42:47.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Yel8wbWNUd0tpcmFCb0JKQ09kNGlCZWlwR1VaQ1F4Z0ctQVRJeG1sMk9HWnJSMDhqbVNuUWI3ajBkUkJGckxJaXpn?oc=5"
-  },
-  {
-   "id": "3435af5e1216",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "drone",
-   "sev": "high",
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "titleKo": "연합군: 방공망, 테러 후티 민병대가 사우디아라비아 서부와 리야드 지역을 향해 발사한 무인기 6대 요격",
-   "title": "Coalition: Air Defenses Intercept Six UAVs Launched by Terrorist Houthi Militia Toward Western Saudi Arabia, Riyadh Region",
-   "summary": "연합군은 후티 민병대가 사우디 서부와 리야드 지역을 향해 발사한 무인기 6대를 방공망으로 요격했다고 밝혔어요.",
-   "reportedAt": "2026-12-15T10:42:27.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmZVR0N08teWFlUmsyS3ZmSDVHNDdXZ3dGUHpzZ3FLczQ3Tlc1THNIYVJNSmJqYjZCTHdoYjJIWlM2elpySWZpSGhR?oc=5"
   }
  ],
  "_cache": {
@@ -2216,20 +2216,6 @@
     "firstSeen": 1797360027264
    },
    {
-    "id": "1d32164a762c",
-    "feed": "Asharq Al-Awsat",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Asharq Al-Awsat",
-    "title": "Al-Alimi Reviews 'Dawn of Yemen' Developments with Al-Ruwaili as Saudi Arabia Intercepts Houthi Attacks",
-    "snippet": "",
-    "url": "https://english.aawsat.com/node/5353028",
-    "reportedAt": 1797347567000,
-    "assumeSaudi": false,
-    "firstSeen": 1797348029286
-   },
-   {
     "id": "aa2ea86ef08a",
     "feed": "Asharq Al-Awsat",
     "cat": "local",
@@ -2242,6 +2228,20 @@
     "reportedAt": 1797347567000,
     "assumeSaudi": false,
     "firstSeen": 1797358830007
+   },
+   {
+    "id": "1d32164a762c",
+    "feed": "Asharq Al-Awsat",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Asharq Al-Awsat",
+    "title": "Al-Alimi Reviews 'Dawn of Yemen' Developments with Al-Ruwaili as Saudi Arabia Intercepts Houthi Attacks",
+    "snippet": "",
+    "url": "https://english.aawsat.com/node/5353028",
+    "reportedAt": 1797347567000,
+    "assumeSaudi": false,
+    "firstSeen": 1797348029286
    },
    {
     "id": "d786a0132be9",
@@ -2328,24 +2328,9 @@
     "reportedAt": 1797332233000,
     "assumeSaudi": false,
     "firstSeen": 1797332446781
-   },
-   {
-    "id": "3435af5e1216",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "Coalition: Air Defenses Intercept Six UAVs Launched by Terrorist Houthi Militia Toward Western Saudi Arabia, Riyadh Region",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmZVR0N08teWFlUmsyS3ZmSDVHNDdXZ3dGUHpzZ3FLczQ3Tlc1THNIYVJNSmJqYjZCTHdoYjJIWlM2elpySWZpSGhR?oc=5",
-    "reportedAt": 1797331347000,
-    "assumeSaudi": false,
-    "firstSeen": 1797331830519
    }
   ],
   "summaries": {
-   "3435af5e1216": "연합군은 후티 민병대가 사우디 서부와 리야드 지역을 향해 발사한 무인기 6대를 방공망으로 요격했다고 밝혔어요.",
    "83c2390948d4": "사우디 연합군 대변인은 리야드로 향한 탄도미사일을 방공망이 요격했다고 밝혔어요. 서부 지역과 리야드 방향으로 발사된 드론도 요격했다고 전했어요.",
    "aec85078285c": "사우디가 리야드로 향하던 후티 미사일과 드론을 요격했다는 소식이에요.",
    "a4ce4865638d": "연합군은 후티가 사우디를 향해 발사한 드론 6대를 요격했다고 밝혔어요. 표적 방향은 리야드와 서부 지역이라고 전했어요.",
@@ -2397,7 +2382,6 @@
    "da5556693e07": "사우디 민방위는 후티 공격으로 리야드 금융지구 타워에서 11명이 다쳤다고 밝혔어요."
   },
   "titlesKo": {
-   "3435af5e1216": "연합군: 방공망, 테러 후티 민병대가 사우디아라비아 서부와 리야드 지역을 향해 발사한 무인기 6대 요격",
    "a4ce4865638d": "연합군, 후티가 사우디아라비아 향해 발사한 드론 6대 요격했다고 밝혀",
    "83c2390948d4": "사우디 방공망, 리야드와 서부 지역을 향해 발사된 후티 미사일 1발과 드론 6대 요격",
    "aec85078285c": "사우디아라비아, 리야드 향하던 후티 미사일과 드론 요격… 중동 다른 소식",
@@ -2562,7 +2546,6 @@
     "articleIds": [
      "83c2390948d4",
      "a4ce4865638d",
-     "3435af5e1216",
      "aec85078285c"
     ],
     "titleKo": "리야드와 사우디 서부 방면 미사일·드론을 요격했다고 보도됐어요",
