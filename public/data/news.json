@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-18T04:40:32.043Z",
-  "lastAttemptAt": "2026-12-18T04:40:32.043Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-18T04:50:54.697Z",
+  "lastAttemptAt": "2026-12-18T04:50:54.697Z",
   "aiSummary": true,
   "summaryAt": "2026-12-18T00:10:31.271Z",
   "aiError": null,
@@ -21,12 +21,14 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 73
+    "count": 73,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 13
+    "count": 13,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
@@ -36,12 +38,14 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 120
+    "count": 116,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 61
+    "count": 60,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Asharq Al-Awsat",
@@ -51,17 +55,20 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 36
+    "count": 36,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 2
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -69,38 +76,7 @@
     "count": 87
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-12-16",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
-    "date": "2026-12-15",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
