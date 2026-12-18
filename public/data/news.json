@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-18T18:00:53.067Z",
-  "lastAttemptAt": "2026-12-18T18:00:53.067Z",
+  "lastSuccessAt": "2026-12-18T18:10:34.134Z",
+  "lastAttemptAt": "2026-12-18T18:10:34.134Z",
   "aiSummary": true,
   "summaryAt": "2026-12-18T17:50:35.623Z",
   "aiError": null,
@@ -16,34 +16,33 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 9
+    "count": 10
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 50
+    "count": 49
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 17,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 17
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 3
+    "count": 2
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 123
+    "count": 118,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 55,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 62
    },
    {
     "name": "Asharq Al-Awsat",
@@ -53,8 +52,7 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 67,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 69
    },
    {
     "name": "외교부 여행경보",
@@ -69,7 +67,7 @@
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 79
+    "count": 76
    }
   ],
   "mofaLatest": [
@@ -106,6 +104,38 @@
   ]
  },
  "events": [
+  {
+   "id": "48fb661d3c66",
+   "articleIds": [
+    "fd856aca01d2"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "독일·사우디 등 8개국, 호르무즈 상선 공격 중단 촉구",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-18T18:10:34.134Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "KBS",
+     "cat": "kr",
+     "title": "독일·사우디 등 8개국, 호르무즈 상선 공격 중단 촉구",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-18T17:41:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYRlVLS2tDU1B5M0xrYzJ1d2dlZU9ROHNDZGtaLVYzZHBPeXVMbEIwUkRpV0pnR0Y0ZDJIMXJWSUlFYV8ydVlpWWZTR1VaYTVNUEpVelB0ZEZaQ0U?oc=5"
+    }
+   ]
+  },
   {
    "id": "6fad28064ed9",
    "articleIds": [
@@ -1424,6 +1454,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "fd856aca01d2",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "KBS",
+    "title": "독일·사우디 등 8개국, 호르무즈 상선 공격 중단 촉구",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYRlVLS2tDU1B5M0xrYzJ1d2dlZU9ROHNDZGtaLVYzZHBPeXVMbEIwUkRpV0pnR0Y0ZDJIMXJWSUlFYV8ydVlpWWZTR1VaYTVNUEpVelB0ZEZaQ0U?oc=5",
+    "reportedAt": 1797615660000,
+    "assumeSaudi": false,
+    "firstSeen": 1797617434134
+   },
+   {
     "id": "9bdae6059fa5",
     "feed": "한국 주요 언론",
     "cat": "kr",
@@ -2411,6 +2455,12 @@
    {
     "articleIds": [
      "f06adb8366dd"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "fd856aca01d2"
     ],
     "fromRule": true
    }
