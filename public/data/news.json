@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-18T01:30:42.325Z",
-  "lastAttemptAt": "2026-12-18T01:30:42.325Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-18T01:40:51.638Z",
+  "lastAttemptAt": "2026-12-18T01:40:51.638Z",
   "aiSummary": true,
   "summaryAt": "2026-12-18T00:10:31.271Z",
   "aiError": null,
@@ -16,17 +16,19 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 11
+    "count": 11,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 74
+    "count": 40,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 13
+    "count": 14
    },
    {
     "name": "AFP",
@@ -51,56 +53,27 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 35
+    "count": 33
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 2
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 97
+    "count": 98
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-12-16",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
-    "date": "2026-12-15",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -945,9 +918,8 @@
    ]
   },
   {
-   "id": "8bfff83fb21f",
+   "id": "884046502677",
    "articleIds": [
-    "39798a098e65",
     "63c0975cc67b",
     "a450dacac33b",
     "fb8362b7f6da",
@@ -968,19 +940,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-15T01:10:32.267Z",
+   "collectedAt": "2026-12-15T03:40:27.811Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
-     "titleKo": "사우디 연합군, 후티 탄도미사일 요격했다고 밝혀…리야드서 폭음 들려",
-     "summary": "로이터는 리야드에서 폭발음이 들렸으며, 사우디 연합군이 후티 탄도미사일을 요격했다고 보도했어요.",
-     "reportedAt": "2026-12-15T01:35:56.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2xfVFBuMTFrSGF3MHdOa0ozYU5PejlxdGFXTlotQl9rX0p2N21iM3dMUXU1TmxFZE5BbG5pNnJOX18wWHJUM044ZHQ0RWpJVXkxUTRsWWFpdUs3YXZqWnJBUnJDRS1ZOWhzOFU4aERXdWVlel9BYjhiT0xpMDNyZG9NS2FKUl9md0tlbTJ3Sko0SUdhNHpMZVFjeDBaZXM3R2tHZnVuU1JoeWR6SHZwOUE0Y2NVNnY1NGF1TExtTDgzd250dF9nNXVVaVk?oc=5"
-    },
     {
      "outlet": "연합뉴스",
      "cat": "kr",
@@ -1645,24 +1607,6 @@
    "reportedAt": "2026-12-15T06:53:59.000Z",
    "dateOnly": false,
    "url": "https://english.aawsat.com/node/5352798"
-  },
-  {
-   "id": "39798a098e65",
-   "outlet": "Reuters",
-   "official": false,
-   "claim": false,
-   "type": "missile",
-   "sev": "high",
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "titleKo": "사우디 연합군, 후티 탄도미사일 요격했다고 밝혀…리야드서 폭음 들려",
-   "title": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
-   "summary": "로이터는 리야드에서 폭발음이 들렸으며, 사우디 연합군이 후티 탄도미사일을 요격했다고 보도했어요.",
-   "reportedAt": "2026-12-15T01:35:56.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2xfVFBuMTFrSGF3MHdOa0ozYU5PejlxdGFXTlotQl9rX0p2N21iM3dMUXU1TmxFZE5BbG5pNnJOX18wWHJUM044ZHQ0RWpJVXkxUTRsWWFpdUs3YXZqWnJBUnJDRS1ZOWhzOFU4aERXdWVlel9BYjhiT0xpMDNyZG9NS2FKUl9md0tlbTJ3Sko0SUdhNHpMZVFjeDBaZXM3R2tHZnVuU1JoeWR6SHZwOUE0Y2NVNnY1NGF1TExtTDgzd250dF9nNXVVaVk?oc=5"
   }
  ],
  "_cache": {
@@ -2426,25 +2370,10 @@
     "reportedAt": 1797305557000,
     "assumeSaudi": false,
     "firstSeen": 1797306027811
-   },
-   {
-    "id": "39798a098e65",
-    "feed": "Reuters",
-    "cat": "wire",
-    "official": false,
-    "lang": "en",
-    "outlet": "Reuters",
-    "title": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2xfVFBuMTFrSGF3MHdOa0ozYU5PejlxdGFXTlotQl9rX0p2N21iM3dMUXU1TmxFZE5BbG5pNnJOX18wWHJUM044ZHQ0RWpJVXkxUTRsWWFpdUs3YXZqWnJBUnJDRS1ZOWhzOFU4aERXdWVlel9BYjhiT0xpMDNyZG9NS2FKUl9md0tlbTJ3Sko0SUdhNHpMZVFjeDBaZXM3R2tHZnVuU1JoeWR6SHZwOUE0Y2NVNnY1NGF1TExtTDgzd250dF9nNXVVaVk?oc=5",
-    "reportedAt": 1797298556000,
-    "assumeSaudi": false,
-    "firstSeen": 1797297032267
    }
   ],
   "summaries": {
    "63c0975cc67b": "사우디 수도의 초고층 건물에서 폭발음과 연기가 관측됐다는 제목의 보도예요.",
-   "39798a098e65": "로이터는 리야드에서 폭발음이 들렸으며, 사우디 연합군이 후티 탄도미사일을 요격했다고 보도했어요.",
    "3435af5e1216": "연합군은 후티 민병대가 사우디 서부와 리야드 지역을 향해 발사한 무인기 6대를 방공망으로 요격했다고 밝혔어요.",
    "fb8362b7f6da": "AP는 사우디가 리야드로 향하던 후티 미사일을 요격했다고 보도했어요.",
    "a450dacac33b": "연합군은 리야드를 향해 발사된 후티 탄도미사일을 요격했다고 밝혔어요.",
@@ -2499,7 +2428,6 @@
    "8887e3729ee0": "사우디 주도 연합군은 자잔 발전소가 후티 발사체에 맞았다고 발표했어요. 외교부는 사우디 체류 국민에게 긴요하지 않은 경우 출국하고, 예정된 여행은 취소하거나 연기하라고 권고했어요."
   },
   "titlesKo": {
-   "39798a098e65": "사우디 연합군, 후티 탄도미사일 요격했다고 밝혀…리야드서 폭음 들려",
    "a450dacac33b": "연합군, 리야드 향해 발사된 후티 탄도미사일 요격",
    "fb8362b7f6da": "사우디아라비아, 리야드 향하던 후티 미사일 요격… 중동 다른 소식",
    "3435af5e1216": "연합군: 방공망, 테러 후티 민병대가 사우디아라비아 서부와 리야드 지역을 향해 발사한 무인기 6대 요격",
@@ -2698,8 +2626,7 @@
      "3435af5e1216",
      "fb8362b7f6da",
      "a450dacac33b",
-     "63c0975cc67b",
-     "39798a098e65"
+     "63c0975cc67b"
     ],
     "titleKo": "리야드·서부 방면 후티 미사일과 드론을 요격했다고 발표했어요",
     "type": "missile",
