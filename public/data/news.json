@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-19T19:10:34.220Z",
-  "lastAttemptAt": "2026-12-19T19:10:34.220Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-19T19:20:50.211Z",
+  "lastAttemptAt": "2026-12-19T19:20:50.211Z",
   "aiSummary": true,
   "summaryAt": "2026-12-19T19:10:34.220Z",
   "aiError": null,
@@ -16,27 +16,28 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 8
+    "count": 6,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 77
+    "count": 74
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 10
+    "count": 8
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 14
+    "count": 13
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 135
+    "count": 129
    },
    {
     "name": "Saudi Gazette",
@@ -55,52 +56,23 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 60
+    "count": 62
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-12-16",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
-    "date": "2026-12-15",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -793,6 +765,70 @@
    ]
   },
   {
+   "id": "607b367c3d2a",
+   "articleIds": [
+    "676bc7e4ce95"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "연준 금리 신호와 사우디-후티 간 적대 행위에 부담…대부분 걸프 증시 하락",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-17T13:40:29.374Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Most Gulf equities fall as Fed rate signals, Saudi-Houthi hostilities weigh",
+     "titleKo": "연준 금리 신호와 사우디-후티 간 적대 행위에 부담…대부분 걸프 증시 하락",
+     "summary": "연준의 금리 신호와 사우디·후티 간 적대 행위가 걸프 증시에 부담을 주면서 대부분의 걸프 증시가 하락했어요.",
+     "reportedAt": "2026-12-17T13:11:59.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcDhtWlFlZm1UTVB5Vy1PNDFyZzlFZkdBbmNsc3ZpNzd1dzdZNmtOZEZrcUEya0ZPX2tEd2hETVJZbGx5XzQ3cHNIOUZ5cWdkc2JUTG14eG1xZjlBS0F0MmdsZ1lySUF2S3NIS0FHaHR5RUJGYnlPTzU3Ul9xeFdKaTJ4TEs5TmRiRWI2Zk5yMzBkcnVyRVNlYVZ2ME1GYzZJUmhhY2pfNHBVcUJZSmxjRG81SkdCMWliaU1F?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ec2696cc9420",
+   "articleIds": [
+    "d90ee0a5841c"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디아라비아, 시리아 남부서 유엔 평화유지군 숨지게 한 이스라엘 공습 규탄",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-17T10:30:37.927Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Saudi Arabia condemns Israeli strike that killed UN peacekeepers in southern Syria",
+     "titleKo": "사우디아라비아, 시리아 남부서 유엔 평화유지군 숨지게 한 이스라엘 공습 규탄",
+     "summary": "사우디아라비아가 시리아 남부에서 유엔 평화유지군 사망자를 낸 이스라엘의 공습을 규탄했어요.",
+     "reportedAt": "2026-12-17T11:35:40.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNalZoNnRVVjhxSE1rVTJVTC01dDI2dXJRdENEVVZHQ1dubWVGX01tZmRZa05NRy1TZEdOanM5UzVVYUoxTTFlWFVLbm5FeXdJeVFGQkRSVWJFdTFMT3pIRGNVcDJGdlpSSDdkSVpFdklob2lKSGF0S05yTHVKZ25kSXRPekU4OVk3SHlyM2lxV1NnTFhfc1cycDdrZHNzT1ZXRGU0cWM2SXVLUFVaQW5GTWdfWFkxZWRNaldMX2FDYjdIbndrZG1j?oc=5"
+    }
+   ]
+  },
+  {
    "id": "e70c5ea6c981",
    "articleIds": [
     "3399d1a344c4",
@@ -866,6 +902,49 @@
      "reportedAt": "2026-12-17T10:46:00.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNTJReG5WQ0tUNEFJdTNXYTRMcW9manh0LWdMZmJPbVVmbXJ5WVdZdEtjb2NlRHc0RWh3NHFUb25HdXdaU250LUJJVXFaNWpUS1E0bWQ2Mi1mbE5JN3FqYmNzMXBWSEwxLU1vclpfMDBQM1UxQkREQ0lsMGNYM1dtZlpscFcyOGZ1ZDE5cW1yUHRuWklHZ2NQcWlXRTVucG1vdmRSUFdvWTVtU2pQZnZjOU56Vm8?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "2eea36ab84f5",
+   "articleIds": [
+    "71a5f92bf06b",
+    "2514c2d922c0"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "multi",
+   "directive": null,
+   "title": "사우디아라비아, 시리아 남부 유엔 시설 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-17T09:00:55.422Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Saudi Arabia Condemns Attack on UN Facility in Southern Syria",
+     "titleKo": "사우디아라비아, 시리아 남부 유엔 시설 공격 규탄",
+     "summary": "사우디아라비아가 시리아 남부의 유엔 시설 공격을 규탄했어요.",
+     "reportedAt": "2026-12-17T08:55:10.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5353714"
+    },
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Saudi Arabia strongly condemns Israeli attacks on UNDOF facility in Syria",
+     "titleKo": "사우디아라비아, 시리아 내 UNDOF 시설에 대한 이스라엘의 공격 강력 규탄",
+     "summary": "사우디아라비아가 시리아의 유엔 휴전감시단(UNDOF) 시설에 대한 이스라엘의 공격을 강하게 규탄했어요.",
+     "reportedAt": "2026-12-17T10:14:00.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/667035/saudi-arabia/saudi-arabia-strongly-condemns-israeli-attacks-on-undof-facility-in-syria"
     }
    ]
   },
@@ -2320,6 +2399,25 @@
     "articleIds": [
      "c3af1979483e"
     ]
+   },
+   {
+    "articleIds": [
+     "676bc7e4ce95"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "d90ee0a5841c"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "2514c2d922c0",
+     "71a5f92bf06b"
+    ],
+    "fromRule": true
    }
   ],
   "aiSummaryKo": [
