@@ -1,20 +1,22 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-19T05:40:37.119Z",
-  "lastAttemptAt": "2026-12-19T05:40:37.119Z",
+  "lastSuccessAt": "2026-12-19T05:50:33.722Z",
+  "lastAttemptAt": "2026-12-19T05:50:33.722Z",
   "aiSummary": true,
-  "summaryAt": "2026-12-18T22:20:34.977Z",
+  "summaryAt": "2026-12-19T05:50:33.722Z",
   "aiError": null,
   "summaryKo": [
-   "자잔 발전소 추가 공격 보도가 나왔어요.",
-   "리야드 에너지 시설 공격은 후티 주장으로 나왔어요."
+   "자잔 전력 배전소 피격을 사우디 에너지부가 발표했어요.",
+   "후티는 사우디 에너지 시설 공격을 주장했으며 미확인이에요.",
+   "지부티 앞바다 사우디 연계 유조선 피격·화재가 보도됐어요.",
+   "외교부는 자잔 발전소 피격 관련 신변 유의를 공지했어요."
   ],
   "sources": [
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 9
+    "count": 10
    },
    {
     "name": "Reuters",
@@ -34,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 136
+    "count": 130
    },
    {
     "name": "Saudi Gazette",
@@ -44,12 +46,12 @@
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 161
+    "count": 160
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 66
+    "count": 67
    },
    {
     "name": "외교부 여행경보",
@@ -64,7 +66,7 @@
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 73
+    "count": 69
    }
   ],
   "mofaLatest": [
@@ -145,50 +147,20 @@
    ]
   },
   {
-   "id": "f9f576a6527f",
+   "id": "26d70d802663",
    "articleIds": [
+    "ec28541a0f22",
+    "88f0d4c89b9a",
     "0ac109811878"
-   ],
-   "type": "fire",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "후티, 자잔의 두 번째 발전소 공격",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-18T22:10:28.984Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Saudi Gazette",
-     "cat": "local",
-     "title": "Houthis attack second power station in Jazan",
-     "titleKo": "후티, 자잔의 두 번째 발전소 공격",
-     "summary": "",
-     "reportedAt": "2026-12-18T21:08:51.000Z",
-     "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/667073/saudi-arabia/houthis-attack-second-power-station-in-jazan"
-    }
-   ]
-  },
-  {
-   "id": "53e6338c3abc",
-   "articleIds": [
-    "88f0d4c89b9a"
    ],
    "type": "energy",
    "sev": "high",
-   "status": "single",
+   "status": "multi",
    "directive": null,
-   "title": "후티, 사우디 자잔 지역의 두 번째 전력 시설 공격",
+   "title": "자잔 전력 배전소 피격",
    "titleAuto": true,
    "regions": [
-    "all"
+    "riyadh"
    ],
    "inferred": false,
    "inferNote": null,
@@ -199,52 +171,41 @@
     {
      "outlet": "Arab News",
      "cat": "local",
+     "title": "Houthis attack second power facility in space of 3 days in Saudi Arabia’s Jazan region",
+     "titleKo": "후티, 사우디아라비아 자잔 지역 발전 시설 사흘 사이 두 번째 공격",
+     "summary": "후티가 자잔주 전력 배전소를 공격했으며, 이 지역의 발전시설이 공격받은 지 이틀 만이라고 보도했어요.",
+     "reportedAt": "2026-12-18T20:20:09.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/houthis-attack-second-power-facility-in-space-of-3-days-in-saudi-arabias-jazan-region-3017017"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
      "title": "Houthis attack second power facility in Saudi Arabia’s Jazan region",
      "titleKo": "후티, 사우디아라비아 자잔 지역의 두 번째 전력 시설 공격",
      "summary": "예멘 후티가 금요일 사우디 자잔 지역의 전력 배전소를 공격했다고 예멘 합법정부 지원 연합군이 밝혔어요. 이틀 전 같은 지역 발전 시설이 공격된 뒤 두 번째 공격이라고 전했어요.",
      "reportedAt": "2026-12-18T20:20:09.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWTQ2N0w5VkNtd3VSZnF2RnNtYUxNTC1DMmphamtqNjJmUTV5REFOVDNsaWZhZDZSdERCQ2Y4MkRCdlFvUlBXYUVVVXNIT0hITGdxNDN0YTNvOUpiU3FmNXFfaFdaaDRIeVM0NXBJaWlOaUU3aUFpQ0l5ZUE0X1h1X29HRHBLVGt3LWF2VGxhclAzc202cWtsc3lqcDVhSy1FdjZjNG81VE4wUnBTZXBHd2pR?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "2cc05da0a00f",
-   "articleIds": [
-    "ec28541a0f22"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "후티, 사우디아라비아 자잔 지역 발전 시설 사흘 사이 두 번째 공격",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-18T20:40:36.713Z",
-   "aiNote": null,
-   "sources": [
+    },
     {
-     "outlet": "Arab News",
+     "outlet": "Saudi Gazette",
      "cat": "local",
-     "title": "Houthis attack second power facility in space of 3 days in Saudi Arabia’s Jazan region",
-     "titleKo": "후티, 사우디아라비아 자잔 지역 발전 시설 사흘 사이 두 번째 공격",
-     "summary": "",
-     "reportedAt": "2026-12-18T20:20:09.000Z",
+     "title": "Houthis attack second power station in Jazan",
+     "titleKo": "후티, 자잔의 두 번째 발전소 공격",
+     "summary": "사우디 에너지부는 금요일 남부 자잔주 알마다야의 전력 배전소가 적대적 발사체에 맞았다고 발표했어요.",
+     "reportedAt": "2026-12-18T21:08:51.000Z",
      "dateOnly": false,
-     "url": "https://www.arabnews.com/saudi-arabia/houthis-attack-second-power-facility-in-space-of-3-days-in-saudi-arabias-jazan-region-3017017"
+     "url": "https://saudigazette.com.sa/article/667073/saudi-arabia/houthis-attack-second-power-station-in-jazan"
     }
    ]
   },
   {
-   "id": "7cb1b8954445",
+   "id": "422bc375351e",
    "articleIds": [
     "9bdae6059fa5",
-    "fd856aca01d2"
+    "fd856aca01d2",
+    "1bc923ca069f"
    ],
    "type": "security",
    "sev": "mid",
@@ -280,6 +241,16 @@
      "reportedAt": "2026-12-18T17:41:00.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYRlVLS2tDU1B5M0xrYzJ1d2dlZU9ROHNDZGtaLVYzZHBPeXVMbEIwUkRpV0pnR0Y0ZDJIMXJWSUlFYV8ydVlpWWZTR1VaYTVNUEpVelB0ZEZaQ0U?oc=5"
+    },
+    {
+     "outlet": "SBS",
+     "cat": "kr",
+     "title": "독일·사우디 등 8개국 \"호르무즈 상선 공격 중단하라\"",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-18T19:33:20.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZTmp2Rm5GLW4zS3d0RWtTTUFHS28tSlBjaEJzLWlncE5mQ2dKX2RjTnNGa3lKVUtCcVBOaHVpNEJDV1hYbUVTQ2V0dkpyck5DbEZKZ2drUkd2S3poNklzUHB2NDJkUEFRWHc?oc=5"
     }
    ]
   },
@@ -292,7 +263,7 @@
    "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "독일, 후티 공격 대응에서 사우디와의 연대 확인",
+   "title": "독일, 후티 공격 대응에서 사우디와의 연대 표명",
    "titleAuto": true,
    "regions": [
     "all"
@@ -367,7 +338,7 @@
    "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "후티의 상징적 건물 공격 속 사우디 경제 영향 조명",
+   "title": "후티의 랜드마크 타워 공격에 사우디 경제 부담",
    "titleAuto": true,
    "regions": [
     "all"
@@ -478,16 +449,15 @@
    ]
   },
   {
-   "id": "8a2b87d2a4bd",
+   "id": "9e8a7e3da931",
    "articleIds": [
-    "286a2eac38f7",
     "da5556693e07"
    ],
-   "type": "drone",
-   "sev": "high",
+   "type": "security",
+   "sev": "mid",
    "status": "official",
    "directive": null,
-   "title": "후티 공격으로 리야드 금융지구 건물 부상자 11명 발생",
+   "title": "리야드 금융지구 타워 공격으로 11명 부상",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -495,19 +465,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-17T06:10:26.332Z",
+   "collectedAt": "2026-12-18T10:00:45.673Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Civil Defense: Houthi UAV Strike Targets Office Tower in Riyadh, Causes Limited Damage with No Injuries",
-     "titleKo": "민방위 당국: 후티 무인기, 리야드 오피스 타워 겨냥…경미한 피해, 부상자 없어",
-     "summary": "사우디 민방위는 후티 무인기가 리야드의 사무실 타워를 공격해 제한적인 피해가 났으며 부상자는 없었다고 밝혔어요.",
-     "reportedAt": "2026-12-17T04:32:45.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lNm5zLVY2WXRmcjVyRjRrMWtwdmNXRDNlYXpaamExU0hJVWxReVlrTV9tZWFhM3pnenpZSjZsekNVcUV3QkY0RFF3?oc=5"
-    },
     {
      "outlet": "SPA (사우디 국영통신)",
      "cat": "local",
@@ -530,7 +490,7 @@
    "sev": "high",
    "status": "official",
    "directive": null,
-   "title": "리야드로 향한 후티 드론 두 대 요격",
+   "title": "리야드 방면 후티 무인기 2대 요격",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -572,7 +532,7 @@
    "sev": "high",
    "status": "single",
    "directive": null,
-   "title": "연합군, 사우디를 향한 후티 드론·미사일 요격 발표",
+   "title": "연합군, 사우디 방면 후티 드론·미사일 요격했다고 발표",
    "titleAuto": true,
    "regions": [
     "all"
@@ -596,102 +556,6 @@
    ]
   },
   {
-   "id": "0508c738a843",
-   "articleIds": [
-    "4d52149c7f0b"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "사우디, 예멘 타이즈에 긴급 식수·연료 지원",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-17T15:20:28.103Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Saudi Arabia sends urgent water, fuel aid to Yemen’s besieged Taiz",
-     "titleKo": "사우디아라비아, 포위된 예멘 타이즈에 긴급 식수·연료 지원",
-     "summary": "사우디아라비아가 예멘 타이즈주에 긴급 식수와 연료를 지원했어요. 병원과 필수 서비스 운영을 돕기 위한 지원이라고 사우디 국영통신이 보도했어요.",
-     "reportedAt": "2026-12-17T15:18:11.000Z",
-     "dateOnly": false,
-     "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-sends-urgent-water-fuel-aid-to-yemens-besieged-taiz-3016850"
-    }
-   ]
-  },
-  {
-   "id": "607b367c3d2a",
-   "articleIds": [
-    "676bc7e4ce95"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "사우디·후티 적대 행위 등이 걸프 증시에 부담",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-17T13:40:29.374Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Most Gulf equities fall as Fed rate signals, Saudi-Houthi hostilities weigh",
-     "titleKo": "연준 금리 신호와 사우디-후티 간 적대 행위에 부담…대부분 걸프 증시 하락",
-     "summary": "연준의 금리 신호와 사우디·후티 간 적대 행위가 걸프 증시에 부담을 주면서 대부분의 걸프 증시가 하락했어요.",
-     "reportedAt": "2026-12-17T13:11:59.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcDhtWlFlZm1UTVB5Vy1PNDFyZzlFZkdBbmNsc3ZpNzd1dzdZNmtOZEZrcUEya0ZPX2tEd2hETVJZbGx5XzQ3cHNIOUZ5cWdkc2JUTG14eG1xZjlBS0F0MmdsZ1lySUF2S3NIS0FHaHR5RUJGYnlPTzU3Ul9xeFdKaTJ4TEs5TmRiRWI2Zk5yMzBkcnVyRVNlYVZ2ME1GYzZJUmhhY2pfNHBVcUJZSmxjRG81SkdCMWliaU1F?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "ec2696cc9420",
-   "articleIds": [
-    "d90ee0a5841c"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "사우디아라비아, 시리아 남부서 유엔 평화유지군 숨지게 한 이스라엘 공습 규탄",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-17T10:30:37.927Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Saudi Arabia condemns Israeli strike that killed UN peacekeepers in southern Syria",
-     "titleKo": "사우디아라비아, 시리아 남부서 유엔 평화유지군 숨지게 한 이스라엘 공습 규탄",
-     "summary": "사우디아라비아가 시리아 남부에서 유엔 평화유지군 사망자를 낸 이스라엘의 공습을 규탄했어요.",
-     "reportedAt": "2026-12-17T11:35:40.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNalZoNnRVVjhxSE1rVTJVTC01dDI2dXJRdENEVVZHQ1dubWVGX01tZmRZa05NRy1TZEdOanM5UzVVYUoxTTFlWFVLbm5FeXdJeVFGQkRSVWJFdTFMT3pIRGNVcDJGdlpSSDdkSVpFdklob2lKSGF0S05yTHVKZ25kSXRPekU4OVk3SHlyM2lxV1NnTFhfc1cycDdrZHNzT1ZXRGU0cWM2SXVLUFVaQW5GTWdfWFkxZWRNaldMX2FDYjdIbndrZG1j?oc=5"
-    }
-   ]
-  },
-  {
    "id": "e70c5ea6c981",
    "articleIds": [
     "3399d1a344c4",
@@ -704,7 +568,7 @@
    "sev": "high",
    "status": "official",
    "directive": null,
-   "title": "사우디 동부주를 향한 후티 탄도미사일 두 발 요격",
+   "title": "사우디 동부주 방면 후티 탄도미사일 2발 요격",
    "titleAuto": true,
    "regions": [
     "eastern",
@@ -769,60 +633,15 @@
    ]
   },
   {
-   "id": "2eea36ab84f5",
+   "id": "9a4d56583244",
    "articleIds": [
-    "71a5f92bf06b",
-    "2514c2d922c0"
+    "286a2eac38f7"
    ],
-   "type": "security",
-   "sev": "mid",
-   "status": "multi",
-   "directive": null,
-   "title": "사우디아라비아, 시리아 남부 유엔 시설 공격 규탄",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-17T09:00:55.422Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Asharq Al-Awsat",
-     "cat": "local",
-     "title": "Saudi Arabia Condemns Attack on UN Facility in Southern Syria",
-     "titleKo": "사우디아라비아, 시리아 남부 유엔 시설 공격 규탄",
-     "summary": "사우디아라비아가 시리아 남부의 유엔 시설 공격을 규탄했어요.",
-     "reportedAt": "2026-12-17T08:55:10.000Z",
-     "dateOnly": false,
-     "url": "https://english.aawsat.com/node/5353714"
-    },
-    {
-     "outlet": "Saudi Gazette",
-     "cat": "local",
-     "title": "Saudi Arabia strongly condemns Israeli attacks on UNDOF facility in Syria",
-     "titleKo": "사우디아라비아, 시리아 내 UNDOF 시설에 대한 이스라엘의 공격 강력 규탄",
-     "summary": "사우디아라비아가 시리아의 유엔 휴전감시단(UNDOF) 시설에 대한 이스라엘의 공격을 강하게 규탄했어요.",
-     "reportedAt": "2026-12-17T10:14:00.000Z",
-     "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/667035/saudi-arabia/saudi-arabia-strongly-condemns-israeli-attacks-on-undof-facility-in-syria"
-    }
-   ]
-  },
-  {
-   "id": "39d802c37009",
-   "articleIds": [
-    "772b92c5a737",
-    "6beaed48a32a",
-    "f37a90970be3"
-   ],
-   "type": "security",
-   "sev": "mid",
+   "type": "drone",
+   "sev": "high",
    "status": "official",
    "directive": null,
-   "title": "사우디아라비아, 파키스탄 테러 공격 강력 규탄",
+   "title": "후티 무인기, 리야드 사무실 타워 공격…경미한 피해",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -830,70 +649,18 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-16T14:40:36.991Z",
-   "aiNote": null,
+   "collectedAt": "2026-12-17T06:10:26.332Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "Asharq Al-Awsat",
-     "cat": "local",
-     "title": "Saudi Arabia Strongly Condemns Terrorist Attack in Pakistan",
-     "titleKo": "사우디아라비아, 파키스탄 테러 공격 강력 규탄",
-     "summary": "사우디가 파키스탄에서 발생한 테러 공격을 강하게 규탄했어요.",
-     "reportedAt": "2026-12-16T14:45:36.000Z",
-     "dateOnly": false,
-     "url": "https://english.aawsat.com/node/5353438"
-    },
-    {
-     "outlet": "Saudi Gazette",
-     "cat": "local",
-     "title": "Saudi Arabia strongly condemns terrorist attacks in Pakistan’s Sindh and Balochistan",
-     "titleKo": "사우디아라비아, 파키스탄 신드주와 발루치스탄주 테러 공격 강력 규탄",
-     "summary": "사우디 외교부가 파키스탄 발루치스탄주 테러와 신드주 경찰서 인근 폭탄 사건을 강하게 규탄했어요.",
-     "reportedAt": "2026-12-16T14:55:09.000Z",
-     "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/667016/saudi-arabia/saudi-arabia-strongly-condemns-terrorist-attacks-in-pakistans-sindh-and-balochistan"
-    },
     {
      "outlet": "SPA (사우디 국영통신)",
      "cat": "local",
-     "title": "Foreign Ministry: Saudi Arabia Strongly Condemns Terrorist Attack in Balochistan, Bombing in Sindh Province, Pakistan",
-     "titleKo": "외교부: 사우디아라비아, 파키스탄 발루치스탄 테러 공격과 신드주 폭탄 테러 강력 규탄",
-     "summary": "사우디 외교부가 파키스탄 발루치스탄주 테러와 신드주 폭탄 사건을 강하게 규탄했어요.",
-     "reportedAt": "2026-12-16T15:20:06.000Z",
+     "title": "Civil Defense: Houthi UAV Strike Targets Office Tower in Riyadh, Causes Limited Damage with No Injuries",
+     "titleKo": "민방위 당국: 후티 무인기, 리야드 오피스 타워 겨냥…경미한 피해, 부상자 없어",
+     "summary": "사우디 민방위는 후티 무인기가 리야드의 사무실 타워를 공격해 제한적인 피해가 났으며 부상자는 없었다고 밝혔어요.",
+     "reportedAt": "2026-12-17T04:32:45.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0zbmZEWEszR05laFVSSmt1YTB3Xy1zWGNTbmJmTF9PX2JpZ1BlWVJHMDhKN0tOc2duekllQWJPWGdFT0tx?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "3f8c8590e09d",
-   "articleIds": [
-    "887ebe049acc"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "사우디아라비아, 파키스탄 발루치스탄주·신드주에서 발생한 치명적 공격 규탄",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-16T15:10:52.169Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Saudi Arabia denounces deadly attacks in Pakistan’s Balochistan, Sindh provinces",
-     "titleKo": "사우디아라비아, 파키스탄 발루치스탄주·신드주에서 발생한 치명적 공격 규탄",
-     "summary": "사우디는 파키스탄 발루치스탄주와 신드주에서 발생해 사상자를 낸 공격을 규탄했어요. 외교부는 이를 인간적 가치를 훼손한 범죄 행위라고 밝혔어요.",
-     "reportedAt": "2026-12-16T15:03:54.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkV5clJwWUlpUVU1Rkg2NEpLdEpjWUt1YUQ0Sml5MFB6SWVYWk1hTUNISlZONFVOaHV5cDl4cHhZdmlnMHhPNEloblpPbU5rVXBmaE41dVBQdlFoUWFvWDJBNnFseHk3Yy1ZNHdhQzVHRHcxYWpOYTJGWGNkR213clZNSm8tNzkzdVQtdUsteEo3QlduV1E2V1JybUdkSHgtcE5Sdkpvbk9HclVNbm5TWTkwZlg5ZVdYdkZFenBBZlh4QQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lNm5zLVY2WXRmcjVyRjRrMWtwdmNXRDNlYXpaamExU0hJVWxReVlrTV9tZWFhM3pnenpZSjZsekNVcUV3QkY0RFF3?oc=5"
     }
    ]
   },
@@ -909,7 +676,7 @@
    "title": "자잔 발전소 피격 관련 신변 유의",
    "titleAuto": false,
    "regions": [
-    "all"
+    "jeddah"
    ],
    "inferred": false,
    "inferNote": null,
@@ -995,84 +762,20 @@
    ]
   },
   {
-   "id": "9caf54c6671f",
+   "id": "1a9d62066ac0",
    "articleIds": [
-    "f06adb8366dd"
-   ],
-   "type": "korean",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "리야드·서울, 부패 척결 논의",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-16T13:20:28.603Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Riyadh, Seoul discuss fighting corruption",
-     "titleKo": "리야드·서울, 부패 척결 논의",
-     "summary": "사우디 반부패청장이 서울에서 한국 검찰 관계자를 만나 양국 관계와 반부패 협력 방안을 논의했어요.",
-     "reportedAt": "2026-12-16T13:15:01.000Z",
-     "dateOnly": false,
-     "url": "https://www.arabnews.com/saudi-arabia/riyadh-seoul-discuss-fighting-corruption-3016700"
-    }
-   ]
-  },
-  {
-   "id": "302207ba3468",
-   "articleIds": [
-    "206538b88a15"
-   ],
-   "type": "missile",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "사우디아라비아, 후티가 발사한 순항미사일 요격… 그 밖의 중동 소식",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-16T08:30:38.040Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "AP",
-     "cat": "wire",
-     "title": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news",
-     "titleKo": "사우디아라비아, 후티가 발사한 순항미사일 요격… 그 밖의 중동 소식",
-     "summary": "사우디가 후티가 발사한 순항미사일을 요격했다고 보도했어요.",
-     "reportedAt": "2026-12-16T13:06:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcklyZ2R6NzEtcVNITzJBMzdjdUtTcGxqd0lJdFN1Vl9oelR1NnFqaUxmVS1hZXdRZzZoa3Q0WUNPanpRdkpmVWtSTXZkQ1FTNi1pUWpfOEtleUQ4TE0xR3gwQjhQSVlzcDlUQVRKQnl4YnFXQUhwdFhoY29ZZW93Z09sLWJVU0xycU9xbjNmUUhwdGg3TlZManlEUEtjdFRCa3FB?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "b5df717598a8",
-   "articleIds": [
-    "41f0123e55bc",
     "f5c8ac014aec",
     "470411a53bec",
     "38e92e733f92",
     "bc57381e83c0",
-    "c27248a370f7"
+    "c27248a370f7",
+    "206538b88a15"
    ],
    "type": "missile",
    "sev": "high",
    "status": "official",
    "directive": null,
-   "title": "리야드 지역을 향한 후티 순항미사일 요격",
+   "title": "리야드 방면 후티 순항미사일 요격",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -1080,19 +783,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-16T07:20:30.015Z",
+   "collectedAt": "2026-12-16T07:30:34.014Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Al-Alimi Reviews 'Dawn of Yemen' Developments with Al-Ruwaili as Saudi Arabia Intercepts Houthi Attacks",
-     "titleKo": "사우디가 후티 공격을 요격하는 가운데 알알리미, 알루와일리와 ‘예멘의 새벽’ 전개 상황 검토",
-     "summary": "알알리미와 알루와일리가 ‘예멘의 새벽’ 관련 상황을 논의했어요. 연합군 대변인은 리야드 겨냥 탄도미사일 1발과 드론 3대를 요격했고, 추가 드론 3대도 겨냥됐다고 발표했어요.",
-     "reportedAt": "2026-12-16T07:11:52.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLXZpTlR3M1d1UkdBenJaenRNdmxVdDh5T1EtQWZITVV4cXA0RGRZTlJ2YXJ4ZXczaEdjYVZFMnI0cUZ1T2JIZ28xSl9Mejg0c2FVcGVhYUhqVDhaQkpWVmh3WVBrSWF0SFBjWUZSdGhIcHZPUlhCZVplSzlaSkplM3VrZzU2NlZwcjY2QUJLUXVHaHNNY3hEWjQybUtjTExIbzlnU0RhbzJ2bzAtR1JLOVBuWU43NS1yczN6aVpJazFiMDlUYXI5dmZkVVFOQlZxZ2RZRzByamtWbWE3RWtQRw?oc=5"
-    },
     {
      "outlet": "Reuters",
      "cat": "wire",
@@ -1142,6 +835,48 @@
      "reportedAt": "2026-12-16T10:15:24.000Z",
      "dateOnly": false,
      "url": "https://saudigazette.com.sa/article/667001/saudi-arabia/saudi-air-defenses-intercept-houthi-cruise-missile-launched-toward-riyadh-region"
+    },
+    {
+     "outlet": "AP",
+     "cat": "wire",
+     "title": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news",
+     "titleKo": "사우디아라비아, 후티가 발사한 순항미사일 요격… 그 밖의 중동 소식",
+     "summary": "사우디가 후티가 발사한 순항미사일을 요격했다고 보도했어요.",
+     "reportedAt": "2026-12-16T13:06:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcklyZ2R6NzEtcVNITzJBMzdjdUtTcGxqd0lJdFN1Vl9oelR1NnFqaUxmVS1hZXdRZzZoa3Q0WUNPanpRdkpmVWtSTXZkQ1FTNi1pUWpfOEtleUQ4TE0xR3gwQjhQSVlzcDlUQVRKQnl4YnFXQUhwdFhoY29ZZW93Z09sLWJVU0xycU9xbjNmUUhwdGg3TlZManlEUEtjdFRCa3FB?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "4412859dad40",
+   "articleIds": [
+    "41f0123e55bc"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디, 후티 공격 요격 상황 논의",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-16T07:20:30.015Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Al-Alimi Reviews 'Dawn of Yemen' Developments with Al-Ruwaili as Saudi Arabia Intercepts Houthi Attacks",
+     "titleKo": "사우디가 후티 공격을 요격하는 가운데 알알리미, 알루와일리와 ‘예멘의 새벽’ 전개 상황 검토",
+     "summary": "알알리미와 알루와일리가 ‘예멘의 새벽’ 관련 상황을 논의했어요. 연합군 대변인은 리야드 겨냥 탄도미사일 1발과 드론 3대를 요격했고, 추가 드론 3대도 겨냥됐다고 발표했어요.",
+     "reportedAt": "2026-12-16T07:11:52.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLXZpTlR3M1d1UkdBenJaenRNdmxVdDh5T1EtQWZITVV4cXA0RGRZTlJ2YXJ4ZXczaEdjYVZFMnI0cUZ1T2JIZ28xSl9Mejg0c2FVcGVhYUhqVDhaQkpWVmh3WVBrSWF0SFBjWUZSdGhIcHZPUlhCZVplSzlaSkplM3VrZzU2NlZwcjY2QUJLUXVHaHNNY3hEWjQybUtjTExIbzlnU0RhbzJ2bzAtR1JLOVBuWU43NS1yczN6aVpJazFiMDlUYXI5dmZkVVFOQlZxZ2RZRzByamtWbWE3RWtQRw?oc=5"
     }
    ]
   }
@@ -1565,6 +1300,20 @@
     "reportedAt": 1797625209000,
     "assumeSaudi": false,
     "firstSeen": 1797625234695
+   },
+   {
+    "id": "1bc923ca069f",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "SBS",
+    "title": "독일·사우디 등 8개국 \"호르무즈 상선 공격 중단하라\"",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZTmp2Rm5GLW4zS3d0RWtTTUFHS28tSlBjaEJzLWlncE5mQ2dKX2RjTnNGa3lKVUtCcVBOaHVpNEJDV1hYbUVTQ2V0dkpyck5DbEZKZ2drUkd2S3poNklzUHB2NDJkUEFRWHc?oc=5",
+    "reportedAt": 1797622400000,
+    "assumeSaudi": false,
+    "firstSeen": 1797659433722
    },
    {
     "id": "fd856aca01d2",
@@ -2246,7 +1995,9 @@
    "9bdae6059fa5": "독일과 사우디 등 8개국이 호르무즈 해협 상선 공격을 중단하라고 촉구했어요.",
    "88f0d4c89b9a": "예멘 후티가 금요일 사우디 자잔 지역의 전력 배전소를 공격했다고 예멘 합법정부 지원 연합군이 밝혔어요. 이틀 전 같은 지역 발전 시설이 공격된 뒤 두 번째 공격이라고 전했어요.",
    "21f960c42c7c": "후티가 사우디 전역의 에너지 시설을 표적으로 삼았다고 밝혔어요.",
-   "fd856aca01d2": "독일과 사우디 등 8개국이 호르무즈 해협 상선 공격 중단을 촉구했어요."
+   "fd856aca01d2": "독일과 사우디 등 8개국이 호르무즈 해협 상선 공격 중단을 촉구했어요.",
+   "0ac109811878": "사우디 에너지부는 금요일 남부 자잔주 알마다야의 전력 배전소가 적대적 발사체에 맞았다고 발표했어요.",
+   "ec28541a0f22": "후티가 자잔주 전력 배전소를 공격했으며, 이 지역의 발전시설이 공격받은 지 이틀 만이라고 보도했어요."
   },
   "titlesKo": {
    "41f0123e55bc": "사우디가 후티 공격을 요격하는 가운데 알알리미, 알루와일리와 ‘예멘의 새벽’ 전개 상황 검토",
@@ -2292,9 +2043,25 @@
   "aiClusters": [
    {
     "articleIds": [
+     "21f960c42c7c",
+     "9f5682e40fa8"
+    ],
+    "titleKo": "후티, 사우디 에너지 시설 공격했다고 주장",
+    "type": "energy",
+    "regions": [],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": true,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "0ac109811878",
+     "ec28541a0f22",
      "88f0d4c89b9a"
     ],
-    "titleKo": "후티, 사우디 자잔 지역의 두 번째 전력 시설 공격",
+    "titleKo": "자잔 전력 배전소 피격",
     "type": "energy",
     "regions": [],
     "regionInferred": false,
@@ -2305,22 +2072,7 @@
    },
    {
     "articleIds": [
-     "21f960c42c7c",
-     "9f5682e40fa8"
-    ],
-    "titleKo": "후티, 사우디 여러 에너지 시설을 공격했다고 주장",
-    "type": "energy",
-    "regions": [
-     "riyadh"
-    ],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": true,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
+     "1bc923ca069f",
      "fd856aca01d2",
      "9bdae6059fa5"
     ],
@@ -2337,7 +2089,7 @@
     "articleIds": [
      "1d654ae5818c"
     ],
-    "titleKo": "독일, 후티 공격 대응에서 사우디와의 연대 확인",
+    "titleKo": "독일, 후티 공격 대응에서 사우디와의 연대 표명",
     "type": "security",
     "regions": [],
     "regionInferred": false,
@@ -2351,7 +2103,7 @@
      "725ffd869f10",
      "a598f1e131c0"
     ],
-    "titleKo": "지부티 앞바다의 사우디 연계 유조선 피격·화재 보도",
+    "titleKo": "사우디 연계 유조선, 지부티 앞바다서 피격·화재",
     "type": "fire",
     "regions": [],
     "regionInferred": false,
@@ -2364,7 +2116,7 @@
     "articleIds": [
      "00098db9d871"
     ],
-    "titleKo": "후티의 상징적 건물 공격 속 사우디 경제 영향 조명",
+    "titleKo": "후티의 랜드마크 타워 공격에 사우디 경제 부담",
     "type": "security",
     "regions": [],
     "regionInferred": false,
@@ -2382,7 +2134,7 @@
      "d2d77505f219",
      "32b2a4763307"
     ],
-    "titleKo": "후티 발사체가 자잔 발전소를 공격해 제한적 정전 발생",
+    "titleKo": "후티 발사체, 자잔 발전소 타격",
     "type": "energy",
     "regions": [],
     "regionInferred": false,
@@ -2393,11 +2145,10 @@
    },
    {
     "articleIds": [
-     "da5556693e07",
-     "286a2eac38f7"
+     "da5556693e07"
     ],
-    "titleKo": "후티 공격으로 리야드 금융지구 건물 부상자 11명 발생",
-    "type": "drone",
+    "titleKo": "리야드 금융지구 타워 공격으로 11명 부상",
+    "type": "security",
     "regions": [
      "riyadh"
     ],
@@ -2412,7 +2163,7 @@
      "cb9efba6ac3f",
      "3824b392ad63"
     ],
-    "titleKo": "리야드로 향한 후티 드론 두 대 요격",
+    "titleKo": "리야드 방면 후티 무인기 2대 요격",
     "type": "drone",
     "regions": [
      "riyadh"
@@ -2427,7 +2178,7 @@
     "articleIds": [
      "d25139494d27"
     ],
-    "titleKo": "연합군, 사우디를 향한 후티 드론·미사일 요격 발표",
+    "titleKo": "연합군, 사우디 방면 후티 드론·미사일 요격했다고 발표",
     "type": "missile",
     "regions": [],
     "regionInferred": false,
@@ -2438,13 +2189,13 @@
    },
    {
     "articleIds": [
-     "7c141a79c58e",
-     "3399d1a344c4",
      "028797694f73",
      "5e27409c9e1f",
-     "61b63c60d013"
+     "61b63c60d013",
+     "7c141a79c58e",
+     "3399d1a344c4"
     ],
-    "titleKo": "사우디 동부주를 향한 후티 탄도미사일 두 발 요격",
+    "titleKo": "사우디 동부주 방면 후티 탄도미사일 2발 요격",
     "type": "missile",
     "regions": [
      "eastern"
@@ -2457,11 +2208,13 @@
    },
    {
     "articleIds": [
-     "4d52149c7f0b"
+     "286a2eac38f7"
     ],
-    "titleKo": "사우디, 예멘 타이즈에 긴급 식수·연료 지원",
-    "type": "security",
-    "regions": [],
+    "titleKo": "후티 무인기, 리야드 사무실 타워 공격…경미한 피해",
+    "type": "drone",
+    "regions": [
+     "riyadh"
+    ],
     "regionInferred": false,
     "inferNote": "",
     "claimOnly": false,
@@ -2470,9 +2223,27 @@
    },
    {
     "articleIds": [
-     "676bc7e4ce95"
+     "8887e3729ee0"
     ],
-    "titleKo": "사우디·후티 적대 행위 등이 걸프 증시에 부담",
+    "titleKo": "외교부, 자잔 발전소 피격 관련 신변 유의 공지",
+    "type": "advisory",
+    "regions": [
+     "jeddah"
+    ],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "6767fcbad7d5",
+     "7ee3578f978c",
+     "5b96bae9cb6d",
+     "555c437b8bcf"
+    ],
+    "titleKo": "이라크·사우디 해역 유조선 연쇄 피격",
     "type": "security",
     "regions": [],
     "regionInferred": false,
@@ -2488,9 +2259,9 @@
      "38e92e733f92",
      "470411a53bec",
      "f5c8ac014aec",
-     "41f0123e55bc"
+     "206538b88a15"
     ],
-    "titleKo": "리야드 지역을 향한 후티 순항미사일 요격",
+    "titleKo": "리야드 방면 후티 순항미사일 요격",
     "type": "missile",
     "regions": [
      "riyadh"
@@ -2503,25 +2274,9 @@
    },
    {
     "articleIds": [
-     "8887e3729ee0"
+     "41f0123e55bc"
     ],
-    "titleKo": "자잔 발전소 피격 관련 외교부 안전공지",
-    "type": "advisory",
-    "regions": [],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "6767fcbad7d5",
-     "7ee3578f978c",
-     "5b96bae9cb6d",
-     "555c437b8bcf"
-    ],
-    "titleKo": "이라크 항구와 사우디 해상에서 유조선 잇따라 피격",
+    "titleKo": "사우디, 후티 공격 요격 상황 논의",
     "type": "security",
     "regions": [],
     "regionInferred": false,
@@ -2529,64 +2284,16 @@
     "claimOnly": false,
     "evacuationOrder": false,
     "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "206538b88a15"
-    ]
-   },
-   {
-    "articleIds": [
-     "d90ee0a5841c"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "2514c2d922c0",
-     "71a5f92bf06b"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "f37a90970be3",
-     "6beaed48a32a",
-     "772b92c5a737"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "887ebe049acc"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "f06adb8366dd"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "ec28541a0f22"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "0ac109811878"
-    ],
-    "fromRule": true
    }
   ],
   "aiSummaryKo": [
-   "자잔 발전소 추가 공격 보도가 나왔어요.",
-   "리야드 에너지 시설 공격은 후티 주장으로 나왔어요."
+   "자잔 전력 배전소 피격을 사우디 에너지부가 발표했어요.",
+   "후티는 사우디 에너지 시설 공격을 주장했으며 미확인이에요.",
+   "지부티 앞바다 사우디 연계 유조선 피격·화재가 보도됐어요.",
+   "외교부는 자잔 발전소 피격 관련 신변 유의를 공지했어요."
   ],
-  "lastAiAt": 1797625234695,
-  "summaryAt": "2026-12-18T22:20:34.977Z",
+  "lastAiAt": 1797659433722,
+  "summaryAt": "2026-12-19T05:50:33.722Z",
   "promptVersion": 4
  }
 }
