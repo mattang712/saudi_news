@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-19T11:20:29.491Z",
-  "lastAttemptAt": "2026-12-19T11:20:29.491Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-19T11:31:01.460Z",
+  "lastAttemptAt": "2026-12-19T11:31:01.460Z",
   "aiSummary": true,
   "summaryAt": "2026-12-19T10:00:41.832Z",
   "aiError": null,
@@ -21,12 +21,14 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 50
+    "count": 45,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 15
+    "count": 15,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
@@ -36,7 +38,8 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 133
+    "count": 121,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
@@ -51,59 +54,63 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 63,
+    "count": 61,
     "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 66
+    "count": 33,
+    "note": "일부 주소 실패: HTTP 429"
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-12-16",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
-    "date": "2026-12-15",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "43b05e3f3011",
+   "articleIds": [
+    "b1299cf59505"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "걸프·아랍 국가들과 단체들, 사우디 발전소에 대한 후티 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-19T11:31:01.460Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Gulf, Arab nations and organizations condemn Houthi strike on Saudi power station",
+     "titleKo": "걸프·아랍 국가들과 단체들, 사우디 발전소에 대한 후티 공격 규탄",
+     "summary": "",
+     "reportedAt": "2026-12-19T11:25:26.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/gulf-arab-nations-and-organizations-condemn-houthi-strike-on-saudi-power-station-3017045"
+    }
+   ]
+  },
   {
    "id": "91ae17bbaa4e",
    "articleIds": [
@@ -164,9 +171,9 @@
      "title": "Bahrain, Muslim World League condemn Houthi strike on Saudi power station",
      "titleKo": "바레인과 무슬림세계연맹, 사우디 발전소 겨냥한 후티 공격 규탄",
      "summary": "바레인과 무슬림세계연맹은 사우디 남서부 자잔의 알마다야 전력 배전소를 겨냥한 후티 공격을 규탄했어요. 바레인 외교부는 이를 사우디 주권과 국제법 위반이라고 밝혔어요.",
-     "reportedAt": "2026-12-19T07:44:38.000Z",
+     "reportedAt": "2026-12-19T07:47:07.000Z",
      "dateOnly": false,
-     "url": "https://www.arabnews.com/saudi-arabia/bahrain-muslim-world-league-condemn-houthi-strike-on-saudi-power-station-3017045"
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ0puUmRGX0VnNWpGVFpWeTJjeE9IbnFFTEQ1V0dFQjN6S3FFRFZVbHplc0twRnl2MXo3dGdzSDJHcWlmY3RJUU16Zld5TGJxVVlkNVZsT20zNjJ1a0pzZjI3aWQ1dl95dUI2cktUQjQ3cEU5dkdrY2lWdXFzaHdLZGp2c1lUNkk5QVpYQjlYemVZdF9NMnFMNkh4YV9md2VYVHRmYkpYVE82WllTYndadlEwMEREOGc4d3c?oc=5"
     },
     {
      "outlet": "Asharq Al-Awsat",
@@ -1424,6 +1431,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "b1299cf59505",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Gulf, Arab nations and organizations condemn Houthi strike on Saudi power station",
+    "snippet": "DUBAI: Gulf and Arab nations and organizations have condemned a Houthi attack on a power distribution station in Al-Madaya in Saudi Arabia’s southwestern Jazan region. Bahrain’s Foreign Ministry called the attack a flagrant violation of Saudi sovereignty, international law and the UN Charter, warning that it threatened civilian safety, energy supplies and regional security. The ministry reaffirmed",
+    "url": "https://www.arabnews.com/saudi-arabia/gulf-arab-nations-and-organizations-condemn-houthi-strike-on-saudi-power-station-3017045",
+    "reportedAt": 1797679526000,
+    "assumeSaudi": false,
+    "firstSeen": 1797679861460
+   },
+   {
     "id": "bfe4cfdca373",
     "feed": "Asharq Al-Awsat",
     "cat": "local",
@@ -1445,9 +1466,9 @@
     "lang": "en",
     "outlet": "Arab News",
     "title": "Bahrain, Muslim World League condemn Houthi strike on Saudi power station",
-    "snippet": "DUBAI: Bahrain and the Muslim World League have condemned a Houthi attack on a power distribution station in Al-Madaya in Saudi Arabia’s southwestern Jazan region. Bahrain’s Foreign Ministry called the attack a flagrant violation of Saudi sovereignty, international law and the UN Charter, warning that it threatened civilian safety, energy supplies and regional security. The ministry reaffirmed Bah",
-    "url": "https://www.arabnews.com/saudi-arabia/bahrain-muslim-world-league-condemn-houthi-strike-on-saudi-power-station-3017045",
-    "reportedAt": 1797666278000,
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ0puUmRGX0VnNWpGVFpWeTJjeE9IbnFFTEQ1V0dFQjN6S3FFRFZVbHplc0twRnl2MXo3dGdzSDJHcWlmY3RJUU16Zld5TGJxVVlkNVZsT20zNjJ1a0pzZjI3aWQ1dl95dUI2cktUQjQ3cEU5dkdrY2lWdXFzaHdLZGp2c1lUNkk5QVpYQjlYemVZdF9NMnFMNkh4YV9md2VYVHRmYkpYVE82WllTYndadlEwMEREOGc4d3c?oc=5",
+    "reportedAt": 1797666427000,
     "assumeSaudi": false,
     "firstSeen": 1797666634820
    },
@@ -2152,7 +2173,8 @@
    "ec28541a0f22": "후티, 사우디아라비아 자잔 지역 발전 시설 사흘 사이 두 번째 공격",
    "0ac109811878": "후티, 자잔의 두 번째 발전소 공격",
    "b0bb2475e774": "바레인과 무슬림세계연맹, 사우디 발전소 겨냥한 후티 공격 규탄",
-   "bfe4cfdca373": "사우디 에너지부: 자잔 발전소 공격으로 일부 고객 전력 공급 일시 중단"
+   "bfe4cfdca373": "사우디 에너지부: 자잔 발전소 공격으로 일부 고객 전력 공급 일시 중단",
+   "b1299cf59505": "걸프·아랍 국가들과 단체들, 사우디 발전소에 대한 후티 공격 규탄"
   },
   "aiClusters": [
    {
@@ -2419,6 +2441,12 @@
    {
     "articleIds": [
      "f06adb8366dd"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "b1299cf59505"
     ],
     "fromRule": true
    }
