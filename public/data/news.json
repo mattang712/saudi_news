@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-19T20:10:31.989Z",
-  "lastAttemptAt": "2026-12-19T20:10:31.989Z",
+  "lastSuccessAt": "2026-12-19T20:20:30.275Z",
+  "lastAttemptAt": "2026-12-19T20:20:30.275Z",
   "aiSummary": true,
   "summaryAt": "2026-12-19T19:10:34.220Z",
   "aiError": null,
@@ -16,27 +16,27 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 8
+    "count": 7
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 72
+    "count": 78
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 8
+    "count": 9
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 13
+    "count": 14
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 123
+    "count": 131
    },
    {
     "name": "Saudi Gazette",
@@ -51,7 +51,7 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 47
+    "count": 49
    },
    {
     "name": "외교부 여행경보",
@@ -66,7 +66,7 @@
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 60
+    "count": 57
    }
   ],
   "mofaLatest": [
@@ -103,6 +103,38 @@
   ]
  },
  "events": [
+  {
+   "id": "6404a2db5614",
+   "articleIds": [
+    "6760b4a9bc1f"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "claim",
+   "directive": null,
+   "title": "후티, 사우디 발전소 공격 주장하며 항구 대피 촉구",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-19T20:20:30.275Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+     "titleKo": "후티, 사우디 발전소 공격 주장하며 항구 대피 촉구",
+     "summary": "",
+     "reportedAt": "2026-12-19T20:02:06.000Z",
+     "dateOnly": false,
+     "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
+    }
+   ]
+  },
   {
    "id": "5b3293a80ab7",
    "articleIds": [
@@ -1151,6 +1183,24 @@
  ],
  "timeline": [
   {
+   "id": "6760b4a9bc1f",
+   "outlet": "Al Jazeera",
+   "official": false,
+   "claim": true,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "후티, 사우디 발전소 공격 주장하며 항구 대피 촉구",
+   "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+   "summary": "",
+   "reportedAt": "2026-12-19T20:02:06.000Z",
+   "dateOnly": false,
+   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
+  },
+  {
    "id": "07cb4567ef11",
    "outlet": "Reuters",
    "official": false,
@@ -1550,6 +1600,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "6760b4a9bc1f",
+    "feed": "Al Jazeera",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Al Jazeera",
+    "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+    "snippet": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+    "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+    "reportedAt": 1797710526000,
+    "assumeSaudi": false,
+    "firstSeen": 1797711630275
+   },
    {
     "id": "07cb4567ef11",
     "feed": "Reuters",
@@ -2327,7 +2391,8 @@
    "ed039a77522a": "연합군, 예멘 라스 이사 항의 후티 자원 겨냥…선박 3척이 검사 규정 위반했다고 밝혀",
    "fb565fd4b910": "연합군, 라스 이사 항의 후티 핵심 자원 겨냥…선박 3척에 조치",
    "8ec2549ddf8b": "연합군, 예멘 라스 이사 항구의 후티 자원 겨냥",
-   "07cb4567ef11": "예멘 후티, 라스 이사 작전 이후 사우디 항구들 위협"
+   "07cb4567ef11": "예멘 후티, 라스 이사 작전 이후 사우디 항구들 위협",
+   "6760b4a9bc1f": "후티, 사우디 발전소 공격 주장하며 항구 대피 촉구"
   },
   "aiClusters": [
    {
@@ -2620,6 +2685,12 @@
    {
     "articleIds": [
      "2b87cb36d500"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "6760b4a9bc1f"
     ],
     "fromRule": true
    }
