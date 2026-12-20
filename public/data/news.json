@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-20T20:31:00.735Z",
-  "lastAttemptAt": "2026-12-20T20:31:00.735Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-20T20:40:30.527Z",
+  "lastAttemptAt": "2026-12-20T20:40:30.527Z",
   "aiSummary": true,
   "summaryAt": "2026-12-20T19:20:30.525Z",
   "aiError": null,
@@ -16,36 +16,32 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 21,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 21
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 39
+    "count": 40
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 6,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 7
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 11,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 22
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 119,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 124
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 35
+    "count": 36
    },
    {
     "name": "Asharq Al-Awsat",
@@ -55,29 +51,56 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 39,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 43
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 63,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 78
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
+    "date": "2026-12-16",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
+    "date": "2026-12-15",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
   {
@@ -990,14 +1013,13 @@
    ]
   },
   {
-   "id": "e03a549d2fa0",
+   "id": "9fa21ad76fef",
    "articleIds": [
-    "da5556693e07",
     "00098db9d871"
    ],
    "type": "security",
    "sev": "mid",
-   "status": "official",
+   "status": "single",
    "directive": null,
    "title": "후티 공격으로 리야드 금융지구 타워에서 11명 부상",
    "titleAuto": true,
@@ -1010,16 +1032,6 @@
    "collectedAt": "2026-12-17T15:10:28.292Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Civil Defense: 11 Injured in Houthi Terrorist Attack on Riyadh Financial District Tower",
-     "titleKo": "민방위 당국: 후티의 테러 공격으로 리야드 금융지구 타워에서 11명 부상",
-     "summary": "사우디 국영통신은 후티 공격으로 리야드 금융지구 건물에서 11명이 다쳤다고 보도했어요.",
-     "reportedAt": "2026-12-17T20:32:57.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ySThkZWVqT1dfV3pGVHhrTllxWUotM2hHMENMU1ZORUJZVmRJcGZvem44Y3k1Vm9PNF9YaHVjTFdVbkh3MEktQnRR?oc=5"
-    },
     {
      "outlet": "Reuters",
      "cat": "wire",
@@ -1461,24 +1473,6 @@
    "reportedAt": "2026-12-17T23:06:33.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFREOU14MnVtcUEtRDJSeEhuV1dJTjhZS0h6MlBvQWtDa0lHcDJ3Q09NbG9DeDRJR0ppc3JDU25mSjVZZU1rbE8xOTRwa0ZJNEVUTVlMakhBbi1kVnNNWDRXUTdIS2pLS09yRnhlOVgwcEtqbmRBNTI5cDdlNWE4VExhRGNpdFlMZnVqWkplajVBYTFRRHB0bTVaVmZMZUFfQmZfNmhQUWVxNjlhYmtlWm11cnlnOGFJaVdiMFdGTnlmTlZlb3ZQMm41dnhSa2s2eFE?oc=5"
-  },
-  {
-   "id": "da5556693e07",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "titleKo": "민방위 당국: 후티의 테러 공격으로 리야드 금융지구 타워에서 11명 부상",
-   "title": "Civil Defense: 11 Injured in Houthi Terrorist Attack on Riyadh Financial District Tower",
-   "summary": "사우디 국영통신은 후티 공격으로 리야드 금융지구 건물에서 11명이 다쳤다고 보도했어요.",
-   "reportedAt": "2026-12-17T20:32:57.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ySThkZWVqT1dfV3pGVHhrTllxWUotM2hHMENMU1ZORUJZVmRJcGZvem44Y3k1Vm9PNF9YaHVjTFdVbkh3MEktQnRR?oc=5"
   }
  ],
  "_cache": {
@@ -2238,26 +2232,11 @@
     "reportedAt": 1797548793000,
     "assumeSaudi": false,
     "firstSeen": 1797495027325
-   },
-   {
-    "id": "da5556693e07",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "Civil Defense: 11 Injured in Houthi Terrorist Attack on Riyadh Financial District Tower",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ySThkZWVqT1dfV3pGVHhrTllxWUotM2hHMENMU1ZORUJZVmRJcGZvem44Y3k1Vm9PNF9YaHVjTFdVbkh3MEktQnRR?oc=5",
-    "reportedAt": 1797539577000,
-    "assumeSaudi": false,
-    "firstSeen": 1797588045673
    }
   ],
   "summaries": {
    "c3af1979483e": "알자지라는 사우디 발전소에 대한 후티 공격을 보도했어요.",
    "00098db9d871": "로이터 제목은 후티의 랜드마크 타워 공격이 사우디 경제에 미치는 영향을 다뤄요.",
-   "da5556693e07": "사우디 국영통신은 후티 공격으로 리야드 금융지구 건물에서 11명이 다쳤다고 보도했어요.",
    "9f5682e40fa8": "후티는 사우디 리야드와 지잔의 정유시설·발전소를 공격했다고 주장했어요.",
    "1d654ae5818c": "사우디 외교장관과 독일 외교장관이 베를린에서 회담했어요. 독일은 후티 공격에 맞서는 사우디와의 연대를 확인했어요.",
    "725ffd869f10": "해상 감시기관은 사우디 연계 유조선이 지부티 앞바다에서 화재가 난 채 떠 있다고 전했어요.",
@@ -2311,7 +2290,6 @@
   "titlesKo": {
    "c3af1979483e": "후티의 사우디 발전소 공격 - 알자지라",
    "00098db9d871": "후티의 랜드마크 타워 공격 속 전쟁 여파와 씨름하는 사우디 경제",
-   "da5556693e07": "민방위 당국: 후티의 테러 공격으로 리야드 금융지구 타워에서 11명 부상",
    "725ffd869f10": "사우디와 연계된 유조선, 지부티 앞바다서 여전히 떠 있지만 화재…해상 감시기관 밝혀",
    "1d654ae5818c": "독일, 후티 공격에 맞서는 사우디아라비아와 전적인 연대 표명",
    "21f960c42c7c": "예멘 후티 반군, 사우디아라비아 전역의 에너지 시설 겨냥했다고 밝혀",
@@ -2507,7 +2485,6 @@
    },
    {
     "articleIds": [
-     "da5556693e07",
      "00098db9d871"
     ],
     "titleKo": "후티 공격으로 리야드 금융지구 타워에서 11명 부상",
