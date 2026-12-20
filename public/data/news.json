@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-20T23:01:04.743Z",
-  "lastAttemptAt": "2026-12-20T23:01:04.743Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-20T23:10:36.490Z",
+  "lastAttemptAt": "2026-12-20T23:10:36.490Z",
   "aiSummary": true,
   "summaryAt": "2026-12-20T22:10:46.842Z",
   "aiError": null,
@@ -16,26 +16,22 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 10,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 10
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 33,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 37
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 7,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 7
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 21,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 21
    },
    {
     "name": "Arab News",
@@ -55,31 +51,90 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 39,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 39
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 7,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 79
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
+    "date": "2026-12-16",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
+    "date": "2026-12-15",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
+  {
+   "id": "6ad157348488",
+   "articleIds": [
+    "46183b28003f"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 주도 연합군, 후티가 자잔시 산업항 부두 공격했다고 밝혀",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-20T23:10:36.490Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+     "titleKo": "사우디 주도 연합군, 후티가 자잔시 산업항 부두 공격했다고 밝혀",
+     "summary": "",
+     "reportedAt": "2026-12-20T23:01:14.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5"
+    }
+   ]
+  },
   {
    "id": "ae5bf92cbace",
    "articleIds": [
@@ -1031,41 +1086,27 @@
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkpCbUJIUWYzaXJ0UGg3SzdfRG1uTWxXbFZEZjFMaGxLeW8zZUpZSl95VHpmMV9PbzdmNFpvSUlaOHlVS3RfTXktQURzMVVnQmw5R0xqTzZfM2N3dmp0b1ZlNTk0ZVQzYk9qejZodDM2dE10dWxHLTA2bHFKVjBkRmtsbUNOUFI5MWRzT3UtX1M3QnB5dkE5MDRZX1RTaHgwUGZLXzFCT2NQYWx0akVySjJWOGpfQUhWTWtDZlN1bw?oc=5"
     }
    ]
-  },
+  }
+ ],
+ "timeline": [
   {
-   "id": "0ed831d7b207",
-   "articleIds": [
-    "c3af1979483e"
-   ],
-   "type": "energy",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "후티의 사우디 발전소 공격",
-   "titleAuto": true,
+   "id": "46183b28003f",
+   "outlet": "Reuters",
+   "official": false,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
    "regions": [
     "all"
    ],
    "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-17T08:10:27.325Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "cat": "local",
-     "title": "Houthi attack on Saudi power plant - Al Jazeera",
-     "titleKo": "후티의 사우디 발전소 공격 - 알자지라",
-     "summary": "알자지라는 사우디 발전소에 대한 후티 공격을 보도했어요.",
-     "reportedAt": "2026-12-17T23:06:33.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFREOU14MnVtcUEtRDJSeEhuV1dJTjhZS0h6MlBvQWtDa0lHcDJ3Q09NbG9DeDRJR0ppc3JDU25mSjVZZU1rbE8xOTRwa0ZJNEVUTVlMakhBbi1kVnNNWDRXUTdIS2pLS09yRnhlOVgwcEtqbmRBNTI5cDdlNWE4VExhRGNpdFlMZnVqWkplajVBYTFRRHB0bTVaVmZMZUFfQmZfNmhQUWVxNjlhYmtlWm11cnlnOGFJaVdiMFdGTnlmTlZlb3ZQMm41dnhSa2s2eFE?oc=5"
-    }
-   ]
-  }
- ],
- "timeline": [
+   "titleKo": "사우디 주도 연합군, 후티가 자잔시 산업항 부두 공격했다고 밝혀",
+   "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+   "summary": "",
+   "reportedAt": "2026-12-20T23:01:14.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5"
+  },
   {
    "id": "3675bae9cbcf",
    "outlet": "Reuters",
@@ -1443,28 +1484,24 @@
    "reportedAt": "2026-12-18T08:02:10.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkpCbUJIUWYzaXJ0UGg3SzdfRG1uTWxXbFZEZjFMaGxLeW8zZUpZSl95VHpmMV9PbzdmNFpvSUlaOHlVS3RfTXktQURzMVVnQmw5R0xqTzZfM2N3dmp0b1ZlNTk0ZVQzYk9qejZodDM2dE10dWxHLTA2bHFKVjBkRmtsbUNOUFI5MWRzT3UtX1M3QnB5dkE5MDRZX1RTaHgwUGZLXzFCT2NQYWx0akVySjJWOGpfQUhWTWtDZlN1bw?oc=5"
-  },
-  {
-   "id": "c3af1979483e",
-   "outlet": "Al Jazeera",
-   "official": false,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "후티의 사우디 발전소 공격 - 알자지라",
-   "title": "Houthi attack on Saudi power plant - Al Jazeera",
-   "summary": "알자지라는 사우디 발전소에 대한 후티 공격을 보도했어요.",
-   "reportedAt": "2026-12-17T23:06:33.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFREOU14MnVtcUEtRDJSeEhuV1dJTjhZS0h6MlBvQWtDa0lHcDJ3Q09NbG9DeDRJR0ppc3JDU25mSjVZZU1rbE8xOTRwa0ZJNEVUTVlMakhBbi1kVnNNWDRXUTdIS2pLS09yRnhlOVgwcEtqbmRBNTI5cDdlNWE4VExhRGNpdFlMZnVqWkplajVBYTFRRHB0bTVaVmZMZUFfQmZfNmhQUWVxNjlhYmtlWm11cnlnOGFJaVdiMFdGTnlmTlZlb3ZQMm41dnhSa2s2eFE?oc=5"
   }
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "46183b28003f",
+    "feed": "Reuters",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "Reuters",
+    "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
+    "reportedAt": 1797807674000,
+    "assumeSaudi": false,
+    "firstSeen": 1797808236490
+   },
    {
     "id": "3b32b39a9c11",
     "feed": "한국 주요 언론",
@@ -2220,24 +2257,9 @@
     "reportedAt": 1797580930000,
     "assumeSaudi": false,
     "firstSeen": 1797520228292
-   },
-   {
-    "id": "c3af1979483e",
-    "feed": "Al Jazeera",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Al Jazeera",
-    "title": "Houthi attack on Saudi power plant - Al Jazeera",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFREOU14MnVtcUEtRDJSeEhuV1dJTjhZS0h6MlBvQWtDa0lHcDJ3Q09NbG9DeDRJR0ppc3JDU25mSjVZZU1rbE8xOTRwa0ZJNEVUTVlMakhBbi1kVnNNWDRXUTdIS2pLS09yRnhlOVgwcEtqbmRBNTI5cDdlNWE4VExhRGNpdFlMZnVqWkplajVBYTFRRHB0bTVaVmZMZUFfQmZfNmhQUWVxNjlhYmtlWm11cnlnOGFJaVdiMFdGTnlmTlZlb3ZQMm41dnhSa2s2eFE?oc=5",
-    "reportedAt": 1797548793000,
-    "assumeSaudi": false,
-    "firstSeen": 1797495027325
    }
   ],
   "summaries": {
-   "c3af1979483e": "알자지라는 사우디 발전소에 대한 후티 공격을 보도했어요.",
    "00098db9d871": "로이터 제목은 후티의 랜드마크 타워 공격이 사우디 경제에 미치는 영향을 다뤄요.",
    "9f5682e40fa8": "후티는 사우디 리야드와 지잔의 정유시설·발전소를 공격했다고 주장했어요.",
    "1d654ae5818c": "사우디 외교장관과 독일 외교장관이 베를린에서 회담했어요. 독일은 후티 공격에 맞서는 사우디와의 연대를 확인했어요.",
@@ -2292,7 +2314,6 @@
    "f0e77944c575": "사우디 연합군은 후티 드론이 제다 LPG 회사를 공격했다고 밝혔어요."
   },
   "titlesKo": {
-   "c3af1979483e": "후티의 사우디 발전소 공격 - 알자지라",
    "00098db9d871": "후티의 랜드마크 타워 공격 속 전쟁 여파와 씨름하는 사우디 경제",
    "725ffd869f10": "사우디와 연계된 유조선, 지부티 앞바다서 여전히 떠 있지만 화재…해상 감시기관 밝혀",
    "1d654ae5818c": "독일, 후티 공격에 맞서는 사우디아라비아와 전적인 연대 표명",
@@ -2329,7 +2350,8 @@
    "db517ab6d928": "연합군: 제다주 카진 가스회사, 테러리스트 후티 민병대가 발사한 무인기 공격받아… 관계 당국 현장 대응 중",
    "73935714b13b": "이슬람세계연맹, 제다 카진 가스 회사 겨냥한 후티 민병대 규탄",
    "23cd5de24453": "알힐랄, 잉글랜드 4개 구단의 왓킨스 영입 관심에 직면",
-   "3675bae9cbcf": "예멘 후티, 드론으로 사우디 가스 회사 공격"
+   "3675bae9cbcf": "예멘 후티, 드론으로 사우디 가스 회사 공격",
+   "46183b28003f": "사우디 주도 연합군, 후티가 자잔시 산업항 부두 공격했다고 밝혀"
   },
   "aiClusters": [
    {
@@ -2583,20 +2605,13 @@
    },
    {
     "articleIds": [
-     "c3af1979483e"
+     "23cd5de24453"
     ],
-    "titleKo": "후티의 사우디 발전소 공격",
-    "type": "energy",
-    "regions": [],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
+    "fromRule": true
    },
    {
     "articleIds": [
-     "23cd5de24453"
+     "46183b28003f"
     ],
     "fromRule": true
    }
