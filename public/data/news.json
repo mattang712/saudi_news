@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-20T19:40:28.382Z",
-  "lastAttemptAt": "2026-12-20T19:40:28.382Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-20T19:50:49.263Z",
+  "lastAttemptAt": "2026-12-20T19:50:49.263Z",
   "aiSummary": true,
   "summaryAt": "2026-12-20T19:20:30.525Z",
   "aiError": null,
@@ -16,12 +16,12 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 23
+    "count": 22
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 31
+    "count": 42
    },
    {
     "name": "AP",
@@ -36,7 +36,8 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 126
+    "count": 123,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
@@ -51,58 +52,61 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 46
+    "count": 45
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 74
+    "count": 75
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-12-16",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
-    "date": "2026-12-15",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "01a43e942234",
+   "articleIds": [
+    "f0e77944c575"
+   ],
+   "type": "drone",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 연합군 후티 드론, 제다 LPG 회사 공격",
+   "titleAuto": false,
+   "regions": [
+    "jeddah"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-20T19:50:49.263Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SBS",
+     "cat": "kr",
+     "title": "사우디 연합군 후티 드론, 제다 LPG 회사 공격",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-20T19:31:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51Qjd6aGxaNTJGc1pSb0IwMGpzVzRheGlSajF5cmYtZmxaZTZwa1ZLa2lzMFlJY2x2LVdCODVWWEdka0NmWEV2aUpnc3hDTkRoTm1F0gFYQVVfeXFMT2M5aU1nUHllbVE2d09UWS16MVJnLW9sOEZYeExIX1BaYW1SRWFPcFp5WDBhUnlOZC13QTZwRW1SRVByMVpySEEzbnVUamVYREFqT3YyQk9IVw?oc=5"
+    }
+   ]
+  },
   {
    "id": "95bd88fa3028",
    "articleIds": [
@@ -286,6 +290,38 @@
      "reportedAt": "2026-12-20T18:00:55.000Z",
      "dateOnly": false,
      "url": "https://www.arabnews.com/sport/al-hilal-face-interest-in-watkins-from-four-english-clubs-3017194"
+    }
+   ]
+  },
+  {
+   "id": "3c17ab8cdc92",
+   "articleIds": [
+    "586e0fa891df"
+   ],
+   "type": "energy",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 연합군 “후티가 제다 에너지 시설 공격”…보복전 확산",
+   "titleAuto": false,
+   "regions": [
+    "jeddah"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-20T19:50:49.263Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "세계일보",
+     "cat": "kr",
+     "title": "사우디 연합군 “후티가 제다 에너지 시설 공격”…보복전 확산",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-20T16:01:43.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1bk9Qd1ZRNEszTnIyaU55Q0MxdzllVm1xZGlzdElUU3F0VDVIWFJZamt4OVR5bzN3bUFnZFFBV3RINENnS3J4bW5FaWdjamk4aExIbmcyaEtIT3RVTGxldE9wQlVHdWc?oc=5"
     }
    ]
   },
@@ -1443,6 +1479,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "f0e77944c575",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "SBS",
+    "title": "사우디 연합군 후티 드론, 제다 LPG 회사 공격",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51Qjd6aGxaNTJGc1pSb0IwMGpzVzRheGlSajF5cmYtZmxaZTZwa1ZLa2lzMFlJY2x2LVdCODVWWEdka0NmWEV2aUpnc3hDTkRoTm1F0gFYQVVfeXFMT2M5aU1nUHllbVE2d09UWS16MVJnLW9sOEZYeExIX1BaYW1SRWFPcFp5WDBhUnlOZC13QTZwRW1SRVByMVpySEEzbnVUamVYREFqT3YyQk9IVw?oc=5",
+    "reportedAt": 1797795060000,
+    "assumeSaudi": false,
+    "firstSeen": 1797796249263
+   },
+   {
     "id": "0e331e4dbfe9",
     "feed": "한국 주요 언론",
     "cat": "kr",
@@ -1525,6 +1575,20 @@
     "reportedAt": 1797783120000,
     "assumeSaudi": false,
     "firstSeen": 1797777950582
+   },
+   {
+    "id": "586e0fa891df",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "세계일보",
+    "title": "사우디 연합군 “후티가 제다 에너지 시설 공격”…보복전 확산",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1bk9Qd1ZRNEszTnIyaU55Q0MxdzllVm1xZGlzdElUU3F0VDVIWFJZamt4OVR5bzN3bUFnZFFBV3RINENnS3J4bW5FaWdjamk4aExIbmcyaEtIT3RVTGxldE9wQlVHdWc?oc=5",
+    "reportedAt": 1797782503000,
+    "assumeSaudi": false,
+    "firstSeen": 1797796249263
    },
    {
     "id": "c90c30fbf0ef",
@@ -2499,6 +2563,18 @@
    {
     "articleIds": [
      "725ffd869f10"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "f0e77944c575"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "586e0fa891df"
     ],
     "fromRule": true
    }
