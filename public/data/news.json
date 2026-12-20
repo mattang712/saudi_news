@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-20T05:50:34.677Z",
-  "lastAttemptAt": "2026-12-20T05:50:34.677Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-20T06:00:59.538Z",
+  "lastAttemptAt": "2026-12-20T06:00:59.538Z",
   "aiSummary": true,
   "summaryAt": "2026-12-20T05:50:34.677Z",
   "aiError": null,
@@ -16,32 +16,37 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 16
+    "count": 14,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 50
+    "count": 24,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 6
+    "count": 5,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 21
+    "count": 10,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 121
+    "count": 119,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 40
+    "count": 38
    },
    {
     "name": "Asharq Al-Awsat",
@@ -51,17 +56,20 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 61
+    "count": 27,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -69,38 +77,7 @@
     "count": 53
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-12-16",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
-    "date": "2026-12-15",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -435,6 +412,38 @@
      "reportedAt": "2026-12-19T17:19:59.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUmJTMExGcngtOVltOVI1MXNqV2Rqa21VYkIxZDJrRi1ZTEh5VmRGUDNldnVEaDdwTmlJT3h3NUU4bjgwZnRSOWsySE5XZDEyUFlneTlCWmZsREY1VW9aclkwTmVobU9XQVl1T0xZc1NVYm9ZREt2VkNOU1Z0Q3E3dGxTMnRSS1VPNXl4V2lQQ2V2anp0NnZwbzh2WVZkalA3OHBaNXhBRTBUY25yVlhhNXloaHgwQU1NT2fSAb8BQVVfeXFMTnRXc29jZ0l0UHNzZHJjVDB4Tkh2eFNmWUtoOEdfUV9YXzBfLVlZWHpLeklBLXhCa0RPSVJiQm4yTGhlOFdFMlI3MFFpM0UzMDN0QWJuSE5IakpHUEU3N1d2OVdydTJ0bmhxSmdDOTVGZV9MSDg3NGNvc2VtblVfd2xxeHc2bXMzSFRpdi1pZjlsMXppT3ljUzJBNTlTc2hoY21RQUZoa3Q4YzdyOUpfMjRnUWZBNmVOUTNTOWhlcVE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "db2c761eaeb4",
+   "articleIds": [
+    "d9d3ecb9cefb"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "유엔, 아샤르크 알아우사트에 “후티가 타이즈에 구호물자 반입 막고 있어”",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-19T17:00:53.977Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "UN to Asharq Al-Awsat: Houthis are preventing aid from entering Taiz",
+     "titleKo": "유엔, 아샤르크 알아우사트에 “후티가 타이즈에 구호물자 반입 막고 있어”",
+     "summary": "유엔은 후티가 타이즈로 들어가는 유엔 식량 지원 차량을 허용하지 않고 있다고 밝혔어요. 봉쇄가 계속되면 주민 수십만 명이 인도주의적 재난에 직면할 수 있다고 경고했어요.",
+     "reportedAt": "2026-12-19T16:52:46.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/middle-east/un-to-asharq-al-awsat-houthis-are-preventing-aid-from-entering-taiz-3017090"
     }
    ]
   },
@@ -839,6 +848,102 @@
    ]
   },
   {
+   "id": "0508c738a843",
+   "articleIds": [
+    "4d52149c7f0b"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디아라비아, 포위된 예멘 타이즈에 긴급 식수·연료 지원",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-17T15:20:28.103Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Saudi Arabia sends urgent water, fuel aid to Yemen’s besieged Taiz",
+     "titleKo": "사우디아라비아, 포위된 예멘 타이즈에 긴급 식수·연료 지원",
+     "summary": "사우디아라비아가 예멘 타이즈주에 긴급 식수와 연료를 지원했어요. 병원과 필수 서비스 운영을 돕기 위한 지원이라고 사우디 국영통신이 보도했어요.",
+     "reportedAt": "2026-12-17T15:18:11.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-sends-urgent-water-fuel-aid-to-yemens-besieged-taiz-3016850"
+    }
+   ]
+  },
+  {
+   "id": "607b367c3d2a",
+   "articleIds": [
+    "676bc7e4ce95"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "연준 금리 신호와 사우디-후티 간 적대 행위에 부담…대부분 걸프 증시 하락",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-17T13:40:29.374Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Most Gulf equities fall as Fed rate signals, Saudi-Houthi hostilities weigh",
+     "titleKo": "연준 금리 신호와 사우디-후티 간 적대 행위에 부담…대부분 걸프 증시 하락",
+     "summary": "연준의 금리 신호와 사우디·후티 간 적대 행위가 걸프 증시에 부담을 주면서 대부분의 걸프 증시가 하락했어요.",
+     "reportedAt": "2026-12-17T13:11:59.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcDhtWlFlZm1UTVB5Vy1PNDFyZzlFZkdBbmNsc3ZpNzd1dzdZNmtOZEZrcUEya0ZPX2tEd2hETVJZbGx5XzQ3cHNIOUZ5cWdkc2JUTG14eG1xZjlBS0F0MmdsZ1lySUF2S3NIS0FHaHR5RUJGYnlPTzU3Ul9xeFdKaTJ4TEs5TmRiRWI2Zk5yMzBkcnVyRVNlYVZ2ME1GYzZJUmhhY2pfNHBVcUJZSmxjRG81SkdCMWliaU1F?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ec2696cc9420",
+   "articleIds": [
+    "d90ee0a5841c"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디아라비아, 시리아 남부서 유엔 평화유지군 숨지게 한 이스라엘 공습 규탄",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-17T10:30:37.927Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Saudi Arabia condemns Israeli strike that killed UN peacekeepers in southern Syria",
+     "titleKo": "사우디아라비아, 시리아 남부서 유엔 평화유지군 숨지게 한 이스라엘 공습 규탄",
+     "summary": "사우디아라비아가 시리아 남부에서 유엔 평화유지군 사망자를 낸 이스라엘의 공습을 규탄했어요.",
+     "reportedAt": "2026-12-17T11:35:40.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNalZoNnRVVjhxSE1rVTJVTC01dDI2dXJRdENEVVZHQ1dubWVGX01tZmRZa05NRy1TZEdOanM5UzVVYUoxTTFlWFVLbm5FeXdJeVFGQkRSVWJFdTFMT3pIRGNVcDJGdlpSSDdkSVpFdklob2lKSGF0S05yTHVKZ25kSXRPekU4OVk3SHlyM2lxV1NnTFhfc1cycDdrZHNzT1ZXRGU0cWM2SXVLUFVaQW5GTWdfWFkxZWRNaldMX2FDYjdIbndrZG1j?oc=5"
+    }
+   ]
+  },
+  {
    "id": "ff78507e9917",
    "articleIds": [
     "61b63c60d013",
@@ -889,6 +994,49 @@
      "reportedAt": "2026-12-17T10:46:00.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNTJReG5WQ0tUNEFJdTNXYTRMcW9manh0LWdMZmJPbVVmbXJ5WVdZdEtjb2NlRHc0RWh3NHFUb25HdXdaU250LUJJVXFaNWpUS1E0bWQ2Mi1mbE5JN3FqYmNzMXBWSEwxLU1vclpfMDBQM1UxQkREQ0lsMGNYM1dtZlpscFcyOGZ1ZDE5cW1yUHRuWklHZ2NQcWlXRTVucG1vdmRSUFdvWTVtU2pQZnZjOU56Vm8?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "2eea36ab84f5",
+   "articleIds": [
+    "71a5f92bf06b",
+    "2514c2d922c0"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "multi",
+   "directive": null,
+   "title": "사우디아라비아, 시리아 남부 유엔 시설 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-17T09:00:55.422Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Saudi Arabia Condemns Attack on UN Facility in Southern Syria",
+     "titleKo": "사우디아라비아, 시리아 남부 유엔 시설 공격 규탄",
+     "summary": "사우디아라비아가 시리아 남부의 유엔 시설 공격을 규탄했어요.",
+     "reportedAt": "2026-12-17T08:55:10.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5353714"
+    },
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Saudi Arabia strongly condemns Israeli attacks on UNDOF facility in Syria",
+     "titleKo": "사우디아라비아, 시리아 내 UNDOF 시설에 대한 이스라엘의 공격 강력 규탄",
+     "summary": "사우디아라비아가 시리아의 유엔 휴전감시단(UNDOF) 시설에 대한 이스라엘의 공격을 강하게 규탄했어요.",
+     "reportedAt": "2026-12-17T10:14:00.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/667035/saudi-arabia/saudi-arabia-strongly-condemns-israeli-attacks-on-undof-facility-in-syria"
     }
    ]
   },
@@ -2394,6 +2542,37 @@
     "articleIds": [
      "7c141a79c58e"
     ]
+   },
+   {
+    "articleIds": [
+     "d9d3ecb9cefb"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "4d52149c7f0b"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "676bc7e4ce95"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "d90ee0a5841c"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "2514c2d922c0",
+     "71a5f92bf06b"
+    ],
+    "fromRule": true
    }
   ],
   "aiSummaryKo": [
