@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-20T07:20:37.297Z",
-  "lastAttemptAt": "2026-12-20T07:20:37.297Z",
+  "lastSuccessAt": "2026-12-20T07:30:41.697Z",
+  "lastAttemptAt": "2026-12-20T07:30:41.697Z",
   "aiSummary": true,
   "summaryAt": "2026-12-20T05:50:34.677Z",
   "aiError": null,
@@ -26,7 +26,7 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 8
+    "count": 7
    },
    {
     "name": "AFP",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 123
+    "count": 121
    },
    {
     "name": "Saudi Gazette",
@@ -51,7 +51,7 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 59
+    "count": 58
    },
    {
     "name": "외교부 여행경보",
@@ -103,6 +103,38 @@
   ]
  },
  "events": [
+  {
+   "id": "0473db8b3b27",
+   "articleIds": [
+    "4722526c7209"
+   ],
+   "type": "drone",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "연합군: 후티 드론 공격, 제다 가스회사 겨냥",
+   "titleAuto": true,
+   "regions": [
+    "jeddah"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-20T07:30:41.697Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Coalition: Houthi Drone Attack Targets Gas Company in Jeddah",
+     "titleKo": "연합군: 후티 드론 공격, 제다 가스회사 겨냥",
+     "summary": "",
+     "reportedAt": "2026-12-20T07:27:42.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5354774"
+    }
+   ]
+  },
   {
    "id": "83f7e1069477",
    "articleIds": [
@@ -1163,6 +1195,24 @@
  ],
  "timeline": [
   {
+   "id": "4722526c7209",
+   "outlet": "Asharq Al-Awsat",
+   "official": false,
+   "claim": false,
+   "type": "drone",
+   "sev": "high",
+   "regions": [
+    "jeddah"
+   ],
+   "inferred": false,
+   "titleKo": "연합군: 후티 드론 공격, 제다 가스회사 겨냥",
+   "title": "Coalition: Houthi Drone Attack Targets Gas Company in Jeddah",
+   "summary": "",
+   "reportedAt": "2026-12-20T07:27:42.000Z",
+   "dateOnly": false,
+   "url": "https://english.aawsat.com/node/5354774"
+  },
+  {
    "id": "d367a67beafa",
    "outlet": "Reuters",
    "official": false,
@@ -1543,6 +1593,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "4722526c7209",
+    "feed": "Asharq Al-Awsat",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Asharq Al-Awsat",
+    "title": "Coalition: Houthi Drone Attack Targets Gas Company in Jeddah",
+    "snippet": "",
+    "url": "https://english.aawsat.com/node/5354774",
+    "reportedAt": 1797751662000,
+    "assumeSaudi": false,
+    "firstSeen": 1797751841697
+   },
    {
     "id": "1965059c6262",
     "feed": "Arab News",
@@ -2394,7 +2458,8 @@
    "a7c1629e3f85": "후티, 사우디 발전소 공격 주장하며 항구 대피 촉구",
    "5d1507b51e6d": "연합군이 예멘 학교들에 대피를 요청했다는 주장은 근거 없어: 연합군",
    "1965059c6262": "후티 드론, 제다 LPG 업체 공격",
-   "d367a67beafa": "사우디 주도 연합군, 후티 드론이 제다 가스업체를 타격했다고 밝혀"
+   "d367a67beafa": "사우디 주도 연합군, 후티 드론이 제다 가스업체를 타격했다고 밝혀",
+   "4722526c7209": "연합군: 후티 드론 공격, 제다 가스회사 겨냥"
   },
   "aiClusters": [
    {
@@ -2664,6 +2729,12 @@
    {
     "articleIds": [
      "d367a67beafa"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "4722526c7209"
     ],
     "fromRule": true
    }
