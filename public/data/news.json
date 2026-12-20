@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-20T09:50:34.796Z",
-  "lastAttemptAt": "2026-12-20T09:50:34.796Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-20T10:00:56.342Z",
+  "lastAttemptAt": "2026-12-20T10:00:56.342Z",
   "aiSummary": true,
   "summaryAt": "2026-12-20T08:10:30.266Z",
   "aiError": null,
@@ -16,52 +16,58 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 11
+    "count": 12
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 68
+    "count": 68,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 7
+    "count": 8,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 21
+    "count": 23
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 124
+    "count": 125
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 38
+    "count": 38,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 164
+    "count": 165
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 49
+    "count": 26,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -69,38 +75,7 @@
     "count": 59
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-12-16",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "후티 반군의 젯다항 공격 경고 관련 신변 유의",
-    "date": "2026-12-15",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -270,8 +245,8 @@
     "5635e4ad0655",
     "a7c1629e3f85",
     "6760b4a9bc1f",
-    "ab401aa5f60c",
     "07cb4567ef11",
+    "ab401aa5f60c",
     "3dc17e85508e",
     "d52b6b8b0533",
     "5cb306626eba"
@@ -322,16 +297,6 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5"
     },
     {
-     "outlet": "뉴시스",
-     "cat": "kr",
-     "title": "[속보]후티군, 예멘항 피격 보복으로 홍해의 모든 사우디항 공격 위협",
-     "titleKo": null,
-     "summary": "후티군은 예멘 항구 피격에 대한 보복으로 홍해의 모든 사우디 항구를 공격하겠다고 위협했어요.",
-     "reportedAt": "2026-12-19T21:56:51.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WdHlocmt0VWl2ZDFENWthdHR0UXJBZGRUcVMtdkVqTUZWajZZR2xPYTBjQ21GUk84dWVxNmRTMWliTmxqSjlpY2dhRlZkNzFoQVYxaVFucVp5UXF3OUJmZtIBeEFVX3lxTFBhbl85amtRNDdYcE9FWUdDYlhxZEV1Z1FJdVZENlZ6dFNwTHAtTV8wN3dXcG11Q2puZTNudnh1WUItbWNucTl5QU5hRXM5aGVHbjJJdlpLaHFvMGJWTS1NeGU5Q1QxWEtyeXVab2RWYml0anVDMHVETQ?oc=5"
-    },
-    {
      "outlet": "Reuters",
      "cat": "wire",
      "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
@@ -340,6 +305,16 @@
      "reportedAt": "2026-12-19T22:28:08.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5"
+    },
+    {
+     "outlet": "뉴시스",
+     "cat": "kr",
+     "title": "[속보]후티군, 예멘항 피격 보복으로 홍해의 모든 사우디항 공격 위협",
+     "titleKo": null,
+     "summary": "후티군은 예멘 항구 피격에 대한 보복으로 홍해의 모든 사우디 항구를 공격하겠다고 위협했어요.",
+     "reportedAt": "2026-12-19T22:38:24.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kUnB0NGstVnVLQzRhWDQtdUtGUzFhUzEyblBaQ1VyZ3g5MFpXdXpYTGtZc3diQnhNaWYyeGVVRDQ5aDBBQmllV3lUWkN3cGhrdGdDLUlCZTA4YlV2WGdodEtB?oc=5"
     },
     {
      "outlet": "뉴시스",
@@ -1899,6 +1874,20 @@
     "firstSeen": 1797720629109
    },
    {
+    "id": "ab401aa5f60c",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "뉴시스",
+    "title": "[속보]후티군, 예멘항 피격 보복으로 홍해의 모든 사우디항 공격 위협",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kUnB0NGstVnVLQzRhWDQtdUtGUzFhUzEyblBaQ1VyZ3g5MFpXdXpYTGtZc3diQnhNaWYyeGVVRDQ5aDBBQmllV3lUWkN3cGhrdGdDLUlCZTA4YlV2WGdodEtB?oc=5",
+    "reportedAt": 1797719904000,
+    "assumeSaudi": false,
+    "firstSeen": 1797718233836
+   },
+   {
     "id": "07cb4567ef11",
     "feed": "Reuters",
     "cat": "wire",
@@ -1911,20 +1900,6 @@
     "reportedAt": 1797719288000,
     "assumeSaudi": false,
     "firstSeen": 1797710443907
-   },
-   {
-    "id": "ab401aa5f60c",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "뉴시스",
-    "title": "[속보]후티군, 예멘항 피격 보복으로 홍해의 모든 사우디항 공격 위협",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WdHlocmt0VWl2ZDFENWthdHR0UXJBZGRUcVMtdkVqTUZWajZZR2xPYTBjQ21GUk84dWVxNmRTMWliTmxqSjlpY2dhRlZkNzFoQVYxaVFucVp5UXF3OUJmZtIBeEFVX3lxTFBhbl85amtRNDdYcE9FWUdDYlhxZEV1Z1FJdVZENlZ6dFNwTHAtTV8wN3dXcG11Q2puZTNudnh1WUItbWNucTl5QU5hRXM5aGVHbjJJdlpLaHFvMGJWTS1NeGU5Q1QxWEtyeXVab2RWYml0anVDMHVETQ?oc=5",
-    "reportedAt": 1797717411000,
-    "assumeSaudi": false,
-    "firstSeen": 1797718233836
    },
    {
     "id": "bc6b3f4d0eca",
