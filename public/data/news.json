@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-21T09:30:46.425Z",
-  "lastAttemptAt": "2026-12-21T09:30:46.425Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-21T09:40:54.363Z",
+  "lastAttemptAt": "2026-12-21T09:40:54.363Z",
   "aiSummary": true,
   "summaryAt": "2026-12-21T08:30:41.128Z",
   "aiError": null,
@@ -21,18 +21,18 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 71
+    "count": 83
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 12,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 12
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 20
+    "count": 20,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Arab News",
@@ -42,7 +42,7 @@
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 44
+    "count": 46
    },
    {
     "name": "Asharq Al-Awsat",
@@ -52,17 +52,19 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 47
+    "count": 48
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -70,40 +72,41 @@
     "count": 70
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-12-16",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "829b3e4024a8",
+   "articleIds": [
+    "40ac70fa0874"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "후티의 자잔항 공격으로 1명 사망·2명 부상",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-21T09:40:54.363Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "One dead, two injured in Houthi attack on Jazan port",
+     "titleKo": "후티의 자잔항 공격으로 1명 사망·2명 부상",
+     "summary": "",
+     "reportedAt": "2026-12-21T09:35:46.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3017215"
+    }
+   ]
+  },
   {
    "id": "3ba718507c80",
    "articleIds": [
@@ -363,19 +366,18 @@
    ]
   },
   {
-   "id": "6b8f7e131c2e",
+   "id": "6ad157348488",
    "articleIds": [
-    "46183b28003f",
-    "1cce379467a5"
+    "46183b28003f"
    ],
    "type": "security",
    "sev": "mid",
-   "status": "multi",
+   "status": "single",
    "directive": null,
    "title": "연합군, 자잔 산업항 부두가 후티 공격을 받았다고 발표",
    "titleAuto": true,
    "regions": [
-    "riyadh"
+    "all"
    ],
    "inferred": false,
    "inferNote": null,
@@ -392,16 +394,6 @@
      "reportedAt": "2026-12-20T23:01:14.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5"
-    },
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Pier at Jazan port attacked by Houthis: Coalition",
-     "titleKo": "자잔항 부두, 후티 반군에 공격받아…연합군",
-     "summary": "예멘에서 활동하는 연합군은 후티 반군이 사우디 남부 자잔항의 부두를 공격했다고 밝혔어요. 해당 부두는 자잔시 산업항에 있어요.",
-     "reportedAt": "2026-12-20T23:38:47.000Z",
-     "dateOnly": false,
-     "url": "https://www.arabnews.com/saudi-arabia/pier-at-jazan-port-attacked-by-houthis-coalition-3017215"
     }
    ]
   },
@@ -1862,6 +1854,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "40ac70fa0874",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "One dead, two injured in Houthi attack on Jazan port",
+    "snippet": "RIYADH: A worker was killed and two others were wounded after a hostile ​projectile struck part of the marine pier at Jazan City Port for Primary and Downstream Industries on Sunday, a Saudi energy ministry source said. The source said the attack killed one Filipino worker at the site and injured two others, who received the necessary medical care, SPA reported Emergency response and specialized t",
+    "url": "https://www.arabnews.com/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3017215",
+    "reportedAt": 1797845746000,
+    "assumeSaudi": false,
+    "firstSeen": 1797846054363
+   },
+   {
     "id": "502ad14b549d",
     "feed": "Reuters",
     "cat": "wire",
@@ -1972,20 +1978,6 @@
     "reportedAt": 1797818160000,
     "assumeSaudi": false,
     "firstSeen": 1797819632039
-   },
-   {
-    "id": "1cce379467a5",
-    "feed": "Arab News",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Arab News",
-    "title": "Pier at Jazan port attacked by Houthis: Coalition",
-    "snippet": "RIYADH: A pier at the port of Jazan in Saudi Arabia’s south was attacked by Yemen’s Houthi militia, a coalition fighting the group said early on Monday. The Coalition to Restore Legitimacy in Yemen said the the Iran-backed militia had attacked the pier at the port of Jazan City for Basic and Transformation Industries. Two hours earlier the Saudi Civil Defense had issued an early warning alert for ",
-    "url": "https://www.arabnews.com/saudi-arabia/pier-at-jazan-port-attacked-by-houthis-coalition-3017215",
-    "reportedAt": 1797809927000,
-    "assumeSaudi": false,
-    "firstSeen": 1797810034419
    },
    {
     "id": "46183b28003f",
@@ -2826,7 +2818,6 @@
    "73935714b13b": "무슬림세계연맹이 후티 민병대의 제다 카진 가스회사 공격을 규탄했어요.",
    "3b32b39a9c11": "후티 반군이 사우디 가스시설을 공격했다는 제목의 보도예요. 홍해 긴장 고조를 언급해요.",
    "f0e77944c575": "사우디 연합군은 후티 드론이 제다 LPG 회사를 공격했다고 밝혔어요.",
-   "1cce379467a5": "예멘에서 활동하는 연합군은 후티 반군이 사우디 남부 자잔항의 부두를 공격했다고 밝혔어요. 해당 부두는 자잔시 산업항에 있어요.",
    "46183b28003f": "사우디 주도 연합군은 후티가 자잔시 산업항 부두를 공격했다고 밝혔어요.",
    "3624b71f984c": "사우디 주도 연합군이 후티 미사일 요격 영상을 공개했어요.",
    "458116aef2ad": "이란은 중동 밖 미국 자산도 공격할 수 있다고 밝혔고, 후티와 사우디 간 교전이 격화됐다는 보도예요.",
@@ -2876,13 +2867,13 @@
    "23cd5de24453": "알힐랄, 잉글랜드 4개 구단의 왓킨스 영입 관심에 직면",
    "3675bae9cbcf": "예멘 후티, 드론으로 사우디 가스 회사 공격",
    "46183b28003f": "사우디 주도 연합군, 후티가 자잔시 산업항 부두 공격했다고 밝혀",
-   "1cce379467a5": "자잔항 부두, 후티 반군에 공격받아…연합군",
    "3624b71f984c": "사우디 주도 연합군, 후티 미사일 요격 영상 공개",
    "fdac53b80235": "사우디 주도 연합군, 후티 미사일 요격 영상 공개 - 알자지라",
    "3a090fd28241": "중동 공격으로 공급 불확실성 커지며 유가 상승",
    "ce99e07be964": "사우디 주도 공습 보도 이후 예멘 항구서 선박에 화재",
    "90e0de5ca2e6": "연합군: 후티 민병대, 자잔항 부두 공격",
-   "502ad14b549d": "사우디아라비아, 자잔항 공격으로 1명 사망·2명 부상했다고 밝혀"
+   "502ad14b549d": "사우디아라비아, 자잔항 공격으로 1명 사망·2명 부상했다고 밝혀",
+   "40ac70fa0874": "후티의 자잔항 공격으로 1명 사망·2명 부상"
   },
   "aiClusters": [
    {
@@ -2944,7 +2935,6 @@
    },
    {
     "articleIds": [
-     "1cce379467a5",
      "46183b28003f"
     ],
     "titleKo": "연합군, 자잔 산업항 부두가 후티 공격을 받았다고 발표",
@@ -3213,6 +3203,12 @@
    {
     "articleIds": [
      "3d80d106354e"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "40ac70fa0874"
     ],
     "fromRule": true
    }
