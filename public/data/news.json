@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-21T10:40:32.681Z",
-  "lastAttemptAt": "2026-12-21T10:40:32.681Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-21T10:50:33.044Z",
+  "lastAttemptAt": "2026-12-21T10:50:33.044Z",
   "aiSummary": true,
   "summaryAt": "2026-12-21T10:40:32.681Z",
   "aiError": null,
@@ -20,7 +20,7 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 104
+    "count": 99
    },
    {
     "name": "AP",
@@ -30,22 +30,22 @@
    {
     "name": "AFP",
     "ok": true,
-    "count": 22
+    "count": 21
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 107
+    "count": 108
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 44
+    "count": 47
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 171
+    "count": 172
    },
    {
     "name": "Al Jazeera",
@@ -54,23 +54,52 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 1
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 69
+    "count": 68
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
+    "date": "2026-12-16",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
   {
@@ -226,6 +255,39 @@
    ]
   },
   {
+   "id": "88cc194e475f",
+   "articleIds": [
+    "3a090fd28241"
+   ],
+   "type": "energy",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "중동 공격으로 공급 불확실성 커지며 유가 상승",
+   "titleAuto": true,
+   "regions": [
+    "jafurah",
+    "eastern"
+   ],
+   "inferred": true,
+   "inferNote": "기사에 '자푸라'라는 이름은 안 나오고 가스 시설 얘기만 있어서, 관련 있을 수도 있다고 짐작한 거예요.",
+   "occurredAt": null,
+   "collectedAt": "2026-12-21T07:00:47.716Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
+     "titleKo": "중동 공격으로 공급 불확실성 커지며 유가 상승",
+     "summary": "중동 공격과 유조선 피격 증가로 공급 차질 우려가 커지면서 유가가 올랐어요. 보도에 따르면 브렌트유 선물은 배럴당 90.53달러였어요.",
+     "reportedAt": "2026-12-21T07:00:12.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/energy/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty-3017233"
+    }
+   ]
+  },
+  {
    "id": "14cba5866d6d",
    "articleIds": [
     "3624b71f984c",
@@ -252,9 +314,9 @@
      "title": "Saudi-led coalition releases video of Houthi missile interceptions",
      "titleKo": "사우디 주도 연합군, 후티 미사일 요격 영상 공개",
      "summary": "사우디 주도 연합군이 후티 미사일 요격 영상을 공개했어요.",
-     "reportedAt": "2026-12-21T02:25:07.000Z",
+     "reportedAt": "2026-12-21T02:25:28.000Z",
      "dateOnly": false,
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss"
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNWRMd3dzbEJUMmhEQTd1ZUZ4VXNydDFfWkhpd2s2dWRRUjVEWXJKYUQza3ZwdWhYN2pBZkVkdnNSRkVobWVlMlFyVTg3eWQ4N3VuY2RwRmxyejhuQ3Z5STVYdUhEOEtLdnhXUkx4WFY3RUhFU2p6QkxXNzFSMklvd1VYTG9od0ZfeHFmV0tuSHFUekpPb1VlOWdhSXlsbzdQYXVXY2JRVlBVR2JwaE1lb1BTOWRQNjNIaHfSAb8BQVVfeXFMUEQzdGFBRWxZbTQzalNNRThCV3dNdlE0T1dVYXQxR0FLdlo5ZEVfNGRXbkowQ2JTVTdZelJnS1c3YnFzWF9hLWYwVWRURlZLWXEtUktFQm5qMXotdS11MGxZcmhxTFZUUmRxdFB3TlB3OTVOMzdGWUJ5LTctVjBzb3k2eDkwQnQ1WUdNZnZtMTByUEdSemx1YWVOeVR0d2JZbGphbGF3UzEwc2NDcC1td2NnVVlzcW9WU1hscV80TUk?oc=5"
     },
     {
      "outlet": "Al Jazeera",
@@ -516,6 +578,38 @@
      "reportedAt": "2026-12-20T20:59:14.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4bVpXRTAtSmR5cUFFdVRIU1dkWTNvUGs5UndNWUJJbGtyMy1iVW1VbWtIWlh2eXNaS3BteEFzNk5IbWQ4eDhSZXNZU01TemU5bnZaZXhScEoxdG5GbDN1cFY3QmNxMWtod3c?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "29543dfe806b",
+   "articleIds": [
+    "23cd5de24453"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "알힐랄, 잉글랜드 4개 구단의 왓킨스 영입 관심에 직면",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-20T18:10:36.953Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Al-Hilal face interest in Watkins from four English clubs",
+     "titleKo": "알힐랄, 잉글랜드 4개 구단의 왓킨스 영입 관심에 직면",
+     "summary": "알힐랄이 올리 왓킨스 영입을 노리는 잉글랜드 프리미어리그 4개 구단의 관심에 직면할 전망이에요. 데일리메일 보도를 인용했어요.",
+     "reportedAt": "2026-12-20T18:00:55.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/sport/al-hilal-face-interest-in-watkins-from-four-english-clubs-3017194"
     }
    ]
   },
@@ -1350,9 +1444,9 @@
    "titleKo": "사우디 주도 연합군, 후티 미사일 요격 영상 공개",
    "title": "Saudi-led coalition releases video of Houthi missile interceptions",
    "summary": "사우디 주도 연합군이 후티 미사일 요격 영상을 공개했어요.",
-   "reportedAt": "2026-12-21T02:25:07.000Z",
+   "reportedAt": "2026-12-21T02:25:28.000Z",
    "dateOnly": false,
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss"
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNWRMd3dzbEJUMmhEQTd1ZUZ4VXNydDFfWkhpd2s2dWRRUjVEWXJKYUQza3ZwdWhYN2pBZkVkdnNSRkVobWVlMlFyVTg3eWQ4N3VuY2RwRmxyejhuQ3Z5STVYdUhEOEtLdnhXUkx4WFY3RUhFU2p6QkxXNzFSMklvd1VYTG9od0ZfeHFmV0tuSHFUekpPb1VlOWdhSXlsbzdQYXVXY2JRVlBVR2JwaE1lb1BTOWRQNjNIaHfSAb8BQVVfeXFMUEQzdGFBRWxZbTQzalNNRThCV3dNdlE0T1dVYXQxR0FLdlo5ZEVfNGRXbkowQ2JTVTdZelJnS1c3YnFzWF9hLWYwVWRURlZLWXEtUktFQm5qMXotdS11MGxZcmhxTFZUUmRxdFB3TlB3OTVOMzdGWUJ5LTctVjBzb3k2eDkwQnQ1WUdNZnZtMTByUEdSemx1YWVOeVR0d2JZbGphbGF3UzEwc2NDcC1td2NnVVlzcW9WU1hscV80TUk?oc=5"
   },
   {
    "id": "46183b28003f",
@@ -1915,9 +2009,9 @@
     "lang": "en",
     "outlet": "Al Jazeera",
     "title": "Saudi-led coalition releases video of Houthi missile interceptions",
-    "snippet": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
-    "reportedAt": 1797819907000,
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNWRMd3dzbEJUMmhEQTd1ZUZ4VXNydDFfWkhpd2s2dWRRUjVEWXJKYUQza3ZwdWhYN2pBZkVkdnNSRkVobWVlMlFyVTg3eWQ4N3VuY2RwRmxyejhuQ3Z5STVYdUhEOEtLdnhXUkx4WFY3RUhFU2p6QkxXNzFSMklvd1VYTG9od0ZfeHFmV0tuSHFUekpPb1VlOWdhSXlsbzdQYXVXY2JRVlBVR2JwaE1lb1BTOWRQNjNIaHfSAb8BQVVfeXFMUEQzdGFBRWxZbTQzalNNRThCV3dNdlE0T1dVYXQxR0FLdlo5ZEVfNGRXbkowQ2JTVTdZelJnS1c3YnFzWF9hLWYwVWRURlZLWXEtUktFQm5qMXotdS11MGxZcmhxTFZUUmRxdFB3TlB3OTVOMzdGWUJ5LTctVjBzb3k2eDkwQnQ1WUdNZnZtMTByUEdSemx1YWVOeVR0d2JZbGphbGF3UzEwc2NDcC1td2NnVVlzcW9WU1hscV80TUk?oc=5",
+    "reportedAt": 1797819928000,
     "assumeSaudi": false,
     "firstSeen": 1797820241812
    },
@@ -3118,6 +3212,18 @@
    {
     "articleIds": [
      "1d654ae5818c"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "3a090fd28241"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "23cd5de24453"
     ],
     "fromRule": true
    }
