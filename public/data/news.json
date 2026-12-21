@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-21T06:50:36.541Z",
-  "lastAttemptAt": "2026-12-21T06:50:36.541Z",
+  "lastSuccessAt": "2026-12-21T07:00:47.716Z",
+  "lastAttemptAt": "2026-12-21T07:00:47.716Z",
   "aiSummary": true,
   "summaryAt": "2026-12-21T05:20:34.207Z",
   "aiError": null,
@@ -21,7 +21,8 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 65
+    "count": 63,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
@@ -31,27 +32,29 @@
    {
     "name": "AFP",
     "ok": true,
-    "count": 22
+    "count": 21
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 110
+    "count": 107,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 42
+    "count": 43
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 155
+    "count": 156
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 48
+    "count": 33,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
@@ -66,7 +69,7 @@
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 70
+    "count": 71
    }
   ],
   "mofaLatest": [
@@ -103,6 +106,39 @@
   ]
  },
  "events": [
+  {
+   "id": "88cc194e475f",
+   "articleIds": [
+    "3a090fd28241"
+   ],
+   "type": "energy",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "중동 공격으로 공급 불확실성 커지며 유가 상승",
+   "titleAuto": true,
+   "regions": [
+    "jafurah",
+    "eastern"
+   ],
+   "inferred": true,
+   "inferNote": "기사에 '자푸라'라는 이름은 안 나오고 가스 시설 얘기만 있어서, 관련 있을 수도 있다고 짐작한 거예요.",
+   "occurredAt": null,
+   "collectedAt": "2026-12-21T07:00:47.716Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
+     "titleKo": "중동 공격으로 공급 불확실성 커지며 유가 상승",
+     "summary": "",
+     "reportedAt": "2026-12-21T07:00:12.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/energy/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty-3017233"
+    }
+   ]
+  },
   {
    "id": "bfda233fb2d5",
    "articleIds": [
@@ -1630,6 +1666,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "3a090fd28241",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
+    "snippet": "SINGAPORE: Oil prices rose on Monday as focus returned to attacks on Saudi oil and gas facilities by Yemen’s Iran-aligned Houthis and a recent uptick in tanker attacks in the Middle East, raising concern about shipping disruptions. Brent futures gained 51 cents, or 0.6 percent, to $90.53 a barrel by 07:30 a.m. Saudi time. US West Texas Intermediate futures for January, which expires on Monday, wer",
+    "url": "https://www.arabnews.com/energy/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty-3017233",
+    "reportedAt": 1797836412000,
+    "assumeSaudi": false,
+    "firstSeen": 1797836447716
+   },
+   {
     "id": "fdac53b80235",
     "feed": "Al Jazeera",
     "cat": "local",
@@ -2590,7 +2640,8 @@
    "46183b28003f": "사우디 주도 연합군, 후티가 자잔시 산업항 부두 공격했다고 밝혀",
    "1cce379467a5": "자잔항 부두, 후티 반군에 공격받아…연합군",
    "3624b71f984c": "사우디 주도 연합군, 후티 미사일 요격 영상 공개",
-   "fdac53b80235": "사우디 주도 연합군, 후티 미사일 요격 영상 공개 - 알자지라"
+   "fdac53b80235": "사우디 주도 연합군, 후티 미사일 요격 영상 공개 - 알자지라",
+   "3a090fd28241": "중동 공격으로 공급 불확실성 커지며 유가 상승"
   },
   "aiClusters": [
    {
@@ -2856,6 +2907,12 @@
    {
     "articleIds": [
      "725ffd869f10"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "3a090fd28241"
     ],
     "fromRule": true
    }
