@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-21T15:30:46.265Z",
-  "lastAttemptAt": "2026-12-21T15:30:46.265Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-21T15:40:37.416Z",
+  "lastAttemptAt": "2026-12-21T15:40:37.416Z",
   "aiSummary": true,
   "summaryAt": "2026-12-21T12:50:31.599Z",
   "aiError": null,
@@ -14,8 +14,7 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 17,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 17
    },
    {
     "name": "Reuters",
@@ -25,23 +24,22 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 11,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 11
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 25
+    "count": 24
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 105
+    "count": 107
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 46
+    "count": 49
    },
    {
     "name": "Asharq Al-Awsat",
@@ -51,57 +49,27 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 51,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 51
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 70
+    "count": 68
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-12-16",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -338,39 +306,6 @@
      "reportedAt": "2026-12-21T08:24:09.000Z",
      "dateOnly": false,
      "url": "https://saudigazette.com.sa/article/667117/saudi-arabia/coalition-houthi-militia-attack-pier-at-jazan-port"
-    }
-   ]
-  },
-  {
-   "id": "88cc194e475f",
-   "articleIds": [
-    "3a090fd28241"
-   ],
-   "type": "energy",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "중동 공격으로 공급 불확실성 커지며 유가 상승",
-   "titleAuto": true,
-   "regions": [
-    "jafurah",
-    "eastern"
-   ],
-   "inferred": true,
-   "inferNote": "기사에 '자푸라'라는 이름은 안 나오고 가스 시설 얘기만 있어서, 관련 있을 수도 있다고 짐작한 거예요.",
-   "occurredAt": null,
-   "collectedAt": "2026-12-21T07:00:47.716Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
-     "titleKo": "중동 공격으로 공급 불확실성 커지며 유가 상승",
-     "summary": "중동 공격과 유조선 피격 증가로 공급 차질 우려가 커지면서 유가가 올랐어요. 보도에 따르면 브렌트유 선물은 배럴당 90.53달러였어요.",
-     "reportedAt": "2026-12-21T07:00:12.000Z",
-     "dateOnly": false,
-     "url": "https://www.arabnews.com/energy/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty-3017233"
     }
    ]
   },
@@ -2025,20 +1960,6 @@
     "firstSeen": 1797852028215
    },
    {
-    "id": "3a090fd28241",
-    "feed": "Arab News",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Arab News",
-    "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
-    "snippet": "SINGAPORE: Oil prices rose on Monday as focus returned to attacks on Saudi oil and gas facilities by Yemen’s Iran-aligned Houthis and a recent uptick in tanker attacks in the Middle East, raising concern about shipping disruptions. Brent futures gained 51 cents, or 0.6 percent, to $90.53 a barrel by 07:30 a.m. Saudi time. US West Texas Intermediate futures for January, which expires on Monday, wer",
-    "url": "https://www.arabnews.com/energy/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty-3017233",
-    "reportedAt": 1797836412000,
-    "assumeSaudi": false,
-    "firstSeen": 1797836447716
-   },
-   {
     "id": "fdac53b80235",
     "feed": "Al Jazeera",
     "cat": "local",
@@ -2883,7 +2804,6 @@
    "586e0fa891df": "사우디 연합군은 후티가 제다 에너지 시설을 공격했다고 밝혔어요. 보복전이 확산하고 있다는 내용이에요.",
    "61b2ef0cc297": "사우디가 후티 공격 뒤 강력한 대응을 예고했어요. 이란과 연계된 반군이 홍해 연안의 주요 지역을 장악한 뒤 교전이 격화했다고 전해요.",
    "ce99e07be964": "사우디 주도 연합군의 공습이 있었다는 보도 뒤 예멘 항구에서 선박에 불이 났어요.",
-   "3a090fd28241": "중동 공격과 유조선 피격 증가로 공급 차질 우려가 커지면서 유가가 올랐어요. 보도에 따르면 브렌트유 선물은 배럴당 90.53달러였어요.",
    "34f1e8884c27": "사우디 자잔 항만 부두가 피격돼 근로자 3명이 사상했다고 보도했어요.",
    "d030332cff77": "사우디 자잔 항만 공격으로 1명이 숨지고 2명이 다쳤다고 보도했어요.",
    "1eada527dc8e": "자잔 항만 부두 피격으로 근로자 1명이 숨지고 2명이 부상했다고 보도했어요.",
@@ -2930,7 +2850,6 @@
    "46183b28003f": "사우디 주도 연합군, 후티가 자잔시 산업항 부두 공격했다고 밝혀",
    "3624b71f984c": "사우디 주도 연합군, 후티 미사일 요격 영상 공개",
    "fdac53b80235": "사우디 주도 연합군, 후티 미사일 요격 영상 공개 - 알자지라",
-   "3a090fd28241": "중동 공격으로 공급 불확실성 커지며 유가 상승",
    "ce99e07be964": "사우디 주도 공습 보도 이후 예멘 항구서 선박에 화재",
    "502ad14b549d": "사우디아라비아, 자잔항 공격으로 1명 사망·2명 부상했다고 밝혀",
    "40ac70fa0874": "후티의 자잔항 공격으로 1명 사망·2명 부상",
@@ -3218,12 +3137,6 @@
      "1bc923ca069f",
      "fd856aca01d2",
      "9bdae6059fa5"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "3a090fd28241"
     ],
     "fromRule": true
    },
