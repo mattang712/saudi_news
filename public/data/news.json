@@ -1,53 +1,47 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-21T08:20:52.533Z",
-  "lastAttemptAt": "2026-12-21T08:20:52.533Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-21T08:30:41.128Z",
+  "lastAttemptAt": "2026-12-21T08:30:41.128Z",
   "aiSummary": true,
-  "summaryAt": "2026-12-21T07:30:53.129Z",
+  "summaryAt": "2026-12-21T08:30:41.128Z",
   "aiError": null,
   "summaryKo": [
-   "아랍뉴스는 공급 불확실성에 유가가 올랐다고 보도했어요.",
-   "국영통신은 리야드행 미사일·드론이 요격됐다고 발표했어요.",
-   "연합군은 후티가 자잔 산업항 부두를 공격했다고 밝혔어요.",
-   "국영통신은 후티 드론이 제다 가스회사에 타격했다고 발표했어요."
+   "제다 가스시설 피격, 연합군 발표",
+   "리야드행 미사일·드론 요격, 사우디 발표",
+   "예멘 항구 선박 화재, 공습 뒤 보도",
+   "외교부, 사우디 체류 국민에 출국 권고"
   ],
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 9
    },
    {
     "name": "Reuters",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 429"
+    "ok": true,
+    "count": 64
    },
    {
     "name": "AP",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 13
    },
    {
     "name": "AFP",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 429"
+    "ok": true,
+    "count": 23
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 50,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 108
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 25,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 45
    },
    {
     "name": "Asharq Al-Awsat",
@@ -57,31 +51,90 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 25,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 47
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 1
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 77
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
+    "date": "2026-12-16",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
+  {
+   "id": "d50ac8ba6f23",
+   "articleIds": [
+    "ce99e07be964"
+   ],
+   "type": "fire",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 주도 공습 보도 뒤 예멘 항구 선박에 화재",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-21T08:30:41.128Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+     "titleKo": "사우디 주도 공습 보도 이후 예멘 항구서 선박에 화재",
+     "summary": "사우디 주도 연합군의 공습이 있었다는 보도 뒤 예멘 항구에서 선박에 불이 났어요.",
+     "reportedAt": "2026-12-21T08:27:54.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFNQWTFteThNM1ctQ2pSUTNNdURJYVl6SnlDc1gtUmtQcENYaG90WkdHT3Ixd0tjVDFZeUhpdmZiU25sU05QcXFFMDZ3VzlaYlVhMW9PUkN2akZjS3Q1QkZrN1hpWGM4bWN1QXg2c196VDZTM3dRZjNJVmtFUTFxdTViSXR1RVdaVVJwZXBTdjIxYlNKWGppaFh5alE0eUJVb0NrcV9waGZlM3ltV3A00gG0AUFVX3lxTE9sSk1PYnhMeDJXTVZoZGZnMzRfbmVWblNsWVJKQ0UtUkd3dk9FTnJsQjM4dFZjNWZ3MHQ3ckJGQ2Q3YjFzUnhXUlZCaTlfUWR4ZzV3RjFKWmZJQUU4NFJtMVdiX1hfbWFrWVE2MW4xLWxyaW5ORXVBZDhQWHo3bU14eWpKYVRHcXY2ejMyemUxbXQ2cmNvNF9kZEFWVVBlWk00Tk44VmlCaHEtZXAyVS1za1hqbA?oc=5"
+    }
+   ]
+  },
   {
    "id": "88cc194e475f",
    "articleIds": [
@@ -91,7 +144,7 @@
    "sev": "high",
    "status": "single",
    "directive": null,
-   "title": "중동 공격으로 공급 불확실성 커지며 유가 상승",
+   "title": "중동 공격에 공급 불안 우려 커지며 유가 상승",
    "titleAuto": true,
    "regions": [
     "jafurah",
@@ -101,14 +154,14 @@
    "inferNote": "기사에 '자푸라'라는 이름은 안 나오고 가스 시설 얘기만 있어서, 관련 있을 수도 있다고 짐작한 거예요.",
    "occurredAt": null,
    "collectedAt": "2026-12-21T07:00:47.716Z",
-   "aiNote": null,
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
     {
      "outlet": "Arab News",
      "cat": "local",
      "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
      "titleKo": "중동 공격으로 공급 불확실성 커지며 유가 상승",
-     "summary": "",
+     "summary": "중동 공격과 유조선 피격 증가로 공급 차질 우려가 커지면서 유가가 올랐어요. 보도에 따르면 브렌트유 선물은 배럴당 90.53달러였어요.",
      "reportedAt": "2026-12-21T07:00:12.000Z",
      "dateOnly": false,
      "url": "https://www.arabnews.com/energy/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty-3017233"
@@ -127,7 +180,7 @@
    "sev": "high",
    "status": "official",
    "directive": null,
-   "title": "사우디 방공망, 리야드 방면 미사일·드론 요격",
+   "title": "사우디 연합군, 리야드로 향한 미사일·드론 요격 발표",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -222,7 +275,7 @@
    "sev": "mid",
    "status": "multi",
    "directive": null,
-   "title": "연합군 발표: 후티가 자잔항 부두 공격",
+   "title": "연합군, 자잔 산업항 부두가 후티 공격을 받았다고 발표",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -275,7 +328,7 @@
     "67ba4fbebe60",
     "3b32b39a9c11"
    ],
-   "type": "energy",
+   "type": "drone",
    "sev": "high",
    "status": "official",
    "directive": null,
@@ -454,47 +507,15 @@
    ]
   },
   {
-   "id": "29543dfe806b",
+   "id": "c31381c1ba30",
    "articleIds": [
-    "23cd5de24453"
+    "64e8c2dd6b2c"
    ],
    "type": "security",
    "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "알힐랄, 잉글랜드 4개 구단의 왓킨스 영입 관심에 직면",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-20T18:10:36.953Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Al-Hilal face interest in Watkins from four English clubs",
-     "titleKo": "알힐랄, 잉글랜드 4개 구단의 왓킨스 영입 관심에 직면",
-     "summary": "알힐랄이 올리 왓킨스 영입을 노리는 잉글랜드 프리미어리그 4개 구단의 관심에 직면할 전망이에요. 데일리메일 보도를 인용했어요.",
-     "reportedAt": "2026-12-20T18:00:55.000Z",
-     "dateOnly": false,
-     "url": "https://www.arabnews.com/sport/al-hilal-face-interest-in-watkins-from-four-english-clubs-3017194"
-    }
-   ]
-  },
-  {
-   "id": "c31381c1ba30",
-   "articleIds": [
-    "64e8c2dd6b2c"
-   ],
-   "type": "advisory",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "연합군, 후티의 학교 대피 경고 주장은 사실무근이라고 밝혀",
+   "title": "연합군, 학교 대피 경고를 했다는 후티 주장은 근거 없다고 밝혀",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -518,122 +539,16 @@
    ]
   },
   {
-   "id": "5ec393544e2e",
-   "articleIds": [
-    "5cb306626eba"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "사우디, 예멘 곳곳 대규모 공습…후티 \"항구 주변 대피하라\" 보복 경고",
-   "titleAuto": false,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-20T05:50:34.677Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "뉴스1",
-     "cat": "kr",
-     "title": "사우디, 예멘 곳곳 대규모 공습…후티 \"항구 주변 대피하라\" 보복 경고",
-     "titleKo": null,
-     "summary": "사우디가 예멘 곳곳을 공습했고, 후티는 항구 주변 대피를 촉구하며 보복을 경고했다는 제목이에요.",
-     "reportedAt": "2026-12-20T05:40:41.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zeXJBV0h2LXRHUl85NmJBMU9oMzRwUm9OTEE0SlllY3FoQXE2Y1RxeXBFWERSOUFHcVZGZzA2WWNzRUhtV1pMYQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "9f2482a7beb1",
-   "articleIds": [
-    "030326a27eb8",
-    "6fdb1609e018"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "official",
-   "directive": null,
-   "title": "GCC 사무총장, 후티의 사우디 민간시설 공격 규탄",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-19T14:30:45.895Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Asharq Al-Awsat",
-     "cat": "local",
-     "title": "GCC Sec-Gen: Continued Houthi Attacks on Civilian Facilities in Saudi Arabia Are Criminal, Terrorist Acts",
-     "titleKo": "GCC 사무총장: 사우디아라비아 민간 시설에 대한 후티의 지속적인 공격은 범죄이자 테러 행위",
-     "summary": "GCC 사무총장은 사우디 민간시설에 대한 후티의 지속적인 공격을 범죄이자 테러 행위라고 규정했어요.",
-     "reportedAt": "2026-12-19T14:51:20.000Z",
-     "dateOnly": false,
-     "url": "https://english.aawsat.com/node/5354579"
-    },
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "GCC Secretary-General: Continued Houthi Attacks on Civilian Facilities in Saudi Arabia Are Criminal and Terrorist Acts",
-     "titleKo": "GCC 사무총장: 사우디아라비아 민간 시설에 대한 후티의 지속적인 공격은 범죄이자 테러 행위",
-     "summary": "GCC 사무총장은 사우디 민간시설을 겨냥한 후티의 지속적인 공격을 범죄적·테러 행위라고 비판했어요.",
-     "reportedAt": "2026-12-20T00:43:11.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5HTk04cXY3YnAwVVFaUlU0d0t1SGtBTWRhMTEzUkFEVEd0MmwxcUM2SVlVenNEQ0xwbVpQWEQzNlNGYU5Q?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "778e7cf24529",
-   "articleIds": [
-    "61b2ef0cc297"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "이란 전쟁 속 사우디, 후티 공격 뒤 강력 대응 예고",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-20T09:20:37.032Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "cat": "local",
-     "title": "Iran war live: Saudi Arabia vows ‘firm response’ after Houthi attacks",
-     "titleKo": "이란 전쟁 실시간: 사우디아라비아, 후티 공격에 ‘단호한 대응’ 다짐",
-     "summary": "사우디가 후티 공격 뒤 강력한 대응을 예고했어요. 이란과 연계된 반군이 홍해 연안의 주요 지역을 장악한 뒤 교전이 격화했다고 전해요.",
-     "reportedAt": "2026-12-20T00:00:26.000Z",
-     "dateOnly": false,
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "id": "bdcc2141c49a",
+   "id": "34062ed61156",
    "articleIds": [
     "5635e4ad0655",
     "07cb4567ef11",
     "ab401aa5f60c",
     "3dc17e85508e",
-    "d52b6b8b0533"
+    "d52b6b8b0533",
+    "5cb306626eba"
    ],
-   "type": "advisory",
+   "type": "security",
    "sev": "mid",
    "status": "claim",
    "directive": null,
@@ -697,23 +612,106 @@
      "reportedAt": "2026-12-19T22:51:35.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHUlB5UVRuMDRQRlRrdjUwQ0huVDlDSER4VWdoWFJVNGRqNGhUWnREVVFESFBiSDFPeDVVVHp2Sng4TWhGaVpzV1NranZpZGZRTU44V3I3NnJlRXljRVhfa3pvU1EwLWNhLXpiYjIwc2dEUmvSAWZBVV95cUxOTnE2QkN1Z1hsWF9HcGNpNHdGLVIzLWhIV2Myd2ZSLWtiZUJyQUZZbEVPallvUjFzdzRYMkRVVDFiNGluYk9KMFlZN3VFeFI2TUgyQmk0R2JDaGtCaklZQ3RmMlpKTnc?oc=5"
+    },
+    {
+     "outlet": "뉴스1",
+     "cat": "kr",
+     "title": "사우디, 예멘 곳곳 대규모 공습…후티 \"항구 주변 대피하라\" 보복 경고",
+     "titleKo": null,
+     "summary": "사우디가 예멘 곳곳을 공습했고, 후티는 항구 주변 대피를 촉구하며 보복을 경고했다는 제목이에요.",
+     "reportedAt": "2026-12-20T05:40:41.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zeXJBV0h2LXRHUl85NmJBMU9oMzRwUm9OTEE0SlllY3FoQXE2Y1RxeXBFWERSOUFHcVZGZzA2WWNzRUhtV1pMYQ?oc=5"
     }
    ]
   },
   {
-   "id": "1f10d13d3e73",
+   "id": "9f2482a7beb1",
+   "articleIds": [
+    "030326a27eb8",
+    "6fdb1609e018"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "official",
+   "directive": null,
+   "title": "GCC 사무총장, 사우디 민간시설 겨냥한 후티 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-19T14:30:45.895Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "GCC Sec-Gen: Continued Houthi Attacks on Civilian Facilities in Saudi Arabia Are Criminal, Terrorist Acts",
+     "titleKo": "GCC 사무총장: 사우디아라비아 민간 시설에 대한 후티의 지속적인 공격은 범죄이자 테러 행위",
+     "summary": "GCC 사무총장은 사우디 민간시설에 대한 후티의 지속적인 공격을 범죄이자 테러 행위라고 규정했어요.",
+     "reportedAt": "2026-12-19T14:51:20.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5354579"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "GCC Secretary-General: Continued Houthi Attacks on Civilian Facilities in Saudi Arabia Are Criminal and Terrorist Acts",
+     "titleKo": "GCC 사무총장: 사우디아라비아 민간 시설에 대한 후티의 지속적인 공격은 범죄이자 테러 행위",
+     "summary": "GCC 사무총장은 사우디 민간시설을 겨냥한 후티의 지속적인 공격을 범죄적·테러 행위라고 비판했어요.",
+     "reportedAt": "2026-12-20T00:43:11.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5HTk04cXY3YnAwVVFaUlU0d0t1SGtBTWRhMTEzUkFEVEd0MmwxcUM2SVlVenNEQ0xwbVpQWEQzNlNGYU5Q?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "778e7cf24529",
+   "articleIds": [
+    "61b2ef0cc297"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "후티 공격 뒤 사우디, 단호한 대응 예고",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-20T09:20:37.032Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "Iran war live: Saudi Arabia vows ‘firm response’ after Houthi attacks",
+     "titleKo": "이란 전쟁 실시간: 사우디아라비아, 후티 공격에 ‘단호한 대응’ 다짐",
+     "summary": "사우디가 후티 공격 뒤 강력한 대응을 예고했어요. 이란과 연계된 반군이 홍해 연안의 주요 지역을 장악한 뒤 교전이 격화했다고 전해요.",
+     "reportedAt": "2026-12-20T00:00:26.000Z",
+     "dateOnly": false,
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "id": "14b656cbc4f8",
    "articleIds": [
     "fb565fd4b910",
     "ed039a77522a",
-    "2b87cb36d500",
-    "daa83451ef43",
     "bc6b3f4d0eca"
    ],
    "type": "security",
    "sev": "mid",
    "status": "multi",
    "directive": null,
-   "title": "사우디 연합군, 후티 물자 타격…후티 '홍해 항구 반격' 경고",
+   "title": "사우디 연합군, 후티 장악 항구 타격…후티 보복 예고",
    "titleAuto": false,
    "regions": [
     "riyadh"
@@ -745,26 +743,6 @@
      "url": "https://www.arabnews.com/saudi-arabia/coalition-targets-houthi-resources-at-yemens-ras-issa-port-says-three-ships-breached-inspection-rules-3017104"
     },
     {
-     "outlet": "연합뉴스",
-     "cat": "kr",
-     "title": "사우디 연합군, 후티 물자 타격…후티 '홍해 항구 반격' 경고",
-     "titleKo": null,
-     "summary": "사우디 연합군이 후티 물자를 타격했고, 후티는 홍해 항구에 대한 반격을 경고했어요.",
-     "reportedAt": "2026-12-19T19:44:37.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IM1hmVGcxZzYxYlM5ZVNXWUh3OHdEdU9fTUs2amg1d0h6S1llU19Ec01MTDNEVFI1Q0d0TFY3Y0xrX0U4Q3FQc0tYOEY4c2FUaEp2MmdiM3VnblnSAWBBVV95cUxPU3NXSjNqcUlheXFtVWRvRXhLemVmaGRvY0I5djBJZXUxM3RfZWdWNklFVHctakVGS1ZlQm9qbzhQZzFnWExYQmM3b2pNN1VwS2l2Rnh2cndHb1hteVdHcnM?oc=5"
-    },
-    {
-     "outlet": "MBC",
-     "cat": "kr",
-     "title": "사우디 연합군, 후티 물자 타격‥후티 '홍해 항구 반격' 경고",
-     "titleKo": null,
-     "summary": "사우디 연합군이 후티 물자를 타격했고, 후티는 홍해 항구에 대한 반격을 경고했어요.",
-     "reportedAt": "2026-12-19T20:03:14.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45NHRzc1ZvbXQ2TDlmZ1NQZjRldmh5VnBEbzN4aTEzX0x3dzRBdlFNeTJxTW5TTEd4SnNEM1FIMWdJRVlpN3N1UWc1WTVsdURwMzJ0TFZlTWp6UTJnMHhzZjZaMEFOVFpDZWtoVm9ZVmZSc0x1cWfSAXZBVV95cUxPSGJEMVhRMGM0UmVqTjlCOUdnV1UtQ2J5cWZFcC1JNWp0VU14UmpscUVSWVNiTlUtbW01NEozT1pHLVVGN211T3ZpSURMUXgxTkhHMDFGZDFrNkRLSnVOYkZtTlg3T1RNYXFpdHVFQ1lyWEJHTHd3?oc=5"
-    },
-    {
      "outlet": "KBS",
      "cat": "kr",
      "title": "사우디 연합군, 후티 장악 항구 타격…후티 보복 예고",
@@ -777,13 +755,10 @@
    ]
   },
   {
-   "id": "7bed06a80fda",
+   "id": "cd5fb0f0edd8",
    "articleIds": [
-    "9f5682e40fa8",
-    "21f960c42c7c",
     "798ee1711ddb",
     "7c071d6d6fce",
-    "5ec71a0b2aed",
     "a7c1629e3f85",
     "6760b4a9bc1f"
    ],
@@ -791,37 +766,17 @@
    "sev": "high",
    "status": "claim",
    "directive": null,
-   "title": "후티 \"사우디 리야드·지잔 정유시설과 발전소 공격\"",
-   "titleAuto": false,
+   "title": "후티, 자잔 발전소 공격 주장…사우디 확인은 없어",
+   "titleAuto": true,
    "regions": [
-    "riyadh"
+    "all"
    ],
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-18T15:40:31.998Z",
+   "collectedAt": "2026-12-19T13:10:33.259Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "뉴스1",
-     "cat": "kr",
-     "title": "후티 \"사우디 리야드·지잔 정유시설과 발전소 공격\"",
-     "titleKo": null,
-     "summary": "후티는 사우디 리야드와 지잔의 정유시설·발전소를 공격했다고 주장했어요.",
-     "reportedAt": "2026-12-18T15:17:01.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ERWFlRDZMUEx3QnBBdU8tdlB6R3dJc3NQSUV2cWRRVENfdDhhQk54SUM3NUQ5VnhJZWRMSmpGaC16eG5pWHZWUkVwVmVZTVFGQTZIb2NyZ0RvdGtoVGhZN3F3?oc=5"
-    },
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
-     "titleKo": "예멘 후티 반군, 사우디아라비아 전역의 에너지 시설 겨냥했다고 밝혀",
-     "summary": "후티가 사우디 전역의 에너지 시설을 표적으로 삼았다고 밝혔어요.",
-     "reportedAt": "2026-12-18T21:33:27.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5"
-    },
     {
      "outlet": "Reuters",
      "cat": "wire",
@@ -845,16 +800,6 @@
     {
      "outlet": "Al Jazeera",
      "cat": "local",
-     "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-     "titleKo": "사우디 주도 공습, 사나 타격…후티는 사우디 발전소 겨냥",
-     "summary": "후티 매체에 따르면 사우디 주도 공습이 사나의 가스 시설 등을 타격했어요. 제목은 후티가 사우디 발전소를 겨냥했다고 전해요.",
-     "reportedAt": "2026-12-19T17:19:59.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUmJTMExGcngtOVltOVI1MXNqV2Rqa21VYkIxZDJrRi1ZTEh5VmRGUDNldnVEaDdwTmlJT3h3NUU4bjgwZnRSOWsySE5XZDEyUFlneTlCWmZsREY1VW9aclkwTmVobU9XQVl1T0xZc1NVYm9ZREt2VkNOU1Z0Q3E3dGxTMnRSS1VPNXl4V2lQQ2V2anp0NnZwbzh2WVZkalA3OHBaNXhBRTBUY25yVlhhNXloaHgwQU1NT2fSAb8BQVVfeXFMTnRXc29jZ0l0UHNzZHJjVDB4Tkh2eFNmWUtoOEdfUV9YXzBfLVlZWHpLeklBLXhCa0RPSVJiQm4yTGhlOFdFMlI3MFFpM0UzMDN0QWJuSE5IakpHUEU3N1d2OVdydTJ0bmhxSmdDOTVGZV9MSDg3NGNvc2VtblVfd2xxeHc2bXMzSFRpdi1pZjlsMXppT3ljUzJBNTlTc2hoY21RQUZoa3Q4YzdyOUpfMjRnUWZBNmVOUTNTOWhlcVE?oc=5"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "cat": "local",
      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations - Al Jazeera",
      "titleKo": "후티, 사우디 발전소 공격 주장하며 항구 대피 촉구",
      "summary": "후티는 사우디 발전소를 공격했다고 주장하고 항구 주민들에게 대피를 촉구했어요.",
@@ -871,6 +816,102 @@
      "reportedAt": "2026-12-19T21:09:33.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "6d8484fb58f8",
+   "articleIds": [
+    "daa83451ef43"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 연합군, 후티 물자 타격‥후티 '홍해 항구 반격' 경고",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-19T20:40:33.078Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "MBC",
+     "cat": "kr",
+     "title": "사우디 연합군, 후티 물자 타격‥후티 '홍해 항구 반격' 경고",
+     "titleKo": null,
+     "summary": "사우디 연합군이 후티 물자를 타격했고, 후티는 홍해 항구에 대한 반격을 경고했어요.",
+     "reportedAt": "2026-12-19T20:03:14.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45NHRzc1ZvbXQ2TDlmZ1NQZjRldmh5VnBEbzN4aTEzX0x3dzRBdlFNeTJxTW5TTEd4SnNEM1FIMWdJRVlpN3N1UWc1WTVsdURwMzJ0TFZlTWp6UTJnMHhzZjZaMEFOVFpDZWtoVm9ZVmZSc0x1cWfSAXZBVV95cUxPSGJEMVhRMGM0UmVqTjlCOUdnV1UtQ2J5cWZFcC1JNWp0VU14UmpscUVSWVNiTlUtbW01NEozT1pHLVVGN211T3ZpSURMUXgxTkhHMDFGZDFrNkRLSnVOYkZtTlg3T1RNYXFpdHVFQ1lyWEJHTHd3?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "2765d49d5186",
+   "articleIds": [
+    "2b87cb36d500"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 연합군, 후티 물자 타격…후티 '홍해 항구 반격' 경고",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-19T20:00:43.907Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "cat": "kr",
+     "title": "사우디 연합군, 후티 물자 타격…후티 '홍해 항구 반격' 경고",
+     "titleKo": null,
+     "summary": "사우디 연합군이 후티 물자를 타격했고, 후티는 홍해 항구에 대한 반격을 경고했어요.",
+     "reportedAt": "2026-12-19T19:44:37.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IM1hmVGcxZzYxYlM5ZVNXWUh3OHdEdU9fTUs2amg1d0h6S1llU19Ec01MTDNEVFI1Q0d0TFY3Y0xrX0U4Q3FQc0tYOEY4c2FUaEp2MmdiM3VnblnSAWBBVV95cUxPU3NXSjNqcUlheXFtVWRvRXhLemVmaGRvY0I5djBJZXUxM3RfZWdWNklFVHctakVGS1ZlQm9qbzhQZzFnWExYQmM3b2pNN1VwS2l2Rnh2cndHb1hteVdHcnM?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "26f27202933b",
+   "articleIds": [
+    "5ec71a0b2aed"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 주도 공습이 사나를 타격했다는 보도",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-19T17:30:38.595Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+     "titleKo": "사우디 주도 공습, 사나 타격…후티는 사우디 발전소 겨냥",
+     "summary": "후티 매체에 따르면 사우디 주도 공습이 사나의 가스 시설 등을 타격했어요. 제목은 후티가 사우디 발전소를 겨냥했다고 전해요.",
+     "reportedAt": "2026-12-19T17:19:59.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUmJTMExGcngtOVltOVI1MXNqV2Rqa21VYkIxZDJrRi1ZTEh5VmRGUDNldnVEaDdwTmlJT3h3NUU4bjgwZnRSOWsySE5XZDEyUFlneTlCWmZsREY1VW9aclkwTmVobU9XQVl1T0xZc1NVYm9ZREt2VkNOU1Z0Q3E3dGxTMnRSS1VPNXl4V2lQQ2V2anp0NnZwbzh2WVZkalA3OHBaNXhBRTBUY25yVlhhNXloaHgwQU1NT2fSAb8BQVVfeXFMTnRXc29jZ0l0UHNzZHJjVDB4Tkh2eFNmWUtoOEdfUV9YXzBfLVlZWHpLeklBLXhCa0RPSVJiQm4yTGhlOFdFMlI3MFFpM0UzMDN0QWJuSE5IakpHUEU3N1d2OVdydTJ0bmhxSmdDOTVGZV9MSDg3NGNvc2VtblVfd2xxeHc2bXMzSFRpdi1pZjlsMXppT3ljUzJBNTlTc2hoY21RQUZoa3Q4YzdyOUpfMjRnUWZBNmVOUTNTOWhlcVE?oc=5"
     }
    ]
   },
@@ -921,7 +962,7 @@
    "sev": "high",
    "status": "multi",
    "directive": null,
-   "title": "자잔주 알마다야 전력 시설 피격",
+   "title": "자잔 알마다야 전력시설 피격…사우디 당국 발표와 규탄 이어져",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -1013,7 +1054,7 @@
    "sev": "mid",
    "status": "official",
    "directive": null,
-   "title": "요르단, 후티의 사우디 공격을 규탄",
+   "title": "요르단, 사우디를 겨냥한 후티 공격 규탄",
    "titleAuto": true,
    "regions": [
     "all"
@@ -1033,6 +1074,38 @@
      "reportedAt": "2026-12-19T11:38:22.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Ba1Q2MnJwUWd5aGJPUmhhdUp3M1A3TEhGbU9OV29rZXEtakRuOUhtVjlWeUVxQ0prNXd6Umt0V2xiOWZJak5JaUxR?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "8d4af149213b",
+   "articleIds": [
+    "21f960c42c7c"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "예멘 후티 반군, 사우디아라비아 전역의 에너지 시설 겨냥했다고 밝혀",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-18T19:30:38.606Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+     "titleKo": "예멘 후티 반군, 사우디아라비아 전역의 에너지 시설 겨냥했다고 밝혀",
+     "summary": "후티가 사우디 전역의 에너지 시설을 표적으로 삼았다고 밝혔어요.",
+     "reportedAt": "2026-12-18T21:33:27.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5"
     }
    ]
   },
@@ -1091,6 +1164,38 @@
    ]
   },
   {
+   "id": "6ce4c49df65d",
+   "articleIds": [
+    "9f5682e40fa8"
+   ],
+   "type": "energy",
+   "sev": "high",
+   "status": "claim",
+   "directive": null,
+   "title": "후티 \"사우디 리야드·지잔 정유시설과 발전소 공격\"",
+   "titleAuto": false,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-18T15:40:31.998Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "뉴스1",
+     "cat": "kr",
+     "title": "후티 \"사우디 리야드·지잔 정유시설과 발전소 공격\"",
+     "titleKo": null,
+     "summary": "후티는 사우디 리야드와 지잔의 정유시설·발전소를 공격했다고 주장했어요.",
+     "reportedAt": "2026-12-18T15:17:01.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ERWFlRDZMUEx3QnBBdU8tdlB6R3dJc3NQSUV2cWRRVENfdDhhQk54SUM3NUQ5VnhJZWRMSmpGaC16eG5pWHZWUkVwVmVZTVFGQTZIb2NyZ0RvdGtoVGhZN3F3?oc=5"
+    }
+   ]
+  },
+  {
    "id": "6fb338260e0b",
    "articleIds": [
     "1d654ae5818c"
@@ -1099,7 +1204,7 @@
    "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "독일, 후티 공격 대응에서 사우디와 연대 표명",
+   "title": "독일, 후티 공격에 맞서는 사우디아라비아와 전적인 연대 표명",
    "titleAuto": true,
    "regions": [
     "all"
@@ -1108,7 +1213,7 @@
    "inferNote": null,
    "occurredAt": null,
    "collectedAt": "2026-12-18T11:10:37.052Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "aiNote": null,
    "sources": [
     {
      "outlet": "Saudi Gazette",
@@ -1156,6 +1261,24 @@
   }
  ],
  "timeline": [
+  {
+   "id": "ce99e07be964",
+   "outlet": "Al Jazeera",
+   "official": false,
+   "claim": false,
+   "type": "fire",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "사우디 주도 공습 보도 이후 예멘 항구서 선박에 화재",
+   "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+   "summary": "사우디 주도 연합군의 공습이 있었다는 보도 뒤 예멘 항구에서 선박에 불이 났어요.",
+   "reportedAt": "2026-12-21T08:27:54.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFNQWTFteThNM1ctQ2pSUTNNdURJYVl6SnlDc1gtUmtQcENYaG90WkdHT3Ixd0tjVDFZeUhpdmZiU25sU05QcXFFMDZ3VzlaYlVhMW9PUkN2akZjS3Q1QkZrN1hpWGM4bWN1QXg2c196VDZTM3dRZjNJVmtFUTFxdTViSXR1RVdaVVJwZXBTdjIxYlNKWGppaFh5alE0eUJVb0NrcV9waGZlM3ltV3A00gG0AUFVX3lxTE9sSk1PYnhMeDJXTVZoZGZnMzRfbmVWblNsWVJKQ0UtUkd3dk9FTnJsQjM4dFZjNWZ3MHQ3ckJGQ2Q3YjFzUnhXUlZCaTlfUWR4ZzV3RjFKWmZJQUU4NFJtMVdiX1hfbWFrWVE2MW4xLWxyaW5ORXVBZDhQWHo3bU14eWpKYVRHcXY2ejMyemUxbXQ2cmNvNF9kZEFWVVBlWk00Tk44VmlCaHEtZXAyVS1za1hqbA?oc=5"
+  },
   {
    "id": "fdac53b80235",
    "outlet": "Al Jazeera",
@@ -1591,6 +1714,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "ce99e07be964",
+    "feed": "Al Jazeera",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Al Jazeera",
+    "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFNQWTFteThNM1ctQ2pSUTNNdURJYVl6SnlDc1gtUmtQcENYaG90WkdHT3Ixd0tjVDFZeUhpdmZiU25sU05QcXFFMDZ3VzlaYlVhMW9PUkN2akZjS3Q1QkZrN1hpWGM4bWN1QXg2c196VDZTM3dRZjNJVmtFUTFxdTViSXR1RVdaVVJwZXBTdjIxYlNKWGppaFh5alE0eUJVb0NrcV9waGZlM3ltV3A00gG0AUFVX3lxTE9sSk1PYnhMeDJXTVZoZGZnMzRfbmVWblNsWVJKQ0UtUkd3dk9FTnJsQjM4dFZjNWZ3MHQ3ckJGQ2Q3YjFzUnhXUlZCaTlfUWR4ZzV3RjFKWmZJQUU4NFJtMVdiX1hfbWFrWVE2MW4xLWxyaW5ORXVBZDhQWHo3bU14eWpKYVRHcXY2ejMyemUxbXQ2cmNvNF9kZEFWVVBlWk00Tk44VmlCaHEtZXAyVS1za1hqbA?oc=5",
+    "reportedAt": 1797841674000,
+    "assumeSaudi": false,
+    "firstSeen": 1797841841128
+   },
    {
     "id": "3a090fd28241",
     "feed": "Arab News",
@@ -2508,7 +2645,9 @@
    "fdac53b80235": "사우디 주도 연합군이 후티 미사일 요격 장면을 담은 영상을 공개했어요.",
    "67ba4fbebe60": "사우디 연합군은 후티 드론이 제다의 LPG 회사 시설을 공격했다고 밝혔어요.",
    "586e0fa891df": "사우디 연합군은 후티가 제다 에너지 시설을 공격했다고 밝혔어요. 보복전이 확산하고 있다는 내용이에요.",
-   "61b2ef0cc297": "사우디가 후티 공격 뒤 강력한 대응을 예고했어요. 이란과 연계된 반군이 홍해 연안의 주요 지역을 장악한 뒤 교전이 격화했다고 전해요."
+   "61b2ef0cc297": "사우디가 후티 공격 뒤 강력한 대응을 예고했어요. 이란과 연계된 반군이 홍해 연안의 주요 지역을 장악한 뒤 교전이 격화했다고 전해요.",
+   "ce99e07be964": "사우디 주도 연합군의 공습이 있었다는 보도 뒤 예멘 항구에서 선박에 불이 났어요.",
+   "3a090fd28241": "중동 공격과 유조선 피격 증가로 공급 차질 우려가 커지면서 유가가 올랐어요. 보도에 따르면 브렌트유 선물은 배럴당 90.53달러였어요."
   },
   "titlesKo": {
    "725ffd869f10": "사우디와 연계된 유조선, 지부티 앞바다서 여전히 떠 있지만 화재…해상 감시기관 밝혀",
@@ -2551,33 +2690,17 @@
    "1cce379467a5": "자잔항 부두, 후티 반군에 공격받아…연합군",
    "3624b71f984c": "사우디 주도 연합군, 후티 미사일 요격 영상 공개",
    "fdac53b80235": "사우디 주도 연합군, 후티 미사일 요격 영상 공개 - 알자지라",
-   "3a090fd28241": "중동 공격으로 공급 불확실성 커지며 유가 상승"
+   "3a090fd28241": "중동 공격으로 공급 불확실성 커지며 유가 상승",
+   "ce99e07be964": "사우디 주도 공습 보도 이후 예멘 항구서 선박에 화재"
   },
   "aiClusters": [
    {
     "articleIds": [
-     "3b32b39a9c11",
-     "67ba4fbebe60",
-     "f0e77944c575",
-     "0e331e4dbfe9",
-     "3675bae9cbcf",
-     "73935714b13b",
-     "db517ab6d928",
-     "586e0fa891df",
-     "870a1e10a131",
-     "c90c30fbf0ef",
-     "f6368f843fe0",
-     "b02cc5ae881b",
-     "d367a67beafa",
-     "4722526c7209",
-     "1965059c6262",
-     "6a069c283b16"
+     "ce99e07be964"
     ],
-    "titleKo": "연합군 발표: 후티 드론이 제다 가스시설 공격",
-    "type": "energy",
-    "regions": [
-     "jeddah"
-    ],
+    "titleKo": "사우디 주도 공습 보도 뒤 예멘 항구 선박에 화재",
+    "type": "fire",
+    "regions": [],
     "regionInferred": false,
     "inferNote": "",
     "claimOnly": false,
@@ -2586,12 +2709,25 @@
    },
    {
     "articleIds": [
-     "36b5f979c5e7",
-     "b7f3f3d0cfdf",
-     "3624b71f984c",
-     "fdac53b80235"
+     "3a090fd28241"
     ],
-    "titleKo": "사우디 방공망, 리야드 방면 미사일·드론 요격",
+    "titleKo": "중동 공격에 공급 불안 우려 커지며 유가 상승",
+    "type": "energy",
+    "regions": [],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "fdac53b80235",
+     "3624b71f984c",
+     "36b5f979c5e7",
+     "b7f3f3d0cfdf"
+    ],
+    "titleKo": "사우디 연합군, 리야드로 향한 미사일·드론 요격 발표",
     "type": "missile",
     "regions": [
      "riyadh"
@@ -2604,10 +2740,23 @@
    },
    {
     "articleIds": [
+     "458116aef2ad"
+    ],
+    "titleKo": "이란, 중동 밖 미국 자산도 공격 가능하다고 밝혀",
+    "type": "security",
+    "regions": [],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
      "1cce379467a5",
      "46183b28003f"
     ],
-    "titleKo": "연합군 발표: 후티가 자잔항 부두 공격",
+    "titleKo": "연합군, 자잔 산업항 부두가 후티 공격을 받았다고 발표",
     "type": "security",
     "regions": [],
     "regionInferred": false,
@@ -2618,83 +2767,28 @@
    },
    {
     "articleIds": [
-     "ec28541a0f22",
-     "0ac109811878",
-     "88f0d4c89b9a",
-     "bfe4cfdca373",
-     "b1299cf59505",
-     "ef3af8cadfd3",
-     "b0bb2475e774"
+     "3b32b39a9c11",
+     "67ba4fbebe60",
+     "f0e77944c575",
+     "0e331e4dbfe9",
+     "3675bae9cbcf",
+     "db517ab6d928",
+     "586e0fa891df",
+     "870a1e10a131",
+     "c90c30fbf0ef",
+     "f6368f843fe0",
+     "b02cc5ae881b",
+     "d367a67beafa",
+     "4722526c7209",
+     "1965059c6262",
+     "6a069c283b16",
+     "73935714b13b"
     ],
-    "titleKo": "자잔주 알마다야 전력 시설 피격",
-    "type": "energy",
-    "regions": [],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "7c071d6d6fce",
-     "798ee1711ddb",
-     "21f960c42c7c",
-     "9f5682e40fa8",
-     "6760b4a9bc1f",
-     "a7c1629e3f85",
-     "5ec71a0b2aed"
+    "titleKo": "연합군 발표: 후티 드론이 제다 카진 가스시설 공격",
+    "type": "drone",
+    "regions": [
+     "jeddah"
     ],
-    "titleKo": "후티, 사우디 전력·에너지 시설 공격했다고 주장",
-    "type": "energy",
-    "regions": [],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": true,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "d52b6b8b0533",
-     "3dc17e85508e",
-     "ab401aa5f60c",
-     "07cb4567ef11",
-     "5635e4ad0655"
-    ],
-    "titleKo": "후티, 홍해 연안 사우디 항구 공격 위협",
-    "type": "advisory",
-    "regions": [],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": true,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "bc6b3f4d0eca",
-     "daa83451ef43",
-     "2b87cb36d500",
-     "ed039a77522a",
-     "fb565fd4b910"
-    ],
-    "titleKo": "사우디 연합군, 예멘 라스이사 항구의 후티 물자 타격",
-    "type": "security",
-    "regions": [],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "64e8c2dd6b2c"
-    ],
-    "titleKo": "연합군, 후티의 학교 대피 경고 주장은 사실무근이라고 밝혀",
-    "type": "advisory",
-    "regions": [],
     "regionInferred": false,
     "inferNote": "",
     "claimOnly": false,
@@ -2705,7 +2799,7 @@
     "articleIds": [
      "1ca1555c0fa8"
     ],
-    "titleKo": "외교부, 제다 드론 공격 관련 신변 유의 안내",
+    "titleKo": "외교부, 제다 드론 공격 관련 신변 유의 당부",
     "type": "advisory",
     "regions": [
      "jeddah"
@@ -2718,9 +2812,132 @@
    },
    {
     "articleIds": [
-     "458116aef2ad"
+     "6fdb1609e018",
+     "030326a27eb8"
     ],
-    "titleKo": "이란, 중동 밖 미국 자산 공격 가능성 언급…후티·사우디 교전 격화",
+    "titleKo": "GCC 사무총장, 사우디 민간시설 겨냥한 후티 공격 규탄",
+    "type": "security",
+    "regions": [],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "64e8c2dd6b2c"
+    ],
+    "titleKo": "연합군, 학교 대피 경고를 했다는 후티 주장은 근거 없다고 밝혀",
+    "type": "security",
+    "regions": [],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "d52b6b8b0533",
+     "3dc17e85508e",
+     "ab401aa5f60c",
+     "07cb4567ef11",
+     "5cb306626eba",
+     "5635e4ad0655"
+    ],
+    "titleKo": "후티, 홍해 연안 사우디 항구 공격 위협·대피 촉구",
+    "type": "security",
+    "regions": [],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": true,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "bc6b3f4d0eca",
+     "ed039a77522a",
+     "fb565fd4b910"
+    ],
+    "titleKo": "연합군, 예멘 라스이사 항구의 후티 자원과 선박 겨냥",
+    "type": "security",
+    "regions": [],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "6760b4a9bc1f",
+     "a7c1629e3f85",
+     "7c071d6d6fce",
+     "798ee1711ddb"
+    ],
+    "titleKo": "후티, 자잔 발전소 공격 주장…사우디 확인은 없어",
+    "type": "energy",
+    "regions": [],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": true,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "9f5682e40fa8"
+    ],
+    "titleKo": "후티, 리야드·자잔 정유시설과 발전소 공격했다고 주장",
+    "type": "energy",
+    "regions": [
+     "riyadh"
+    ],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": true,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "bfe4cfdca373",
+     "ec28541a0f22",
+     "0ac109811878",
+     "88f0d4c89b9a",
+     "b1299cf59505",
+     "ef3af8cadfd3",
+     "b0bb2475e774"
+    ],
+    "titleKo": "자잔 알마다야 전력시설 피격…사우디 당국 발표와 규탄 이어져",
+    "type": "energy",
+    "regions": [],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "f4191cd2a184"
+    ],
+    "titleKo": "요르단, 사우디를 겨냥한 후티 공격 규탄",
+    "type": "security",
+    "regions": [],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "5ec71a0b2aed"
+    ],
+    "titleKo": "사우디 주도 공습이 사나를 타격했다는 보도",
     "type": "security",
     "regions": [],
     "regionInferred": false,
@@ -2733,7 +2950,7 @@
     "articleIds": [
      "61b2ef0cc297"
     ],
-    "titleKo": "이란 전쟁 속 사우디, 후티 공격 뒤 강력 대응 예고",
+    "titleKo": "후티 공격 뒤 사우디, 단호한 대응 예고",
     "type": "security",
     "regions": [],
     "regionInferred": false,
@@ -2748,7 +2965,7 @@
      "fd856aca01d2",
      "9bdae6059fa5"
     ],
-    "titleKo": "독일·사우디 등 8개국, 호르무즈 상선 공격 중단 촉구",
+    "titleKo": "사우디 등 8개국, 호르무즈 상선 공격 중단 촉구",
     "type": "security",
     "regions": [],
     "regionInferred": false,
@@ -2759,52 +2976,22 @@
    },
    {
     "articleIds": [
-     "1d654ae5818c"
-    ],
-    "titleKo": "독일, 후티 공격 대응에서 사우디와 연대 표명",
-    "type": "security",
-    "regions": [],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "f4191cd2a184"
-    ],
-    "titleKo": "요르단, 후티의 사우디 공격을 규탄",
-    "type": "security",
-    "regions": [],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "6fdb1609e018",
-     "030326a27eb8"
-    ],
-    "titleKo": "GCC 사무총장, 후티의 사우디 민간시설 공격 규탄",
-    "type": "security",
-    "regions": [],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "5cb306626eba"
+     "daa83451ef43"
     ]
    },
    {
     "articleIds": [
-     "23cd5de24453"
+     "2b87cb36d500"
+    ]
+   },
+   {
+    "articleIds": [
+     "21f960c42c7c"
+    ]
+   },
+   {
+    "articleIds": [
+     "1d654ae5818c"
     ],
     "fromRule": true
    },
@@ -2813,22 +3000,16 @@
      "725ffd869f10"
     ],
     "fromRule": true
-   },
-   {
-    "articleIds": [
-     "3a090fd28241"
-    ],
-    "fromRule": true
    }
   ],
   "aiSummaryKo": [
-   "아랍뉴스는 공급 불확실성에 유가가 올랐다고 보도했어요.",
-   "국영통신은 리야드행 미사일·드론이 요격됐다고 발표했어요.",
-   "연합군은 후티가 자잔 산업항 부두를 공격했다고 밝혔어요.",
-   "국영통신은 후티 드론이 제다 가스회사에 타격했다고 발표했어요."
+   "제다 가스시설 피격, 연합군 발표",
+   "리야드행 미사일·드론 요격, 사우디 발표",
+   "예멘 항구 선박 화재, 공습 뒤 보도",
+   "외교부, 사우디 체류 국민에 출국 권고"
   ],
-  "lastAiAt": 1797830434207,
-  "summaryAt": "2026-12-21T07:30:53.129Z",
+  "lastAiAt": 1797841841128,
+  "summaryAt": "2026-12-21T08:30:41.128Z",
   "promptVersion": 4
  }
 }
