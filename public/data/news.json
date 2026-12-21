@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-21T10:10:31.237Z",
-  "lastAttemptAt": "2026-12-21T10:10:31.237Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-21T10:20:52.046Z",
+  "lastAttemptAt": "2026-12-21T10:20:52.046Z",
   "aiSummary": true,
   "summaryAt": "2026-12-21T08:30:41.128Z",
   "aiError": null,
@@ -16,12 +16,13 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 11
+    "count": 11,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 109
+    "count": 110
    },
    {
     "name": "AP",
@@ -31,76 +32,49 @@
    {
     "name": "AFP",
     "ok": true,
-    "count": 21
+    "count": 19
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 104
+    "count": 107,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 46
+    "count": 48
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 171
+    "count": 172
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 49
+    "count": 46
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 72
+    "count": 71,
+    "note": "일부 주소 실패: HTTP 429"
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-12-16",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -1405,38 +1379,6 @@
      "reportedAt": "2026-12-18T11:03:55.000Z",
      "dateOnly": false,
      "url": "https://saudigazette.com.sa/article/667061/saudi-arabia/germany-affirms-full-solidarity-with-saudi-arabia-in-confronting-houthi-attacks"
-    }
-   ]
-  },
-  {
-   "id": "2df9c4d3fa99",
-   "articleIds": [
-    "725ffd869f10"
-   ],
-   "type": "fire",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "사우디와 연계된 유조선, 지부티 앞바다서 여전히 떠 있지만 화재…해상 감시기관 밝혀",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-18T10:20:35.380Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "AP",
-     "cat": "wire",
-     "title": "Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says",
-     "titleKo": "사우디와 연계된 유조선, 지부티 앞바다서 여전히 떠 있지만 화재…해상 감시기관 밝혀",
-     "summary": "해상 감시기관은 사우디 연계 유조선이 지부티 앞바다에서 화재가 난 채 떠 있다고 전했어요.",
-     "reportedAt": "2026-12-18T10:12:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTEJUbFBvQVdab2wwdmJhVnNMQVA2bzNHSnN5SUptbTNOX1lrNGdnMFFNVGNlQVNtejc3THBGLUlKUXQtRERCUUdYSmdiVjN5YkFXaHczTWpySkpleEh6LURCVEdPc1QtYmV1TEZZQmJfa0xsWlJsdHgyVmY2QlpKcHBlQldGWVU2TkxHMGQwdUhqWDg4?oc=5"
     }
    ]
   }
@@ -2824,26 +2766,11 @@
     "reportedAt": 1797591835000,
     "assumeSaudi": false,
     "firstSeen": 1797592237052
-   },
-   {
-    "id": "725ffd869f10",
-    "feed": "AP",
-    "cat": "wire",
-    "official": false,
-    "lang": "en",
-    "outlet": "AP",
-    "title": "Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTEJUbFBvQVdab2wwdmJhVnNMQVA2bzNHSnN5SUptbTNOX1lrNGdnMFFNVGNlQVNtejc3THBGLUlKUXQtRERCUUdYSmdiVjN5YkFXaHczTWpySkpleEh6LURCVEdPc1QtYmV1TEZZQmJfa0xsWlJsdHgyVmY2QlpKcHBlQldGWVU2TkxHMGQwdUhqWDg4?oc=5",
-    "reportedAt": 1797588720000,
-    "assumeSaudi": false,
-    "firstSeen": 1797589235380
    }
   ],
   "summaries": {
    "9f5682e40fa8": "후티는 사우디 리야드와 지잔의 정유시설·발전소를 공격했다고 주장했어요.",
    "1d654ae5818c": "사우디 외교장관과 독일 외교장관이 베를린에서 회담했어요. 독일은 후티 공격에 맞서는 사우디와의 연대를 확인했어요.",
-   "725ffd869f10": "해상 감시기관은 사우디 연계 유조선이 지부티 앞바다에서 화재가 난 채 떠 있다고 전했어요.",
    "9bdae6059fa5": "독일과 사우디 등 8개국이 호르무즈 해협 상선 공격을 중단하라고 촉구했어요.",
    "88f0d4c89b9a": "예멘 후티가 금요일 사우디 자잔 지역의 전력 배전소를 공격했다고 예멘 합법정부 지원 연합군이 밝혔어요. 이틀 전 같은 지역 발전 시설이 공격된 뒤 두 번째 공격이라고 전했어요.",
    "21f960c42c7c": "후티가 사우디 전역의 에너지 시설을 표적으로 삼았다고 밝혔어요.",
@@ -2904,7 +2831,6 @@
    "3a090fd28241": "중동 공격과 유조선 피격 증가로 공급 차질 우려가 커지면서 유가가 올랐어요. 보도에 따르면 브렌트유 선물은 배럴당 90.53달러였어요."
   },
   "titlesKo": {
-   "725ffd869f10": "사우디와 연계된 유조선, 지부티 앞바다서 여전히 떠 있지만 화재…해상 감시기관 밝혀",
    "1d654ae5818c": "독일, 후티 공격에 맞서는 사우디아라비아와 전적인 연대 표명",
    "21f960c42c7c": "예멘 후티 반군, 사우디아라비아 전역의 에너지 시설 겨냥했다고 밝혀",
    "88f0d4c89b9a": "후티, 사우디아라비아 자잔 지역의 두 번째 전력 시설 공격",
@@ -3247,12 +3173,6 @@
    {
     "articleIds": [
      "1d654ae5818c"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "725ffd869f10"
     ],
     "fromRule": true
    },
