@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-22T00:30:40.687Z",
-  "lastAttemptAt": "2026-12-22T00:30:40.687Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-22T00:40:54.075Z",
+  "lastAttemptAt": "2026-12-22T00:40:54.075Z",
   "aiSummary": true,
   "summaryAt": "2026-12-21T22:50:34.282Z",
   "aiError": null,
@@ -16,32 +16,33 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 13
+    "count": 12
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 90
+    "count": 93
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 12
+    "count": 11
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 17
+    "count": 17,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 121
+    "count": 118
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 42
+    "count": 43
    },
    {
     "name": "Asharq Al-Awsat",
@@ -51,58 +52,63 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 42
+    "count": 31,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 84
+    "count": 78,
+    "note": "일부 주소 실패: HTTP 429"
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-12-16",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "7d92663e84e6",
+   "articleIds": [
+    "896ab17c3944"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "미국, 사우디에 탄도미사일 경보·위성통신 시스템 판매 가능성 승인",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-22T00:40:54.075Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
+     "titleKo": "미국, 사우디에 탄도미사일 경보·위성통신 시스템 판매 가능성 승인",
+     "summary": "",
+     "reportedAt": "2026-12-22T00:31:23.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5"
+    }
+   ]
+  },
   {
    "id": "a19c2e23b343",
    "articleIds": [
@@ -1411,6 +1417,24 @@
  ],
  "timeline": [
   {
+   "id": "896ab17c3944",
+   "outlet": "Reuters",
+   "official": false,
+   "claim": false,
+   "type": "missile",
+   "sev": "high",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "미국, 사우디에 탄도미사일 경보·위성통신 시스템 판매 가능성 승인",
+   "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
+   "summary": "",
+   "reportedAt": "2026-12-22T00:31:23.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5"
+  },
+  {
    "id": "a6aa4aa48093",
    "outlet": "SPA (사우디 국영통신)",
    "official": true,
@@ -1971,6 +1995,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "896ab17c3944",
+    "feed": "Reuters",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "Reuters",
+    "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5",
+    "reportedAt": 1797899483000,
+    "assumeSaudi": false,
+    "firstSeen": 1797900054075
+   },
    {
     "id": "5c2997b31be3",
     "feed": "Arab News",
@@ -3025,7 +3063,8 @@
    "a6113e8ffe2d": "연합군: 방공망, 사우디아라비아 동부를 향해 발사된 테러리스트 후티 민병대의 탄도미사일 요격·파괴",
    "1ca1555c0fa8": "제다 드론 공격 관련 신변 안전에 유의",
    "a6aa4aa48093": "연합군: 방공망, 후티 민병대가 리야드 지역을 향해 발사한 무인기 2대 요격·파괴",
-   "5c2997b31be3": "연합군, 타이즈에서 후티 반군 공격…사우디아라비아 겨냥 미사일·드론 격추"
+   "5c2997b31be3": "연합군, 타이즈에서 후티 반군 공격…사우디아라비아 겨냥 미사일·드론 격추",
+   "896ab17c3944": "미국, 사우디에 탄도미사일 경보·위성통신 시스템 판매 가능성 승인"
   },
   "aiClusters": [
    {
@@ -3360,6 +3399,12 @@
    {
     "articleIds": [
      "5c2997b31be3"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "896ab17c3944"
     ],
     "fromRule": true
    }
