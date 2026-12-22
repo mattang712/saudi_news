@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-22T20:50:51.906Z",
-  "lastAttemptAt": "2026-12-22T20:50:51.906Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-22T21:00:47.571Z",
+  "lastAttemptAt": "2026-12-22T21:00:47.571Z",
   "aiSummary": true,
   "summaryAt": "2026-12-22T19:00:50.588Z",
   "aiError": null,
@@ -15,39 +15,33 @@
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 20
    },
    {
     "name": "Reuters",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 82
    },
    {
     "name": "AP",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 16
    },
    {
     "name": "AFP",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 50,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 117
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 32,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 45
    },
    {
     "name": "Asharq Al-Awsat",
@@ -57,29 +51,56 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 25,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 61
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 1
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 88
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
   {
@@ -284,38 +305,6 @@
      "reportedAt": "2026-12-22T15:32:19.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1zdzVhNHc3czJyMzRBVnBYME1iaDJHeEsydUdmTlNueXRUZlY0MkVqbnV3OTVXQldJNVZxbDdxRFJQdzJybTk0OUtB?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "5dc83bae6f50",
-   "articleIds": [
-    "aaac35370ed2"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "예멘군, 후티 표적 작전 1,061회 수행했다고 군 대변인이 발표",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-22T15:30:41.931Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Yemeni forces carry out over 1,000 operations against Houthi targets, says military spokesperson",
-     "titleKo": "예멘군, 후티 목표물 상대로 1,000회 넘는 작전 수행…군 대변인 밝혀",
-     "summary": "예멘군 대변인은 최근 몇 시간 동안 후티 표적 작전 1,061회를 수행했다고 밝혔어요.",
-     "reportedAt": "2026-12-22T15:20:39.000Z",
-     "dateOnly": false,
-     "url": "https://www.arabnews.com/middle-east/yemeni-forces-carry-out-over-1000-operations-against-houthi-targets-says-military-spokesperson-3017413"
     }
    ]
   },
@@ -2311,20 +2300,6 @@
     "firstSeen": 1797893434282
    },
    {
-    "id": "aaac35370ed2",
-    "feed": "Arab News",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Arab News",
-    "title": "Yemeni forces carry out over 1,000 operations against Houthi targets, says military spokesperson",
-    "snippet": "RIYADH: Yemeni armed forces have carried out 1,061 operations against Houthi targets in the past few hours, military spokesperson Col. Majed Al-Nuzaily announced on Tuesday. The operations included 96 airstrikes, 908 artillery strikes, 33 drone strikes, and 24 rocket-launcher attacks, resulting in the neutralization of 473 Houthi militia commanders and fighters. Al-Nuzaily said that 89 pieces of c",
-    "url": "https://www.arabnews.com/middle-east/yemeni-forces-carry-out-over-1000-operations-against-houthi-targets-says-military-spokesperson-3017413",
-    "reportedAt": 1797952839000,
-    "assumeSaudi": false,
-    "firstSeen": 1797953441931
-   },
-   {
     "id": "9f02333cc895",
     "feed": "Al Jazeera",
     "cat": "local",
@@ -3362,7 +3337,6 @@
    "8c23bf7b55f3": "사우디가 쿠웨이트에 대한 이란의 공격을 규탄했다는 제목이에요. 요약에는 미사일과 무인기를 이용한 공격이 언급돼 있어요.",
    "371d452888ec": "사우디 주도 연합군이 후티에 맞선 타이즈 공세를 지원하기 위해 표적 공습을 했다는 보도예요.",
    "ba108101a0a1": "사나에서 공격으로 17명이 숨졌고, 후티와 사우디 지원 예멘 정부가 서로 책임을 돌렸어요.",
-   "aaac35370ed2": "예멘군 대변인은 최근 몇 시간 동안 후티 표적 작전 1,061회를 수행했다고 밝혔어요.",
    "ae43ae3b245f": "사나에서 사우디 공습으로 추정되는 공격이 발생해 주거 건물이 파손됐다는 보도예요."
   },
   "titlesKo": {
@@ -3408,7 +3382,6 @@
    "873e1ca8d9f9": "사우디아라비아, 쿠웨이트에 대한 이란의 반복 공격 강력 규탄",
    "0fb810fd20de": "사우디아라비아, 쿠웨이트에 대한 이란의 거듭된 공격 규탄",
    "9f02333cc895": "미국, 사우디아라비아에 120억 달러 규모 탄도미사일 경보 시스템 판매 승인",
-   "aaac35370ed2": "예멘군, 후티 목표물 상대로 1,000회 넘는 작전 수행…군 대변인 밝혀",
    "ba108101a0a1": "사나 공격으로 17명 사망…후티와 사우디 지원 예멘 정부, 서로 책임 공방",
    "ae43ae3b245f": "사나에서 사우디 공습으로 알려진 공격에 주거용 건물 피해",
    "371d452888ec": "사우디 주도 연합군, 후티 반군 겨냥한 타이즈 공세 지원 위해 표적 공습"
@@ -3519,19 +3492,6 @@
      "ae43ae3b245f"
     ],
     "titleKo": "사나에서 공격으로 17명 사망…후티와 사우디 지원 정부가 책임 공방",
-    "type": "security",
-    "regions": [],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "aaac35370ed2"
-    ],
-    "titleKo": "예멘군, 후티 표적 작전 1,061회 수행했다고 군 대변인이 발표",
     "type": "security",
     "regions": [],
     "regionInferred": false,
