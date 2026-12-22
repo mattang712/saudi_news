@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-22T00:00:50.561Z",
-  "lastAttemptAt": "2026-12-22T00:00:50.561Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-22T00:10:48.012Z",
+  "lastAttemptAt": "2026-12-22T00:10:48.012Z",
   "aiSummary": true,
   "summaryAt": "2026-12-21T22:50:34.282Z",
   "aiError": null,
@@ -21,12 +21,12 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 89
+    "count": 88
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 14
+    "count": 12
    },
    {
     "name": "AFP",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 116
+    "count": 119
    },
    {
     "name": "Saudi Gazette",
@@ -51,58 +51,61 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 42
+    "count": 43
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 85
+    "count": 82
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "사우디 서부, 서남부 지역 공항 이용 주의사항",
-    "date": "2026-12-16",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "a19c2e23b343",
+   "articleIds": [
+    "5c2997b31be3"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "연합군, 타이즈에서 후티 반군 공격…사우디아라비아 겨냥 미사일·드론 격추",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-22T00:10:48.012Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Coalition hits Houthis in Taiz, knocks down missile, drones targeting Saudi Arabia",
+     "titleKo": "연합군, 타이즈에서 후티 반군 공격…사우디아라비아 겨냥 미사일·드론 격추",
+     "summary": "",
+     "reportedAt": "2026-12-22T00:08:40.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/middle-east/coalition-hits-houthis-in-taiz-knocks-down-missile-drones-targeting-saudi-arabia-3017349"
+    }
+   ]
+  },
   {
    "id": "b532859f8ff0",
    "articleIds": [
@@ -1940,6 +1943,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "5c2997b31be3",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Coalition hits Houthis in Taiz, knocks down missile, drones targeting Saudi Arabia",
+    "snippet": "RIYADH: The Coalition to Restore Legitimacy in Yemen said its forces struck gatherings of Houthi militia fighters as the alliance stopped a missile and drones targeting Saudi Arabia early Tuesday. Maj. Gen. Turki Al-Maliki, the coalition’s spokesperson, said the alliance hit Houthi supply sites in addition to striking the Iran-backed groups fighters. Al-Maliki shared on social media a nearly four ",
+    "url": "https://www.arabnews.com/middle-east/coalition-hits-houthis-in-taiz-knocks-down-missile-drones-targeting-saudi-arabia-3017349",
+    "reportedAt": 1797898120000,
+    "assumeSaudi": false,
+    "firstSeen": 1797898248012
+   },
+   {
     "id": "a6aa4aa48093",
     "feed": "SPA (사우디 국영통신)",
     "cat": "local",
@@ -2978,7 +2995,8 @@
    "eb1449eb3208": "요르단, 사우디아라비아에 대한 테러 후티 민병대의 계속되는 공격 규탄",
    "a6113e8ffe2d": "연합군: 방공망, 사우디아라비아 동부를 향해 발사된 테러리스트 후티 민병대의 탄도미사일 요격·파괴",
    "1ca1555c0fa8": "제다 드론 공격 관련 신변 안전에 유의",
-   "a6aa4aa48093": "연합군: 방공망, 후티 민병대가 리야드 지역을 향해 발사한 무인기 2대 요격·파괴"
+   "a6aa4aa48093": "연합군: 방공망, 후티 민병대가 리야드 지역을 향해 발사한 무인기 2대 요격·파괴",
+   "5c2997b31be3": "연합군, 타이즈에서 후티 반군 공격…사우디아라비아 겨냥 미사일·드론 격추"
   },
   "aiClusters": [
    {
@@ -3307,6 +3325,12 @@
    {
     "articleIds": [
      "a6aa4aa48093"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "5c2997b31be3"
     ],
     "fromRule": true
    }
