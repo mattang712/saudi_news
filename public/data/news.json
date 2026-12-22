@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-22T16:50:33.307Z",
-  "lastAttemptAt": "2026-12-22T16:50:33.307Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-22T17:01:07.825Z",
+  "lastAttemptAt": "2026-12-22T17:01:07.825Z",
   "aiSummary": true,
   "summaryAt": "2026-12-22T15:20:37.346Z",
   "aiError": null,
@@ -16,17 +16,19 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 15
+    "count": 17
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 113
+    "count": 69,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 17
+    "count": 11,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
@@ -36,7 +38,8 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 106
+    "count": 107,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
@@ -51,56 +54,29 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 48
+    "count": 48,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": true,
-    "count": 91
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 429"
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -129,7 +105,7 @@
      "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
      "titleKo": "사나 공격으로 17명 사망…후티와 사우디 지원 예멘 정부, 서로 책임 공방",
      "summary": "",
-     "reportedAt": "2026-12-22T15:22:32.000Z",
+     "reportedAt": "2026-12-22T16:14:54.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt?oc=5"
     }
@@ -595,38 +571,6 @@
      "reportedAt": "2026-12-22T08:10:32.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNU84akVoM1V0NVJTa29Vc0lqYk5MUV9YMUs2X2F0dDhnbU81aHhockZWZ25UWjAtR1VOTy11bUd6RERDczJkLU9jYU1xaVJkLWltSll0aDd6TnJZNWdHcjlJUU5XcHM2RUJiQUhwdjBJVUZqTFlwcklycFE1RzFEUVJ4T1JzbXBPTXpIZXZIZ3hxRlZkWS1uNF9tSjh1Rnh2YV9BZ0wxaW8yUlhhX3dpWDRWTk1JM2lfVTJ3S1h5aDRZZ2xRRVVfTXAzbXA?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "7b271ac8fc20",
-   "articleIds": [
-    "7c6e430fba29"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "중동 공급 증가가 해운 위험 상쇄하며 유가 소폭 하락",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-22T07:50:43.322Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Oil prices inch down as rising supply in Middle East offsets shipping risks",
-     "titleKo": "중동 공급 증가가 해운 위험 상쇄하며 유가 소폭 하락",
-     "summary": "중동의 공급 증가와 해운 위험을 시장이 저울질하면서 국제유가가 소폭 하락했어요.",
-     "reportedAt": "2026-12-22T07:42:22.000Z",
-     "dateOnly": false,
-     "url": "https://www.arabnews.com/energy/oil-prices-inch-down-as-rising-supply-in-middle-east-offsets-shipping-risks-3017366"
     }
    ]
   },
@@ -1831,7 +1775,7 @@
    "titleKo": "사나 공격으로 17명 사망…후티와 사우디 지원 예멘 정부, 서로 책임 공방",
    "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
    "summary": "",
-   "reportedAt": "2026-12-22T15:22:32.000Z",
+   "reportedAt": "2026-12-22T16:14:54.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt?oc=5"
   },
@@ -2478,7 +2422,7 @@
     "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
     "snippet": "",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt?oc=5",
-    "reportedAt": 1797952952000,
+    "reportedAt": 1797956094000,
     "assumeSaudi": false,
     "firstSeen": 1797953441931
    },
@@ -2677,20 +2621,6 @@
     "reportedAt": 1797927032000,
     "assumeSaudi": false,
     "firstSeen": 1797927631089
-   },
-   {
-    "id": "7c6e430fba29",
-    "feed": "Arab News",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Arab News",
-    "title": "Oil prices inch down as rising supply in Middle East offsets shipping risks",
-    "snippet": "BENGALURU: Oil prices inched down on Tuesday as markets weighed the impact of a surge in Saudi crude exports, which hit their highest since February, against persistent ship attacks in the Strait of Hormuz which could dent supply again. Brent crude futures fell 12 cents, or 0.1 percent, to $90.49 a barrel by 07:44 a.m. Saudi time, while US West Texas Intermediate crude futures slipped 16 cents, or",
-    "url": "https://www.arabnews.com/energy/oil-prices-inch-down-as-rising-supply-in-middle-east-offsets-shipping-risks-3017366",
-    "reportedAt": 1797925342000,
-    "assumeSaudi": false,
-    "firstSeen": 1797925843322
    },
    {
     "id": "03cbbd382c06",
@@ -3674,7 +3604,6 @@
    "9c6f39fb851f": "사우디 주도 연합군이 후티 목표물을 공습했다는 보도와 함께, 유엔은 타이즈의 기근 위험을 경고했어요.",
    "ae331910eb29": "미 국무부가 사우디에 대한 120억 달러 규모의 방위·위성 기술 판매 가능성을 승인했어요. 패키지에는 탄도미사일 경보 위성과 지원 서비스가 포함돼요.",
    "e6ca69f7c2a1": "해상 위험과 사우디·후티 분쟁에 대한 우려 속에 걸프 증시 대부분이 하락했어요.",
-   "7c6e430fba29": "중동의 공급 증가와 해운 위험을 시장이 저울질하면서 국제유가가 소폭 하락했어요.",
    "549fdcbc2a95": "사우디 프로리그에서 뛰는 잉글랜드 공격수 올리 왓킨스가 프리미어리그 복귀 가능성을 일축했어요.",
    "73a8b337f533": "사우디 연합군 대변인은 동부주를 향해 발사된 탄도미사일을 방공망이 요격했다고 밝혔어요. 기사 제목은 리야드와 동부·서부 지역을 향한 무인기 발사도 전하고 있어요.",
    "9f02333cc895": "미국이 사우디에 120억 달러 규모의 탄도미사일 경보 체계 판매를 승인했어요.",
@@ -3722,7 +3651,6 @@
    "5c2997b31be3": "연합군, 타이즈 후티 집결지 타격…사우디 겨냥 미사일·드론 요격",
    "896ab17c3944": "미국, 사우디에 탄도미사일 경보·위성통신 시스템 판매 가능성 승인",
    "03cbbd382c06": "파키스탄·UAE, 사우디아라비아 자잔항에 대한 후티 공격 규탄",
-   "7c6e430fba29": "중동 공급 증가가 해운 위험 상쇄하며 유가 소폭 하락",
    "ae331910eb29": "미국, ‘주요 비나토 동맹국’ 사우디아라비아에 방위 패키지 판매 가능성 승인",
    "e6ca69f7c2a1": "해상 위험과 사우디-후티 분쟁 우려에 걸프 증시 대부분 하락",
    "83823715ceb9": "연합군: 방공망, 사우디아라비아 서부를 향해 테러리스트 후티 민병대가 발사한 무인기 요격·격추",
@@ -4079,12 +4007,6 @@
    {
     "articleIds": [
      "e6ca69f7c2a1"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "7c6e430fba29"
     ],
     "fromRule": true
    },
