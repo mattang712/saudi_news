@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-22T19:40:35.321Z",
-  "lastAttemptAt": "2026-12-22T19:40:35.321Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-22T19:50:50.882Z",
+  "lastAttemptAt": "2026-12-22T19:50:50.882Z",
   "aiSummary": true,
   "summaryAt": "2026-12-22T19:00:50.588Z",
   "aiError": null,
@@ -16,27 +16,28 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 21
+    "count": 20
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 98
+    "count": 100
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 15
+    "count": 14
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 0
+    "count": 0,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 118
+    "count": 114
    },
    {
     "name": "Saudi Gazette",
@@ -55,52 +56,23 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 84
+    "count": 87
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -1656,16 +1628,15 @@
    ]
   },
   {
-   "id": "f69a02b36c4b",
+   "id": "6d8484fb58f8",
    "articleIds": [
-    "2b87cb36d500",
     "daa83451ef43"
    ],
    "type": "security",
    "sev": "mid",
-   "status": "multi",
+   "status": "single",
    "directive": null,
-   "title": "사우디 연합군, 후티 물자 타격…후티 '홍해 항구 반격' 경고",
+   "title": "사우디 연합군, 후티 물자 타격‥후티 '홍해 항구 반격' 경고",
    "titleAuto": false,
    "regions": [
     "all"
@@ -1673,19 +1644,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-19T20:00:43.907Z",
+   "collectedAt": "2026-12-19T20:40:33.078Z",
    "aiNote": null,
    "sources": [
-    {
-     "outlet": "연합뉴스",
-     "cat": "kr",
-     "title": "사우디 연합군, 후티 물자 타격…후티 '홍해 항구 반격' 경고",
-     "titleKo": null,
-     "summary": "사우디 연합군이 후티 물자를 타격했고, 후티는 홍해 항구에 대한 반격을 경고했어요.",
-     "reportedAt": "2026-12-19T19:44:37.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IM1hmVGcxZzYxYlM5ZVNXWUh3OHdEdU9fTUs2amg1d0h6S1llU19Ec01MTDNEVFI1Q0d0TFY3Y0xrX0U4Q3FQc0tYOEY4c2FUaEp2MmdiM3VnblnSAWBBVV95cUxPU3NXSjNqcUlheXFtVWRvRXhLemVmaGRvY0I5djBJZXUxM3RfZWdWNklFVHctakVGS1ZlQm9qbzhQZzFnWExYQmM3b2pNN1VwS2l2Rnh2cndHb1hteVdHcnM?oc=5"
-    },
     {
      "outlet": "MBC",
      "cat": "kr",
@@ -3412,20 +3373,6 @@
     "reportedAt": 1797710594000,
     "assumeSaudi": false,
     "firstSeen": 1797712833078
-   },
-   {
-    "id": "2b87cb36d500",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "연합뉴스",
-    "title": "사우디 연합군, 후티 물자 타격…후티 '홍해 항구 반격' 경고",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IM1hmVGcxZzYxYlM5ZVNXWUh3OHdEdU9fTUs2amg1d0h6S1llU19Ec01MTDNEVFI1Q0d0TFY3Y0xrX0U4Q3FQc0tYOEY4c2FUaEp2MmdiM3VnblnSAWBBVV95cUxPU3NXSjNqcUlheXFtVWRvRXhLemVmaGRvY0I5djBJZXUxM3RfZWdWNklFVHctakVGS1ZlQm9qbzhQZzFnWExYQmM3b2pNN1VwS2l2Rnh2cndHb1hteVdHcnM?oc=5",
-    "reportedAt": 1797709477000,
-    "assumeSaudi": false,
-    "firstSeen": 1797710443907
    }
   ],
   "summaries": {
@@ -3436,7 +3383,6 @@
    "daa83451ef43": "사우디 연합군이 후티 물자를 타격했고, 후티는 홍해 항구에 대한 반격을 경고했어요.",
    "6760b4a9bc1f": "후티 측 매체는 사나에서 사우디의 공격으로 사망자가 발생했다고 비난했어요.",
    "07cb4567ef11": "예멘 후티가 라스이사 작전 뒤 사우디 항구들을 위협했어요.",
-   "2b87cb36d500": "사우디 연합군이 후티 물자를 타격했고, 후티는 홍해 항구에 대한 반격을 경고했어요.",
    "d52b6b8b0533": "후티군은 예멘 항구 피격에 대한 보복으로 홍해의 모든 사우디 항구를 공격하겠다고 경고했어요.",
    "3dc17e85508e": "후티군은 예멘 항구 피격에 대한 보복으로 홍해의 모든 사우디 항구를 공격하겠다고 경고했어요.",
    "ab401aa5f60c": "후티군은 예멘 항구 피격에 대한 보복으로 홍해의 모든 사우디 항구를 공격하겠다고 위협했어요.",
@@ -3910,8 +3856,7 @@
    },
    {
     "articleIds": [
-     "daa83451ef43",
-     "2b87cb36d500"
+     "daa83451ef43"
     ],
     "fromRule": true
    },
