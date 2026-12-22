@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-22T06:40:35.752Z",
-  "lastAttemptAt": "2026-12-22T06:40:35.752Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-22T06:50:33.402Z",
+  "lastAttemptAt": "2026-12-22T06:50:33.402Z",
   "aiSummary": true,
   "summaryAt": "2026-12-22T06:30:41.404Z",
   "aiError": null,
@@ -21,7 +21,7 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 127
+    "count": 126
    },
    {
     "name": "AP",
@@ -46,7 +46,7 @@
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 165
+    "count": 164
    },
    {
     "name": "Al Jazeera",
@@ -55,23 +55,52 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 2
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 79
+    "count": 81
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
   {
@@ -1485,38 +1514,6 @@
      "reportedAt": "2026-12-19T07:47:07.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ0puUmRGX0VnNWpGVFpWeTJjeE9IbnFFTEQ1V0dFQjN6S3FFRFZVbHplc0twRnl2MXo3dGdzSDJHcWlmY3RJUU16Zld5TGJxVVlkNVZsT20zNjJ1a0pzZjI3aWQ1dl95dUI2cktUQjQ3cEU5dkdrY2lWdXFzaHdLZGp2c1lUNkk5QVpYQjlYemVZdF9NMnFMNkh4YV9md2VYVHRmYkpYVE82WllTYndadlEwMEREOGc4d3c?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "2cc05da0a00f",
-   "articleIds": [
-    "ec28541a0f22"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "후티, 사우디아라비아 자잔 지역 발전 시설 사흘 사이 두 번째 공격",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-18T20:40:36.713Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Houthis attack second power facility in space of 3 days in Saudi Arabia’s Jazan region",
-     "titleKo": "후티, 사우디아라비아 자잔 지역 발전 시설 사흘 사이 두 번째 공격",
-     "summary": "후티가 금요일 사우디 남부 자잔의 전력 배전소를 공격했어요. 이 지역 발전 시설이 공격받은 지 이틀 만이라고 보도했어요.",
-     "reportedAt": "2026-12-19T06:45:51.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObXZ6UTQyN2lDakFILTFwdk1mcV9aY196VzEzYkFNX2xpTF9HMXFQMVJfZ3VOdHJEZ2ZBaC04cWgwazhFWldBUGRuWWtpQnI3WlZQdnU2b3N0eGV5WGpWNkphLXNtdnJGTHZKV3BIZko2MmtpSXRxc2YtamlMQmkwdGxzTkJBcWhxaG0yLVo5cU1iaVRBRVlHTFp2VU84ZjFjNHVHR3ItZDBVNEpLdW1fRU1paVFMWVRNdXAyZFFpZEx2emI5TlZOQklFOA?oc=5"
     }
    ]
   }
@@ -3162,24 +3159,9 @@
     "reportedAt": 1797666427000,
     "assumeSaudi": false,
     "firstSeen": 1797666634820
-   },
-   {
-    "id": "ec28541a0f22",
-    "feed": "Arab News",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Arab News",
-    "title": "Houthis attack second power facility in space of 3 days in Saudi Arabia’s Jazan region",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObXZ6UTQyN2lDakFILTFwdk1mcV9aY196VzEzYkFNX2xpTF9HMXFQMVJfZ3VOdHJEZ2ZBaC04cWgwazhFWldBUGRuWWtpQnI3WlZQdnU2b3N0eGV5WGpWNkphLXNtdnJGTHZKV3BIZko2MmtpSXRxc2YtamlMQmkwdGxzTkJBcWhxaG0yLVo5cU1iaVRBRVlHTFp2VU84ZjFjNHVHR3ItZDBVNEpLdW1fRU1paVFMWVRNdXAyZFFpZEx2emI5TlZOQklFOA?oc=5",
-    "reportedAt": 1797662751000,
-    "assumeSaudi": false,
-    "firstSeen": 1797626436713
    }
   ],
   "summaries": {
-   "ec28541a0f22": "후티가 금요일 사우디 남부 자잔의 전력 배전소를 공격했어요. 이 지역 발전 시설이 공격받은 지 이틀 만이라고 보도했어요.",
    "b0bb2475e774": "바레인과 무슬림세계연맹은 사우디 남서부 자잔의 알마다야 전력 배전소를 겨냥한 후티 공격을 규탄했어요. 바레인 외교부는 이를 사우디 주권과 국제법 위반이라고 밝혔어요.",
    "bfe4cfdca373": "사우디 에너지부는 자잔 발전소 공격으로 일부 가입자의 전력 공급이 잠시 끊겼다고 밝혔어요.",
    "798ee1711ddb": "후티는 사우디 자잔 지역의 발전소 3곳을 공격했다고 밝혔어요. 사우디 측 확인은 없다고 로이터가 전했어요.",
@@ -3255,7 +3237,6 @@
    "a6d2032aa0ac": "외교부는 자잔항 부두 피격과 후티의 보복 공격 위협을 언급하며 사우디 체류 국민에게 긴요한 용무가 아니면 출국하라고 권고했어요. 여행 예정자에게는 여행을 취소하거나 연기하라고 안내했어요."
   },
   "titlesKo": {
-   "ec28541a0f22": "후티, 사우디아라비아 자잔 지역 발전 시설 사흘 사이 두 번째 공격",
    "b0bb2475e774": "바레인과 무슬림세계연맹, 사우디 발전소 겨냥한 후티 공격 규탄",
    "bfe4cfdca373": "사우디 에너지부: 자잔 발전소 공격으로 일부 고객 전력 공급 일시 중단",
    "b1299cf59505": "걸프·아랍 국가들과 단체들, 사우디 발전소에 대한 후티 공격 규탄",
@@ -3633,12 +3614,6 @@
    {
     "articleIds": [
      "b0bb2475e774"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "ec28541a0f22"
     ],
     "fromRule": true
    },
