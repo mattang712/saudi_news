@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-23T02:10:37.092Z",
-  "lastAttemptAt": "2026-12-23T02:10:37.092Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-23T02:20:45.239Z",
+  "lastAttemptAt": "2026-12-23T02:20:45.239Z",
   "aiSummary": true,
   "summaryAt": "2026-12-23T01:40:40.765Z",
   "aiError": null,
@@ -16,12 +16,13 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 13
+    "count": 15
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 81
+    "count": 82,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
@@ -31,7 +32,8 @@
    {
     "name": "AFP",
     "ok": true,
-    "count": 1
+    "count": 0,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Arab News",
@@ -51,27 +53,56 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 57
+    "count": 56
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 1
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 89
+    "count": 88
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
   {
@@ -103,6 +134,38 @@
      "reportedAt": "2026-12-23T01:10:00.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wWno3djhhanVoMmVEOS1pd3hOWkEzTVV6WEF1WklSTzdRS1JIdGFVMy1laDdEUTQ5WTl0NEtidnFEZHBPOW4xOWtyQm10VklHMmRoSGdrWWtGYk5ERk94cGtWXy1QZ0h2OFHSAW9BVV95cUxQTWRBUU4wQktkVURkT1FyMGtlazVIMVNFZXUyTm5qTzFOdUloMGl5Y2lGQzJyR3V2ZkJvbWl4M0Zfb2szalU1QkRCd2VfRUE5MDI3TDVBSkpwY2ZrU3BNYW9RRXJQZEJHbklRRE9PczA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "32414fff8a93",
+   "articleIds": [
+    "2243e89479cf"
+   ],
+   "type": "fire",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "'강등 공포에 사우디까지 뒤진다' 꼴찌 맨유, 왓킨스는 \"관심 없다\" 선 긋자 이번엔 '20골 폭발' 토니 영입 검토",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-23T02:20:45.239Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "cat": "kr",
+     "title": "'강등 공포에 사우디까지 뒤진다' 꼴찌 맨유, 왓킨스는 \"관심 없다\" 선 긋자 이번엔 '20골 폭발' 토니 영입 검토",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-23T01:10:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNXF5M1Q1REhGTnhHV3Mta1FKVDdpOEVwaEV2aURqOXFQTU5BZERYQk5EdE5PV1VlaFNHQ3hJYU5XZmJpMWRNV2NKYnZVd2xIbkF5dFl1ZFpNM0V3aUlGODg3RUgwOEpCeFcyVWNOMmFlWFdpbjBOV0pINlVKNmh6WFZFckdmc2xhcTZj?oc=5"
     }
    ]
   },
@@ -2270,6 +2333,20 @@
     "firstSeen": 1797990040765
    },
    {
+    "id": "2243e89479cf",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "조선일보",
+    "title": "'강등 공포에 사우디까지 뒤진다' 꼴찌 맨유, 왓킨스는 \"관심 없다\" 선 긋자 이번엔 '20골 폭발' 토니 영입 검토",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNXF5M1Q1REhGTnhHV3Mta1FKVDdpOEVwaEV2aURqOXFQTU5BZERYQk5EdE5PV1VlaFNHQ3hJYU5XZmJpMWRNV2NKYnZVd2xIbkF5dFl1ZFpNM0V3aUlGODg3RUgwOEpCeFcyVWNOMmFlWFdpbjBOV0pINlVKNmh6WFZFckdmc2xhcTZj?oc=5",
+    "reportedAt": 1797988200000,
+    "assumeSaudi": false,
+    "firstSeen": 1797992445239
+   },
+   {
     "id": "80f2b5d0033b",
     "feed": "한국 주요 언론",
     "cat": "kr",
@@ -3795,6 +3872,12 @@
    {
     "articleIds": [
      "23cd5de24453"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "2243e89479cf"
     ],
     "fromRule": true
    }
