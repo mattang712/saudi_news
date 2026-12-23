@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-23T14:50:55.121Z",
-  "lastAttemptAt": "2026-12-23T14:50:55.121Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-23T15:00:53.582Z",
+  "lastAttemptAt": "2026-12-23T15:00:53.582Z",
   "aiSummary": true,
   "summaryAt": "2026-12-23T11:40:33.704Z",
   "aiError": null,
@@ -16,17 +16,18 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 15
+    "count": 16
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 28
+    "count": 28,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 17
+    "count": 16
    },
    {
     "name": "AFP",
@@ -36,12 +37,13 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 125
+    "count": 124
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 47
+    "count": 47,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Asharq Al-Awsat",
@@ -51,28 +53,57 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 38
+    "count": 32,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 10,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 89
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
   {
@@ -1515,38 +1546,6 @@
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzQVZhcEoyZTJ5ZF9CUXdmNjNqR0hpUlZHVFNrRXN2U1hET3U4MXBkMXdwalY4WGRwWUlTWnpyS0R0cWtmT09wZkswakNZN05id09WenBxTFo?oc=5"
     }
    ]
-  },
-  {
-   "id": "ec2eb14cc96a",
-   "articleIds": [
-    "a6d2032aa0ac"
-   ],
-   "type": "korean",
-   "sev": "mid",
-   "status": "official",
-   "directive": "advice",
-   "title": "자잔 항구 부두 피격 관련 신변 유의",
-   "titleAuto": false,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-22T02:00:48.004Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "외교부 안전공지",
-     "cat": "official",
-     "title": "자잔 항구 부두 피격 관련 신변 유의",
-     "titleKo": null,
-     "summary": "외교부는 자잔항 부두 피격과 후티의 보복 공격 위협을 언급하며 사우디 체류 국민에게 긴요한 용무가 아니면 출국하라고 권고했어요. 여행 예정자에게는 여행을 취소하거나 연기하라고 안내했어요.",
-     "reportedAt": "2026-12-20T15:00:00.000Z",
-     "dateOnly": true,
-     "url": "https://www.0404.go.kr"
-    }
-   ]
   }
  ],
  "timeline": [
@@ -2089,24 +2088,6 @@
    "reportedAt": "2026-12-20T16:31:11.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vTG12RWhDWk9BMnBVZjU2QUlWdjJYbHpwaFBXbTVBMlYxc3NKOGk5ZXhPaWdIa0tlS0tLSmJjVTRfMGVkVUtjZVNB?oc=5"
-  },
-  {
-   "id": "a6d2032aa0ac",
-   "outlet": "외교부 안전공지",
-   "official": true,
-   "claim": false,
-   "type": "korean",
-   "sev": "mid",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": null,
-   "title": "자잔 항구 부두 피격 관련 신변 유의",
-   "summary": "외교부는 자잔항 부두 피격과 후티의 보복 공격 위협을 언급하며 사우디 체류 국민에게 긴요한 용무가 아니면 출국하라고 권고했어요. 여행 예정자에게는 여행을 취소하거나 연기하라고 안내했어요.",
-   "reportedAt": "2026-12-20T15:00:00.000Z",
-   "dateOnly": true,
-   "url": "https://www.0404.go.kr"
   }
  ],
  "_cache": {
@@ -3034,22 +3015,6 @@
     "reportedAt": 1797782503000,
     "assumeSaudi": false,
     "firstSeen": 1797796249263
-   },
-   {
-    "id": "a6d2032aa0ac",
-    "feed": "외교부 안전공지",
-    "cat": "official",
-    "official": true,
-    "lang": "ko",
-    "outlet": "외교부 안전공지",
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "snippet": "ㅇ 최근 홍해 항만에 대한 후티 반군의 보복 공격 위협이 이어지고 있는 가운데, 사우디 주도 아랍연합군은 자잔 산업도시(JCPDI) 부두 항만이 후티 반군의 공격을 받았다고 12.21(월) 발표했습니다. ㅇ 현재 사우디 전역에 여행경보 3단계(출국권고)가 발령 중입니다. 사우디아라비아에 체류 중인 우리 국민께서는 긴요한 용무가 아닌 한 출국하시고, 여행예정자는 여행을 취소하거나 연기하실 것을 권고드립니다. ㅇ 불가피한 사유로 여행을 계획하시는 경우 사전 여행 계획과 비상연락처를 가족, 주변인에게 알리는 등 긴급 상황 발생에 대해 충분히 대비하시기 바라며, 불요불급한 용무로 잔류하시는 국민께서는 △식수, 식량, 의약품, 휴대용 조명, 보조배터리 등 비상용품 비축 △주재국 언론동향 예의주시 △공격 위험이 높은 ",
-    "url": "https://www.0404.go.kr",
-    "reportedAt": 1797778800000,
-    "dateOnly": true,
-    "presetType": "korean",
-    "assumeSaudi": true,
-    "firstSeen": 1797904848004
    }
   ],
   "summaries": {
@@ -3090,7 +3055,6 @@
    "263c6936d443": "미국이 사우디에 위성 탄도미사일 경보시스템 판매를 승인했다는 제목의 보도예요.",
    "03cbbd382c06": "파키스탄과 아랍에미리트가 사우디 자잔항을 겨냥한 후티 공격을 규탄했어요.",
    "a0b888704bb8": "미국이 사우디에 위성 탄도미사일 경보 시스템을 판매하는 방안을 승인했어요.",
-   "a6d2032aa0ac": "외교부는 자잔항 부두 피격과 후티의 보복 공격 위협을 언급하며 사우디 체류 국민에게 긴요한 용무가 아니면 출국하라고 권고했어요. 여행 예정자에게는 여행을 취소하거나 연기하라고 안내했어요.",
    "83823715ceb9": "사우디 국영통신은 후티 민병대가 서부 사우디아라비아를 향해 발사한 무인기를 방공망이 요격해 파괴했다고 전했어요.",
    "9c6f39fb851f": "사우디 주도 연합군이 후티 목표물을 공습했다는 보도와 함께, 유엔은 타이즈의 기근 위험을 경고했어요.",
    "e6ca69f7c2a1": "해상 위험과 사우디·후티 분쟁에 대한 우려 속에 걸프 증시 대부분이 하락했어요.",
@@ -3512,12 +3476,6 @@
    {
     "articleIds": [
      "586e0fa891df"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "a6d2032aa0ac"
     ],
     "fromRule": true
    },
