@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-23T07:00:50.986Z",
-  "lastAttemptAt": "2026-12-23T07:00:50.986Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-23T07:10:49.862Z",
+  "lastAttemptAt": "2026-12-23T07:10:49.862Z",
   "aiSummary": true,
   "summaryAt": "2026-12-23T06:10:36.456Z",
   "aiError": null,
@@ -21,7 +21,7 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 65
+    "count": 57
    },
    {
     "name": "AP",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 116
+    "count": 119
    },
    {
     "name": "Saudi Gazette",
@@ -51,27 +51,56 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 43
+    "count": 41
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 1
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 79
+    "count": 78
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
   {
@@ -1549,9 +1578,8 @@
    ]
   },
   {
-   "id": "f9a303b9d4a4",
+   "id": "4471009960d4",
    "articleIds": [
-    "6a069c283b16",
     "4722526c7209",
     "d367a67beafa",
     "b02cc5ae881b",
@@ -1561,7 +1589,7 @@
    "sev": "high",
    "status": "multi",
    "directive": null,
-   "title": "후티 드론, 제다 가스업체 공격",
+   "title": "연합군: 후티 드론 공격, 제다 가스회사 겨냥",
    "titleAuto": true,
    "regions": [
     "jeddah"
@@ -1572,16 +1600,6 @@
    "collectedAt": "2026-12-20T07:10:38.788Z",
    "aiNote": null,
    "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Houthi drone attacks Jeddah gas company",
-     "titleKo": "후티 드론, 제다 가스업체 공격",
-     "summary": "후티 드론이 제다의 가스업체를 공격했다는 보도예요.",
-     "reportedAt": "2026-12-20T07:02:24.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVkhzVTJ6ZllhTERJeDVvaUkzQlJxa3ZGUF9oODVBUS16aTJlazlleTBXTUxmWUlPc1RXb3ZHbEF2c2l1YUNKSzMtSWRXSGhuczZvZWdBUGNYeTA4LUlWajJiQWNpN29pRFdINGhvbG9BbFZzRFI5N0FVQnVnMGhDMVFPWFRiaVVQdkdxYTNB?oc=5"
-    },
     {
      "outlet": "Asharq Al-Awsat",
      "cat": "local",
@@ -1685,38 +1703,6 @@
      "reportedAt": "2026-12-20T08:20:31.000Z",
      "dateOnly": false,
      "url": "https://saudigazette.com.sa/article/667093/saudi-arabia/al-maliki-houthi-claims-of-school-evacuation-warnings-are-entirely-baseless"
-    }
-   ]
-  },
-  {
-   "id": "83f7e1069477",
-   "articleIds": [
-    "1965059c6262"
-   ],
-   "type": "drone",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "후티 드론, 제다 LPG 업체 공격",
-   "titleAuto": true,
-   "regions": [
-    "jeddah"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-20T07:10:38.788Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Houthi drone attacks Jeddah LPG firm",
-     "titleKo": "후티 드론, 제다 LPG 업체 공격",
-     "summary": "후티 드론이 제다의 카진 가스업체를 겨냥했고, 사우디 당국이 현장을 조사하고 있어요. 투르키 알말리키 소장은 민간 기반시설 공격을 규탄했어요.",
-     "reportedAt": "2026-12-20T07:07:27.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMTRJZVhyaDdWSDJYYUFSSl9YZDZWU3MwLURqTjhIcm9OcDJrSDc3QjM5M1pockdRcDZNbDBreTVvVDZ3WGdiM0gwUzlfR0xZQ3pGbEhSdDhnb0Q0SGdWcE5pODFNNjBtWURzTTdRdlVhQ0xEMDBrUmVTb241Sng4T2JWeWQ3WkduYXc?oc=5"
     }
    ]
   }
@@ -3378,41 +3364,11 @@
     "reportedAt": 1797751662000,
     "assumeSaudi": false,
     "firstSeen": 1797751841697
-   },
-   {
-    "id": "1965059c6262",
-    "feed": "Arab News",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Arab News",
-    "title": "Houthi drone attacks Jeddah LPG firm",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMTRJZVhyaDdWSDJYYUFSSl9YZDZWU3MwLURqTjhIcm9OcDJrSDc3QjM5M1pockdRcDZNbDBreTVvVDZ3WGdiM0gwUzlfR0xZQ3pGbEhSdDhnb0Q0SGdWcE5pODFNNjBtWURzTTdRdlVhQ0xEMDBrUmVTb241Sng4T2JWeWQ3WkduYXc?oc=5",
-    "reportedAt": 1797750447000,
-    "assumeSaudi": false,
-    "firstSeen": 1797750638788
-   },
-   {
-    "id": "6a069c283b16",
-    "feed": "Arab News",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Arab News",
-    "title": "Houthi drone attacks Jeddah gas company",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVkhzVTJ6ZllhTERJeDVvaUkzQlJxa3ZGUF9oODVBUS16aTJlazlleTBXTUxmWUlPc1RXb3ZHbEF2c2l1YUNKSzMtSWRXSGhuczZvZWdBUGNYeTA4LUlWajJiQWNpN29pRFdINGhvbG9BbFZzRFI5N0FVQnVnMGhDMVFPWFRiaVVQdkdxYTNB?oc=5",
-    "reportedAt": 1797750144000,
-    "assumeSaudi": false,
-    "firstSeen": 1797754230266
    }
   ],
   "summaries": {
    "36b5f979c5e7": "연합군은 리야드 지역을 향하던 순항미사일과 무인기를 방공망으로 요격해 파괴했다고 발표했어요.",
    "4722526c7209": "연합군은 후티 드론이 제다의 가스업체를 겨냥했다고 밝혔어요.",
-   "6a069c283b16": "후티 드론이 제다의 가스업체를 공격했다는 보도예요.",
-   "1965059c6262": "후티 드론이 제다의 카진 가스업체를 겨냥했고, 사우디 당국이 현장을 조사하고 있어요. 투르키 알말리키 소장은 민간 기반시설 공격을 규탄했어요.",
    "d367a67beafa": "사우디 주도 연합군은 후티 드론이 제다의 가스업체를 타격했다고 밝혔어요.",
    "b02cc5ae881b": "연합군은 후티 드론이 제다의 가스시설을 공격했다고 밝혔어요.",
    "f6368f843fe0": "후티가 홍해 항구를 겨냥하겠다고 경고한 뒤 몇 시간 만에 카진 가스회사가 공격받았다고 보도했어요.",
@@ -3487,10 +3443,8 @@
   },
   "titlesKo": {
    "36b5f979c5e7": "연합군: 방공망, 리야드 지역으로 향하던 순항미사일과 무인기 요격·격추",
-   "1965059c6262": "후티 드론, 제다 LPG 업체 공격",
    "d367a67beafa": "사우디 주도 연합군, 후티 드론이 제다 가스업체를 타격했다고 밝혀",
    "4722526c7209": "연합군: 후티 드론 공격, 제다 가스회사 겨냥",
-   "6a069c283b16": "후티 드론, 제다 가스업체 공격",
    "b7f3f3d0cfdf": "사우디 방공망, 리야드 향해 발사된 후티 미사일과 드론 요격",
    "64e8c2dd6b2c": "알말리키: 학교 대피 경고 관련 후티 주장은 전혀 근거 없어",
    "f6368f843fe0": "사우디 주도 연합군, 후티 드론이 제다 가스 시설 타격했다고 밝혀",
@@ -3924,8 +3878,7 @@
      "f6368f843fe0",
      "b02cc5ae881b",
      "d367a67beafa",
-     "4722526c7209",
-     "6a069c283b16"
+     "4722526c7209"
     ],
     "fromRule": true
    },
@@ -3938,12 +3891,6 @@
    {
     "articleIds": [
      "64e8c2dd6b2c"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "1965059c6262"
     ],
     "fromRule": true
    },
