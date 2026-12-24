@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-24T09:40:33.336Z",
-  "lastAttemptAt": "2026-12-24T09:40:33.336Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-24T09:50:48.117Z",
+  "lastAttemptAt": "2026-12-24T09:50:48.117Z",
   "aiSummary": true,
   "summaryAt": "2026-12-24T07:40:36.613Z",
   "aiError": null,
@@ -26,7 +26,7 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 29
+    "count": 31
    },
    {
     "name": "AFP",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 119
+    "count": 120
    },
    {
     "name": "Saudi Gazette",
@@ -46,7 +46,7 @@
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 174
+    "count": 175
    },
    {
     "name": "Al Jazeera",
@@ -55,52 +55,23 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 89
+    "count": 88
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -1452,16 +1423,15 @@
    ]
   },
   {
-   "id": "2dc37cd73f3e",
+   "id": "d7b5a362a308",
    "articleIds": [
-    "1eada527dc8e",
     "34f1e8884c27"
    ],
    "type": "security",
    "sev": "mid",
-   "status": "multi",
+   "status": "single",
    "directive": null,
-   "title": "사우디 자잔 항만 부두 피격…근로자 1명 숨지고 2명 부상",
+   "title": "사우디 자잔 항만 부두 피격…근로자 3명 사상",
    "titleAuto": false,
    "regions": [
     "all"
@@ -1469,19 +1439,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-21T09:50:31.513Z",
+   "collectedAt": "2026-12-21T10:40:32.681Z",
    "aiNote": null,
    "sources": [
-    {
-     "outlet": "연합뉴스",
-     "cat": "kr",
-     "title": "사우디 자잔 항만 부두 피격…근로자 1명 숨지고 2명 부상",
-     "titleKo": null,
-     "summary": "자잔 항만 부두 피격으로 근로자 1명이 숨지고 2명이 부상했다고 보도했어요.",
-     "reportedAt": "2026-12-21T09:42:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02c05Yc3RENVRMX0NLbzkwbzFuY01lOHFCdzBQRTdtcWxZcjVEUFJpOGVJUGt6NEZpQzJKakx4QVhPdEZDbTAySXRRUGNGY09Fa0pVYy1WMmR6djZIOUhweFZRMHFfLXM?oc=5"
-    },
     {
      "outlet": "SBS",
      "cat": "kr",
@@ -3180,26 +3140,11 @@
     "reportedAt": 1797847080000,
     "assumeSaudi": false,
     "firstSeen": 1797849040162
-   },
-   {
-    "id": "1eada527dc8e",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "연합뉴스",
-    "title": "사우디 자잔 항만 부두 피격…근로자 1명 숨지고 2명 부상",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02c05Yc3RENVRMX0NLbzkwbzFuY01lOHFCdzBQRTdtcWxZcjVEUFJpOGVJUGt6NEZpQzJKakx4QVhPdEZDbTAySXRRUGNGY09Fa0pVYy1WMmR6djZIOUhweFZRMHFfLXM?oc=5",
-    "reportedAt": 1797846120000,
-    "assumeSaudi": false,
-    "firstSeen": 1797846631513
    }
   ],
   "summaries": {
    "34f1e8884c27": "사우디 자잔 항만 부두가 피격돼 근로자 3명이 사상했다고 보도했어요.",
    "d030332cff77": "사우디 자잔 항만 공격으로 1명이 숨지고 2명이 다쳤다고 보도했어요.",
-   "1eada527dc8e": "자잔 항만 부두 피격으로 근로자 1명이 숨지고 2명이 부상했다고 보도했어요.",
    "16f373181f81": "바레인이 사우디를 겨냥한 후티의 공격과 자잔항 부두 공격을 강하게 규탄했어요.",
    "6487cd026d85": "후티의 공격으로 사우디 홍해 연안 자잔항에서 1명이 숨지고 2명이 다쳤다는 제목이에요.",
    "84e6314ed2b8": "GCC와 바레인·쿠웨이트·카타르는 후티의 사우디 공격을 규탄했어요. 특히 지잔항 공격으로 1명이 숨지고 2명이 다친 일을 국제법의 중대한 위반이라고 밝혔어요.",
@@ -3313,7 +3258,6 @@
    "6487cd026d85": "후티, 사우디 홍해 연안 지잔항 공격…1명 사망·2명 부상",
    "34f1e8884c27": "사우디 자잔항 부두 피격…근로자 3명 사상",
    "d030332cff77": "사우디 자잔항 발사체 공격으로 1명 사망·2명 부상",
-   "1eada527dc8e": "사우디 자잔항 부두 피격…근로자 1명 사망·2명 부상",
    "d80512436a1f": "사우디 방공망, 리야드 향해 발사된 후티 드론 요격",
    "92fcea9b8ef2": "후티 반군, 사우디 아람코·가스 플랜트·항구 등을 공격했다고 주장",
    "1aa693505e66": "호날두 득점한 알나스르, 사우디 슈퍼컵 우승",
@@ -3650,8 +3594,7 @@
    },
    {
     "articleIds": [
-     "34f1e8884c27",
-     "1eada527dc8e"
+     "34f1e8884c27"
     ],
     "fromRule": true
    },
