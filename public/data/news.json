@@ -1,32 +1,33 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-24T01:20:29.870Z",
-  "lastAttemptAt": "2026-12-24T01:20:29.870Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-24T01:30:52.096Z",
+  "lastAttemptAt": "2026-12-24T01:30:52.096Z",
   "aiSummary": true,
-  "summaryAt": "2026-12-23T23:20:33.222Z",
+  "summaryAt": "2026-12-24T01:30:52.096Z",
   "aiError": null,
   "summaryKo": [
-   "리야드 방향 후티 드론 요격이 보도됐어요.",
-   "서부 방향 미사일과 드론 요격이 발표됐어요.",
-   "사나 피해는 후티 주장으로 확인되지 않았어요.",
-   "사우디가 쿠웨이트 겨냥 이란 공격을 규탄했어요."
+   "국영통신은 사우디 향한 후티 공격 규탄을 전했어요.",
+   "연합군 발표로 리야드행 드론 4대가 요격됐어요.",
+   "후티는 사나 공습 사상자를 주장했어요(미확인).",
+   "알자지라는 호르무즈 유조선 4척 화재를 보도했어요."
   ],
   "sources": [
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 16
+    "count": 17
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 34
+    "count": 35,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 22
+    "count": 23
    },
    {
     "name": "AFP",
@@ -36,7 +37,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 121
+    "count": 119
    },
    {
     "name": "Saudi Gazette",
@@ -51,17 +52,19 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 40
+    "count": 43
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -69,38 +72,7 @@
     "count": 83
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -3519,13 +3491,13 @@
    }
   ],
   "aiSummaryKo": [
-   "리야드 방향 후티 드론 요격이 보도됐어요.",
-   "서부 방향 미사일과 드론 요격이 발표됐어요.",
-   "사나 피해는 후티 주장으로 확인되지 않았어요.",
-   "사우디가 쿠웨이트 겨냥 이란 공격을 규탄했어요."
+   "국영통신은 사우디 향한 후티 공격 규탄을 전했어요.",
+   "연합군 발표로 리야드행 드론 4대가 요격됐어요.",
+   "후티는 사나 공습 사상자를 주장했어요(미확인).",
+   "알자지라는 호르무즈 유조선 4척 화재를 보도했어요."
   ],
   "lastAiAt": 1798068033222,
-  "summaryAt": "2026-12-23T23:20:33.222Z",
+  "summaryAt": "2026-12-24T01:30:52.096Z",
   "promptVersion": 4
  }
 }
