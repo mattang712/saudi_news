@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-24T08:20:34.467Z",
-  "lastAttemptAt": "2026-12-24T08:20:34.467Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-24T08:30:53.311Z",
+  "lastAttemptAt": "2026-12-24T08:30:53.311Z",
   "aiSummary": true,
   "summaryAt": "2026-12-24T07:40:36.613Z",
   "aiError": null,
@@ -15,92 +15,71 @@
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": true,
-    "count": 16
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Reuters",
-    "ok": true,
-    "count": 66
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AP",
-    "ok": true,
-    "count": 23
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AFP",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 114
+    "count": 50,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 49
+    "count": 32,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 180
+    "count": 183
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 63
+    "count": 25,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": true,
-    "count": 90
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 429"
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -1549,9 +1528,8 @@
    ]
   },
   {
-   "id": "5803f7b523b9",
+   "id": "55d5ef7c14e8",
    "articleIds": [
-    "ce99e07be964",
     "867b41b7ce26"
    ],
    "type": "fire",
@@ -1566,19 +1544,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-21T08:30:41.128Z",
+   "collectedAt": "2026-12-21T10:40:32.681Z",
    "aiNote": null,
    "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "cat": "local",
-     "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
-     "titleKo": "사우디 주도 공습 보도 뒤 예멘 항구에서 선박 화재",
-     "summary": "사우디 주도 연합군의 공습이 있었다는 보도 뒤 예멘 항구에서 선박에 불이 났어요.",
-     "reportedAt": "2026-12-21T08:27:54.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFNQWTFteThNM1ctQ2pSUTNNdURJYVl6SnlDc1gtUmtQcENYaG90WkdHT3Ixd0tjVDFZeUhpdmZiU25sU05QcXFFMDZ3VzlaYlVhMW9PUkN2akZjS3Q1QkZrN1hpWGM4bWN1QXg2c196VDZTM3dRZjNJVmtFUTFxdTViSXR1RVdaVVJwZXBTdjIxYlNKWGppaFh5alE0eUJVb0NrcV9waGZlM3ltV3A00gG0AUFVX3lxTE9sSk1PYnhMeDJXTVZoZGZnMzRfbmVWblNsWVJKQ0UtUkd3dk9FTnJsQjM4dFZjNWZ3MHQ3ckJGQ2Q3YjFzUnhXUlZCaTlfUWR4ZzV3RjFKWmZJQUU4NFJtMVdiX1hfbWFrWVE2MW4xLWxyaW5ORXVBZDhQWHo3bU14eWpKYVRHcXY2ejMyemUxbXQ2cmNvNF9kZEFWVVBlWk00Tk44VmlCaHEtZXAyVS1za1hqbA?oc=5"
-    },
     {
      "outlet": "Al Jazeera",
      "cat": "local",
@@ -1620,38 +1588,6 @@
      "reportedAt": "2026-12-21T09:16:22.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0Q3Y2cwcGo5cmhMdm1CazBlQ0NWLWFOQkhmUjhWd21wMW04UXFfQkJlWi1QdGtSZ0lZeTdJZG4xNnZLSXVoVFF1SnJzemNaZVNBN1R4ODU5Z0l3SHFuUkhOeUVWX3Z1RHhRTEFUTFpwYW9kLUxSTVljOU5lUUdmS1RqRWJKYWNrMkxCZlA2ZmpuUUpLSGw5N1E4U3h2S1Y2eFE?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "c23ab3c8408a",
-   "articleIds": [
-    "8e53cb6edbe0"
-   ],
-   "type": "fire",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "후티의 자잔항 공격으로 필리핀 근로자 1명 사망·2명 부상",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-21T11:20:28.215Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Saudi Gazette",
-     "cat": "local",
-     "title": "Houthi attack on Jazan port kills Filipino worker, injures 2",
-     "titleKo": "후티의 자잔항 공격으로 필리핀 근로자 1명 사망·2명 부상",
-     "summary": "사우디 에너지부 관계자에 따르면 후티 공격으로 자잔항에서 필리핀인 근로자 1명이 숨지고 2명이 다쳤어요.",
-     "reportedAt": "2026-12-21T08:24:09.000Z",
-     "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/667117/saudi-arabia/coalition-houthi-militia-attack-pier-at-jazan-port"
     }
    ]
   }
@@ -2376,24 +2312,6 @@
    "reportedAt": "2026-12-21T09:16:22.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0Q3Y2cwcGo5cmhMdm1CazBlQ0NWLWFOQkhmUjhWd21wMW04UXFfQkJlWi1QdGtSZ0lZeTdJZG4xNnZLSXVoVFF1SnJzemNaZVNBN1R4ODU5Z0l3SHFuUkhOeUVWX3Z1RHhRTEFUTFpwYW9kLUxSTVljOU5lUUdmS1RqRWJKYWNrMkxCZlA2ZmpuUUpLSGw5N1E4U3h2S1Y2eFE?oc=5"
-  },
-  {
-   "id": "ce99e07be964",
-   "outlet": "Al Jazeera",
-   "official": false,
-   "claim": false,
-   "type": "fire",
-   "sev": "mid",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "사우디 주도 공습 보도 뒤 예멘 항구에서 선박 화재",
-   "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
-   "summary": "사우디 주도 연합군의 공습이 있었다는 보도 뒤 예멘 항구에서 선박에 불이 났어요.",
-   "reportedAt": "2026-12-21T08:27:54.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFNQWTFteThNM1ctQ2pSUTNNdURJYVl6SnlDc1gtUmtQcENYaG90WkdHT3Ixd0tjVDFZeUhpdmZiU25sU05QcXFFMDZ3VzlaYlVhMW9PUkN2akZjS3Q1QkZrN1hpWGM4bWN1QXg2c196VDZTM3dRZjNJVmtFUTFxdTViSXR1RVdaVVJwZXBTdjIxYlNKWGppaFh5alE0eUJVb0NrcV9waGZlM3ltV3A00gG0AUFVX3lxTE9sSk1PYnhMeDJXTVZoZGZnMzRfbmVWblNsWVJKQ0UtUkd3dk9FTnJsQjM4dFZjNWZ3MHQ3ckJGQ2Q3YjFzUnhXUlZCaTlfUWR4ZzV3RjFKWmZJQUU4NFJtMVdiX1hfbWFrWVE2MW4xLWxyaW5ORXVBZDhQWHo3bU14eWpKYVRHcXY2ejMyemUxbXQ2cmNvNF9kZEFWVVBlWk00Tk44VmlCaHEtZXAyVS1za1hqbA?oc=5"
   }
  ],
  "_cache": {
@@ -3433,38 +3351,9 @@
     "reportedAt": 1797844512000,
     "assumeSaudi": false,
     "firstSeen": 1797845446425
-   },
-   {
-    "id": "ce99e07be964",
-    "feed": "Al Jazeera",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Al Jazeera",
-    "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFNQWTFteThNM1ctQ2pSUTNNdURJYVl6SnlDc1gtUmtQcENYaG90WkdHT3Ixd0tjVDFZeUhpdmZiU25sU05QcXFFMDZ3VzlaYlVhMW9PUkN2akZjS3Q1QkZrN1hpWGM4bWN1QXg2c196VDZTM3dRZjNJVmtFUTFxdTViSXR1RVdaVVJwZXBTdjIxYlNKWGppaFh5alE0eUJVb0NrcV9waGZlM3ltV3A00gG0AUFVX3lxTE9sSk1PYnhMeDJXTVZoZGZnMzRfbmVWblNsWVJKQ0UtUkd3dk9FTnJsQjM4dFZjNWZ3MHQ3ckJGQ2Q3YjFzUnhXUlZCaTlfUWR4ZzV3RjFKWmZJQUU4NFJtMVdiX1hfbWFrWVE2MW4xLWxyaW5ORXVBZDhQWHo3bU14eWpKYVRHcXY2ejMyemUxbXQ2cmNvNF9kZEFWVVBlWk00Tk44VmlCaHEtZXAyVS1za1hqbA?oc=5",
-    "reportedAt": 1797841674000,
-    "assumeSaudi": false,
-    "firstSeen": 1797841841128
-   },
-   {
-    "id": "8e53cb6edbe0",
-    "feed": "Saudi Gazette",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Saudi Gazette",
-    "title": "Houthi attack on Jazan port kills Filipino worker, injures 2",
-    "snippet": "RIYADH — One Filipino worker was killed and two others injured in a Houthi terrorist attack targeting the southern port of Jazan, an official source at the Ministry of Energy said on Monday. “Part of the marine pier at Jazan City Port for Primary and Downstream Industries was struck by a hostile projectile on Sunday, triggering a limited fire that was promptly brought under control without affecti",
-    "url": "https://saudigazette.com.sa/article/667117/saudi-arabia/coalition-houthi-militia-attack-pier-at-jazan-port",
-    "reportedAt": 1797841449000,
-    "assumeSaudi": false,
-    "firstSeen": 1797852028215
    }
   ],
   "summaries": {
-   "ce99e07be964": "사우디 주도 연합군의 공습이 있었다는 보도 뒤 예멘 항구에서 선박에 불이 났어요.",
    "34f1e8884c27": "사우디 자잔 항만 부두가 피격돼 근로자 3명이 사상했다고 보도했어요.",
    "d030332cff77": "사우디 자잔 항만 공격으로 1명이 숨지고 2명이 다쳤다고 보도했어요.",
    "1eada527dc8e": "자잔 항만 부두 피격으로 근로자 1명이 숨지고 2명이 부상했다고 보도했어요.",
@@ -3474,7 +3363,6 @@
    "16f373181f81": "바레인이 사우디를 겨냥한 후티의 공격과 자잔항 부두 공격을 강하게 규탄했어요.",
    "6487cd026d85": "후티의 공격으로 사우디 홍해 연안 자잔항에서 1명이 숨지고 2명이 다쳤다는 제목이에요.",
    "0eadb210aa5e": "사우디 자잔항 부두 피격으로 근로자 1명이 숨지고 2명이 다쳤다는 제목이에요.",
-   "8e53cb6edbe0": "사우디 에너지부 관계자에 따르면 후티 공격으로 자잔항에서 필리핀인 근로자 1명이 숨지고 2명이 다쳤어요.",
    "84e6314ed2b8": "GCC와 바레인·쿠웨이트·카타르는 후티의 사우디 공격을 규탄했어요. 특히 지잔항 공격으로 1명이 숨지고 2명이 다친 일을 국제법의 중대한 위반이라고 밝혔어요.",
    "1e10903b5bfe": "바레인은 사우디에 대한 후티의 공격과 지잔항 부두 표적 공격을 강하게 규탄했어요.",
    "a6113e8ffe2d": "사우디 연합군은 후티가 동부 사우디를 향해 발사한 탄도미사일을 방공망이 요격해 파괴했다고 밝혔어요.",
@@ -3541,10 +3429,8 @@
    "28f2e8345e86": "연합군은 리야드행 후티 드론 4기를 격추했다고 밝혔어요. 이란은 호르무즈 해협에서 유조선 4척이 기뢰에 맞았다고 했어요."
   },
   "titlesKo": {
-   "ce99e07be964": "사우디 주도 공습 보도 뒤 예멘 항구에서 선박 화재",
    "502ad14b549d": "사우디 발표: 자잔항 공격으로 1명 사망·2명 부상",
    "867b41b7ce26": "사우디 주도 공습 보도 뒤 예멘 항구에서 선박 화재",
-   "8e53cb6edbe0": "후티의 자잔항 공격으로 필리핀 근로자 1명 사망·2명 부상",
    "16f373181f81": "바레인, 후티의 사우디 공격 지속과 자잔항 부두 타격 규탄",
    "1e10903b5bfe": "바레인, 후티의 사우디 공격 지속과 자잔항 부두 타격 규탄",
    "84e6314ed2b8": "카타르·쿠웨이트·바레인, 후티 공격 뒤 사우디 지지 표명",
@@ -3944,20 +3830,13 @@
    },
    {
     "articleIds": [
-     "867b41b7ce26",
-     "ce99e07be964"
+     "867b41b7ce26"
     ],
     "fromRule": true
    },
    {
     "articleIds": [
      "502ad14b549d"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "8e53cb6edbe0"
     ],
     "fromRule": true
    },
