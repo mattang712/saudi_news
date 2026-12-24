@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-24T15:50:30.644Z",
-  "lastAttemptAt": "2026-12-24T15:50:30.644Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-24T16:00:54.602Z",
+  "lastAttemptAt": "2026-12-24T16:00:54.602Z",
   "aiSummary": true,
   "summaryAt": "2026-12-24T14:00:52.180Z",
   "aiError": null,
@@ -15,7 +15,8 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 15
+    "count": 8,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Reuters",
@@ -25,22 +26,24 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 25
+    "count": 24,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 3
+    "count": 3,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 117
+    "count": 111
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 49
+    "count": 50
    },
    {
     "name": "Asharq Al-Awsat",
@@ -50,56 +53,29 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 50
+    "count": 50,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 87
+    "count": 79,
+    "note": "일부 주소 실패: HTTP 429"
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -283,7 +259,7 @@
      "title": "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news",
      "titleKo": "가자지구와 사우디아라비아에 공격 발생, 베이루트 크리스마스트리 교체 등 중동 소식",
      "summary": "가자지구와 사우디아라비아에서 공격이 발생했다는 중동 지역 소식을 전해요.",
-     "reportedAt": "2026-12-24T12:04:56.000Z",
+     "reportedAt": "2026-12-24T14:45:31.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3?oc=5"
     }
@@ -1377,14 +1353,13 @@
    ]
   },
   {
-   "id": "3f9d1752c9ba",
+   "id": "afbfd63fa7dc",
    "articleIds": [
-    "16f373181f81",
     "1e10903b5bfe"
    ],
    "type": "security",
    "sev": "mid",
-   "status": "official",
+   "status": "single",
    "directive": null,
    "title": "바레인, 후티의 사우디 공격 지속과 자잔항 부두 타격 규탄",
    "titleAuto": true,
@@ -1394,19 +1369,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-21T16:00:51.063Z",
+   "collectedAt": "2026-12-21T16:10:30.238Z",
    "aiNote": null,
    "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Bahrain Strongly Condemns Continued Houthi Terrorist Attacks on Saudi Arabia, Targeting of Jazan Port Pier",
-     "titleKo": "바레인, 후티의 사우디 공격 지속과 자잔항 부두 타격 규탄",
-     "summary": "바레인이 사우디를 겨냥한 후티의 공격과 자잔항 부두 공격을 강하게 규탄했어요.",
-     "reportedAt": "2026-12-21T15:52:40.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1qd0ZTSnVlVnRTN1g1M1pLY3ZSd2x5LXhCbU5oMGZBUS1xUWpfLXdoZFB1SG1RSU85ejNFX3kwbFE4SkhQakxmWk9n?oc=5"
-    },
     {
      "outlet": "Asharq Al-Awsat",
      "cat": "local",
@@ -2086,24 +2051,6 @@
    "reportedAt": "2026-12-21T16:09:37.000Z",
    "dateOnly": false,
    "url": "https://english.aawsat.com/node/5355318"
-  },
-  {
-   "id": "16f373181f81",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "바레인, 후티의 사우디 공격 지속과 자잔항 부두 타격 규탄",
-   "title": "Bahrain Strongly Condemns Continued Houthi Terrorist Attacks on Saudi Arabia, Targeting of Jazan Port Pier",
-   "summary": "바레인이 사우디를 겨냥한 후티의 공격과 자잔항 부두 공격을 강하게 규탄했어요.",
-   "reportedAt": "2026-12-21T15:52:40.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1qd0ZTSnVlVnRTN1g1M1pLY3ZSd2x5LXhCbU5oMGZBUS1xUWpfLXdoZFB1SG1RSU85ejNFX3kwbFE4SkhQakxmWk9n?oc=5"
   }
  ],
  "_cache": {
@@ -2118,7 +2065,7 @@
     "title": "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news",
     "snippet": "",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3?oc=5",
-    "reportedAt": 1798113896000,
+    "reportedAt": 1798123531000,
     "assumeSaudi": false,
     "firstSeen": 1798120852180
    },
@@ -3045,24 +2992,9 @@
     "reportedAt": 1797869377000,
     "assumeSaudi": false,
     "firstSeen": 1797869430238
-   },
-   {
-    "id": "16f373181f81",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "Bahrain Strongly Condemns Continued Houthi Terrorist Attacks on Saudi Arabia, Targeting of Jazan Port Pier",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1qd0ZTSnVlVnRTN1g1M1pLY3ZSd2x5LXhCbU5oMGZBUS1xUWpfLXdoZFB1SG1RSU85ejNFX3kwbFE4SkhQakxmWk9n?oc=5",
-    "reportedAt": 1797868360000,
-    "assumeSaudi": false,
-    "firstSeen": 1797868851063
    }
   ],
   "summaries": {
-   "16f373181f81": "바레인이 사우디를 겨냥한 후티의 공격과 자잔항 부두 공격을 강하게 규탄했어요.",
    "84e6314ed2b8": "GCC와 바레인·쿠웨이트·카타르는 후티의 사우디 공격을 규탄했어요. 특히 지잔항 공격으로 1명이 숨지고 2명이 다친 일을 국제법의 중대한 위반이라고 밝혔어요.",
    "1e10903b5bfe": "바레인은 사우디에 대한 후티의 공격과 지잔항 부두 표적 공격을 강하게 규탄했어요.",
    "a6113e8ffe2d": "사우디 연합군은 후티가 동부 사우디를 향해 발사한 탄도미사일을 방공망이 요격해 파괴했다고 밝혔어요.",
@@ -3130,7 +3062,6 @@
    "4d30da95d3f5": "가자지구와 사우디아라비아에서 공격이 발생했다는 중동 지역 소식을 전해요."
   },
   "titlesKo": {
-   "16f373181f81": "바레인, 후티의 사우디 공격 지속과 자잔항 부두 타격 규탄",
    "1e10903b5bfe": "바레인, 후티의 사우디 공격 지속과 자잔항 부두 타격 규탄",
    "84e6314ed2b8": "카타르·쿠웨이트·바레인, 후티 공격 뒤 사우디 지지 표명",
    "eb1449eb3208": "요르단, 후티의 사우디 공격 지속 규탄",
@@ -3472,8 +3403,7 @@
    },
    {
     "articleIds": [
-     "1e10903b5bfe",
-     "16f373181f81"
+     "1e10903b5bfe"
     ],
     "fromRule": true
    },
