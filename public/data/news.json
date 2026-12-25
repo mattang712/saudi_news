@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-25T18:10:49.175Z",
-  "lastAttemptAt": "2026-12-25T18:10:49.175Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-25T18:20:34.842Z",
+  "lastAttemptAt": "2026-12-25T18:20:34.842Z",
   "aiSummary": true,
   "summaryAt": "2026-12-25T17:50:34.838Z",
   "aiError": null,
@@ -25,7 +25,7 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 10
+    "count": 11
    },
    {
     "name": "AFP",
@@ -35,7 +35,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 114
+    "count": 115
    },
    {
     "name": "Saudi Gazette",
@@ -50,19 +50,17 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 34
+    "count": 33
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -70,9 +68,72 @@
     "count": 49
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
+  {
+   "id": "2c913fde100f",
+   "articleIds": [
+    "3a78e8d48068"
+   ],
+   "type": "drone",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "예멘 연료 항구 공습에 2명 사망",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-25T18:20:34.842Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "Air attack kills two at Yemen fuel port",
+     "titleKo": "예멘 연료 항구 공습에 2명 사망",
+     "summary": "",
+     "reportedAt": "2026-12-25T17:51:58.000Z",
+     "dateOnly": false,
+     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss"
+    }
+   ]
+  },
   {
    "id": "ad1d767114d0",
    "articleIds": [
@@ -1099,6 +1160,24 @@
  ],
  "timeline": [
   {
+   "id": "3a78e8d48068",
+   "outlet": "Al Jazeera",
+   "official": false,
+   "claim": false,
+   "type": "drone",
+   "sev": "high",
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "titleKo": "예멘 연료 항구 공습에 2명 사망",
+   "title": "Air attack kills two at Yemen fuel port",
+   "summary": "",
+   "reportedAt": "2026-12-25T17:51:58.000Z",
+   "dateOnly": false,
+   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss"
+  },
+  {
    "id": "2461ec74985e",
    "outlet": "Asharq Al-Awsat",
    "official": false,
@@ -1623,6 +1702,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "3a78e8d48068",
+    "feed": "Al Jazeera",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Al Jazeera",
+    "title": "Air attack kills two at Yemen fuel port",
+    "snippet": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+    "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+    "reportedAt": 1798221118000,
+    "assumeSaudi": false,
+    "firstSeen": 1798222834842
+   },
    {
     "id": "06e11d1b6d16",
     "feed": "Saudi Gazette",
@@ -2410,7 +2503,8 @@
    "6ae8cfde64a2": "연합군: 방공망, 리야드 지역을 향해 테러 후티 민병대가 발사한 무인기 요격·격추",
    "2461ec74985e": "연합군: 후티가 리야드 지역을 향해 발사한 드론, 방공망이 요격·파괴",
    "a26ed73aed24": "사우디아라비아, 다마스쿠스 보안 검문소 겨냥한 폭발 규탄",
-   "06e11d1b6d16": "연합군, 리야드 향해 발사된 후티 드론 요격하고 타이즈 공습 영상 공개"
+   "06e11d1b6d16": "연합군, 리야드 향해 발사된 후티 드론 요격하고 타이즈 공습 영상 공개",
+   "3a78e8d48068": "예멘 연료 항구 공습에 2명 사망"
   },
   "aiClusters": [
    {
@@ -2693,6 +2787,12 @@
     "articleIds": [
      "2243e89479cf",
      "ee00ad5ffe86"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "3a78e8d48068"
     ],
     "fromRule": true
    }
