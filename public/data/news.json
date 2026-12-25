@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-25T01:20:34.340Z",
-  "lastAttemptAt": "2026-12-25T01:20:34.340Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-25T01:30:42.080Z",
+  "lastAttemptAt": "2026-12-25T01:30:42.080Z",
   "aiSummary": true,
   "summaryAt": "2026-12-24T21:00:57.419Z",
   "aiError": null,
@@ -20,12 +20,13 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 32
+    "count": 16,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 19
+    "count": 18
    },
    {
     "name": "AFP",
@@ -45,22 +46,24 @@
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 168
+    "count": 167
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 38
+    "count": 39
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -68,38 +71,7 @@
     "count": 81
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -1302,9 +1274,8 @@
    ]
   },
   {
-   "id": "cd1d91f725c8",
+   "id": "704d2dee59e8",
    "articleIds": [
-    "72b5c3300c7a",
     "263c6936d443",
     "a0b888704bb8"
    ],
@@ -1312,7 +1283,7 @@
    "sev": "high",
    "status": "multi",
    "directive": null,
-   "title": "미, 사우디에 위성 탄도미사일 경보시스템 판매 승인",
+   "title": "미국, 사우디에 위성 탄도 미사일 경보시스템 판매 승인",
    "titleAuto": false,
    "regions": [
     "all"
@@ -1320,19 +1291,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-22T01:40:34.243Z",
+   "collectedAt": "2026-12-22T02:10:54.785Z",
    "aiNote": null,
    "sources": [
-    {
-     "outlet": "연합뉴스",
-     "cat": "kr",
-     "title": "미, 사우디에 위성 탄도미사일 경보시스템 판매 승인",
-     "titleKo": null,
-     "summary": "미국이 사우디에 위성 기반 탄도미사일 경보·통신체계를 판매하도록 승인했어요.",
-     "reportedAt": "2026-12-22T01:27:41.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwamctLUVHZmpMc1NXWTByWEhfM0Z2T3dqS1VJWi1xemtPRmJ3LTc3OU1rRFBCUV96SWtOZWNKSGo3SFZXa2ZZOUlBQ1B4eE1yWEo2bWxMNldXLVXSAWBBVV95cUxQdnduSUc3djdTdDJ2ZExzQmFEMzRWb3Ryc2FoN0thYkR6TVhtbTNsNW9KZlkzTjNiRVR3cFczZnd5ZTRjZnVoNGh4TVJBMzNnYXpGandXZUptTkl6UUFqTnA?oc=5"
-    },
     {
      "outlet": "KBS",
      "cat": "kr",
@@ -2899,25 +2860,10 @@
     "reportedAt": 1797904440000,
     "assumeSaudi": false,
     "firstSeen": 1797905454785
-   },
-   {
-    "id": "72b5c3300c7a",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "연합뉴스",
-    "title": "미, 사우디에 위성 탄도미사일 경보시스템 판매 승인",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwamctLUVHZmpMc1NXWTByWEhfM0Z2T3dqS1VJWi1xemtPRmJ3LTc3OU1rRFBCUV96SWtOZWNKSGo3SFZXa2ZZOUlBQ1B4eE1yWEo2bWxMNldXLVXSAWBBVV95cUxQdnduSUc3djdTdDJ2ZExzQmFEMzRWb3Ryc2FoN0thYkR6TVhtbTNsNW9KZlkzTjNiRVR3cFczZnd5ZTRjZnVoNGh4TVJBMzNnYXpGandXZUptTkl6UUFqTnA?oc=5",
-    "reportedAt": 1797902861000,
-    "assumeSaudi": false,
-    "firstSeen": 1797903634243
    }
   ],
   "summaries": {
    "a6113e8ffe2d": "사우디 연합군은 후티가 동부 사우디를 향해 발사한 탄도미사일을 방공망이 요격해 파괴했다고 밝혔어요.",
-   "72b5c3300c7a": "미국이 사우디에 위성 기반 탄도미사일 경보·통신체계를 판매하도록 승인했어요.",
    "5c2997b31be3": "연합군은 예멘 타이즈에서 후티 병력 집결지를 타격했다고 밝혔어요. 사우디를 겨냥한 미사일과 드론도 요격했다고 전했어요.",
    "3775fc266f6c": "미국이 사우디에 미사일 경보와 위성통신 체계 판매를 승인했다는 제목의 보도예요.",
    "263c6936d443": "미국이 사우디에 위성 탄도미사일 경보시스템 판매를 승인했다는 제목의 보도예요.",
@@ -3017,7 +2963,6 @@
    "3775fc266f6c": "미국, 사우디에 미사일 경보·위성통신 체계 판매 승인…후티 대응 지원",
    "a0b888704bb8": "미국, 사우디에 위성 탄도미사일 경보 시스템 판매 승인",
    "263c6936d443": "미국, 사우디에 위성 탄도미사일 경보 시스템 판매 승인",
-   "72b5c3300c7a": "미국, 사우디에 위성 탄도미사일 경보 시스템 판매 승인",
    "d80512436a1f": "사우디 방공망, 리야드행 후티 드론 요격",
    "92fcea9b8ef2": "후티 반군 “사우디 아람코·가스 플랜트·항구 타격”",
    "1aa693505e66": "호날두 득점으로 알나스르, 사우디 슈퍼컵 우승",
@@ -3286,8 +3231,7 @@
    {
     "articleIds": [
      "a0b888704bb8",
-     "263c6936d443",
-     "72b5c3300c7a"
+     "263c6936d443"
     ],
     "fromRule": true
    },
