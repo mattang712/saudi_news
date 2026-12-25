@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-25T13:50:34.821Z",
-  "lastAttemptAt": "2026-12-25T13:50:34.821Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-25T14:00:47.605Z",
+  "lastAttemptAt": "2026-12-25T14:00:47.605Z",
   "aiSummary": true,
   "summaryAt": "2026-12-25T10:20:30.071Z",
   "aiError": null,
@@ -20,12 +20,13 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 34
+    "count": 33
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 14
+    "count": 12,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
@@ -35,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 112
+    "count": 115
    },
    {
     "name": "Saudi Gazette",
@@ -50,27 +51,57 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 40
+    "count": 28,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 71
+    "count": 69
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
   {
@@ -1193,38 +1224,6 @@
      "url": "https://saudigazette.com.sa/article/667150/saudi-arabia/saudi-arabia-slams-repeated-iranian-attacks-on-kuwait"
     }
    ]
-  },
-  {
-   "id": "bc3c37dbcf16",
-   "articleIds": [
-    "ae43ae3b245f"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "사우디 공습 보도에 사나 주거 건물 피해",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-22T16:20:35.963Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Residential building damaged in reported Saudi airstrike in Sanaa",
-     "titleKo": "사우디 공습 보도에 사나 주거 건물 피해",
-     "summary": "사나에서 사우디 공습으로 추정되는 공격이 발생해 주거 건물이 파손됐다는 보도예요.",
-     "reportedAt": "2026-12-22T13:51:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUTdacjdGQU5wWTRGYU5FYjVhR0VGbjFIWW5LdVZBc0VjYlhsYXAyX0NudnhreTdwSmkydTJQaW9lNWw2bUY3cDJSdE5FNUpRV1Riblk0czBWaGxydEdlMUZHcEU5aWlIMFBuQ0FFQkgwbmlNeHdCRnhacXMzR1ptcE8wRmVuZTlfM055NExMcTJkekZBSUtKdkVkT05ucUNnYVQ4?oc=5"
-    }
-   ]
   }
  ],
  "timeline": [
@@ -1803,24 +1802,6 @@
    "reportedAt": "2026-12-22T15:12:45.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNlFPVURSOFlHQUt4T0JiTGREWUNsRGZhSm5qS09uQ0tRdDVVYTBMYU85c1dUWjRFWUxrTlhfLTRfRGRYMzE5eHV0UDZaTHM3NE5PX3V3dWo5QlMyYm5ZTTlpZVp4OHdIa3BUdDNGRUdIRnQ3X3d1ZVE5Z0p5Tm9FYmtSZXZpVklPc3ZFajFhR21xb1hndWlVUVJxakw0M21SS0FMOE82SdIBrAFBVV95cUxObTZrd1kwZzNBNldDREh5bGJacmZ4ZXZxc2wxUi0zS2swdlIxa3RDbXZqTTR3WUdNWnRkWnNaN2czU2RVTjQ3b2lVS2xnc3J4Smp4TFkzMUg1ZlBZTXlHYUNGdEFqNERVbFBfWmtCV1dFQ0JzMHFpR09jZk4zTUp0R0FPUVZ4SFUtbjFINjlwMUJSNk5zbDlGNUtqU0UwQnZycUI5ZG0zam1JQWdR?oc=5"
-  },
-  {
-   "id": "ae43ae3b245f",
-   "outlet": "Reuters",
-   "official": false,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "사우디 공습 보도에 사나 주거 건물 피해",
-   "title": "Residential building damaged in reported Saudi airstrike in Sanaa",
-   "summary": "사나에서 사우디 공습으로 추정되는 공격이 발생해 주거 건물이 파손됐다는 보도예요.",
-   "reportedAt": "2026-12-22T13:51:00.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUTdacjdGQU5wWTRGYU5FYjVhR0VGbjFIWW5LdVZBc0VjYlhsYXAyX0NudnhreTdwSmkydTJQaW9lNWw2bUY3cDJSdE5FNUpRV1Riblk0czBWaGxydEdlMUZHcEU5aWlIMFBuQ0FFQkgwbmlNeHdCRnhacXMzR1ptcE8wRmVuZTlfM055NExMcTJkekZBSUtKdkVkT05ucUNnYVQ4?oc=5"
   }
  ],
  "_cache": {
@@ -2580,20 +2561,6 @@
     "reportedAt": 1797948784000,
     "assumeSaudi": false,
     "firstSeen": 1797949231868
-   },
-   {
-    "id": "ae43ae3b245f",
-    "feed": "Reuters",
-    "cat": "wire",
-    "official": false,
-    "lang": "en",
-    "outlet": "Reuters",
-    "title": "Residential building damaged in reported Saudi airstrike in Sanaa",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUTdacjdGQU5wWTRGYU5FYjVhR0VGbjFIWW5LdVZBc0VjYlhsYXAyX0NudnhreTdwSmkydTJQaW9lNWw2bUY3cDJSdE5FNUpRV1Riblk0czBWaGxydEdlMUZHcEU5aWlIMFBuQ0FFQkgwbmlNeHdCRnhacXMzR1ptcE8wRmVuZTlfM055NExMcTJkekZBSUtKdkVkT05ucUNnYVQ4?oc=5",
-    "reportedAt": 1797947460000,
-    "assumeSaudi": false,
-    "firstSeen": 1797956435963
    }
   ],
   "summaries": {
@@ -2603,7 +2570,6 @@
    "cd1b13df4a25": "후티 반군은 리야드 아람코와 지잔항 등 세 곳을 보복 타격했다고 주장했어요.",
    "371d452888ec": "사우디 주도 연합군이 후티에 맞선 타이즈 공세를 지원하기 위해 표적 공습을 했다는 보도예요.",
    "ba108101a0a1": "사나에서 공격으로 17명이 숨졌고, 후티와 사우디 지원 예멘 정부가 서로 책임을 돌렸어요.",
-   "ae43ae3b245f": "사나에서 사우디 공습으로 추정되는 공격이 발생해 주거 건물이 파손됐다는 보도예요.",
    "85839dccd6d3": "유가가 3% 넘게 올라 3주 만에 최고치를 기록했어요. 후티의 사우디 석유시설 공격과 호르무즈 긴장 고조가 배경으로 언급됐어요.",
    "318cb24190df": "후티가 리야드의 아람코와 지잔항 등 3곳을 보복 타격했다고 주장했어요.",
    "99a3fec3dae9": "후티가 리야드의 아람코와 지잔항 등 3곳을 보복 타격했다고 주장했어요.",
@@ -2656,7 +2622,6 @@
    "0fb810fd20de": "사우디, 쿠웨이트에 대한 이란의 반복 공격 규탄",
    "9f02333cc895": "미국, 사우디에 120억 달러 규모 탄도미사일 경보 체계 판매 승인",
    "ba108101a0a1": "사나 공격으로 17명 사망…후티와 사우디 지원 예멘 정부, 책임 공방",
-   "ae43ae3b245f": "사우디 공습 보도에 사나 주거 건물 피해",
    "371d452888ec": "사우디 주도 연합군, 후티에 대한 타이즈 공세 지원 위해 표적 공습",
    "b8e4f9d0d1e4": "미국, 사우디에 120억 달러 규모 탄도미사일 경보 체계 승인",
    "3447e7de3235": "연합군 발표: 사우디 서부행 후티 무인기 요격·파괴",
@@ -2979,12 +2944,6 @@
    {
     "articleIds": [
      "0fb810fd20de"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "ae43ae3b245f"
     ],
     "fromRule": true
    },
