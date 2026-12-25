@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-25T18:20:34.842Z",
-  "lastAttemptAt": "2026-12-25T18:20:34.842Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-25T18:31:00.047Z",
+  "lastAttemptAt": "2026-12-25T18:31:00.047Z",
   "aiSummary": true,
   "summaryAt": "2026-12-25T17:50:34.838Z",
   "aiError": null,
@@ -15,7 +15,8 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 10
+    "count": 2,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Reuters",
@@ -25,22 +26,25 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 11
+    "count": 10,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 429"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 115
+    "count": 109,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 47
+    "count": 48
    },
    {
     "name": "Asharq Al-Awsat",
@@ -50,56 +54,29 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 33
+    "count": 30,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 49
+    "count": 41,
+    "note": "일부 주소 실패: HTTP 429"
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -182,9 +159,9 @@
      "title": "Coalition intercepts Houthi drone launched toward Riyadh, releases footage of airstrikes in Taiz",
      "titleKo": "연합군, 리야드 향해 발사된 후티 드론 요격하고 타이즈 공습 영상 공개",
      "summary": "연합군이 리야드 방향으로 발사된 후티 드론을 요격하고 타이즈 공습 영상을 공개했다고 보도해요.",
-     "reportedAt": "2026-12-25T17:43:00.000Z",
+     "reportedAt": "2026-12-25T17:43:58.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQk1MZTk1UG1lT3JxTndSemhlR0tDcEFRSTN0WG5PSWI1NkhsWmIyeGhUVVZGak41NGMzaVNSRHc1RnpSand2TmJ5UWt2bFhTUnZTVU9EN3psenRPZG9CYVVZOXphMFVER3dISlRiTkJoUDlSenNfbTBqeklyNGVGTkQ2eEo2ektPSHRVenk4RHk2Y19HcnozVzQ0dDRaR3BIQzE0aF8zSThlaW4wRm5fQXRtb2pfRUR0ZlphZ2RhWk14MUNPZGFJVEtIakJTdjFZbkZMNXp1QTdEekR0VUtoS1NCOHZaZw?oc=5"
+     "url": "https://saudigazette.com.sa/article/667228/saudi-arabia/coalition-intercepts-houthi-drone-launched-toward-riyadh-releases-footage-of-airstrikes-in-taiz"
     }
    ]
   },
@@ -1724,9 +1701,9 @@
     "lang": "en",
     "outlet": "Saudi Gazette",
     "title": "Coalition intercepts Houthi drone launched toward Riyadh, releases footage of airstrikes in Taiz",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQk1MZTk1UG1lT3JxTndSemhlR0tDcEFRSTN0WG5PSWI1NkhsWmIyeGhUVVZGak41NGMzaVNSRHc1RnpSand2TmJ5UWt2bFhTUnZTVU9EN3psenRPZG9CYVVZOXphMFVER3dISlRiTkJoUDlSenNfbTBqeklyNGVGTkQ2eEo2ektPSHRVenk4RHk2Y19HcnozVzQ0dDRaR3BIQzE0aF8zSThlaW4wRm5fQXRtb2pfRUR0ZlphZ2RhWk14MUNPZGFJVEtIakJTdjFZbkZMNXp1QTdEekR0VUtoS1NCOHZaZw?oc=5",
-    "reportedAt": 1798220580000,
+    "snippet": "RIYADH — Coalition air defenses intercepted and destroyed a drone launched by the Houthi terrorist militia toward the Riyadh region and targeted Houthi militia supplies and fighters in Yemen’s Taiz. On Friday morning, the spokesperson for the Coalition to Restore Legitimacy in Yemen, Maj. Gen. Turki Al-Malki, announced the interception and destruction of the Houthi terrorist militia’s drone target",
+    "url": "https://saudigazette.com.sa/article/667228/saudi-arabia/coalition-intercepts-houthi-drone-launched-toward-riyadh-releases-footage-of-airstrikes-in-taiz",
+    "reportedAt": 1798220638000,
     "assumeSaudi": false,
     "firstSeen": 1798221034838
    },
