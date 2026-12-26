@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-26T20:40:30.451Z",
-  "lastAttemptAt": "2026-12-26T20:40:30.451Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-26T20:50:42.428Z",
+  "lastAttemptAt": "2026-12-26T20:50:42.428Z",
   "aiSummary": true,
   "summaryAt": "2026-12-26T19:30:42.976Z",
   "aiError": null,
@@ -19,12 +19,12 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 21
+    "count": 20
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 14
+    "count": 12
    },
    {
     "name": "AFP",
@@ -34,7 +34,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 90
+    "count": 92
    },
    {
     "name": "Saudi Gazette",
@@ -49,17 +49,19 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 44
+    "count": 47
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -67,40 +69,52 @@
     "count": 57
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "61b06bf7b70a",
+   "articleIds": [
+    "3c3284dfe7c8",
+    "2d3849f6458d"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "아랍 국가들, 요격 잔해에 여성 2명 숨진 뒤 리야드 겨냥한 후티 미사일 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-26T20:50:42.428Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Arab states condemn Houthi missile attack on Riyadh after interception debris kills two women",
+     "titleKo": "아랍 국가들, 요격 잔해에 여성 2명 숨진 뒤 리야드 겨냥한 후티 미사일 공격 규탄",
+     "summary": "",
+     "reportedAt": "2026-12-26T20:43:50.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/arab-states-condemn-houthi-missile-attack-on-riyadh-after-interception-debris-kills-two-women-3017877"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Arab states condemn deadly Houthi missile attack on Riyadh",
+     "titleKo": "아랍 국가들, 사망자 낸 후티의 리야드 미사일 공격 규탄",
+     "summary": "",
+     "reportedAt": "2026-12-26T20:43:50.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFpyd3FaZTRFU0JJUUlKSjhPRG1hakFFWUw5TWUzVlNCWjIzVldRaWN1aTNmSDJ4ZV9pWEliSm1lbFB6cUlJMXh2a255UDl2dXlwdEF2ckhnVnBzVGZsMG9iMWM5QnlHVF9xcVhmTDl6LXZwbGJzZ0U1NlV5dzU5ZExtTngzOGpqWUFNUlRnWHhsTmoxN1VoV0x5RzR3QjNIWmtGcUR0MA?oc=5"
+    }
+   ]
+  },
   {
    "id": "405cdea8244e",
    "articleIds": [
@@ -1754,6 +1768,34 @@
  "_cache": {
   "articles": [
    {
+    "id": "3c3284dfe7c8",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Arab states condemn Houthi missile attack on Riyadh after interception debris kills two women",
+    "snippet": "DUBAI: Arab and Gulf states condemned a Houthi missile attack on Riyadh after falling debris from the intercepted projectile killed two women and injured 24 others. The UAE, Bahrain, Qatar, Egypt, Jordan and Palestine joined the Gulf Cooperation Council and the Muslim World League in denouncing the attack, which Saudi authorities said involved a cruise missile launched by the Iran-backed Houthi mi",
+    "url": "https://www.arabnews.com/saudi-arabia/arab-states-condemn-houthi-missile-attack-on-riyadh-after-interception-debris-kills-two-women-3017877",
+    "reportedAt": 1798317830000,
+    "assumeSaudi": false,
+    "firstSeen": 1798318242428
+   },
+   {
+    "id": "2d3849f6458d",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Arab states condemn deadly Houthi missile attack on Riyadh",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFpyd3FaZTRFU0JJUUlKSjhPRG1hakFFWUw5TWUzVlNCWjIzVldRaWN1aTNmSDJ4ZV9pWEliSm1lbFB6cUlJMXh2a255UDl2dXlwdEF2ckhnVnBzVGZsMG9iMWM5QnlHVF9xcVhmTDl6LXZwbGJzZ0U1NlV5dzU5ZExtTngzOGpqWUFNUlRnWHhsTmoxN1VoV0x5RzR3QjNIWmtGcUR0MA?oc=5",
+    "reportedAt": 1798317830000,
+    "assumeSaudi": false,
+    "firstSeen": 1798318242428
+   },
+   {
     "id": "022a699d8c34",
     "feed": "AFP",
     "cat": "wire",
@@ -2681,7 +2723,9 @@
    "3af72a0fe770": "리야드 부주지사, 후티 공격 부상자들의 건강 상태 살피려 병원 방문",
    "37e717ea2987": "아랍관광기구, 테러리스트 후티 민병대의 리야드 공격 강력 규탄",
    "5e46371b7e20": "UAE, 후티의 리야드 공격 강력 규탄",
-   "022a699d8c34": "후티 미사일 잔해로 사우디 수도서 2명 사망"
+   "022a699d8c34": "후티 미사일 잔해로 사우디 수도서 2명 사망",
+   "3c3284dfe7c8": "아랍 국가들, 요격 잔해에 여성 2명 숨진 뒤 리야드 겨냥한 후티 미사일 공격 규탄",
+   "2d3849f6458d": "아랍 국가들, 사망자 낸 후티의 리야드 미사일 공격 규탄"
   },
   "aiClusters": [
    {
@@ -2874,6 +2918,13 @@
    {
     "articleIds": [
      "022a699d8c34"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "3c3284dfe7c8",
+     "2d3849f6458d"
     ],
     "fromRule": true
    }
