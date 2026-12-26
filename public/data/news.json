@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-26T18:10:46.508Z",
-  "lastAttemptAt": "2026-12-26T18:10:46.508Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-26T18:20:32.371Z",
+  "lastAttemptAt": "2026-12-26T18:20:32.371Z",
   "aiSummary": true,
   "summaryAt": "2026-12-26T17:20:37.301Z",
   "aiError": null,
@@ -15,73 +15,126 @@
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 6
    },
    {
     "name": "Reuters",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 27
    },
    {
     "name": "AP",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 13
    },
    {
     "name": "AFP",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 50,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 92
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 26,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 33
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 161
+    "count": 160
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 25,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 36
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 52
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
+  {
+   "id": "8d3130c1da80",
+   "articleIds": [
+    "dc7fd1a7cb83"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "official",
+   "directive": null,
+   "title": "리야드 부지사, 테러리스트 후티 민병대의 표적이 된 민간 시설 점검",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-26T18:20:32.371Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Riyadh Deputy Governor Inspects Civilian Sites Targeted by Terrorist Houthi Militia",
+     "titleKo": "리야드 부지사, 테러리스트 후티 민병대의 표적이 된 민간 시설 점검",
+     "summary": "",
+     "reportedAt": "2026-12-26T18:13:20.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE92d1AwbkJBYVhNXzZNTkZsMXEtWHFNTmR0bkRZdnp3T25Ebk9ZM3l2MFRVUEgwOVhUOGFlYTZfUHFXMGFzb3d1VUln?oc=5"
+    }
+   ]
+  },
   {
    "id": "3362cb1f8266",
    "articleIds": [
@@ -147,61 +200,18 @@
    ]
   },
   {
-   "id": "238b6b7f3a48",
-   "articleIds": [
-    "a3c12cad4827",
-    "498e03cef43e"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "multi",
-   "directive": null,
-   "title": "연합군, 후티에 물자를 밀수한 선박 4척에 조치",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-26T15:10:40.605Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Coalition takes action against four vessels accused of smuggling supplies to Houthis",
-     "titleKo": "연합군, 후티에 보급품 밀수 혐의 받는 선박 4척에 조치",
-     "summary": "예멘 합법정부 지원 연합군은 후티에 물자를 밀수한 혐의를 받는 선박 4척에 조치했다고 밝혔어요. 선박들은 유엔 검사 절차를 거치지 않고 예멘 영해에 들어갔다고 해요.",
-     "reportedAt": "2026-12-26T15:01:05.000Z",
-     "dateOnly": false,
-     "url": "https://www.arabnews.com/saudi-arabia/coalition-takes-action-against-four-vessels-accused-of-smuggling-supplies-to-houthis-3017861"
-    },
-    {
-     "outlet": "Saudi Gazette",
-     "cat": "local",
-     "title": "Coalition takes action against 4 vessels smuggling supplies to Houthis at Ras Isa Port",
-     "titleKo": "연합군, 라스이사 항에서 후티에 보급품 밀수한 선박 4척에 조치",
-     "summary": "연합군 대변인은 후티 민병대에 물자를 밀수해 라스 이사 항구로 운반하던 선박 4척에 연합군 합동군사령부가 조치했다고 밝혔어요.",
-     "reportedAt": "2026-12-26T16:19:30.000Z",
-     "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/667239/saudi-arabia/coalition-takes-action-against-4-vessels-smuggling-supplies-to-houthis-at-ras-isa-port"
-    }
-   ]
-  },
-  {
    "id": "4c98d3d7c0f9",
    "articleIds": [
     "6f24caed5de7",
     "527095841809",
     "5fbb45ff1626",
-    "f836189e78f3",
     "c59ae64d52ff",
     "84cc07273c6f",
     "4ccb5b95cfae",
+    "f836189e78f3",
     "ffff2aa49c8c",
-    "dd5346310110",
-    "8db940bbfd4d"
+    "8db940bbfd4d",
+    "dd5346310110"
    ],
    "type": "missile",
    "sev": "high",
@@ -249,16 +259,6 @@
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcWJCSkNNemRHSFBveVdJbERTb0NRUGpWVlRZMEdEQkhFX3dqQ0JCRmNwaXcweDRMb1JyWlF6cEhyMXd5OThYNnBHVXhnZ1NXOW1zdWx6dGVDZnNvaTNNb2lrai1HSlk0OThzOGxUUDJzVkpsUmI4VnBOa0pKNUgwZUdRaThoVl9sRjZKVVZrOWwyazg4R2NTRlhRX1hZdkVybjdVUTUtY1hjSmRHN05waXZWS2hHaFBwNjZsX2lINm9qOF92RVp5VUp2MG1uUC1lUldiaA?oc=5"
     },
     {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "‏Civil Defense: Two Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
-     "titleKo": "민방위 당국: 리야드에서 요격된 후티 미사일 잔해에 여성 2명 사망·24명 부상",
-     "summary": "사우디 민방위는 리야드에서 요격된 후티 미사일의 잔해로 여성 2명이 숨지고 24명이 다쳤다고 밝혔어요.",
-     "reportedAt": "2026-12-26T14:38:27.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JT05oWDNEa2NpaENSeWZ6SzU2YUJuaVdnSHRpdXI4dldRYUFrbmJuaE1wVDlfdmNhWnp1X3djOFQ1TWhDaWFDTWxn?oc=5"
-    },
-    {
      "outlet": "Reuters",
      "cat": "wire",
      "title": "Two women killed by shrapnel from intercepted Houthi missile in Riyadh region, Saudi authorities say",
@@ -289,6 +289,16 @@
      "url": "https://saudigazette.com.sa/article/667238/saudi-arabia/houthi-missile-debris-kills-2-women-injures-24-in-riyadh"
     },
     {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "‏Civil Defense: Two Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
+     "titleKo": "민방위 당국: 리야드에서 요격된 후티 미사일 잔해에 여성 2명 사망·24명 부상",
+     "summary": "사우디 민방위는 리야드에서 요격된 후티 미사일의 잔해로 여성 2명이 숨지고 24명이 다쳤다고 밝혔어요.",
+     "reportedAt": "2026-12-26T15:10:28.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JT05oWDNEa2NpaENSeWZ6SzU2YUJuaVdnSHRpdXI4dldRYUFrbmJuaE1wVDlfdmNhWnp1X3djOFQ1TWhDaWFDTWxn?oc=5"
+    },
+    {
      "outlet": "AP",
      "cat": "wire",
      "title": "2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Houthis",
@@ -299,16 +309,6 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5"
     },
     {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-     "titleKo": "요격된 후티 미사일 파편에 리야드서 여성 2명 사망",
-     "summary": "요격된 후티 미사일 파편으로 리야드에서 여성 2명이 숨졌어요.",
-     "reportedAt": "2026-12-26T15:40:59.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5"
-    },
-    {
      "outlet": "Asharq Al-Awsat",
      "cat": "local",
      "title": "Civil Defense: 2 Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
@@ -317,6 +317,59 @@
      "reportedAt": "2026-12-26T16:15:58.000Z",
      "dateOnly": false,
      "url": "https://english.aawsat.com/node/5357151"
+    },
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+     "titleKo": "요격된 후티 미사일 파편에 리야드서 여성 2명 사망",
+     "summary": "요격된 후티 미사일 파편으로 리야드에서 여성 2명이 숨졌어요.",
+     "reportedAt": "2026-12-26T17:11:21.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "238b6b7f3a48",
+   "articleIds": [
+    "a3c12cad4827",
+    "498e03cef43e"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "multi",
+   "directive": null,
+   "title": "연합군, 후티에 물자를 밀수한 선박 4척에 조치",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-26T15:10:40.605Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Coalition takes action against four vessels accused of smuggling supplies to Houthis",
+     "titleKo": "연합군, 후티에 보급품 밀수 혐의 받는 선박 4척에 조치",
+     "summary": "예멘 합법정부 지원 연합군은 후티에 물자를 밀수한 혐의를 받는 선박 4척에 조치했다고 밝혔어요. 선박들은 유엔 검사 절차를 거치지 않고 예멘 영해에 들어갔다고 해요.",
+     "reportedAt": "2026-12-26T15:01:05.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/coalition-takes-action-against-four-vessels-accused-of-smuggling-supplies-to-houthis-3017861"
+    },
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Coalition takes action against 4 vessels smuggling supplies to Houthis at Ras Isa Port",
+     "titleKo": "연합군, 라스이사 항에서 후티에 보급품 밀수한 선박 4척에 조치",
+     "summary": "연합군 대변인은 후티 민병대에 물자를 밀수해 라스 이사 항구로 운반하던 선박 4척에 연합군 합동군사령부가 조치했다고 밝혔어요.",
+     "reportedAt": "2026-12-26T16:19:30.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/667239/saudi-arabia/coalition-takes-action-against-4-vessels-smuggling-supplies-to-houthis-at-ras-isa-port"
     }
    ]
   },
@@ -1057,6 +1110,24 @@
  ],
  "timeline": [
   {
+   "id": "dc7fd1a7cb83",
+   "outlet": "SPA (사우디 국영통신)",
+   "official": true,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "titleKo": "리야드 부지사, 테러리스트 후티 민병대의 표적이 된 민간 시설 점검",
+   "title": "Riyadh Deputy Governor Inspects Civilian Sites Targeted by Terrorist Houthi Militia",
+   "summary": "",
+   "reportedAt": "2026-12-26T18:13:20.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE92d1AwbkJBYVhNXzZNTkZsMXEtWHFNTmR0bkRZdnp3T25Ebk9ZM3l2MFRVUEgwOVhUOGFlYTZfUHFXMGFzb3d1VUln?oc=5"
+  },
+  {
    "id": "f7a2ac212d53",
    "outlet": "SPA (사우디 국영통신)",
    "official": true,
@@ -1093,6 +1164,24 @@
    "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
   },
   {
+   "id": "dd5346310110",
+   "outlet": "Reuters",
+   "official": false,
+   "claim": false,
+   "type": "missile",
+   "sev": "high",
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "titleKo": "요격된 후티 미사일 파편에 리야드서 여성 2명 사망",
+   "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+   "summary": "요격된 후티 미사일 파편으로 리야드에서 여성 2명이 숨졌어요.",
+   "reportedAt": "2026-12-26T17:11:21.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5"
+  },
+  {
    "id": "8db940bbfd4d",
    "outlet": "Asharq Al-Awsat",
    "official": false,
@@ -1111,9 +1200,9 @@
    "url": "https://english.aawsat.com/node/5357151"
   },
   {
-   "id": "dd5346310110",
-   "outlet": "Reuters",
-   "official": false,
+   "id": "f836189e78f3",
+   "outlet": "SPA (사우디 국영통신)",
+   "official": true,
    "claim": false,
    "type": "missile",
    "sev": "high",
@@ -1121,12 +1210,12 @@
     "riyadh"
    ],
    "inferred": false,
-   "titleKo": "요격된 후티 미사일 파편에 리야드서 여성 2명 사망",
-   "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-   "summary": "요격된 후티 미사일 파편으로 리야드에서 여성 2명이 숨졌어요.",
-   "reportedAt": "2026-12-26T15:40:59.000Z",
+   "titleKo": "민방위 당국: 리야드에서 요격된 후티 미사일 잔해에 여성 2명 사망·24명 부상",
+   "title": "‏Civil Defense: Two Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
+   "summary": "사우디 민방위는 리야드에서 요격된 후티 미사일의 잔해로 여성 2명이 숨지고 24명이 다쳤다고 밝혔어요.",
+   "reportedAt": "2026-12-26T15:10:28.000Z",
    "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JT05oWDNEa2NpaENSeWZ6SzU2YUJuaVdnSHRpdXI4dldRYUFrbmJuaE1wVDlfdmNhWnp1X3djOFQ1TWhDaWFDTWxn?oc=5"
   },
   {
    "id": "c59ae64d52ff",
@@ -1145,24 +1234,6 @@
    "reportedAt": "2026-12-26T14:58:27.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5"
-  },
-  {
-   "id": "f836189e78f3",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "missile",
-   "sev": "high",
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "titleKo": "민방위 당국: 리야드에서 요격된 후티 미사일 잔해에 여성 2명 사망·24명 부상",
-   "title": "‏Civil Defense: Two Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
-   "summary": "사우디 민방위는 리야드에서 요격된 후티 미사일의 잔해로 여성 2명이 숨지고 24명이 다쳤다고 밝혔어요.",
-   "reportedAt": "2026-12-26T14:38:27.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JT05oWDNEa2NpaENSeWZ6SzU2YUJuaVdnSHRpdXI4dldRYUFrbmJuaE1wVDlfdmNhWnp1X3djOFQ1TWhDaWFDTWxn?oc=5"
   },
   {
    "id": "abf749b66918",
@@ -1600,6 +1671,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "dc7fd1a7cb83",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "Riyadh Deputy Governor Inspects Civilian Sites Targeted by Terrorist Houthi Militia",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE92d1AwbkJBYVhNXzZNTkZsMXEtWHFNTmR0bkRZdnp3T25Ebk9ZM3l2MFRVUEgwOVhUOGFlYTZfUHFXMGFzb3d1VUln?oc=5",
+    "reportedAt": 1798308800000,
+    "assumeSaudi": false,
+    "firstSeen": 1798309232371
+   },
+   {
     "id": "f7a2ac212d53",
     "feed": "SPA (사우디 국영통신)",
     "cat": "local",
@@ -1626,6 +1711,20 @@
     "reportedAt": 1798307687000,
     "assumeSaudi": false,
     "firstSeen": 1798308646508
+   },
+   {
+    "id": "dd5346310110",
+    "feed": "Reuters",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "Reuters",
+    "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+    "reportedAt": 1798305081000,
+    "assumeSaudi": false,
+    "firstSeen": 1798301434247
    },
    {
     "id": "498e03cef43e",
@@ -1656,20 +1755,6 @@
     "firstSeen": 1798302030797
    },
    {
-    "id": "dd5346310110",
-    "feed": "Reuters",
-    "cat": "wire",
-    "official": false,
-    "lang": "en",
-    "outlet": "Reuters",
-    "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-    "reportedAt": 1798299659000,
-    "assumeSaudi": false,
-    "firstSeen": 1798301434247
-   },
-   {
     "id": "ffff2aa49c8c",
     "feed": "AP",
     "cat": "wire",
@@ -1682,6 +1767,20 @@
     "reportedAt": 1798298340000,
     "assumeSaudi": false,
     "firstSeen": 1798299630477
+   },
+   {
+    "id": "f836189e78f3",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "‏Civil Defense: Two Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JT05oWDNEa2NpaENSeWZ6SzU2YUJuaVdnSHRpdXI4dldRYUFrbmJuaE1wVDlfdmNhWnp1X3djOFQ1TWhDaWFDTWxn?oc=5",
+    "reportedAt": 1798297828000,
+    "assumeSaudi": false,
+    "firstSeen": 1798296033160
    },
    {
     "id": "4ccb5b95cfae",
@@ -1738,20 +1837,6 @@
     "reportedAt": 1798297107000,
     "assumeSaudi": false,
     "firstSeen": 1798297840605
-   },
-   {
-    "id": "f836189e78f3",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "‏Civil Defense: Two Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JT05oWDNEa2NpaENSeWZ6SzU2YUJuaVdnSHRpdXI4dldRYUFrbmJuaE1wVDlfdmNhWnp1X3djOFQ1TWhDaWFDTWxn?oc=5",
-    "reportedAt": 1798295907000,
-    "assumeSaudi": false,
-    "firstSeen": 1798296033160
    },
    {
     "id": "527095841809",
@@ -2432,7 +2517,8 @@
    "8db940bbfd4d": "민방위 당국: 리야드에서 요격된 후티 미사일 잔해로 여성 2명 사망, 24명 부상",
    "498e03cef43e": "연합군, 라스이사 항에서 후티에 보급품 밀수한 선박 4척에 조치",
    "f7a2ac212d53": "리야드 부지사, 테러리스트 후티 민병대 공격으로 부상한 민간인 방문",
-   "5c613f5c92be": "예멘 전투 격화 속 리야드에서 미사일 잔해로 여성 2명 사망"
+   "5c613f5c92be": "예멘 전투 격화 속 리야드에서 미사일 잔해로 여성 2명 사망",
+   "dc7fd1a7cb83": "리야드 부지사, 테러리스트 후티 민병대의 표적이 된 민간 시설 점검"
   },
   "aiClusters": [
    {
@@ -2650,6 +2736,12 @@
    {
     "articleIds": [
      "5c613f5c92be"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "dc7fd1a7cb83"
     ],
     "fromRule": true
    }
