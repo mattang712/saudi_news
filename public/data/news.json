@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-26T22:20:32.110Z",
-  "lastAttemptAt": "2026-12-26T22:20:32.110Z",
+  "lastSuccessAt": "2026-12-26T22:30:43.029Z",
+  "lastAttemptAt": "2026-12-26T22:30:43.029Z",
   "aiSummary": true,
   "summaryAt": "2026-12-26T21:40:35.133Z",
   "aiError": null,
@@ -24,22 +24,23 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 12
+    "count": 14
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 3
+    "count": 2
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 95
+    "count": 93
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 35
+    "count": 35,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Asharq Al-Awsat",
@@ -49,7 +50,8 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 48
+    "count": 48,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
@@ -64,7 +66,7 @@
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 51
+    "count": 52
    }
   ],
   "mofaLatest": [
@@ -101,6 +103,70 @@
   ]
  },
  "events": [
+  {
+   "id": "011ed414fb33",
+   "articleIds": [
+    "406741d6a3ee"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "official",
+   "directive": null,
+   "title": "아랍 의회, 후티 민병대의 리야드 공격 강력 규탄",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-26T22:30:43.029Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Arab Parliament Strongly Condemns Houthi Militia Attack on Riyadh",
+     "titleKo": "아랍 의회, 후티 민병대의 리야드 공격 강력 규탄",
+     "summary": "",
+     "reportedAt": "2026-12-26T22:29:59.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsS0lKT2U5eUJQU3pkV0VfQjdrYmRMS0xzZVNZQ21FeXptVG5EZExpd19TbmxhUUVqTzFMWmFhX19OQ0pQZGxqTFJn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "c248d42e73ba",
+   "articleIds": [
+    "7371dfb086f5"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "official",
+   "directive": null,
+   "title": "오만, 사우디아라비아와 쿠웨이트에 대한 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-26T22:30:43.029Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Oman Condemns Attacks on Saudi Arabia and Kuwait",
+     "titleKo": "오만, 사우디아라비아와 쿠웨이트에 대한 공격 규탄",
+     "summary": "",
+     "reportedAt": "2026-12-26T22:24:10.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VQW1kQTJ5QV9BQ1B0NUt0V2N1T3FmVzFNMlAtZXE5N3JmOWp1QnpUR0txTy16dXB2UndMaG9BdG1LNTR5Y0dOOGhB?oc=5"
+    }
+   ]
+  },
   {
    "id": "45865e11ceb6",
    "articleIds": [
@@ -1229,6 +1295,42 @@
  ],
  "timeline": [
   {
+   "id": "406741d6a3ee",
+   "outlet": "SPA (사우디 국영통신)",
+   "official": true,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "titleKo": "아랍 의회, 후티 민병대의 리야드 공격 강력 규탄",
+   "title": "Arab Parliament Strongly Condemns Houthi Militia Attack on Riyadh",
+   "summary": "",
+   "reportedAt": "2026-12-26T22:29:59.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsS0lKT2U5eUJQU3pkV0VfQjdrYmRMS0xzZVNZQ21FeXptVG5EZExpd19TbmxhUUVqTzFMWmFhX19OQ0pQZGxqTFJn?oc=5"
+  },
+  {
+   "id": "7371dfb086f5",
+   "outlet": "SPA (사우디 국영통신)",
+   "official": true,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "오만, 사우디아라비아와 쿠웨이트에 대한 공격 규탄",
+   "title": "Oman Condemns Attacks on Saudi Arabia and Kuwait",
+   "summary": "",
+   "reportedAt": "2026-12-26T22:24:10.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VQW1kQTJ5QV9BQ1B0NUt0V2N1T3FmVzFNMlAtZXE5N3JmOWp1QnpUR0txTy16dXB2UndMaG9BdG1LNTR5Y0dOOGhB?oc=5"
+  },
+  {
    "id": "279fa08497ab",
    "outlet": "SPA (사우디 국영통신)",
    "official": true,
@@ -1933,6 +2035,34 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "406741d6a3ee",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "Arab Parliament Strongly Condemns Houthi Militia Attack on Riyadh",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsS0lKT2U5eUJQU3pkV0VfQjdrYmRMS0xzZVNZQ21FeXptVG5EZExpd19TbmxhUUVqTzFMWmFhX19OQ0pQZGxqTFJn?oc=5",
+    "reportedAt": 1798324199000,
+    "assumeSaudi": false,
+    "firstSeen": 1798324243029
+   },
+   {
+    "id": "7371dfb086f5",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "Oman Condemns Attacks on Saudi Arabia and Kuwait",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VQW1kQTJ5QV9BQ1B0NUt0V2N1T3FmVzFNMlAtZXE5N3JmOWp1QnpUR0txTy16dXB2UndMaG9BdG1LNTR5Y0dOOGhB?oc=5",
+    "reportedAt": 1798323850000,
+    "assumeSaudi": false,
+    "firstSeen": 1798324243029
+   },
    {
     "id": "279fa08497ab",
     "feed": "SPA (사우디 국영통신)",
@@ -2960,7 +3090,9 @@
    "f509a512747d": "GCC 사무총장, 테러 후티 민병대의 리야드 공격 규탄",
    "433ece0aca6d": "팔레스타인 외무부, 리야드 공격 규탄",
    "279fa08497ab": "바레인, 리야드 민간인 겨냥한 후티 테러 공격 강력 규탄",
-   "845b273c8cf8": "이집트, 사우디아라비아 공격 강력 규탄"
+   "845b273c8cf8": "이집트, 사우디아라비아 공격 강력 규탄",
+   "406741d6a3ee": "아랍 의회, 후티 민병대의 리야드 공격 강력 규탄",
+   "7371dfb086f5": "오만, 사우디아라비아와 쿠웨이트에 대한 공격 규탄"
   },
   "aiClusters": [
    {
@@ -3164,6 +3296,18 @@
    {
     "articleIds": [
      "89112cfdd461"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "406741d6a3ee"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "7371dfb086f5"
     ],
     "fromRule": true
    }
