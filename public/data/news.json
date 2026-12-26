@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-26T08:20:31.519Z",
-  "lastAttemptAt": "2026-12-26T08:20:31.519Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-26T08:30:57.069Z",
+  "lastAttemptAt": "2026-12-26T08:30:57.069Z",
   "aiSummary": true,
   "summaryAt": "2026-12-26T06:10:34.604Z",
   "aiError": null,
@@ -15,17 +15,18 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 4
+    "count": 3
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 11
+    "count": 10
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 8
+    "count": 9,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
@@ -35,17 +36,17 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 104
+    "count": 102
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 44
+    "count": 42
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 162
+    "count": 163
    },
    {
     "name": "Al Jazeera",
@@ -54,86 +55,26 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 52
+    "count": 47,
+    "note": "일부 주소 실패: HTTP 429"
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
-  {
-   "id": "18f5f2b3fa22",
-   "articleIds": [
-    "abf749b66918"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "사우디아라비아: 쿠웨이트에 대한 공격은 역내 안보를 훼손하는 위험한 긴장 고조",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-26T05:30:44.733Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Asharq Al-Awsat",
-     "cat": "local",
-     "title": "Saudi Arabia: Attacks on Kuwait a Dangerous Escalation Undermining Regional Security",
-     "titleKo": "사우디아라비아: 쿠웨이트에 대한 공격은 역내 안보를 훼손하는 위험한 긴장 고조",
-     "summary": "",
-     "reportedAt": "2026-12-26T05:25:58.000Z",
-     "dateOnly": false,
-     "url": "https://english.aawsat.com/node/5356992"
-    }
-   ]
-  },
   {
    "id": "7c6347f83736",
    "articleIds": [
@@ -193,9 +134,41 @@
      "title": "Gulf, Arab states condemn drone attacks on Kuwait",
      "titleKo": "걸프 및 아랍 국가들, 쿠웨이트 드론 공격 규탄",
      "summary": "걸프·아랍 국가들이 이라크 무장단체의 소행으로 지목된 쿠웨이트 드론 공격을 규탄했어요. 쿠웨이트 외교부는 이라크에 즉각 조치를 촉구하고 자위권을 언급했어요.",
-     "reportedAt": "2026-12-26T04:00:11.000Z",
+     "reportedAt": "2026-12-26T08:28:41.000Z",
      "dateOnly": false,
      "url": "https://www.arabnews.com/saudi-arabia/gulf-arab-states-condemn-drone-attacks-on-kuwait-3017800"
+    }
+   ]
+  },
+  {
+   "id": "18f5f2b3fa22",
+   "articleIds": [
+    "abf749b66918"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디아라비아: 쿠웨이트에 대한 공격은 역내 안보를 훼손하는 위험한 긴장 고조",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-26T05:30:44.733Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Saudi Arabia: Attacks on Kuwait a Dangerous Escalation Undermining Regional Security",
+     "titleKo": "사우디아라비아: 쿠웨이트에 대한 공격은 역내 안보를 훼손하는 위험한 긴장 고조",
+     "summary": "",
+     "reportedAt": "2026-12-26T05:25:58.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5356992"
     }
    ]
   },
@@ -1315,6 +1288,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "f1738672d16e",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Gulf, Arab states condemn drone attacks on Kuwait",
+    "snippet": "Gulf and Arab states have condemned drone attacks on Kuwait, attributed to armed groups from Iraq, stressing that such actions threaten regional security and stability. Kuwait's foreign ministry has called for Iraq to take immediate action against these launches and stated its right to self-defense, while various nations, including Saudi Arabia and Bahrain, have expressed solidarity and support fo",
+    "url": "https://www.arabnews.com/saudi-arabia/gulf-arab-states-condemn-drone-attacks-on-kuwait-3017800",
+    "reportedAt": 1798273721000,
+    "assumeSaudi": false,
+    "firstSeen": 1798257654966
+   },
+   {
     "id": "abf749b66918",
     "feed": "Asharq Al-Awsat",
     "cat": "local",
@@ -1327,20 +1314,6 @@
     "reportedAt": 1798262758000,
     "assumeSaudi": false,
     "firstSeen": 1798263044733
-   },
-   {
-    "id": "f1738672d16e",
-    "feed": "Arab News",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Arab News",
-    "title": "Gulf, Arab states condemn drone attacks on Kuwait",
-    "snippet": "Gulf and Arab states have condemned drone attacks on Kuwait, attributed to armed groups from Iraq, stressing that such actions threaten regional security and stability. Kuwait's foreign ministry has called for Iraq to take immediate action against these launches and stated its right to self-defense, while various nations, including Saudi Arabia and Bahrain, have expressed solidarity and support fo",
-    "url": "https://www.arabnews.com/saudi-arabia/gulf-arab-states-condemn-drone-attacks-on-kuwait-3017800",
-    "reportedAt": 1798257611000,
-    "assumeSaudi": false,
-    "firstSeen": 1798257654966
    },
    {
     "id": "17ff7abeebc9",
