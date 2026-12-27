@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-27T02:30:39.675Z",
-  "lastAttemptAt": "2026-12-27T02:30:39.675Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-27T02:40:36.175Z",
+  "lastAttemptAt": "2026-12-27T02:40:36.175Z",
   "aiSummary": true,
   "summaryAt": "2026-12-26T23:50:36.723Z",
   "aiError": null,
@@ -24,7 +24,7 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 12
+    "count": 13
    },
    {
     "name": "AFP",
@@ -53,15 +53,13 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: ECONNRESET / http: The operation was aborted due to timeout)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -69,7 +67,38 @@
     "count": 55
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
   {
@@ -852,9 +881,8 @@
    ]
   },
   {
-   "id": "75d5879e424a",
+   "id": "c39872c315ec",
    "articleIds": [
-    "27cb19be77ee",
     "0ba7a254a0c5",
     "d587afb70ffc",
     "886f051bbc6d"
@@ -875,16 +903,6 @@
    "collectedAt": "2026-12-23T20:30:37.335Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Coalition: Ballistic Missile Launched by the Terrorist Houthi Militia toward Eastern Saudi Arabia Intercepted and Destroyed",
-     "titleKo": "연합군 발표: 사우디 동부행 후티 탄도미사일 요격·파괴",
-     "summary": "연합군은 동부 사우디를 향해 발사된 후티 탄도미사일을 요격했다고 밝혔어요.",
-     "reportedAt": "2026-12-24T02:33:23.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10d0Y1R0lpNEZ5aWtyemlrd1NuSVRMRWw3clg5aVByN3hYbDJNXzlrU0pQUHZodHNHeEpnb0lpUXdyeVhqY2V2dE53?oc=5"
-    },
     {
      "outlet": "Asharq Al-Awsat",
      "cat": "local",
@@ -1662,24 +1680,6 @@
    "reportedAt": "2026-12-24T03:28:26.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE16N3RHSzRMY2FWU0htanZzeW85NWNfQnF6WEdUSTJEemdwa3ljTnRiZGRQZlR5WTZsNzhqM0tRejFrNnc5UE9FN2dR?oc=5"
-  },
-  {
-   "id": "27cb19be77ee",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "missile",
-   "sev": "high",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "연합군 발표: 사우디 동부행 후티 탄도미사일 요격·파괴",
-   "title": "Coalition: Ballistic Missile Launched by the Terrorist Houthi Militia toward Eastern Saudi Arabia Intercepted and Destroyed",
-   "summary": "연합군은 동부 사우디를 향해 발사된 후티 탄도미사일을 요격했다고 밝혔어요.",
-   "reportedAt": "2026-12-24T02:33:23.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10d0Y1R0lpNEZ5aWtyemlrd1NuSVRMRWw3clg5aVByN3hYbDJNXzlrU0pQUHZodHNHeEpnb0lpUXdyeVhqY2V2dE53?oc=5"
   }
  ],
  "_cache": {
@@ -2453,20 +2453,6 @@
     "reportedAt": 1798082906000,
     "assumeSaudi": false,
     "firstSeen": 1798083039665
-   },
-   {
-    "id": "27cb19be77ee",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "Coalition: Ballistic Missile Launched by the Terrorist Houthi Militia toward Eastern Saudi Arabia Intercepted and Destroyed",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10d0Y1R0lpNEZ5aWtyemlrd1NuSVRMRWw3clg5aVByN3hYbDJNXzlrU0pQUHZodHNHeEpnb0lpUXdyeVhqY2V2dE53?oc=5",
-    "reportedAt": 1798079603000,
-    "assumeSaudi": false,
-    "firstSeen": 1798080034043
    }
   ],
   "summaries": {
@@ -2478,7 +2464,6 @@
    "22f044aa7f8f": "사우디군이 미사일과 드론을 격추했고, 후티는 에너지 시설 타격을 주장했어요.",
    "0ba7a254a0c5": "연합군은 동부 사우디를 겨냥한 후티 탄도미사일을 요격했다고 밝혔어요.",
    "77ca174d45a7": "후티는 예멘 공습 뒤 사우디 에너지 시설 3곳을 공격했다고 주장했어요.",
-   "27cb19be77ee": "연합군은 동부 사우디를 향해 발사된 후티 탄도미사일을 요격했다고 밝혔어요.",
    "ba10fb5479ef": "가자와 사우디에서 공격이 발생했다고 전해요.",
    "4d30da95d3f5": "가자지구와 사우디아라비아에서 공격이 발생했다는 중동 지역 소식을 전해요.",
    "b24a7043c4cc": "사우디아라비아가 파키스탄의 장례 모임을 겨냥한 테러 공격을 강하게 규탄했어요.",
@@ -2527,7 +2512,6 @@
   "titlesKo": {
    "1aa693505e66": "호날두 득점으로 알나스르, 사우디 슈퍼컵 우승",
    "d587afb70ffc": "연합군 발표: 리야드 지역행 후티 무인기 4대 요격·파괴",
-   "27cb19be77ee": "연합군 발표: 사우디 동부행 후티 탄도미사일 요격·파괴",
    "886f051bbc6d": "사우디 주도 연합군, 후티 미사일 요격…후티는 사우디 공격을 주장",
    "41ffe88cbf2a": "아랍관광기구와 아랍은행연합, 사우디 겨냥 공격 규탄",
    "77ca174d45a7": "사우디군, 미사일과 드론 격추…후티는 에너지 시설 공격을 주장",
@@ -2657,8 +2641,7 @@
     "articleIds": [
      "886f051bbc6d",
      "d587afb70ffc",
-     "0ba7a254a0c5",
-     "27cb19be77ee"
+     "0ba7a254a0c5"
     ],
     "titleKo": "연합군, 사우디 방면 탄도미사일과 드론 요격 발표",
     "type": "missile",
