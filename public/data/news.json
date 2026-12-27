@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "partial",
-  "lastSuccessAt": "2026-12-27T20:10:33.575Z",
-  "lastAttemptAt": "2026-12-27T20:10:33.575Z",
+  "lastSuccessAt": "2026-12-27T20:20:45.635Z",
+  "lastAttemptAt": "2026-12-27T20:20:45.635Z",
   "aiSummary": true,
   "summaryAt": "2026-12-27T19:00:49.736Z",
   "aiError": null,
@@ -15,39 +15,33 @@
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 7
    },
    {
     "name": "Reuters",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 43
    },
    {
     "name": "AP",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 8
    },
    {
     "name": "AFP",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 50,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 103
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 19,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 27
    },
    {
     "name": "Asharq Al-Awsat",
@@ -57,60 +51,61 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 25,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 38
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 82
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "bec5801ad74b",
+   "articleIds": [
+    "f7b1ef9860a8"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "후티 \"사우디 수도 발전소·제다 송전시설 공격\"",
+   "titleAuto": false,
+   "regions": [
+    "jeddah"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-27T20:20:45.635Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "cat": "kr",
+     "title": "후티 \"사우디 수도 발전소·제다 송전시설 공격\"",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-27T20:11:26.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uZDZ4dmlkTG1pOFBLSXZTRl80M1c1Ym5jTjgxU0prMFc3S3djQ0NweFJsMDlFNzNjLXExeFAwbEg2cVZwT1ZHZzhjZkJWTGk3YmZXd0ViWWN2OWpQNGtEWGtGYTB2UnJlSXMxNGgwZDRHZWVa?oc=5"
+    }
+   ]
+  },
   {
    "id": "030b4d655346",
    "articleIds": [
@@ -1917,6 +1912,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "f7b1ef9860a8",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "연합뉴스",
+    "title": "후티 \"사우디 수도 발전소·제다 송전시설 공격\"",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uZDZ4dmlkTG1pOFBLSXZTRl80M1c1Ym5jTjgxU0prMFc3S3djQ0NweFJsMDlFNzNjLXExeFAwbEg2cVZwT1ZHZzhjZkJWTGk3YmZXd0ViWWN2OWpQNGtEWGtGYTB2UnJlSXMxNGgwZDRHZWVa?oc=5",
+    "reportedAt": 1798402286000,
+    "assumeSaudi": false,
+    "firstSeen": 1798402845635
+   },
+   {
     "id": "2c0c3bd81ce4",
     "feed": "Reuters",
     "cat": "wire",
@@ -3142,6 +3151,12 @@
    {
     "articleIds": [
      "2c0c3bd81ce4"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "f7b1ef9860a8"
     ],
     "fromRule": true
    }
