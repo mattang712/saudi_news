@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-27T08:20:48.403Z",
-  "lastAttemptAt": "2026-12-27T08:20:48.403Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-27T08:30:43.154Z",
+  "lastAttemptAt": "2026-12-27T08:30:43.154Z",
   "aiSummary": true,
   "summaryAt": "2026-12-27T07:40:30.182Z",
   "aiError": null,
@@ -14,12 +14,12 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 7
+    "count": 6
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 26
+    "count": 25
    },
    {
     "name": "AP",
@@ -34,7 +34,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 99
+    "count": 100
    },
    {
     "name": "Saudi Gazette",
@@ -44,34 +44,95 @@
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 140
+    "count": 137
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 31
+    "count": 30
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 60
+    "count": 62
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
+  {
+   "id": "83eeeea58c40",
+   "articleIds": [
+    "439a684cb236"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "official",
+   "directive": null,
+   "title": "요르단, 리야드 지역에 대한 후티의 지속적인 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-27T08:30:43.154Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Jordan Condemns Continued Houthi Attacks on Riyadh Region",
+     "titleKo": "요르단, 리야드 지역에 대한 후티의 지속적인 공격 규탄",
+     "summary": "",
+     "reportedAt": "2026-12-27T08:25:49.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0NUNOVkkzeWY0RFZ6cmhMZ3hOWGlLakw4ajFJeVZpNXhkQ0dIb2NPR3JycEdHSEN2ZVpQYXVOM1lhb1g4WFVBZzFn?oc=5"
+    }
+   ]
+  },
   {
    "id": "cba5320b7f67",
    "articleIds": [
@@ -101,6 +162,38 @@
      "reportedAt": "2026-12-27T07:33:58.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE55dTRBakNEZUR4eDUzSlNaYlNZeHVaWlBYMFNVbTdLRDZwa1RKWUV1V1kyaTVQZ1ktbmpqN3JHeDNVcDg0VDFXempn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "242d9921f13c",
+   "articleIds": [
+    "494900f347bd"
+   ],
+   "type": "fire",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "이란 전쟁 실시간: 사우디아라비아 연안에서 유조선 공격받아… 호르무즈 해협서 선박들 불타",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-27T08:30:43.154Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "cat": "local",
+     "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
+     "titleKo": "이란 전쟁 실시간: 사우디아라비아 연안에서 유조선 공격받아… 호르무즈 해협서 선박들 불타",
+     "summary": "",
+     "reportedAt": "2026-12-27T00:00:00.000Z",
+     "dateOnly": false,
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
     }
    ]
   },
@@ -865,6 +958,24 @@
  ],
  "timeline": [
   {
+   "id": "439a684cb236",
+   "outlet": "SPA (사우디 국영통신)",
+   "official": true,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "titleKo": "요르단, 리야드 지역에 대한 후티의 지속적인 공격 규탄",
+   "title": "Jordan Condemns Continued Houthi Attacks on Riyadh Region",
+   "summary": "",
+   "reportedAt": "2026-12-27T08:25:49.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0NUNOVkkzeWY0RFZ6cmhMZ3hOWGlLakw4ajFJeVZpNXhkQ0dIb2NPR3JycEdHSEN2ZVpQYXVOM1lhb1g4WFVBZzFn?oc=5"
+  },
+  {
    "id": "a29fef9b88bc",
    "outlet": "SPA (사우디 국영통신)",
    "official": true,
@@ -881,6 +992,24 @@
    "reportedAt": "2026-12-27T07:33:58.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE55dTRBakNEZUR4eDUzSlNaYlNZeHVaWlBYMFNVbTdLRDZwa1RKWUV1V1kyaTVQZ1ktbmpqN3JHeDNVcDg0VDFXempn?oc=5"
+  },
+  {
+   "id": "494900f347bd",
+   "outlet": "Al Jazeera",
+   "official": false,
+   "claim": false,
+   "type": "fire",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "이란 전쟁 실시간: 사우디아라비아 연안에서 유조선 공격받아… 호르무즈 해협서 선박들 불타",
+   "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
+   "summary": "",
+   "reportedAt": "2026-12-27T00:00:00.000Z",
+   "dateOnly": false,
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
   },
   {
    "id": "37e717ea2987",
@@ -1318,6 +1447,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "439a684cb236",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "Jordan Condemns Continued Houthi Attacks on Riyadh Region",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0NUNOVkkzeWY0RFZ6cmhMZ3hOWGlLakw4ajFJeVZpNXhkQ0dIb2NPR3JycEdHSEN2ZVpQYXVOM1lhb1g4WFVBZzFn?oc=5",
+    "reportedAt": 1798359949000,
+    "assumeSaudi": false,
+    "firstSeen": 1798360243154
+   },
+   {
     "id": "a29fef9b88bc",
     "feed": "SPA (사우디 국영통신)",
     "cat": "local",
@@ -1330,6 +1473,20 @@
     "reportedAt": 1798356838000,
     "assumeSaudi": false,
     "firstSeen": 1798357230182
+   },
+   {
+    "id": "494900f347bd",
+    "feed": "Al Jazeera",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Al Jazeera",
+    "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
+    "snippet": "Strikes on commercial shipping continue as Iran says vessels &#039;in prohibited zone&#039; hit naval mines in key waterway.",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+    "reportedAt": 1798329600000,
+    "assumeSaudi": false,
+    "firstSeen": 1798360243154
    },
    {
     "id": "37e717ea2987",
@@ -2071,7 +2228,9 @@
    "845b273c8cf8": "이집트, 사우디아라비아 공격 강력 규탄",
    "406741d6a3ee": "아랍 의회, 후티 민병대의 리야드 공격 강력 규탄",
    "7371dfb086f5": "오만, 사우디아라비아와 쿠웨이트에 대한 공격 규탄",
-   "a29fef9b88bc": "연합군: 방공망, 사우디아라비아 서부를 향해 발사된 테러리스트 후티 민병대 무인기 2대 요격·격추"
+   "a29fef9b88bc": "연합군: 방공망, 사우디아라비아 서부를 향해 발사된 테러리스트 후티 민병대 무인기 2대 요격·격추",
+   "439a684cb236": "요르단, 리야드 지역에 대한 후티의 지속적인 공격 규탄",
+   "494900f347bd": "이란 전쟁 실시간: 사우디아라비아 연안에서 유조선 공격받아… 호르무즈 해협서 선박들 불타"
   },
   "aiClusters": [
    {
@@ -2228,6 +2387,18 @@
    {
     "articleIds": [
      "ba10fb5479ef"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "439a684cb236"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "494900f347bd"
     ],
     "fromRule": true
    }
