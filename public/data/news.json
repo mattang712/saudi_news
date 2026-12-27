@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-27T13:10:45.824Z",
-  "lastAttemptAt": "2026-12-27T13:10:45.824Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-27T13:20:34.667Z",
+  "lastAttemptAt": "2026-12-27T13:20:34.667Z",
   "aiSummary": true,
   "summaryAt": "2026-12-27T11:50:36.803Z",
   "aiError": null,
@@ -21,7 +21,7 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 18
+    "count": 20
    },
    {
     "name": "AP",
@@ -36,12 +36,12 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 95
+    "count": 92
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 32
+    "count": 31
    },
    {
     "name": "Asharq Al-Awsat",
@@ -55,13 +55,15 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -69,40 +71,41 @@
     "count": 65
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "5c092997fa7f",
+   "articleIds": [
+    "3f7f95dcfc1c"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "유조선 공격과 사우디-후티 간 적대 행위, 이란 리스크에 걸프 시장 대부분 하락",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-27T13:20:34.667Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+     "titleKo": "유조선 공격과 사우디-후티 간 적대 행위, 이란 리스크에 걸프 시장 대부분 하락",
+     "summary": "",
+     "reportedAt": "2026-12-27T13:11:22.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5"
+    }
+   ]
+  },
   {
    "id": "6a946d3c0d8a",
    "articleIds": [
@@ -152,7 +155,6 @@
     "6f24caed5de7",
     "527095841809",
     "5fbb45ff1626",
-    "f836189e78f3",
     "c59ae64d52ff",
     "84cc07273c6f",
     "4ccb5b95cfae",
@@ -178,6 +180,7 @@
     "279fa08497ab",
     "7371dfb086f5",
     "406741d6a3ee",
+    "f836189e78f3",
     "439a684cb236",
     "144297dfa58a",
     "bf7e5ca9ebda",
@@ -229,16 +232,6 @@
      "reportedAt": "2026-12-26T14:35:12.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcWJCSkNNemRHSFBveVdJbERTb0NRUGpWVlRZMEdEQkhFX3dqQ0JCRmNwaXcweDRMb1JyWlF6cEhyMXd5OThYNnBHVXhnZ1NXOW1zdWx6dGVDZnNvaTNNb2lrai1HSlk0OThzOGxUUDJzVkpsUmI4VnBOa0pKNUgwZUdRaThoVl9sRjZKVVZrOWwyazg4R2NTRlhRX1hZdkVybjdVUTUtY1hjSmRHN05waXZWS2hHaFBwNjZsX2lINm9qOF92RVp5VUp2MG1uUC1lUldiaA?oc=5"
-    },
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "‏Civil Defense: Two Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
-     "titleKo": "민방위 당국: 리야드에서 요격된 후티 미사일 잔해에 여성 2명 사망·24명 부상",
-     "summary": "사우디 민방위는 리야드에서 요격된 후티 미사일의 잔해로 여성 2명이 숨지고 24명이 다쳤다고 밝혔어요.",
-     "reportedAt": "2026-12-26T14:38:27.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JT05oWDNEa2NpaENSeWZ6SzU2YUJuaVdnSHRpdXI4dldRYUFrbmJuaE1wVDlfdmNhWnp1X3djOFQ1TWhDaWFDTWxn?oc=5"
     },
     {
      "outlet": "Reuters",
@@ -489,6 +482,16 @@
      "reportedAt": "2026-12-26T22:29:59.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsS0lKT2U5eUJQU3pkV0VfQjdrYmRMS0xzZVNZQ21FeXptVG5EZExpd19TbmxhUUVqTzFMWmFhX19OQ0pQZGxqTFJn?oc=5"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "‏Civil Defense: Two Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
+     "titleKo": "민방위 당국: 리야드에서 요격된 후티 미사일 잔해에 여성 2명 사망·24명 부상",
+     "summary": "사우디 민방위는 리야드에서 요격된 후티 미사일의 잔해로 여성 2명이 숨지고 24명이 다쳤다고 밝혔어요.",
+     "reportedAt": "2026-12-27T00:25:12.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JT05oWDNEa2NpaENSeWZ6SzU2YUJuaVdnSHRpdXI4dldRYUFrbmJuaE1wVDlfdmNhWnp1X3djOFQ1TWhDaWFDTWxn?oc=5"
     },
     {
      "outlet": "SPA (사우디 국영통신)",
@@ -1005,6 +1008,24 @@
  ],
  "timeline": [
   {
+   "id": "3f7f95dcfc1c",
+   "outlet": "Reuters",
+   "official": false,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "유조선 공격과 사우디-후티 간 적대 행위, 이란 리스크에 걸프 시장 대부분 하락",
+   "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+   "summary": "",
+   "reportedAt": "2026-12-27T13:11:22.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5"
+  },
+  {
    "id": "eb017d76a9d6",
    "outlet": "Asharq Al-Awsat",
    "official": false,
@@ -1183,6 +1204,24 @@
    "reportedAt": "2026-12-27T07:33:58.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE55dTRBakNEZUR4eDUzSlNaYlNZeHVaWlBYMFNVbTdLRDZwa1RKWUV1V1kyaTVQZ1ktbmpqN3JHeDNVcDg0VDFXempn?oc=5"
+  },
+  {
+   "id": "f836189e78f3",
+   "outlet": "SPA (사우디 국영통신)",
+   "official": true,
+   "claim": false,
+   "type": "missile",
+   "sev": "high",
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "titleKo": "민방위 당국: 리야드에서 요격된 후티 미사일 잔해에 여성 2명 사망·24명 부상",
+   "title": "‏Civil Defense: Two Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
+   "summary": "사우디 민방위는 리야드에서 요격된 후티 미사일의 잔해로 여성 2명이 숨지고 24명이 다쳤다고 밝혔어요.",
+   "reportedAt": "2026-12-27T00:25:12.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JT05oWDNEa2NpaENSeWZ6SzU2YUJuaVdnSHRpdXI4dldRYUFrbmJuaE1wVDlfdmNhWnp1X3djOFQ1TWhDaWFDTWxn?oc=5"
   },
   {
    "id": "494900f347bd",
@@ -1509,24 +1548,6 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5"
   },
   {
-   "id": "f836189e78f3",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "missile",
-   "sev": "high",
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "titleKo": "민방위 당국: 리야드에서 요격된 후티 미사일 잔해에 여성 2명 사망·24명 부상",
-   "title": "‏Civil Defense: Two Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
-   "summary": "사우디 민방위는 리야드에서 요격된 후티 미사일의 잔해로 여성 2명이 숨지고 24명이 다쳤다고 밝혔어요.",
-   "reportedAt": "2026-12-26T14:38:27.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JT05oWDNEa2NpaENSeWZ6SzU2YUJuaVdnSHRpdXI4dldRYUFrbmJuaE1wVDlfdmNhWnp1X3djOFQ1TWhDaWFDTWxn?oc=5"
-  },
-  {
    "id": "abf749b66918",
    "outlet": "Asharq Al-Awsat",
    "official": false,
@@ -1655,6 +1676,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "3f7f95dcfc1c",
+    "feed": "Reuters",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "Reuters",
+    "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5",
+    "reportedAt": 1798377082000,
+    "assumeSaudi": false,
+    "firstSeen": 1798377634667
+   },
    {
     "id": "eb017d76a9d6",
     "feed": "Asharq Al-Awsat",
@@ -1794,6 +1829,20 @@
     "reportedAt": 1798356838000,
     "assumeSaudi": false,
     "firstSeen": 1798357230182
+   },
+   {
+    "id": "f836189e78f3",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "‏Civil Defense: Two Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JT05oWDNEa2NpaENSeWZ6SzU2YUJuaVdnSHRpdXI4dldRYUFrbmJuaE1wVDlfdmNhWnp1X3djOFQ1TWhDaWFDTWxn?oc=5",
+    "reportedAt": 1798331112000,
+    "assumeSaudi": false,
+    "firstSeen": 1798296033160
    },
    {
     "id": "494900f347bd",
@@ -2188,20 +2237,6 @@
     "firstSeen": 1798297840605
    },
    {
-    "id": "f836189e78f3",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "‏Civil Defense: Two Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JT05oWDNEa2NpaENSeWZ6SzU2YUJuaVdnSHRpdXI4dldRYUFrbmJuaE1wVDlfdmNhWnp1X3djOFQ1TWhDaWFDTWxn?oc=5",
-    "reportedAt": 1798295907000,
-    "assumeSaudi": false,
-    "firstSeen": 1798296033160
-   },
-   {
     "id": "527095841809",
     "feed": "Arab News",
     "cat": "local",
@@ -2536,7 +2571,8 @@
    "cffc0628c34e": "수단, 리야드 미사일 공격 규탄",
    "ec685cb916ac": "아랍연맹, 리야드에 대한 후티의 테러 공격 규탄",
    "4efbf2df71e2": "사우디아라비아, 차드호 국경 지역 군 순찰대 겨냥 테러 공격 규탄",
-   "eb017d76a9d6": "사우디아라비아, 차드호 국경 지역 군 순찰대 겨냥 테러 공격 규탄"
+   "eb017d76a9d6": "사우디아라비아, 차드호 국경 지역 군 순찰대 겨냥 테러 공격 규탄",
+   "3f7f95dcfc1c": "유조선 공격과 사우디-후티 간 적대 행위, 이란 리스크에 걸프 시장 대부분 하락"
   },
   "aiClusters": [
    {
@@ -2713,6 +2749,12 @@
      "f4d579ac53a1",
      "87ded43d1afd",
      "b24a7043c4cc"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "3f7f95dcfc1c"
     ],
     "fromRule": true
    }
