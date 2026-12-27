@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-27T14:20:34.844Z",
-  "lastAttemptAt": "2026-12-27T14:20:34.844Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-27T14:30:45.248Z",
+  "lastAttemptAt": "2026-12-27T14:30:45.248Z",
   "aiSummary": true,
   "summaryAt": "2026-12-27T14:00:47.534Z",
   "aiError": null,
@@ -16,12 +16,12 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 6
+    "count": 5
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 19
+    "count": 21
    },
    {
     "name": "AP",
@@ -36,73 +36,76 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 92
+    "count": 93
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 32
+    "count": 33
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 131
+    "count": 132
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 48
+    "count": 49
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 69
+    "count": 71
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "7dda8d0e5232",
+   "articleIds": [
+    "e6f6c81f08ad"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "알말리키: 후티, 제다 전력 송전소 공격",
+   "titleAuto": true,
+   "regions": [
+    "jeddah"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-27T14:30:45.248Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Al-Maliki: Houthis attack Jeddah electricity transmission station",
+     "titleKo": "알말리키: 후티, 제다 전력 송전소 공격",
+     "summary": "",
+     "reportedAt": "2026-12-27T14:28:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMHJ5OTNVSGxteG05bks3ajBJRXkzZldoY0U3b0c5WmJMUkZIYmRzMUxlVkM0SnRGUzFESmxJY1pPX0U5NkN0Vkt0emVhN0kxbXZpSFFjUndEcVVMenkwT1YxRkpwanMzSkUyS09CVzNIdkxIU0prYmZZenlrYzAtUmtfNXp2cHBGY2ktS1ROdVlKT3AxTWpzWl9odldkdDVvZ0J2UWVDb0VPc19TTUZqcWRRdk1mamx5R1AzMg?oc=5"
+    }
+   ]
+  },
   {
    "id": "8658d12d0b8a",
    "articleIds": [
@@ -127,7 +130,7 @@
     {
      "outlet": "Arab News",
      "cat": "local",
-     "title": "Houthis target power substation in Jeddah, Coalition says",
+     "title": "Houthis target power substation in Jeddah, coalition says",
      "titleKo": "후티, 제다 변전소 겨냥…연합군 밝혀",
      "summary": "",
      "reportedAt": "2026-12-27T14:11:54.000Z",
@@ -182,7 +185,7 @@
    "title": "사우디아라비아, 차드호 국경 지역 군 순찰대 겨냥 테러 공격 규탄",
    "titleAuto": true,
    "regions": [
-    "all"
+    "riyadh"
    ],
    "inferred": false,
    "inferNote": null,
@@ -216,9 +219,9 @@
      "title": "Saudi Arabia condemns terrorist attack on military patrol in Chad",
      "titleKo": "사우디아라비아, 차드 군 순찰대 겨냥 테러 공격 규탄",
      "summary": "사우디아라비아가 차드의 군 순찰대 대상 테러 공격을 규탄했어요.",
-     "reportedAt": "2026-12-27T13:49:00.000Z",
+     "reportedAt": "2026-12-27T13:49:28.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeEVXT1FJSGthN0FQYjBYNGtFaFNzWWtUaF9XYlpBMDJ1SXFjVThOeVZTT2ktREQ2ZV9aMmlLWmFvR2tBbkFpa3pxYW5URnNXR2RxS0NQekpBeWJseE10d0x0SjU4OHI1T1MxR0NSd3ZkZ21EWmRmUWtMRnZNSjV2dzh3ejlaM2JUTDFPRk93ckMteVNaMWhwdDA5aXQ5bXJ2RVFNekZ6c1E3VS1oS3J6TGF6a3FzZ2FSS3RneVRR?oc=5"
+     "url": "https://saudigazette.com.sa/article/667248/saudi-arabia/saudi-arabia-condemns-terrorist-attack-on-military-patrol-in-chad"
     }
    ]
   },
@@ -1779,14 +1782,28 @@
  "_cache": {
   "articles": [
    {
+    "id": "e6f6c81f08ad",
+    "feed": "Saudi Gazette",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Saudi Gazette",
+    "title": "Al-Maliki: Houthis attack Jeddah electricity transmission station",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMHJ5OTNVSGxteG05bks3ajBJRXkzZldoY0U3b0c5WmJMUkZIYmRzMUxlVkM0SnRGUzFESmxJY1pPX0U5NkN0Vkt0emVhN0kxbXZpSFFjUndEcVVMenkwT1YxRkpwanMzSkUyS09CVzNIdkxIU0prYmZZenlrYzAtUmtfNXp2cHBGY2ktS1ROdVlKT3AxTWpzWl9odldkdDVvZ0J2UWVDb0VPc19TTUZqcWRRdk1mamx5R1AzMg?oc=5",
+    "reportedAt": 1798381680000,
+    "assumeSaudi": false,
+    "firstSeen": 1798381845248
+   },
+   {
     "id": "6ffaf9e3f487",
     "feed": "Arab News",
     "cat": "local",
     "official": false,
     "lang": "en",
     "outlet": "Arab News",
-    "title": "Houthis target power substation in Jeddah, Coalition says",
-    "snippet": "RIYADH: Yemen’s Iran-backed Houthi militia targeted on Sunday an electricity transformer at a substation in the Red Sea port city of Jeddah, the Coalition to Restore Legitimacy in Yemen said. Coalition spokesperson Maj. Gen. Turki Al-Maliki vowed, in a post on X, a “firm response” to the “systematic Houthi attacks” on civilians and civilian infrastructure. The attack came a day after Saudi air def",
+    "title": "Houthis target power substation in Jeddah, coalition says",
+    "snippet": "RIYADH: Yemen’s Iran-backed Houthi militia targeted an electricity transformer at a substation in the Red Sea port city of Jeddah on Sunday, the Coalition to Restore Legitimacy in Yemen said. Posting on X, coalition spokesperson Maj. Gen. Turki Al-Maliki vowed a “firm response” to the “systematic Houthi attacks” on civilians and civilian infrastructure. The attack came a day after Saudi air defens",
     "url": "https://www.arabnews.com/saudi-arabia/houthis-target-power-substation-in-jeddah-coalition-says-3017944",
     "reportedAt": 1798380714000,
     "assumeSaudi": false,
@@ -1814,9 +1831,9 @@
     "lang": "en",
     "outlet": "Saudi Gazette",
     "title": "Saudi Arabia condemns terrorist attack on military patrol in Chad",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeEVXT1FJSGthN0FQYjBYNGtFaFNzWWtUaF9XYlpBMDJ1SXFjVThOeVZTT2ktREQ2ZV9aMmlLWmFvR2tBbkFpa3pxYW5URnNXR2RxS0NQekpBeWJseE10d0x0SjU4OHI1T1MxR0NSd3ZkZ21EWmRmUWtMRnZNSjV2dzh3ejlaM2JUTDFPRk93ckMteVNaMWhwdDA5aXQ5bXJ2RVFNekZ6c1E3VS1oS3J6TGF6a3FzZ2FSS3RneVRR?oc=5",
-    "reportedAt": 1798379340000,
+    "snippet": "RIYADH — The Ministry of Foreign Affairs has expressed Saudi Arabia's strongest condemnation of the terrorist attack targeting a military patrol in the Lake Chad border region, which resulted in the deaths and injuries of dozens of armed forces personnel. In a statement, the ministry affirmed that Saudi Arabia stands in solidarity with the Republic of Chad and its people in the face of this grave ",
+    "url": "https://saudigazette.com.sa/article/667248/saudi-arabia/saudi-arabia-condemns-terrorist-attack-on-military-patrol-in-chad",
+    "reportedAt": 1798379368000,
     "assumeSaudi": false,
     "firstSeen": 1798380047534
    },
@@ -2722,7 +2739,8 @@
    "3f7f95dcfc1c": "유조선 공격과 사우디-후티 간 적대 행위, 이란 리스크에 걸프 시장 대부분 하락",
    "f06530d07d23": "연합군: 후티 민병대, 제다 전력 송전소 변압기 공격",
    "0b2e339f22fd": "사우디아라비아, 차드 군 순찰대 겨냥 테러 공격 규탄",
-   "6ffaf9e3f487": "후티, 제다 변전소 겨냥…연합군 밝혀"
+   "6ffaf9e3f487": "후티, 제다 변전소 겨냥…연합군 밝혀",
+   "e6f6c81f08ad": "알말리키: 후티, 제다 전력 송전소 공격"
   },
   "aiClusters": [
    {
@@ -2902,6 +2920,12 @@
    {
     "articleIds": [
      "6ffaf9e3f487"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "e6f6c81f08ad"
     ],
     "fromRule": true
    }
