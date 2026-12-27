@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-27T07:40:30.182Z",
-  "lastAttemptAt": "2026-12-27T07:40:30.182Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-27T07:50:47.534Z",
+  "lastAttemptAt": "2026-12-27T07:50:47.534Z",
   "aiSummary": true,
   "summaryAt": "2026-12-27T07:40:30.182Z",
   "aiError": null,
@@ -14,12 +14,12 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 5
+    "count": 6
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 27
+    "count": 29
    },
    {
     "name": "AP",
@@ -34,7 +34,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 102
+    "count": 101
    },
    {
     "name": "Saudi Gazette",
@@ -53,13 +53,15 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -67,38 +69,7 @@
     "count": 55
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -152,7 +123,6 @@
     "509e8464e246",
     "0573cad5e32f",
     "3af72a0fe770",
-    "5e46371b7e20",
     "022a699d8c34",
     "3c3284dfe7c8",
     "2d3849f6458d",
@@ -162,6 +132,7 @@
     "279fa08497ab",
     "406741d6a3ee",
     "f750f431e53c",
+    "5e46371b7e20",
     "37e717ea2987"
    ],
    "type": "missile",
@@ -340,16 +311,6 @@
      "url": "https://saudigazette.com.sa/article/667244/saudi-arabia/riyadh-deputy-emir-visits-hospitals-to-reassure-health-of-people-injured-in-houthi-attack"
     },
     {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "UAE Strongly Condemns Houthi Group's Attack on Riyadh",
-     "titleKo": "UAE, 후티의 리야드 공격 강력 규탄",
-     "summary": "UAE는 리야드에 대한 후티 조직의 공격을 강하게 규탄했어요.",
-     "reportedAt": "2026-12-26T19:49:13.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2aUQ3alNMeVNtZ2pJSlc0WWRQNWFtZnpYb0xlVmI3ZmRjTkhNUTlXcUVpSWJRekpSQ3ZFdTRVeWJzQUtKZjNvM2ln?oc=5"
-    },
-    {
      "outlet": "AFP",
      "cat": "wire",
      "title": "Houthi missile debris kills 2 in Saudi capital",
@@ -442,6 +403,16 @@
     {
      "outlet": "SPA (사우디 국영통신)",
      "cat": "local",
+     "title": "UAE Strongly Condemns Houthi Group's Attack on Riyadh",
+     "titleKo": "UAE, 후티의 리야드 공격 강력 규탄",
+     "summary": "UAE는 리야드에 대한 후티 조직의 공격을 강하게 규탄했어요.",
+     "reportedAt": "2026-12-26T23:26:38.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2aUQ3alNMeVNtZ2pJSlc0WWRQNWFtZnpYb0xlVmI3ZmRjTkhNUTlXcUVpSWJRekpSQ3ZFdTRVeWJzQUtKZjNvM2ln?oc=5"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
      "title": "Arab Tourism Organization Strongly Condemns Terrorist Houthi Militia's Attacks on Riyadh",
      "titleKo": "아랍관광기구, 테러리스트 후티 민병대의 리야드 공격 강력 규탄",
      "summary": "아랍관광기구는 리야드에 대한 후티 민병대의 공격을 강하게 규탄했어요.",
@@ -512,6 +483,49 @@
      "reportedAt": "2026-12-26T21:33:32.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1MTUwxcEkteE81LVp0NXVkSFk5WHNTN01LYktST2FwYTFyeFdrQ05SbzZLWW84OU9OQUs5ODI2RUN5dFFIR3RjdXJn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "238b6b7f3a48",
+   "articleIds": [
+    "a3c12cad4827",
+    "498e03cef43e"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "multi",
+   "directive": null,
+   "title": "연합군, 후티에 보급품 밀수 혐의 받는 선박 4척에 조치",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-26T15:10:40.605Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Coalition takes action against four vessels accused of smuggling supplies to Houthis",
+     "titleKo": "연합군, 후티에 보급품 밀수 혐의 받는 선박 4척에 조치",
+     "summary": "예멘 합법정부 지원 연합군은 후티에 물자를 밀수한 혐의를 받는 선박 4척에 조치했다고 밝혔어요. 선박들은 유엔 검사 절차를 거치지 않고 예멘 영해에 들어갔다고 해요.",
+     "reportedAt": "2026-12-26T15:01:05.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/coalition-takes-action-against-four-vessels-accused-of-smuggling-supplies-to-houthis-3017861"
+    },
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Coalition takes action against 4 vessels smuggling supplies to Houthis at Ras Isa Port",
+     "titleKo": "연합군, 라스이사 항에서 후티에 보급품 밀수한 선박 4척에 조치",
+     "summary": "연합군 대변인은 후티 민병대에 물자를 밀수해 라스 이사 항구로 운반하던 선박 4척에 연합군 합동군사령부가 조치했다고 밝혔어요.",
+     "reportedAt": "2026-12-26T16:19:30.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/667239/saudi-arabia/coalition-takes-action-against-4-vessels-smuggling-supplies-to-houthis-at-ras-isa-port"
     }
    ]
   },
@@ -654,6 +668,199 @@
      "url": "https://saudigazette.com.sa/article/667228/saudi-arabia/coalition-intercepts-houthi-drone-launched-toward-riyadh-releases-footage-of-airstrikes-in-taiz"
     }
    ]
+  },
+  {
+   "id": "63a6d873e3d2",
+   "articleIds": [
+    "a26ed73aed24"
+   ],
+   "type": "fire",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디아라비아, 다마스쿠스 보안 검문소 겨냥한 폭발 규탄",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-25T09:10:34.406Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Saudi Arabia Condemns Explosion Targeting Security Checkpoint in Damascus",
+     "titleKo": "사우디아라비아, 다마스쿠스 보안 검문소 겨냥한 폭발 규탄",
+     "summary": "사우디아라비아가 다마스쿠스 보안 검문소를 겨냥한 폭발을 규탄했다고 보도해요.",
+     "reportedAt": "2026-12-25T09:03:27.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5356755"
+    }
+   ]
+  },
+  {
+   "id": "11e646d43592",
+   "articleIds": [
+    "4d30da95d3f5",
+    "1f3046c5e14d"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "가자지구와 사우디아라비아에 공격 발생, 베이루트 크리스마스트리 교체 등 중동 소식",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-24T14:00:52.180Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "AP",
+     "cat": "wire",
+     "title": "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news",
+     "titleKo": "가자지구와 사우디아라비아에 공격 발생, 베이루트 크리스마스트리 교체 등 중동 소식",
+     "summary": "가자지구와 사우디아라비아에서 공격이 발생했다는 중동 지역 소식을 전해요.",
+     "reportedAt": "2026-12-24T12:04:56.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3?oc=5"
+    },
+    {
+     "outlet": "AP",
+     "cat": "wire",
+     "title": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news",
+     "titleKo": "가자지구와 사우디아라비아에 공격…베이루트 크리스마스트리 교체 등 중동 소식",
+     "summary": "AP는 가자와 사우디에서 공격이 발생했다는 소식과 베이루트의 크리스마스트리 교체 등 중동 소식을 전해요.",
+     "reportedAt": "2026-12-25T00:02:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "4d7168d48825",
+   "articleIds": [
+    "dd6215b54b98"
+   ],
+   "type": "fire",
+   "sev": "mid",
+   "status": "official",
+   "directive": null,
+   "title": "사우디아라비아, 다마스쿠스 보안 검문소 겨냥한 폭발 규탄",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-24T19:00:57.039Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Saudi Arabia Condemns Explosion Targeting Security Checkpoint in Damascus",
+     "titleKo": "사우디아라비아, 다마스쿠스 보안 검문소 겨냥한 폭발 규탄",
+     "summary": "사우디가 다마스쿠스의 보안 검문소를 겨냥한 폭발을 규탄했어요.",
+     "reportedAt": "2026-12-24T18:58:51.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SSHh5dHIzWXE0QUNMUW0yZ2RLZlFDNGVVN3Y5bFpITllJQ2JlYjdkU2NCTU95QXJWaTI4QUVFLVBhemZteTN5cFFR?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "036bc2560b08",
+   "articleIds": [
+    "b24a7043c4cc",
+    "87ded43d1afd",
+    "f4d579ac53a1"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "official",
+   "directive": null,
+   "title": "사우디아라비아, 파키스탄 장례식 모임 겨냥한 테러 공격 강력 규탄",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-24T16:40:48.017Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Saudi Arabia strongly condemns terrorist attack on funeral gathering in Pakistan",
+     "titleKo": "사우디아라비아, 파키스탄 장례식 모임 겨냥한 테러 공격 강력 규탄",
+     "summary": "사우디아라비아가 파키스탄의 장례 모임을 겨냥한 테러 공격을 강하게 규탄했어요.",
+     "reportedAt": "2026-12-24T16:34:17.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/667207/saudi-arabia/saudi-arabia-strongly-condemns-terrorist-attack-on-funeral-gathering-in-pakistan"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Saudi Arabia Condemns Terrorist Attack Targeting Funeral Prayer Gathering in Pakistan",
+     "titleKo": "사우디아라비아, 파키스탄 장례 기도 모임 겨냥한 테러 공격 규탄",
+     "summary": "사우디가 파키스탄 장례 기도 모임을 겨냥한 테러를 규탄했어요.",
+     "reportedAt": "2026-12-24T16:57:16.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1LaUlsazhSUFdNTVU3NHdIZFRsN3RBdlR5Z1Q2eXU5bnR3akI0VDdQVzVjaG1RMVV3UjA5MktidDdVSmVzWWRkdl9n?oc=5"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Saudi Arabia condemns terror attack on funeral in Pakistan",
+     "titleKo": "사우디아라비아, 파키스탄 장례식장 테러 공격 규탄",
+     "summary": "사우디 외교부가 파키스탄 키베르파크툰크와주의 장례식장 테러를 규탄하고 희생자들에게 애도를 표했어요. 요약에는 사망자와 부상자 수가 제시돼 있어요.",
+     "reportedAt": "2026-12-24T18:06:43.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUUpUVlExQm1PZFBrSXVrMXlrS29Ca2tRWEpwOExBSG90eHQ1VXFodW10TFRNcHRvM3E1bXJOcjJDUFJQTS15ZUNQTG1Xb0pZWHBLT3ZDZTNvSW04ZU0wQjFvelc3X3Ytd3p4SjlxcnNGRkJCMExSMFRPVTRFMlBKRnVCRTUtSEtHVWc5WWdZd3A0M044SUU0YzJRSm1IS0RwSEtnUHRDcw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "a62b2707faff",
+   "articleIds": [
+    "ba10fb5479ef"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "성탄절 기념행사가 시작된 가운데 가자지구와 사우디아라비아에 공격 발생… 그 밖의 중동 소식",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-24T10:00:48.279Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "AP",
+     "cat": "wire",
+     "title": "Attacks hit Gaza and Saudi Arabia as Christmas celebrations start, and other Mideast news",
+     "titleKo": "성탄절 기념행사가 시작된 가운데 가자지구와 사우디아라비아에 공격 발생… 그 밖의 중동 소식",
+     "summary": "가자와 사우디에서 공격이 발생했다고 전해요.",
+     "reportedAt": "2026-12-24T09:55:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3?oc=5"
+    }
+   ]
   }
  ],
  "timeline": [
@@ -692,6 +899,24 @@
    "reportedAt": "2026-12-26T23:26:39.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9FY243NzlVNFdLZTBJcC1qUUJXYUVVQmhOWWVreHE5SFM2WjRkOHNRd3k3WExrcHVhOG5hUHZlRjRmdzkzRmJYRTlR?oc=5"
+  },
+  {
+   "id": "5e46371b7e20",
+   "outlet": "SPA (사우디 국영통신)",
+   "official": true,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "titleKo": "UAE, 후티의 리야드 공격 강력 규탄",
+   "title": "UAE Strongly Condemns Houthi Group's Attack on Riyadh",
+   "summary": "UAE는 리야드에 대한 후티 조직의 공격을 강하게 규탄했어요.",
+   "reportedAt": "2026-12-26T23:26:38.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2aUQ3alNMeVNtZ2pJSlc0WWRQNWFtZnpYb0xlVmI3ZmRjTkhNUTlXcUVpSWJRekpSQ3ZFdTRVeWJzQUtKZjNvM2ln?oc=5"
   },
   {
    "id": "406741d6a3ee",
@@ -818,24 +1043,6 @@
    "reportedAt": "2026-12-26T21:14:08.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBTEoxWHRLWlk5VkhZSEdSNTRac2lucE9MTHdETElPYWxTcDVobVNYSnlUNUtEYlczaXRib3dVdGtGVFZ2OGpWaGVn?oc=5"
-  },
-  {
-   "id": "5e46371b7e20",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "titleKo": "UAE, 후티의 리야드 공격 강력 규탄",
-   "title": "UAE Strongly Condemns Houthi Group's Attack on Riyadh",
-   "summary": "UAE는 리야드에 대한 후티 조직의 공격을 강하게 규탄했어요.",
-   "reportedAt": "2026-12-26T19:49:13.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2aUQ3alNMeVNtZ2pJSlc0WWRQNWFtZnpYb0xlVmI3ZmRjTkhNUTlXcUVpSWJRekpSQ3ZFdTRVeWJzQUtKZjNvM2ln?oc=5"
   },
   {
    "id": "0573cad5e32f",
@@ -1139,6 +1346,20 @@
     "firstSeen": 1798314029730
    },
    {
+    "id": "5e46371b7e20",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "UAE Strongly Condemns Houthi Group's Attack on Riyadh",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2aUQ3alNMeVNtZ2pJSlc0WWRQNWFtZnpYb0xlVmI3ZmRjTkhNUTlXcUVpSWJRekpSQ3ZFdTRVeWJzQUtKZjNvM2ln?oc=5",
+    "reportedAt": 1798327598000,
+    "assumeSaudi": false,
+    "firstSeen": 1798314633665
+   },
+   {
     "id": "f750f431e53c",
     "feed": "한국 주요 언론",
     "cat": "kr",
@@ -1291,20 +1512,6 @@
     "reportedAt": 1798315301000,
     "assumeSaudi": false,
     "firstSeen": 1798317041352
-   },
-   {
-    "id": "5e46371b7e20",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "UAE Strongly Condemns Houthi Group's Attack on Riyadh",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2aUQ3alNMeVNtZ2pJSlc0WWRQNWFtZnpYb0xlVmI3ZmRjTkhNUTlXcUVpSWJRekpSQ3ZFdTRVeWJzQUtKZjNvM2ln?oc=5",
-    "reportedAt": 1798314553000,
-    "assumeSaudi": false,
-    "firstSeen": 1798314633665
    },
    {
     "id": "3af72a0fe770",
@@ -1983,6 +2190,46 @@
     "articleIds": [
      "abf749b66918"
     ]
+   },
+   {
+    "articleIds": [
+     "498e03cef43e",
+     "a3c12cad4827"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "a26ed73aed24"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "1f3046c5e14d",
+     "4d30da95d3f5"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "dd6215b54b98"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "f4d579ac53a1",
+     "87ded43d1afd",
+     "b24a7043c4cc"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "ba10fb5479ef"
+    ],
+    "fromRule": true
    }
   ],
   "aiSummaryKo": [
