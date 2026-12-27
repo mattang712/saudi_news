@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-27T23:20:44.852Z",
-  "lastAttemptAt": "2026-12-27T23:20:44.852Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-27T23:30:41.754Z",
+  "lastAttemptAt": "2026-12-27T23:30:41.754Z",
   "aiSummary": true,
   "summaryAt": "2026-12-27T23:10:34.147Z",
   "aiError": null,
@@ -16,29 +16,27 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 10,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 12
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 48
+    "count": 46
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 8
+    "count": 7
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 0,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 0
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 98
+    "count": 100
    },
    {
     "name": "Saudi Gazette",
@@ -53,20 +51,17 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 32,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 32
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 1
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -74,9 +69,72 @@
     "count": 73
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
+    "date": "2026-12-27",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
+  {
+   "id": "151bc40fe968",
+   "articleIds": [
+    "e9b040c34991"
+   ],
+   "type": "drone",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "연합군, 후티 드론 3대 요격하고 민병대 작전 지원 자원 파괴",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-27T23:30:41.754Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Coalition intercepts three Houthi drones, destroys resources supporting militia operations",
+     "titleKo": "연합군, 후티 드론 3대 요격하고 민병대 작전 지원 자원 파괴",
+     "summary": "",
+     "reportedAt": "2026-12-27T23:11:17.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/667261/saudi-arabia/coalition-intercepts-three-houthi-drones-destroys-resources-supporting-militia-operations"
+    }
+   ]
+  },
   {
    "id": "fe5bdcd443f3",
    "articleIds": [
@@ -2114,6 +2172,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "e9b040c34991",
+    "feed": "Saudi Gazette",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Saudi Gazette",
+    "title": "Coalition intercepts three Houthi drones, destroys resources supporting militia operations",
+    "snippet": "RIYADH — Coalition air defenses intercepted and destroyed three drones launched by the Houthi militia toward Saudi Arabia, while Coalition airstrikes destroyed vital resources supporting the militia’s terrorist operations in Yemen. Early Monday morning, Maj. Gen. Turki Al-Malki, spokesperson for the Coalition to Restore Legitimacy in Yemen, announced in two separate statements that air defenses ha",
+    "url": "https://saudigazette.com.sa/article/667261/saudi-arabia/coalition-intercepts-three-houthi-drones-destroys-resources-supporting-militia-operations",
+    "reportedAt": 1798413077000,
+    "assumeSaudi": false,
+    "firstSeen": 1798414241754
+   },
+   {
     "id": "46d214d03c3c",
     "feed": "Arab News",
     "cat": "local",
@@ -3288,7 +3360,8 @@
    "25f4cc390a19": "시리아, 리야드에 대한 후티 공격 강력 규탄",
    "d4e5074da8d1": "리야드 부지사, 후티 공격으로 숨진 여성 2명 장례 기도 주재",
    "770e9d98e5eb": "후티 운영 TV, 예멘 사우디 공습으로 최소 18명 사망 보도",
-   "46d214d03c3c": "연합군, 사우디 서부와 수도를 겨냥한 드론 파괴"
+   "46d214d03c3c": "연합군, 사우디 서부와 수도를 겨냥한 드론 파괴",
+   "e9b040c34991": "연합군, 후티 드론 3대 요격하고 민병대 작전 지원 자원 파괴"
   },
   "aiClusters": [
    {
@@ -3538,6 +3611,12 @@
    {
     "articleIds": [
      "3f7f95dcfc1c"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "e9b040c34991"
     ],
     "fromRule": true
    }
