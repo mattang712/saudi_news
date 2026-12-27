@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-27T17:50:34.399Z",
-  "lastAttemptAt": "2026-12-27T17:50:34.399Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-27T18:01:01.844Z",
+  "lastAttemptAt": "2026-12-27T18:01:01.844Z",
   "aiSummary": true,
   "summaryAt": "2026-12-27T16:40:34.612Z",
   "aiError": null,
@@ -16,93 +16,101 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 4
+    "count": 4,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 40
+    "count": 36
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 16
+    "count": 15,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 1
+    "count": 1,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 104
+    "count": 105
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 29
+    "count": 28
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 136
+    "count": 137
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 46
+    "count": 43,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 80
+    "count": 78,
+    "note": "일부 주소 실패: HTTP 429"
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 발전소 피격 관련 신변 유의",
-    "date": "2026-12-17",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "d614b01ec68b",
+   "articleIds": [
+    "161f62435eb3"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "official",
+   "directive": null,
+   "title": "MWL, 제다 전력 변압기 겨냥한 후티 테러 민병대 규탄",
+   "titleAuto": true,
+   "regions": [
+    "jeddah"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-27T18:01:01.844Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "MWL Condemns Houthi Terrorist Militia's Targeting of Power Transformer in Jeddah",
+     "titleKo": "MWL, 제다 전력 변압기 겨냥한 후티 테러 민병대 규탄",
+     "summary": "",
+     "reportedAt": "2026-12-27T17:58:42.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VRzd6blF6R3c1WldGbm5QRWQ2WU9UQ1JXS3ZSZFdIUXRtVGhmaWdGU1dDWGFjNnFVcE0ySDg0alNValcxbS1uSk5B?oc=5"
+    }
+   ]
+  },
   {
    "id": "fa7553205a39",
    "articleIds": [
@@ -215,7 +223,7 @@
     {
      "outlet": "Arab News",
      "cat": "local",
-     "title": "Houthis target power substation in Jeddah, coalition says",
+     "title": "Houthis target power substation in Jeddah, Coalition says",
      "titleKo": "후티, 제다 변전소 겨냥…연합군 밝혀",
      "summary": "연합군은 후티 민병대가 제다의 변전소 변압기를 겨냥했다고 밝혔어요.",
      "reportedAt": "2026-12-27T14:11:54.000Z",
@@ -829,7 +837,7 @@
      "summary": "후티 미사일 요격 잔해로 사우디에서 2명이 숨졌다고 보도해요. 민간인 사망은 두 달 만이라고 전해요.",
      "reportedAt": "2026-12-26T22:39:00.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40emVvQVNpVEIwTVljSXJ5UndIS2hENzdmUGtMQ1dWYnd2eDAwRUNTVVAwVGdDTHVVZDVWT3dmb3ZPVFdQTEZ6UFBjN2xsUnlvMEZqSWRrbWRUMjNHajZSd0N5cGRyN2RYUmdfUlpMdFBlV2fSAXNBVV95cUxONHplb0FTaVRCME1ZY0lyeVJ3SEtoRDc3ZlBrTENXVmJ3dngwMEVDU1VQMFRnQ0x1VWQ1Vk93Zm92T1RXUExGelBQYzdsbFJ5bzBGaklka21kVDIzR2o2UndDeXBkcjdkWFJnX1JaTHRQZVdn?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hN3BBeGxIUUFkWW5JWXE1NzRfV1YxeXQzRWlhSUFGTHlGZE1NQ01JbUYyeHdNUFNtYjhuMVZlNVJGUG44YVJGcGlCYVh3U3gzQXhBU1R5alVWcmVWUlVJOXhDYnVoMndaLTF1R3BB0gFzQVVfeXFMTjR6ZW9BU2lUQjBNWWNJcnlSd0hLaEQ3N2ZQa0xDV1Zid3Z4MDBFQ1NVUDBUZ0NMdVVkNVZPd2Zvdk9UV1BMRnpQUGM3bGxSeW8wRmpJZGttZFQyM0dqNlJ3Q3lwZHI3ZFhSZ19SWkx0UGVXZw?oc=5"
     },
     {
      "outlet": "SPA (사우디 국영통신)",
@@ -1209,6 +1217,24 @@
   }
  ],
  "timeline": [
+  {
+   "id": "161f62435eb3",
+   "outlet": "SPA (사우디 국영통신)",
+   "official": true,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "jeddah"
+   ],
+   "inferred": false,
+   "titleKo": "MWL, 제다 전력 변압기 겨냥한 후티 테러 민병대 규탄",
+   "title": "MWL Condemns Houthi Terrorist Militia's Targeting of Power Transformer in Jeddah",
+   "summary": "",
+   "reportedAt": "2026-12-27T17:58:42.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VRzd6blF6R3c1WldGbm5QRWQ2WU9UQ1JXS3ZSZFdIUXRtVGhmaWdGU1dDWGFjNnFVcE0ySDg0alNValcxbS1uSk5B?oc=5"
+  },
   {
    "id": "fe014a439985",
    "outlet": "SPA (사우디 국영통신)",
@@ -1915,6 +1941,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "161f62435eb3",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "MWL Condemns Houthi Terrorist Militia's Targeting of Power Transformer in Jeddah",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VRzd6blF6R3c1WldGbm5QRWQ2WU9UQ1JXS3ZSZFdIUXRtVGhmaWdGU1dDWGFjNnFVcE0ySDg0alNValcxbS1uSk5B?oc=5",
+    "reportedAt": 1798394322000,
+    "assumeSaudi": false,
+    "firstSeen": 1798394461844
+   },
+   {
     "id": "fe014a439985",
     "feed": "SPA (사우디 국영통신)",
     "cat": "local",
@@ -2005,7 +2045,7 @@
     "official": false,
     "lang": "en",
     "outlet": "Arab News",
-    "title": "Houthis target power substation in Jeddah, coalition says",
+    "title": "Houthis target power substation in Jeddah, Coalition says",
     "snippet": "",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVDl1Tl9sbVhKWFN0NTBDdlZOVXU5SXJGUWpKYjRLNEh0M3N5Y3RFTHFqRXhOMjc0ck1wMW9waW9zeHJnU3hDSGpUV3ZhWUkzaFNXWUl0N0RJcGFrNG1QdzBLc0pES2hyNVRCWVlHekZRelg4b3BmVFlxMTFIdHFtdWd6bUxTTWFuUGZheFVMeko5dHB0ekdkd2tXOGY3ODV0bktESQ?oc=5",
     "reportedAt": 1798380714000,
@@ -2231,7 +2271,7 @@
     "outlet": "한국일보",
     "title": "후티 미사일 요격 파편에 사우디서 2명 숨져…두달 만에 민간인 사망",
     "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40emVvQVNpVEIwTVljSXJ5UndIS2hENzdmUGtMQ1dWYnd2eDAwRUNTVVAwVGdDTHVVZDVWT3dmb3ZPVFdQTEZ6UFBjN2xsUnlvMEZqSWRrbWRUMjNHajZSd0N5cGRyN2RYUmdfUlpMdFBlV2fSAXNBVV95cUxONHplb0FTaVRCME1ZY0lyeVJ3SEtoRDc3ZlBrTENXVmJ3dngwMEVDU1VQMFRnQ0x1VWQ1Vk93Zm92T1RXUExGelBQYzdsbFJ5bzBGaklka21kVDIzR2o2UndDeXBkcjdkWFJnX1JaTHRQZVdn?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hN3BBeGxIUUFkWW5JWXE1NzRfV1YxeXQzRWlhSUFGTHlGZE1NQ01JbUYyeHdNUFNtYjhuMVZlNVJGUG44YVJGcGlCYVh3U3gzQXhBU1R5alVWcmVWUlVJOXhDYnVoMndaLTF1R3BB0gFzQVVfeXFMTjR6ZW9BU2lUQjBNWWNJcnlSd0hLaEQ3N2ZQa0xDV1Zid3Z4MDBFQ1NVUDBUZ0NMdVVkNVZPd2Zvdk9UV1BMRnpQUGM3bGxSeW8wRmpJZGttZFQyM0dqNlJ3Q3lwZHI3ZFhSZ19SWkx0UGVXZw?oc=5",
     "reportedAt": 1798324740000,
     "assumeSaudi": false,
     "firstSeen": 1798326053835
@@ -2906,7 +2946,8 @@
    "bd286dd5c2c0": "리야드 부주지사, 후티 테러 공격으로 숨진 여성 2명 장례 기도 집전",
    "1a288c14b50f": "예멘 사우디 공습으로 11명 사망…후티 운영 TV 보도",
    "fe014a439985": "리야드 부지사, 리야드 민간 시설을 겨냥한 테러 후티 민병대 공격으로 순교한 2명 장례 기도 집전",
-   "e2ab10a869f3": "연합군, 후티가 제다 전력 시설 겨냥했다고 밝혀"
+   "e2ab10a869f3": "연합군, 후티가 제다 전력 시설 겨냥했다고 밝혀",
+   "161f62435eb3": "MWL, 제다 전력 변압기 겨냥한 후티 테러 민병대 규탄"
   },
   "aiClusters": [
    {
@@ -3159,6 +3200,12 @@
    {
     "articleIds": [
      "e2ab10a869f3"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "161f62435eb3"
     ],
     "fromRule": true
    }
