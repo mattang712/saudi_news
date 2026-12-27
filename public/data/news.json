@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-27T10:30:50.792Z",
-  "lastAttemptAt": "2026-12-27T10:30:50.792Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-27T10:40:34.374Z",
+  "lastAttemptAt": "2026-12-27T10:40:34.374Z",
   "aiSummary": true,
   "summaryAt": "2026-12-27T09:50:28.362Z",
   "aiError": null,
@@ -16,8 +16,7 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 7,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 7
    },
    {
     "name": "Reuters",
@@ -27,7 +26,7 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 17
+    "count": 16
    },
    {
     "name": "AFP",
@@ -37,13 +36,12 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 104
+    "count": 103
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 25,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 31
    },
    {
     "name": "Asharq Al-Awsat",
@@ -57,25 +55,86 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 62
+    "count": 63
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 발전소 피격 관련 신변 유의",
+    "date": "2026-12-17",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
+  {
+   "id": "b364d77fb28b",
+   "articleIds": [
+    "ec685cb916ac"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "official",
+   "directive": null,
+   "title": "아랍연맹, 리야드에 대한 후티의 테러 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-27T10:40:34.374Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Arab League Condemns Houthi Terrorist Attack on Riyadh",
+     "titleKo": "아랍연맹, 리야드에 대한 후티의 테러 공격 규탄",
+     "summary": "",
+     "reportedAt": "2026-12-27T10:37:48.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uU1NqMDZpanlFRnpJRjFacm9uT1dVLXpvNEpKOVdRWjdmdmpRQW5rR1lJQ1FjXzNvaXZWSEYwUkY4ZGtDT1JDdHV3?oc=5"
+    }
+   ]
+  },
   {
    "id": "b9228b8ed0d4",
    "articleIds": [
@@ -977,6 +1036,24 @@
  ],
  "timeline": [
   {
+   "id": "ec685cb916ac",
+   "outlet": "SPA (사우디 국영통신)",
+   "official": true,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "titleKo": "아랍연맹, 리야드에 대한 후티의 테러 공격 규탄",
+   "title": "Arab League Condemns Houthi Terrorist Attack on Riyadh",
+   "summary": "",
+   "reportedAt": "2026-12-27T10:37:48.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uU1NqMDZpanlFRnpJRjFacm9uT1dVLXpvNEpKOVdRWjdmdmpRQW5rR1lJQ1FjXzNvaXZWSEYwUkY4ZGtDT1JDdHV3?oc=5"
+  },
+  {
    "id": "cffc0628c34e",
    "outlet": "SPA (사우디 국영통신)",
    "official": true,
@@ -1573,6 +1650,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "ec685cb916ac",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "Arab League Condemns Houthi Terrorist Attack on Riyadh",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uU1NqMDZpanlFRnpJRjFacm9uT1dVLXpvNEpKOVdRWjdmdmpRQW5rR1lJQ1FjXzNvaXZWSEYwUkY4ZGtDT1JDdHV3?oc=5",
+    "reportedAt": 1798367868000,
+    "assumeSaudi": false,
+    "firstSeen": 1798368034374
+   },
    {
     "id": "cffc0628c34e",
     "feed": "SPA (사우디 국영통신)",
@@ -2420,7 +2511,8 @@
    "bf7e5ca9ebda": "이슬람협력기구, 리야드 겨냥한 테러리스트 후티 민병대 공격 규탄",
    "85de62647699": "아랍 내무장관회의, 사우디아라비아에 대한 후티 공격 규탄",
    "d2e69c4e09f8": "예멘 정부군, 여러 주에서 후티 목표물 공습 개시",
-   "cffc0628c34e": "수단, 리야드 미사일 공격 규탄"
+   "cffc0628c34e": "수단, 리야드 미사일 공격 규탄",
+   "ec685cb916ac": "아랍연맹, 리야드에 대한 후티의 테러 공격 규탄"
   },
   "aiClusters": [
    {
@@ -2602,6 +2694,12 @@
    {
     "articleIds": [
      "cffc0628c34e"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "ec685cb916ac"
     ],
     "fromRule": true
    }
