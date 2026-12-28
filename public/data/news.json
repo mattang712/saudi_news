@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-28T20:40:35.149Z",
-  "lastAttemptAt": "2026-12-28T20:40:35.149Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-28T20:50:50.815Z",
+  "lastAttemptAt": "2026-12-28T20:50:50.815Z",
   "aiSummary": true,
   "summaryAt": "2026-12-28T18:30:59.547Z",
   "aiError": null,
@@ -16,12 +16,13 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 12
+    "count": 11,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 43
+    "count": 42
    },
    {
     "name": "AP",
@@ -36,7 +37,8 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 104
+    "count": 101,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
@@ -51,17 +53,19 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 31
+    "count": 30
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -69,38 +73,7 @@
     "count": 77
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -179,6 +152,171 @@
    ]
   },
   {
+   "id": "119709d25d47",
+   "articleIds": [
+    "e2ab10a869f3",
+    "6ffaf9e3f487",
+    "e6f6c81f08ad",
+    "9adcc60b3b3d",
+    "161f62435eb3",
+    "2c0c3bd81ce4",
+    "f7b1ef9860a8",
+    "ee3e3bc7e8d4",
+    "cf8d28a1e517",
+    "7096ea223b14",
+    "f06530d07d23",
+    "27595ee2630c",
+    "34523dc94a61"
+   ],
+   "type": "energy",
+   "sev": "high",
+   "status": "official",
+   "directive": null,
+   "title": "후티 \"사우디 수도 발전소·제다 송전시설 공격\"",
+   "titleAuto": false,
+   "regions": [
+    "riyadh",
+    "jeddah"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-27T14:00:47.534Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Houthis target power facility in Jeddah, coalition says",
+     "titleKo": "연합군, 후티가 제다 전력 시설 겨냥했다고 밝혀",
+     "summary": "예멘 복구 연합군은 후티가 제다 변전소의 전력 변압기를 공격했다고 밝혔어요. 연합군 대변인은 이에 단호히 대응하겠다고 했어요.",
+     "reportedAt": "2026-12-27T14:11:54.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFhMNExJczdWQ2g2ZVBLU25SQ2FGVm0zbGpKUTFaR0w3aV9sWDg1cnI0cU1LY21FYml4RnBWOTlYYWJHSGJRcmdGRXp5M09TVTlKWGVwSXNSNEFMWmZyMTVWNVI3S1BhTFBjbjFVYTJLTXV6M0t5RkJrczY5OTA1d1JBSVFfcUc2MkFvb3ozNlBhcjJFcUJ6VERpdm9nM284V1E?oc=5"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Houthis target power substation in Jeddah, coalition says",
+     "titleKo": "후티, 제다 변전소 겨냥…연합군 밝혀",
+     "summary": "연합군은 후티 민병대가 제다의 변전소 변압기를 겨냥했다고 밝혔어요.",
+     "reportedAt": "2026-12-27T14:11:54.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVDl1Tl9sbVhKWFN0NTBDdlZOVXU5SXJGUWpKYjRLNEh0M3N5Y3RFTHFqRXhOMjc0ck1wMW9waW9zeHJnU3hDSGpUV3ZhWUkzaFNXWUl0N0RJcGFrNG1QdzBLc0pES2hyNVRCWVlHekZRelg4b3BmVFlxMTFIdHFtdWd6bUxTTWFuUGZheFVMeko5dHB0ekdkd2tXOGY3ODV0bktESQ?oc=5"
+    },
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Al-Maliki: Houthis attack Jeddah electricity transmission station",
+     "titleKo": "알말리키: 후티, 제다 전력 송전소 공격",
+     "summary": "연합군 대변인은 후티가 제다의 전력 송전소 변압기를 공격했다고 밝혔어요.",
+     "reportedAt": "2026-12-27T14:28:38.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/667250/saudi-arabia/al-maliki-houthis-attack-jeddah-electricity-transmission-station"
+    },
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Coalition: Houthi Militia Attacks Power Transformer at Electricity Transmission Station in Jeddah",
+     "titleKo": "연합군: 후티 민병대, 제다 전력 송전소 변압기 공격",
+     "summary": "연합군은 후티 민병대가 제다의 송전소 변압기를 공격했다고 밝혔어요.",
+     "reportedAt": "2026-12-27T14:41:03.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5357415"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "MWL Condemns Houthi Terrorist Militia's Targeting of Power Transformer in Jeddah",
+     "titleKo": "MWL, 제다 전력 변압기 겨냥한 후티 테러 민병대 규탄",
+     "summary": "세계이슬람연맹이 제다 송전 변압기를 겨냥한 후티 공격을 규탄했어요.",
+     "reportedAt": "2026-12-27T17:58:42.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VRzd6blF6R3c1WldGbm5QRWQ2WU9UQ1JXS3ZSZFdIUXRtVGhmaWdGU1dDWGFjNnFVcE0ySDg0alNValcxbS1uSk5B?oc=5"
+    },
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Houthis claim responsibility for attack on Saudi power station",
+     "titleKo": "후티, 사우디 발전소 공격 자신들 소행이라고 주장",
+     "summary": "후티가 사우디 발전소 공격의 책임을 주장했어요.",
+     "reportedAt": "2026-12-27T19:25:02.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5"
+    },
+    {
+     "outlet": "연합뉴스",
+     "cat": "kr",
+     "title": "후티 \"사우디 수도 발전소·제다 송전시설 공격\"",
+     "titleKo": null,
+     "summary": "후티가 사우디 수도 발전소와 제다 송전시설을 공격했다고 주장해요.",
+     "reportedAt": "2026-12-27T20:11:26.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Uc0V2aGRTQUFuWXNSWG5IaVhsblE3bmlpZjNVQVJYLXAyb2o5UjJKbmQ5Wk5aS1lTZFJ0TTdJTzhHc3F6UENTWjBSb0hua2JyZlFtbV9QVDNVQm_SAWBBVV95cUxNOGxWc2diTmwtWGtGc2ttX0RLM1J2a3NXUVdqc2htbjl1dHR0XzhQMnVOMUNmU3dKNVppbTVWbkI1dE8zZG9aQWI3Yi1CVzBsTmt5bWp6RlJFRjktSFJqbXY?oc=5"
+    },
+    {
+     "outlet": "KBS",
+     "cat": "kr",
+     "title": "후티 “사우디 수도 발전소·제다 송전 시설 공격”",
+     "titleKo": null,
+     "summary": "후티가 사우디 수도 발전소와 제다 송전시설을 공격했다고 주장해요.",
+     "reportedAt": "2026-12-27T20:34:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJd2NwYjJJUUVLdHdScUpDQzdSbVdNTVc0VXczUDFaekxKa3QyVTVZSTR6VnVDX2cwYnh1VXM2TEttYlczT0w0eTVfb3pjV1JYY2FOaHFxX0lyUmFTT19OV085QnRtU01mTDFGaXN3?oc=5"
+    },
+    {
+     "outlet": "뉴스1",
+     "cat": "kr",
+     "title": "후티 반군, 사우디 리야드·제다 군사시설·기반시설 공격",
+     "titleKo": null,
+     "summary": "후티 반군은 리야드와 제다의 군사·기반시설을 공격했다고 주장했어요.",
+     "reportedAt": "2026-12-27T20:49:34.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jREJ1a2Y1aFliTjg2WGdqRmxBZlhwcnJhSGFaY0NCN0RXcG1JWl9PUHlvcGVoeENjNzQtcWxpekMzbENzN3RJdHY2X3RQenJkeUxnYm9nd1lOZzNYdWh0QXN3?oc=5"
+    },
+    {
+     "outlet": "연합뉴스",
+     "cat": "kr",
+     "title": "후티 반군 \"사우디 수도 발전소·제다 송전시설 공격\"",
+     "titleKo": null,
+     "summary": "후티 반군이 사우디 수도 발전소와 제다 송전시설을 공격했다고 주장해요.",
+     "reportedAt": "2026-12-27T20:51:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mR3dsLWZiRnlVVzNEY21BWFNNSHFFZWozdEVwYVFqYl9BbmZkUnlOS1FpVlpOdmdWamtEdnBmVXVZQUpkNEhraDUtWlZJRVQzMXRRSzRrczVEbmJUazdEaGVNMWE0cE0?oc=5"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Coalition: Houthi Militia Attacks Power Transformer at Electricity Transmission Station in Jeddah",
+     "titleKo": "연합군: 후티 민병대, 제다 전력 송전소 변압기 공격",
+     "summary": "연합군은 후티 민병대가 제다 전력 송전소의 변압기를 공격했다고 밝혔어요.",
+     "reportedAt": "2026-12-27T23:41:42.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iZTRpOERtR3JLaWQ0YzhtNjh4aXY0TkJTVXNoYU9GOVMzUGl6TWZDWmdZeFc1b0xLVDdyelNxc2RYR3p2TktEVFpB?oc=5"
+    },
+    {
+     "outlet": "MBC",
+     "cat": "kr",
+     "title": "후티 \"사우디 수도 발전소·제다 송전 시설 공격\"",
+     "titleKo": null,
+     "summary": "후티는 사우디 수도의 발전소와 제다 송전 시설을 공격했다고 주장했어요.",
+     "reportedAt": "2026-12-28T00:39:49.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rNnd4dGxVVnNSNGUyOVpua2ptdG5LaG5JSzU1dV9zd2wyWHdtdmp0cFFVZ0NWNWJtS19kclU3UTREeWZxSWs5V3k1aW90cXo5YVJ3clRrZjk0dzBKRWRIMFlnZEVwbzdSbUpJWkw3UVM3QzZjUXfSAXZBVV95cUxPUUNTU1Qxd3JCaVp6WDdVY1RPMGRaU0UzTjBhNXpMMWNkaXlyNThDbXhYRzdocDNBLTlBWU4wX19mNVR0Mk5BMUhjbzUxN1ZkMHltdy0wdGNCYlpwMFRlckd0aFI3VWVDazRFdzU2U0l4T3laMEt3?oc=5"
+    },
+    {
+     "outlet": "채널A",
+     "cat": "kr",
+     "title": "“알라 도움으로 4차례 공격”…후티, 사우디 발전시설 공격",
+     "titleKo": null,
+     "summary": "후티는 알라의 도움으로 사우디 발전시설을 네 차례 공격했다고 주장했어요.",
+     "reportedAt": "2026-12-28T10:44:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoOEJxUDNETVlrbUowUDJOYlduYXRTSnJpZTRjM1AyT3Bibm9fSjgwLWhQTVBZbW9TbTdWWUNQU18xSnFqbm4zQXpnQ1dEZDAtLWMySzZwVFEyMmpPSEHSAWNBVV95cUxPOTB6V0JIZkQwQ3F5OEYzdE1LelI2RzhlS0NlQURuTEN1WGFhVG1FT095X212X2p4bmUyWGdpWUFCaWJiVlpic05wVnhfWF9kbEN4NHBlV3d1MlFma0JJaUhYYnM?oc=5"
+    }
+   ]
+  },
+  {
    "id": "43e48c55f939",
    "articleIds": [
     "dc7fd1a7cb83",
@@ -208,8 +346,8 @@
     "9e257e2e5d0c",
     "fe014a439985",
     "439a684cb236",
-    "25f4cc390a19",
-    "d4e5074da8d1"
+    "d4e5074da8d1",
+    "25f4cc390a19"
    ],
    "type": "missile",
    "sev": "high",
@@ -497,6 +635,16 @@
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0NUNOVkkzeWY0RFZ6cmhMZ3hOWGlLakw4ajFJeVZpNXhkQ0dIb2NPR3JycEdHSEN2ZVpQYXVOM1lhb1g4WFVBZzFn?oc=5"
     },
     {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Riyadh deputy governor leads funeral prayers for two women killed in Houthi attack",
+     "titleKo": "리야드 부지사, 후티 공격으로 숨진 여성 2명 장례 기도 주재",
+     "summary": "리야드 부지사는 수도의 민간인 시설을 겨냥한 후티 공격으로 숨진 여성 두 명의 장례 기도를 이끌었어요. 두 여성은 이집트와 시리아 국적자예요.",
+     "reportedAt": "2026-12-27T21:17:32.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR2YwNEZjUUxsa1hQd010cUE4b3RCbFBOLVdDSW9FS0NJZmdZeE9mdWNjbkpoUmYwVTdFc21IaGo3bFUtaFJ0aVpoZENIMVp1bHpxU0NPMVBjT0ZLOGZwb3lQT3pkX2dXdS1WUVFqbERWNFE0TllveFdvMGFHQ0xNUHd3N0tsejQxa0s1OWF5YWtRdllSYXZpQWJZd0dSamhGZHdUNFl0OHBIYVpzcGJpQUs4OFczTGVwUVJiNHRhNnU4dDFwb0JR?oc=5"
+    },
+    {
      "outlet": "SPA (사우디 국영통신)",
      "cat": "local",
      "title": "Syria Strongly Condemns Houthi Attacks on Riyadh",
@@ -505,181 +653,6 @@
      "reportedAt": "2026-12-28T00:25:05.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BWGVFM2RoNzRoeFI2ZHUzV3NTajUtY2Vrd3QtN25PdXdwdFlYeTRXTWJ5bFhCQXpyR0syUTlsb21PZk5NQU9zQ1Vn?oc=5"
-    },
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Riyadh deputy governor leads funeral prayers for two women killed in Houthi attack",
-     "titleKo": "리야드 부지사, 후티 공격으로 숨진 여성 2명 장례 기도 주재",
-     "summary": "리야드 부지사는 수도의 민간인 시설을 겨냥한 후티 공격으로 숨진 여성 두 명의 장례 기도를 이끌었어요. 두 여성은 이집트와 시리아 국적자예요.",
-     "reportedAt": "2026-12-28T11:11:06.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR2YwNEZjUUxsa1hQd010cUE4b3RCbFBOLVdDSW9FS0NJZmdZeE9mdWNjbkpoUmYwVTdFc21IaGo3bFUtaFJ0aVpoZENIMVp1bHpxU0NPMVBjT0ZLOGZwb3lQT3pkX2dXdS1WUVFqbERWNFE0TllveFdvMGFHQ0xNUHd3N0tsejQxa0s1OWF5YWtRdllSYXZpQWJZd0dSamhGZHdUNFl0OHBIYVpzcGJpQUs4OFczTGVwUVJiNHRhNnU4dDFwb0JR?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "119709d25d47",
-   "articleIds": [
-    "e2ab10a869f3",
-    "6ffaf9e3f487",
-    "e6f6c81f08ad",
-    "9adcc60b3b3d",
-    "161f62435eb3",
-    "2c0c3bd81ce4",
-    "f7b1ef9860a8",
-    "ee3e3bc7e8d4",
-    "cf8d28a1e517",
-    "7096ea223b14",
-    "f06530d07d23",
-    "27595ee2630c",
-    "34523dc94a61"
-   ],
-   "type": "energy",
-   "sev": "high",
-   "status": "official",
-   "directive": null,
-   "title": "후티 \"사우디 수도 발전소·제다 송전시설 공격\"",
-   "titleAuto": false,
-   "regions": [
-    "riyadh",
-    "jeddah"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-27T14:00:47.534Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Houthis target power facility in Jeddah, coalition says",
-     "titleKo": "연합군, 후티가 제다 전력 시설 겨냥했다고 밝혀",
-     "summary": "예멘 복구 연합군은 후티가 제다 변전소의 전력 변압기를 공격했다고 밝혔어요. 연합군 대변인은 이에 단호히 대응하겠다고 했어요.",
-     "reportedAt": "2026-12-27T14:11:54.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFhMNExJczdWQ2g2ZVBLU25SQ2FGVm0zbGpKUTFaR0w3aV9sWDg1cnI0cU1LY21FYml4RnBWOTlYYWJHSGJRcmdGRXp5M09TVTlKWGVwSXNSNEFMWmZyMTVWNVI3S1BhTFBjbjFVYTJLTXV6M0t5RkJrczY5OTA1d1JBSVFfcUc2MkFvb3ozNlBhcjJFcUJ6VERpdm9nM284V1E?oc=5"
-    },
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Houthis target power substation in Jeddah, coalition says",
-     "titleKo": "후티, 제다 변전소 겨냥…연합군 밝혀",
-     "summary": "연합군은 후티 민병대가 제다의 변전소 변압기를 겨냥했다고 밝혔어요.",
-     "reportedAt": "2026-12-27T14:11:54.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVDl1Tl9sbVhKWFN0NTBDdlZOVXU5SXJGUWpKYjRLNEh0M3N5Y3RFTHFqRXhOMjc0ck1wMW9waW9zeHJnU3hDSGpUV3ZhWUkzaFNXWUl0N0RJcGFrNG1QdzBLc0pES2hyNVRCWVlHekZRelg4b3BmVFlxMTFIdHFtdWd6bUxTTWFuUGZheFVMeko5dHB0ekdkd2tXOGY3ODV0bktESQ?oc=5"
-    },
-    {
-     "outlet": "Saudi Gazette",
-     "cat": "local",
-     "title": "Al-Maliki: Houthis attack Jeddah electricity transmission station",
-     "titleKo": "알말리키: 후티, 제다 전력 송전소 공격",
-     "summary": "연합군 대변인은 후티가 제다의 전력 송전소 변압기를 공격했다고 밝혔어요.",
-     "reportedAt": "2026-12-27T14:28:38.000Z",
-     "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/667250/saudi-arabia/al-maliki-houthis-attack-jeddah-electricity-transmission-station"
-    },
-    {
-     "outlet": "Asharq Al-Awsat",
-     "cat": "local",
-     "title": "Coalition: Houthi Militia Attacks Power Transformer at Electricity Transmission Station in Jeddah",
-     "titleKo": "연합군: 후티 민병대, 제다 전력 송전소 변압기 공격",
-     "summary": "연합군은 후티 민병대가 제다의 송전소 변압기를 공격했다고 밝혔어요.",
-     "reportedAt": "2026-12-27T14:41:03.000Z",
-     "dateOnly": false,
-     "url": "https://english.aawsat.com/node/5357415"
-    },
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "MWL Condemns Houthi Terrorist Militia's Targeting of Power Transformer in Jeddah",
-     "titleKo": "MWL, 제다 전력 변압기 겨냥한 후티 테러 민병대 규탄",
-     "summary": "세계이슬람연맹이 제다 송전 변압기를 겨냥한 후티 공격을 규탄했어요.",
-     "reportedAt": "2026-12-27T17:58:42.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VRzd6blF6R3c1WldGbm5QRWQ2WU9UQ1JXS3ZSZFdIUXRtVGhmaWdGU1dDWGFjNnFVcE0ySDg0alNValcxbS1uSk5B?oc=5"
-    },
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Houthis claim responsibility for attack on Saudi power station",
-     "titleKo": "후티, 사우디 발전소 공격 자신들 소행이라고 주장",
-     "summary": "후티가 사우디 발전소 공격의 책임을 주장했어요.",
-     "reportedAt": "2026-12-27T19:25:02.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5"
-    },
-    {
-     "outlet": "연합뉴스",
-     "cat": "kr",
-     "title": "후티 \"사우디 수도 발전소·제다 송전시설 공격\"",
-     "titleKo": null,
-     "summary": "후티가 사우디 수도 발전소와 제다 송전시설을 공격했다고 주장해요.",
-     "reportedAt": "2026-12-27T20:11:26.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Uc0V2aGRTQUFuWXNSWG5IaVhsblE3bmlpZjNVQVJYLXAyb2o5UjJKbmQ5Wk5aS1lTZFJ0TTdJTzhHc3F6UENTWjBSb0hua2JyZlFtbV9QVDNVQm_SAWBBVV95cUxNOGxWc2diTmwtWGtGc2ttX0RLM1J2a3NXUVdqc2htbjl1dHR0XzhQMnVOMUNmU3dKNVppbTVWbkI1dE8zZG9aQWI3Yi1CVzBsTmt5bWp6RlJFRjktSFJqbXY?oc=5"
-    },
-    {
-     "outlet": "KBS",
-     "cat": "kr",
-     "title": "후티 “사우디 수도 발전소·제다 송전 시설 공격”",
-     "titleKo": null,
-     "summary": "후티가 사우디 수도 발전소와 제다 송전시설을 공격했다고 주장해요.",
-     "reportedAt": "2026-12-27T20:34:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJd2NwYjJJUUVLdHdScUpDQzdSbVdNTVc0VXczUDFaekxKa3QyVTVZSTR6VnVDX2cwYnh1VXM2TEttYlczT0w0eTVfb3pjV1JYY2FOaHFxX0lyUmFTT19OV085QnRtU01mTDFGaXN3?oc=5"
-    },
-    {
-     "outlet": "뉴스1",
-     "cat": "kr",
-     "title": "후티 반군, 사우디 리야드·제다 군사시설·기반시설 공격",
-     "titleKo": null,
-     "summary": "후티 반군은 리야드와 제다의 군사·기반시설을 공격했다고 주장했어요.",
-     "reportedAt": "2026-12-27T20:49:34.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jREJ1a2Y1aFliTjg2WGdqRmxBZlhwcnJhSGFaY0NCN0RXcG1JWl9PUHlvcGVoeENjNzQtcWxpekMzbENzN3RJdHY2X3RQenJkeUxnYm9nd1lOZzNYdWh0QXN3?oc=5"
-    },
-    {
-     "outlet": "연합뉴스",
-     "cat": "kr",
-     "title": "후티 반군 \"사우디 수도 발전소·제다 송전시설 공격\"",
-     "titleKo": null,
-     "summary": "후티 반군이 사우디 수도 발전소와 제다 송전시설을 공격했다고 주장해요.",
-     "reportedAt": "2026-12-27T20:51:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mR3dsLWZiRnlVVzNEY21BWFNNSHFFZWozdEVwYVFqYl9BbmZkUnlOS1FpVlpOdmdWamtEdnBmVXVZQUpkNEhraDUtWlZJRVQzMXRRSzRrczVEbmJUazdEaGVNMWE0cE0?oc=5"
-    },
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Coalition: Houthi Militia Attacks Power Transformer at Electricity Transmission Station in Jeddah",
-     "titleKo": "연합군: 후티 민병대, 제다 전력 송전소 변압기 공격",
-     "summary": "연합군은 후티 민병대가 제다 전력 송전소의 변압기를 공격했다고 밝혔어요.",
-     "reportedAt": "2026-12-27T23:41:42.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iZTRpOERtR3JLaWQ0YzhtNjh4aXY0TkJTVXNoYU9GOVMzUGl6TWZDWmdZeFc1b0xLVDdyelNxc2RYR3p2TktEVFpB?oc=5"
-    },
-    {
-     "outlet": "MBC",
-     "cat": "kr",
-     "title": "후티 \"사우디 수도 발전소·제다 송전 시설 공격\"",
-     "titleKo": null,
-     "summary": "후티는 사우디 수도의 발전소와 제다 송전 시설을 공격했다고 주장했어요.",
-     "reportedAt": "2026-12-28T00:39:49.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rNnd4dGxVVnNSNGUyOVpua2ptdG5LaG5JSzU1dV9zd2wyWHdtdmp0cFFVZ0NWNWJtS19kclU3UTREeWZxSWs5V3k1aW90cXo5YVJ3clRrZjk0dzBKRWRIMFlnZEVwbzdSbUpJWkw3UVM3QzZjUXfSAXZBVV95cUxPUUNTU1Qxd3JCaVp6WDdVY1RPMGRaU0UzTjBhNXpMMWNkaXlyNThDbXhYRzdocDNBLTlBWU4wX19mNVR0Mk5BMUhjbzUxN1ZkMHltdy0wdGNCYlpwMFRlckd0aFI3VWVDazRFdzU2U0l4T3laMEt3?oc=5"
-    },
-    {
-     "outlet": "채널A",
-     "cat": "kr",
-     "title": "“알라 도움으로 4차례 공격”…후티, 사우디 발전시설 공격",
-     "titleKo": null,
-     "summary": "후티는 알라의 도움으로 사우디 발전시설을 네 차례 공격했다고 주장했어요.",
-     "reportedAt": "2026-12-28T10:44:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoOEJxUDNETVlrbUowUDJOYlduYXRTSnJpZTRjM1AyT3Bibm9fSjgwLWhQTVBZbW9TbTdWWUNQU18xSnFqbm4zQXpnQ1dEZDAtLWMySzZwVFEyMmpPSEHSAWNBVV95cUxPOTB6V0JIZkQwQ3F5OEYzdE1LelI2RzhlS0NlQURuTEN1WGFhVG1FT095X212X2p4bmUyWGdpWUFCaWJiVlpic05wVnhfWF9kbEN4NHBlV3d1MlFma0JJaUhYYnM?oc=5"
     }
    ]
   },
@@ -2167,20 +2140,6 @@
     "firstSeen": 1798467036381
    },
    {
-    "id": "d4e5074da8d1",
-    "feed": "Arab News",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Arab News",
-    "title": "Riyadh deputy governor leads funeral prayers for two women killed in Houthi attack",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR2YwNEZjUUxsa1hQd010cUE4b3RCbFBOLVdDSW9FS0NJZmdZeE9mdWNjbkpoUmYwVTdFc21IaGo3bFUtaFJ0aVpoZENIMVp1bHpxU0NPMVBjT0ZLOGZwb3lQT3pkX2dXdS1WUVFqbERWNFE0TllveFdvMGFHQ0xNUHd3N0tsejQxa0s1OWF5YWtRdllSYXZpQWJZd0dSamhGZHdUNFl0OHBIYVpzcGJpQUs4OFczTGVwUVJiNHRhNnU4dDFwb0JR?oc=5",
-    "reportedAt": 1798456266000,
-    "assumeSaudi": false,
-    "firstSeen": 1798406435134
-   },
-   {
     "id": "34523dc94a61",
     "feed": "한국 주요 언론",
     "cat": "kr",
@@ -2305,6 +2264,20 @@
     "reportedAt": 1798408001000,
     "assumeSaudi": false,
     "firstSeen": 1798413034147
+   },
+   {
+    "id": "d4e5074da8d1",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Riyadh deputy governor leads funeral prayers for two women killed in Houthi attack",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR2YwNEZjUUxsa1hQd010cUE4b3RCbFBOLVdDSW9FS0NJZmdZeE9mdWNjbkpoUmYwVTdFc21IaGo3bFUtaFJ0aVpoZENIMVp1bHpxU0NPMVBjT0ZLOGZwb3lQT3pkX2dXdS1WUVFqbERWNFE0TllveFdvMGFHQ0xNUHd3N0tsejQxa0s1OWF5YWtRdllSYXZpQWJZd0dSamhGZHdUNFl0OHBIYVpzcGJpQUs4OFczTGVwUVJiNHRhNnU4dDFwb0JR?oc=5",
+    "reportedAt": 1798406252000,
+    "assumeSaudi": false,
+    "firstSeen": 1798406435134
    },
    {
     "id": "770e9d98e5eb",
