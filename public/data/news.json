@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-28T17:20:33.992Z",
-  "lastAttemptAt": "2026-12-28T17:20:33.992Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-28T17:30:57.105Z",
+  "lastAttemptAt": "2026-12-28T17:30:57.105Z",
   "aiSummary": true,
   "summaryAt": "2026-12-28T16:30:41.508Z",
   "aiError": null,
@@ -21,7 +21,8 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 38
+    "count": 39,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
@@ -36,17 +37,18 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 107
+    "count": 106
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 40
+    "count": 26,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 144
+    "count": 143
    },
    {
     "name": "Al Jazeera",
@@ -55,54 +57,58 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 65
+    "count": 57,
+    "note": "일부 주소 실패: HTTP 429"
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "fa4aed7be50f",
+   "articleIds": [
+    "2ac1e2ec3bed"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 외무장관, 아랍연맹 사무총장과 전화 통화로 역내 정세 논의",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-28T17:30:57.105Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Saudi FM, Arab League chief discuss regional developments in phone call",
+     "titleKo": "사우디 외무장관, 아랍연맹 사무총장과 전화 통화로 역내 정세 논의",
+     "summary": "",
+     "reportedAt": "2026-12-28T16:31:46.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/667280/saudi-arabia/saudi-fm-arab-league-chief-discuss-regional-developments-in-phone-call"
+    }
+   ]
+  },
   {
    "id": "305ea14f1cbe",
    "articleIds": [
@@ -699,7 +705,7 @@
      "title": "Coalition: Air Defenses Intercept and Destroy Two UAVs Launched by the Terrorist Houthi Militia toward Western Saudi Arabia and One toward Riyadh Region",
      "titleKo": "연합군: 방공망, 테러리스트 후티 민병대가 사우디아라비아 서부를 향해 발사한 무인기 2대와 리야드 지역을 향해 발사한 1대 요격·파괴",
      "summary": "연합군은 후티가 사우디 서부로 보낸 무인기 2대와 리야드 지역으로 보낸 1대를 방공망으로 요격해 파괴했다고 밝혔어요.",
-     "reportedAt": "2026-12-28T06:25:20.000Z",
+     "reportedAt": "2026-12-27T23:59:20.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CYUtJLXEwWFRLcEsxMWQ5SGhfSkZhNXJBS2FNLXZ2Vl9OcWN6TGV4VDJHUWFnZ0I2UUpoR3RQejFyZlhleFBXNXBacDBWTUs4S0tWczJ0MUNYcTdhakNr?oc=5"
     }
@@ -1397,7 +1403,7 @@
    "titleKo": "연합군: 방공망, 테러리스트 후티 민병대가 사우디아라비아 서부를 향해 발사한 무인기 2대와 리야드 지역을 향해 발사한 1대 요격·파괴",
    "title": "Coalition: Air Defenses Intercept and Destroy Two UAVs Launched by the Terrorist Houthi Militia toward Western Saudi Arabia and One toward Riyadh Region",
    "summary": "연합군은 후티가 사우디 서부로 보낸 무인기 2대와 리야드 지역으로 보낸 1대를 방공망으로 요격해 파괴했다고 밝혔어요.",
-   "reportedAt": "2026-12-28T06:25:20.000Z",
+   "reportedAt": "2026-12-27T23:59:20.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CYUtJLXEwWFRLcEsxMWQ5SGhfSkZhNXJBS2FNLXZ2Vl9OcWN6TGV4VDJHUWFnZ0I2UUpoR3RQejFyZlhleFBXNXBacDBWTUs4S0tWczJ0MUNYcTdhakNr?oc=5"
   },
@@ -2125,6 +2131,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "2ac1e2ec3bed",
+    "feed": "Saudi Gazette",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Saudi Gazette",
+    "title": "Saudi FM, Arab League chief discuss regional developments in phone call",
+    "snippet": "RIYADH — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan received a phone call from Arab League Secretary General Nabil Fahmy.During the call, Fahmy expressed the Arab League general secretariat's condemnation in the strongest terms of the continued attacks by the terrorist Houthi militia against civilians and civilian objects in Saudi Arabia. Prince Faisal and Fahmy also discussed the ",
+    "url": "https://saudigazette.com.sa/article/667280/saudi-arabia/saudi-fm-arab-league-chief-discuss-regional-developments-in-phone-call",
+    "reportedAt": 1798475506000,
+    "assumeSaudi": false,
+    "firstSeen": 1798479057105
+   },
+   {
     "id": "06b0f0c8f4ad",
     "feed": "Saudi Gazette",
     "cat": "local",
@@ -2181,20 +2201,6 @@
     "firstSeen": 1798455650113
    },
    {
-    "id": "dfd8a3843067",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "Coalition: Air Defenses Intercept and Destroy Two UAVs Launched by the Terrorist Houthi Militia toward Western Saudi Arabia and One toward Riyadh Region",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CYUtJLXEwWFRLcEsxMWQ5SGhfSkZhNXJBS2FNLXZ2Vl9OcWN6TGV4VDJHUWFnZ0I2UUpoR3RQejFyZlhleFBXNXBacDBWTUs4S0tWczJ0MUNYcTdhakNr?oc=5",
-    "reportedAt": 1798439120000,
-    "assumeSaudi": false,
-    "firstSeen": 1798414834846
-   },
-   {
     "id": "27595ee2630c",
     "feed": "한국 주요 언론",
     "cat": "kr",
@@ -2207,6 +2213,20 @@
     "reportedAt": 1798418389000,
     "assumeSaudi": false,
     "firstSeen": 1798421437828
+   },
+   {
+    "id": "dfd8a3843067",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "Coalition: Air Defenses Intercept and Destroy Two UAVs Launched by the Terrorist Houthi Militia toward Western Saudi Arabia and One toward Riyadh Region",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CYUtJLXEwWFRLcEsxMWQ5SGhfSkZhNXJBS2FNLXZ2Vl9OcWN6TGV4VDJHUWFnZ0I2UUpoR3RQejFyZlhleFBXNXBacDBWTUs4S0tWczJ0MUNYcTdhakNr?oc=5",
+    "reportedAt": 1798415960000,
+    "assumeSaudi": false,
+    "firstSeen": 1798414834846
    },
    {
     "id": "f06530d07d23",
@@ -3333,7 +3353,8 @@
    "e9b040c34991": "연합군, 후티 드론 3대 요격하고 민병대 작전 지원 자원 파괴",
    "dfd8a3843067": "연합군: 방공망, 테러리스트 후티 민병대가 사우디아라비아 서부를 향해 발사한 무인기 2대와 리야드 지역을 향해 발사한 1대 요격·파괴",
    "65da066ca549": "연합군, 사나 대통령궁 공습했다는 후티 주장 부인",
-   "06b0f0c8f4ad": "연합군, 사나 공화궁 공격했다는 후티 주장 일축"
+   "06b0f0c8f4ad": "연합군, 사나 공화궁 공격했다는 후티 주장 일축",
+   "2ac1e2ec3bed": "사우디 외무장관, 아랍연맹 사무총장과 전화 통화로 역내 정세 논의"
   },
   "aiClusters": [
    {
@@ -3576,6 +3597,12 @@
    {
     "articleIds": [
      "3f7f95dcfc1c"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "2ac1e2ec3bed"
     ],
     "fromRule": true
    }
