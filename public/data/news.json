@@ -1,16 +1,16 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-28T07:00:47.017Z",
-  "lastAttemptAt": "2026-12-28T07:00:47.017Z",
+  "lastSuccessAt": "2026-12-28T07:10:35.987Z",
+  "lastAttemptAt": "2026-12-28T07:10:35.987Z",
   "aiSummary": true,
-  "summaryAt": "2026-12-28T01:30:37.828Z",
+  "summaryAt": "2026-12-28T07:10:35.987Z",
   "aiError": null,
   "summaryKo": [
-   "후티 주장과 연합군 발표로 제다 변압기 공격이 보도됐어요.",
-   "리야드에서 요격 미사일 파편으로 2명이 숨졌다고 보도됐어요.",
-   "연합군은 사우디 서부와 리야드행 드론 3대를 요격했다고 밝혔어요.",
-   "후티 매체는 예멘 공습으로 11~18명이 숨졌다고 보도했어요."
+   "제다 송전 변압기 공격을 연합군이 발표했어요.",
+   "리야드 미사일 파편으로 민간인 2명이 숨졌어요.",
+   "후티는 발전소 공격을 주장했지만 확인되지 않았어요.",
+   "서부·리야드 방향 드론을 요격했다고 발표했어요."
   ],
   "sources": [
    {
@@ -21,12 +21,12 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 11
+    "count": 12
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 13
+    "count": 15
    },
    {
     "name": "AFP",
@@ -36,17 +36,17 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 104
+    "count": 103
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 34
+    "count": 35
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 150
+    "count": 149
    },
    {
     "name": "Al Jazeera",
@@ -104,14 +104,40 @@
  },
  "events": [
   {
-   "id": "71c79e720f39",
+   "id": "69528984dcec",
    "articleIds": [
-    "e2ab10a869f3",
-    "6ffaf9e3f487",
-    "e6f6c81f08ad",
-    "9adcc60b3b3d",
-    "f06530d07d23",
-    "161f62435eb3",
+    "802e53df3815"
+   ],
+   "type": "energy",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "중동 긴장 속 브렌트유 선물 소폭 하락",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-28T07:10:35.987Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+     "titleKo": "미국·이란 회담 기대가 유조선 공격 여파 상쇄하며 브렌트유 선물 소폭 하락",
+     "summary": "미국과 이란의 외교적 돌파구 기대가 중동의 석유 인프라·유조선 공격 우려를 상쇄하면서 브렌트유 선물 가격이 소폭 내렸어요. 월요일 오전 8시 10분 기준 배럴당 90.67달러였어요.",
+     "reportedAt": "2026-12-28T07:07:49.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003"
+    }
+   ]
+  },
+  {
+   "id": "d1adeb7a8423",
+   "articleIds": [
     "2c0c3bd81ce4",
     "f7b1ef9860a8",
     "ee3e3bc7e8d4",
@@ -121,7 +147,7 @@
    ],
    "type": "energy",
    "sev": "high",
-   "status": "official",
+   "status": "claim",
    "directive": null,
    "title": "후티 \"사우디 수도 발전소·제다 송전시설 공격\"",
    "titleAuto": false,
@@ -132,69 +158,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-27T14:00:47.534Z",
+   "collectedAt": "2026-12-27T19:40:36.068Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Houthis target power facility in Jeddah, coalition says",
-     "titleKo": "연합군, 후티가 제다 전력 시설 겨냥했다고 밝혀",
-     "summary": "예멘 복구 연합군은 후티가 제다 변전소의 전력 변압기를 공격했다고 밝혔어요. 연합군 대변인은 이에 단호히 대응하겠다고 했어요.",
-     "reportedAt": "2026-12-27T14:11:54.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFhMNExJczdWQ2g2ZVBLU25SQ2FGVm0zbGpKUTFaR0w3aV9sWDg1cnI0cU1LY21FYml4RnBWOTlYYWJHSGJRcmdGRXp5M09TVTlKWGVwSXNSNEFMWmZyMTVWNVI3S1BhTFBjbjFVYTJLTXV6M0t5RkJrczY5OTA1d1JBSVFfcUc2MkFvb3ozNlBhcjJFcUJ6VERpdm9nM284V1E?oc=5"
-    },
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Houthis target power substation in Jeddah, coalition says",
-     "titleKo": "후티, 제다 변전소 겨냥…연합군 밝혀",
-     "summary": "연합군은 후티 민병대가 제다의 변전소 변압기를 겨냥했다고 밝혔어요.",
-     "reportedAt": "2026-12-27T14:11:54.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVDl1Tl9sbVhKWFN0NTBDdlZOVXU5SXJGUWpKYjRLNEh0M3N5Y3RFTHFqRXhOMjc0ck1wMW9waW9zeHJnU3hDSGpUV3ZhWUkzaFNXWUl0N0RJcGFrNG1QdzBLc0pES2hyNVRCWVlHekZRelg4b3BmVFlxMTFIdHFtdWd6bUxTTWFuUGZheFVMeko5dHB0ekdkd2tXOGY3ODV0bktESQ?oc=5"
-    },
-    {
-     "outlet": "Saudi Gazette",
-     "cat": "local",
-     "title": "Al-Maliki: Houthis attack Jeddah electricity transmission station",
-     "titleKo": "알말리키: 후티, 제다 전력 송전소 공격",
-     "summary": "연합군 대변인은 후티 민병대가 제다 송전소의 변압기를 공격했다고 말했어요.",
-     "reportedAt": "2026-12-27T14:28:38.000Z",
-     "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/667250/saudi-arabia/al-maliki-houthis-attack-jeddah-electricity-transmission-station"
-    },
-    {
-     "outlet": "Asharq Al-Awsat",
-     "cat": "local",
-     "title": "Coalition: Houthi Militia Attacks Power Transformer at Electricity Transmission Station in Jeddah",
-     "titleKo": "연합군: 후티 민병대, 제다 전력 송전소 변압기 공격",
-     "summary": "연합군은 후티 민병대가 제다의 송전소 변압기를 공격했다고 밝혔어요.",
-     "reportedAt": "2026-12-27T14:41:03.000Z",
-     "dateOnly": false,
-     "url": "https://english.aawsat.com/node/5357415"
-    },
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Coalition: Houthi Militia Attacks Power Transformer at Electricity Transmission Station in Jeddah",
-     "titleKo": "연합군: 후티 민병대, 제다 전력 송전소 변압기 공격",
-     "summary": "연합군은 후티 민병대가 제다 전력 송전소의 변압기를 공격했다고 밝혔어요.",
-     "reportedAt": "2026-12-27T15:45:36.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iZTRpOERtR3JLaWQ0YzhtNjh4aXY0TkJTVXNoYU9GOVMzUGl6TWZDWmdZeFc1b0xLVDdyelNxc2RYR3p2TktEVFpB?oc=5"
-    },
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "MWL Condemns Houthi Terrorist Militia's Targeting of Power Transformer in Jeddah",
-     "titleKo": "MWL, 제다 전력 변압기 겨냥한 후티 테러 민병대 규탄",
-     "summary": "세계이슬람연맹이 제다 송전 변압기를 겨냥한 후티 공격을 규탄했어요.",
-     "reportedAt": "2026-12-27T17:58:42.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VRzd6blF6R3c1WldGbm5QRWQ2WU9UQ1JXS3ZSZFdIUXRtVGhmaWdGU1dDWGFjNnFVcE0ySDg0alNValcxbS1uSk5B?oc=5"
-    },
     {
      "outlet": "Reuters",
      "cat": "wire",
@@ -269,7 +235,7 @@
    "sev": "high",
    "status": "official",
    "directive": null,
-   "title": "연합군, 사우디 서부와 리야드로 향한 후티 드론 3대 요격 발표",
+   "title": "연합군, 사우디 서부와 리야드 방향 드론 요격 발표",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -323,9 +289,8 @@
    ]
   },
   {
-   "id": "600522dc0c95",
+   "id": "3c88add85484",
    "articleIds": [
-    "8db940bbfd4d",
     "dd5346310110",
     "5c613f5c92be",
     "dc7fd1a7cb83",
@@ -344,6 +309,7 @@
     "7371dfb086f5",
     "406741d6a3ee",
     "f750f431e53c",
+    "37e717ea2987",
     "f836189e78f3",
     "f7a2ac212d53",
     "439a684cb236",
@@ -373,16 +339,6 @@
    "collectedAt": "2026-12-26T14:40:33.160Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "Asharq Al-Awsat",
-     "cat": "local",
-     "title": "Civil Defense: 2 Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
-     "titleKo": "민방위 당국: 리야드에서 요격된 후티 미사일 잔해로 여성 2명 사망, 24명 부상",
-     "summary": "요격된 후티 미사일의 잔해로 리야드에서 여성 2명이 숨지고 24명이 다쳤다고 민방위 당국이 밝혔어요.",
-     "reportedAt": "2026-12-26T16:15:58.000Z",
-     "dateOnly": false,
-     "url": "https://english.aawsat.com/node/5357151"
-    },
     {
      "outlet": "Reuters",
      "cat": "wire",
@@ -566,6 +522,16 @@
     {
      "outlet": "SPA (사우디 국영통신)",
      "cat": "local",
+     "title": "Arab Tourism Organization Strongly Condemns Terrorist Houthi Militia's Attacks on Riyadh",
+     "titleKo": "아랍관광기구, 테러리스트 후티 민병대의 리야드 공격 강력 규탄",
+     "summary": "아랍관광기구는 리야드에 대한 후티 민병대의 공격을 강하게 규탄했어요.",
+     "reportedAt": "2026-12-26T23:26:39.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9FY243NzlVNFdLZTBJcC1qUUJXYUVVQmhOWWVreHE5SFM2WjRkOHNRd3k3WExrcHVhOG5hUHZlRjRmdzkzRmJYRTlR?oc=5"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
      "title": "‏Civil Defense: Two Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
      "titleKo": "민방위 당국: 리야드에서 요격된 후티 미사일 잔해에 여성 2명 사망·24명 부상",
      "summary": "사우디 민방위는 리야드에서 요격된 후티 미사일의 잔해로 여성 2명이 숨지고 24명이 다쳤다고 밝혔어요.",
@@ -705,7 +671,7 @@
    ],
    "type": "security",
    "sev": "mid",
-   "status": "multi",
+   "status": "claim",
    "directive": null,
    "title": "사우디, 예멘 시장과 공장들 폭격..11명 죽고 33명 부상--후티 매체",
    "titleAuto": false,
@@ -793,56 +759,90 @@
    ]
   },
   {
-   "id": "b41a68247526",
+   "id": "a06dfca99baa",
    "articleIds": [
-    "4efbf2df71e2",
-    "eb017d76a9d6",
-    "0b2e339f22fd"
+    "e2ab10a869f3",
+    "6ffaf9e3f487",
+    "e6f6c81f08ad",
+    "9adcc60b3b3d",
+    "f06530d07d23",
+    "161f62435eb3"
    ],
-   "type": "security",
-   "sev": "mid",
+   "type": "energy",
+   "sev": "high",
    "status": "official",
    "directive": null,
-   "title": "사우디아라비아, 차드호 국경 지역 군 순찰대 겨냥 테러 공격 규탄",
+   "title": "연합군, 후티가 제다 송전소 변압기를 공격했다고 발표",
    "titleAuto": true,
    "regions": [
+    "jeddah",
     "riyadh"
    ],
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-27T11:20:30.832Z",
-   "aiNote": null,
+   "collectedAt": "2026-12-27T14:00:47.534Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
     {
-     "outlet": "SPA (사우디 국영통신)",
+     "outlet": "Arab News",
      "cat": "local",
-     "title": "Saudi Arabia Condemns Terrorist Attack on Military Patrol in Lake Chad Border Region",
-     "titleKo": "사우디아라비아, 차드호 국경 지역 군 순찰대 겨냥 테러 공격 규탄",
-     "summary": "차드호 국경 지역에서 발생한 군 순찰대 테러 공격을 사우디아라비아가 규탄했어요.",
-     "reportedAt": "2026-12-27T11:16:31.000Z",
+     "title": "Houthis target power facility in Jeddah, coalition says",
+     "titleKo": "연합군, 후티가 제다 전력 시설 겨냥했다고 밝혀",
+     "summary": "예멘 복구 연합군은 후티가 제다 변전소의 전력 변압기를 공격했다고 밝혔어요. 연합군 대변인은 이에 단호히 대응하겠다고 했어요.",
+     "reportedAt": "2026-12-27T14:11:54.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tUlNuSFJaQURUNXRZeklxQnBpTDZaMVU2czI5UTdwUVNJVzlOWmt5WnVKVEVobmd0UEc4R2NsT3RFbkpPNXF1SGtR?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFhMNExJczdWQ2g2ZVBLU25SQ2FGVm0zbGpKUTFaR0w3aV9sWDg1cnI0cU1LY21FYml4RnBWOTlYYWJHSGJRcmdGRXp5M09TVTlKWGVwSXNSNEFMWmZyMTVWNVI3S1BhTFBjbjFVYTJLTXV6M0t5RkJrczY5OTA1d1JBSVFfcUc2MkFvb3ozNlBhcjJFcUJ6VERpdm9nM284V1E?oc=5"
     },
     {
-     "outlet": "Asharq Al-Awsat",
+     "outlet": "Arab News",
      "cat": "local",
-     "title": "Saudi Arabia Condemns Terrorist Attack on Military Patrol in Lake Chad Border Region",
-     "titleKo": "사우디아라비아, 차드호 국경 지역 군 순찰대 겨냥 테러 공격 규탄",
-     "summary": "차드호 국경 지역에서 발생한 군 순찰대 테러 공격을 사우디아라비아가 규탄했어요.",
-     "reportedAt": "2026-12-27T11:43:53.000Z",
+     "title": "Houthis target power substation in Jeddah, coalition says",
+     "titleKo": "후티, 제다 변전소 겨냥…연합군 밝혀",
+     "summary": "연합군은 후티 민병대가 제다의 변전소 변압기를 겨냥했다고 밝혔어요.",
+     "reportedAt": "2026-12-27T14:11:54.000Z",
      "dateOnly": false,
-     "url": "https://english.aawsat.com/node/5357343"
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVDl1Tl9sbVhKWFN0NTBDdlZOVXU5SXJGUWpKYjRLNEh0M3N5Y3RFTHFqRXhOMjc0ck1wMW9waW9zeHJnU3hDSGpUV3ZhWUkzaFNXWUl0N0RJcGFrNG1QdzBLc0pES2hyNVRCWVlHekZRelg4b3BmVFlxMTFIdHFtdWd6bUxTTWFuUGZheFVMeko5dHB0ekdkd2tXOGY3ODV0bktESQ?oc=5"
     },
     {
      "outlet": "Saudi Gazette",
      "cat": "local",
-     "title": "Saudi Arabia condemns terrorist attack on military patrol in Chad",
-     "titleKo": "사우디아라비아, 차드 군 순찰대 겨냥 테러 공격 규탄",
-     "summary": "사우디 외교부는 차드 호수 국경 지역에서 군 순찰대를 겨냥한 공격을 규탄했어요. 공격으로 군 관계자들이 숨지거나 다쳤다고 밝혔어요.",
-     "reportedAt": "2026-12-27T13:49:28.000Z",
+     "title": "Al-Maliki: Houthis attack Jeddah electricity transmission station",
+     "titleKo": "알말리키: 후티, 제다 전력 송전소 공격",
+     "summary": "연합군 대변인은 후티 민병대가 제다 송전소의 변압기를 공격했다고 말했어요.",
+     "reportedAt": "2026-12-27T14:28:38.000Z",
      "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/667248/saudi-arabia/saudi-arabia-condemns-terrorist-attack-on-military-patrol-in-chad"
+     "url": "https://saudigazette.com.sa/article/667250/saudi-arabia/al-maliki-houthis-attack-jeddah-electricity-transmission-station"
+    },
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Coalition: Houthi Militia Attacks Power Transformer at Electricity Transmission Station in Jeddah",
+     "titleKo": "연합군: 후티 민병대, 제다 전력 송전소 변압기 공격",
+     "summary": "연합군은 후티 민병대가 제다의 송전소 변압기를 공격했다고 밝혔어요.",
+     "reportedAt": "2026-12-27T14:41:03.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5357415"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Coalition: Houthi Militia Attacks Power Transformer at Electricity Transmission Station in Jeddah",
+     "titleKo": "연합군: 후티 민병대, 제다 전력 송전소 변압기 공격",
+     "summary": "연합군은 후티 민병대가 제다 전력 송전소의 변압기를 공격했다고 밝혔어요.",
+     "reportedAt": "2026-12-27T15:45:36.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5iZTRpOERtR3JLaWQ0YzhtNjh4aXY0TkJTVXNoYU9GOVMzUGl6TWZDWmdZeFc1b0xLVDdyelNxc2RYR3p2TktEVFpB?oc=5"
+    },
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "MWL Condemns Houthi Terrorist Militia's Targeting of Power Transformer in Jeddah",
+     "titleKo": "MWL, 제다 전력 변압기 겨냥한 후티 테러 민병대 규탄",
+     "summary": "세계이슬람연맹이 제다 송전 변압기를 겨냥한 후티 공격을 규탄했어요.",
+     "reportedAt": "2026-12-27T17:58:42.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VRzd6blF6R3c1WldGbm5QRWQ2WU9UQ1JXS3ZSZFdIUXRtVGhmaWdGU1dDWGFjNnFVcE0ySDg0alNValcxbS1uSk5B?oc=5"
     }
    ]
   },
@@ -851,11 +851,11 @@
    "articleIds": [
     "3f7f95dcfc1c"
    ],
-   "type": "security",
-   "sev": "mid",
+   "type": "energy",
+   "sev": "high",
    "status": "single",
    "directive": null,
-   "title": "유조선 공격과 사우디-후티 간 적대 행위, 이란 리스크에 걸프 시장 대부분 하락",
+   "title": "유조선 공격과 사우디·후티 충돌 우려에 걸프 증시 하락",
    "titleAuto": true,
    "regions": [
     "all"
@@ -864,7 +864,7 @@
    "inferNote": null,
    "occurredAt": null,
    "collectedAt": "2026-12-27T13:20:34.667Z",
-   "aiNote": null,
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
     {
      "outlet": "Reuters",
@@ -883,11 +883,11 @@
    "articleIds": [
     "494900f347bd"
    ],
-   "type": "security",
-   "sev": "mid",
+   "type": "energy",
+   "sev": "high",
    "status": "single",
    "directive": null,
-   "title": "사우디 인근에서 유조선 피격 보도",
+   "title": "사우디 앞바다 유조선 피격 보도",
    "titleAuto": true,
    "regions": [
     "all"
@@ -911,38 +911,6 @@
    ]
   },
   {
-   "id": "726cc282c28a",
-   "articleIds": [
-    "37e717ea2987"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "official",
-   "directive": null,
-   "title": "아랍관광기구, 테러리스트 후티 민병대의 리야드 공격 강력 규탄",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-26T19:40:29.730Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Arab Tourism Organization Strongly Condemns Terrorist Houthi Militia's Attacks on Riyadh",
-     "titleKo": "아랍관광기구, 테러리스트 후티 민병대의 리야드 공격 강력 규탄",
-     "summary": "아랍관광기구는 리야드에 대한 후티 민병대의 공격을 강하게 규탄했어요.",
-     "reportedAt": "2026-12-26T23:26:39.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9FY243NzlVNFdLZTBJcC1qUUJXYUVVQmhOWWVreHE5SFM2WjRkOHNRd3k3WExrcHVhOG5hUHZlRjRmdzkzRmJYRTlR?oc=5"
-    }
-   ]
-  },
-  {
    "id": "f0b2addc519d",
    "articleIds": [
     "498e03cef43e"
@@ -951,7 +919,7 @@
    "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "연합군, 후티에 물자를 옮기던 선박 4척에 조치",
+   "title": "연합군, 후티 지원 물자 밀수 의심 선박 4척에 조치",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -971,6 +939,60 @@
      "reportedAt": "2026-12-26T16:19:30.000Z",
      "dateOnly": false,
      "url": "https://saudigazette.com.sa/article/667239/saudi-arabia/coalition-takes-action-against-4-vessels-smuggling-supplies-to-houthis-at-ras-isa-port"
+    }
+   ]
+  },
+  {
+   "id": "4d86ee66f445",
+   "articleIds": [
+    "527095841809",
+    "5fbb45ff1626",
+    "8db940bbfd4d"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "multi",
+   "directive": null,
+   "title": "리야드서 요격된 후티 미사일 파편 떨어져 여성 2명 사망…민방위",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-26T14:40:33.160Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Two women killed by falling debris from intercepted Houthi missile in Riyadh: Civil Defense",
+     "titleKo": "리야드서 요격된 후티 미사일 파편 떨어져 여성 2명 사망…민방위",
+     "summary": "사우디 민방위는 리야드에서 요격된 후티 순항미사일 잔해로 여성 2명이 숨지고 24명이 다쳤다고 밝혔어요. 당국에 따르면 숨진 여성은 이집트인과 시리아인이에요.",
+     "reportedAt": "2026-12-26T14:35:12.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUXBfMU5BN2tQRGVZemRLUWItM0V6eFhOTkVIQUgwTnR0TGt0WExibnZFZ05tdWN6d1BqQy0xOGxINWlpZ2FTVWVWR3lLbENWamd2cDRPMUN2STZBUFhEdXd1U0ZCZldMZDJ6R0RjeHN3VkZkX01zc3ZfNjZBTm5ybUM2dnZ2bFVDcEJqdzNsaHVvR1R3NE9yOGFfNHNuRVlWVUZnQ19Xc1VLdTVyeVR0T0J3ZmlFWEZYLURQc3FIYlY5bS1iYXBfN21aVGJzelh6NFE?oc=5"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Two women killed by falling shrapnel from intercepted Houthi missile in Riyadh: Civil Defense",
+     "titleKo": "민방위 당국: 리야드에서 요격된 후티 미사일 파편 떨어져 여성 2명 사망",
+     "summary": "사우디 민방위에 따르면 리야드에서 요격된 후티 순항미사일의 파편이 떨어져 여성 2명이 숨지고 24명이 다쳤어요.",
+     "reportedAt": "2026-12-26T14:35:12.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcWJCSkNNemRHSFBveVdJbERTb0NRUGpWVlRZMEdEQkhFX3dqQ0JCRmNwaXcweDRMb1JyWlF6cEhyMXd5OThYNnBHVXhnZ1NXOW1zdWx6dGVDZnNvaTNNb2lrai1HSlk0OThzOGxUUDJzVkpsUmI4VnBOa0pKNUgwZUdRaThoVl9sRjZKVVZrOWwyazg4R2NTRlhRX1hZdkVybjdVUTUtY1hjSmRHN05waXZWS2hHaFBwNjZsX2lINm9qOF92RVp5VUp2MG1uUC1lUldiaA?oc=5"
+    },
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Civil Defense: 2 Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
+     "titleKo": "민방위 당국: 리야드에서 요격된 후티 미사일 잔해로 여성 2명 사망, 24명 부상",
+     "summary": "요격된 후티 미사일의 잔해로 리야드에서 여성 2명이 숨지고 24명이 다쳤다고 민방위 당국이 밝혔어요.",
+     "reportedAt": "2026-12-26T16:15:58.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5357151"
     }
    ]
   },
@@ -1082,17 +1104,15 @@
    ]
   },
   {
-   "id": "28043d4155a8",
+   "id": "7bd074d2ddf0",
    "articleIds": [
-    "527095841809",
-    "5fbb45ff1626",
     "c59ae64d52ff"
    ],
    "type": "missile",
    "sev": "high",
-   "status": "multi",
+   "status": "single",
    "directive": null,
-   "title": "리야드서 요격된 후티 미사일 파편 떨어져 여성 2명 사망…민방위",
+   "title": "사우디 당국 “리야드 지역서 요격된 후티 미사일 파편에 여성 2명 사망”",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -1100,29 +1120,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-26T14:40:33.160Z",
+   "collectedAt": "2026-12-26T15:10:40.605Z",
    "aiNote": null,
    "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Two women killed by falling debris from intercepted Houthi missile in Riyadh: Civil Defense",
-     "titleKo": "리야드서 요격된 후티 미사일 파편 떨어져 여성 2명 사망…민방위",
-     "summary": "사우디 민방위는 리야드에서 요격된 후티 순항미사일 잔해로 여성 2명이 숨지고 24명이 다쳤다고 밝혔어요. 당국에 따르면 숨진 여성은 이집트인과 시리아인이에요.",
-     "reportedAt": "2026-12-26T14:35:12.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUXBfMU5BN2tQRGVZemRLUWItM0V6eFhOTkVIQUgwTnR0TGt0WExibnZFZ05tdWN6d1BqQy0xOGxINWlpZ2FTVWVWR3lLbENWamd2cDRPMUN2STZBUFhEdXd1U0ZCZldMZDJ6R0RjeHN3VkZkX01zc3ZfNjZBTm5ybUM2dnZ2bFVDcEJqdzNsaHVvR1R3NE9yOGFfNHNuRVlWVUZnQ19Xc1VLdTVyeVR0T0J3ZmlFWEZYLURQc3FIYlY5bS1iYXBfN21aVGJzelh6NFE?oc=5"
-    },
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Two women killed by falling shrapnel from intercepted Houthi missile in Riyadh: Civil Defense",
-     "titleKo": "민방위 당국: 리야드에서 요격된 후티 미사일 파편 떨어져 여성 2명 사망",
-     "summary": "사우디 민방위에 따르면 리야드에서 요격된 후티 순항미사일의 파편이 떨어져 여성 2명이 숨지고 24명이 다쳤어요.",
-     "reportedAt": "2026-12-26T14:35:12.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcWJCSkNNemRHSFBveVdJbERTb0NRUGpWVlRZMEdEQkhFX3dqQ0JCRmNwaXcweDRMb1JyWlF6cEhyMXd5OThYNnBHVXhnZ1NXOW1zdWx6dGVDZnNvaTNNb2lrai1HSlk0OThzOGxUUDJzVkpsUmI4VnBOa0pKNUgwZUdRaThoVl9sRjZKVVZrOWwyazg4R2NTRlhRX1hZdkVybjdVUTUtY1hjSmRHN05waXZWS2hHaFBwNjZsX2lINm9qOF92RVp5VUp2MG1uUC1lUldiaA?oc=5"
-    },
     {
      "outlet": "Reuters",
      "cat": "wire",
@@ -2157,6 +2157,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "802e53df3815",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+    "snippet": "NEW DELHI/BEIJING: Brent futures lost ground on Monday, as investors weighed hopes of a diplomatic breakthrough between the US and Iran against renewed attacks on oil infrastructure and tankers in the Middle East. Brent futures were down 13 cents, or 0.14 percent at $90.67 a barrel at 08:10 a.m. Saudi time. But US West Texas Intermediate futures were up 12 cents, or 0.15 percent, at $81.04. US Vic",
+    "url": "https://www.arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003",
+    "reportedAt": 1798441669000,
+    "assumeSaudi": false,
+    "firstSeen": 1798441835987
+   },
    {
     "id": "27595ee2630c",
     "feed": "한국 주요 언론",
@@ -3299,7 +3313,8 @@
    "c43ea6f4c073": "예멘 시장 공습으로 18명이 숨졌다는 보도가 나왔으며, 사우디와 후티 측 주장이 엇갈리고 있어요.",
    "81fb5b8be8d8": "후티 매체는 사우디의 예멘 시장과 공장 폭격으로 11명이 숨지고 33명이 다쳤다고 보도했어요.",
    "770e9d98e5eb": "후티 운영 TV는 사우디의 예멘 공습으로 최소 18명이 숨졌다고 보도했어요.",
-   "cf8d28a1e517": "후티 반군은 리야드와 제다의 군사·기반시설을 공격했다고 주장했어요."
+   "cf8d28a1e517": "후티 반군은 리야드와 제다의 군사·기반시설을 공격했다고 주장했어요.",
+   "802e53df3815": "미국과 이란의 외교적 돌파구 기대가 중동의 석유 인프라·유조선 공격 우려를 상쇄하면서 브렌트유 선물 가격이 소폭 내렸어요. 월요일 오전 8시 10분 기준 배럴당 90.67달러였어요."
   },
   "titlesKo": {
    "6ae8cfde64a2": "연합군: 방공망, 리야드 지역을 향해 테러 후티 민병대가 발사한 무인기 요격·격추",
@@ -3367,82 +3382,16 @@
    "770e9d98e5eb": "후티 운영 TV, 예멘 사우디 공습으로 최소 18명 사망 보도",
    "46d214d03c3c": "연합군, 사우디 서부와 수도를 겨냥한 드론 파괴",
    "e9b040c34991": "연합군, 후티 드론 3대 요격하고 민병대 작전 지원 자원 파괴",
-   "dfd8a3843067": "연합군: 방공망, 테러리스트 후티 민병대가 사우디아라비아 서부를 향해 발사한 무인기 2대와 리야드 지역을 향해 발사한 1대 요격·파괴"
+   "dfd8a3843067": "연합군: 방공망, 테러리스트 후티 민병대가 사우디아라비아 서부를 향해 발사한 무인기 2대와 리야드 지역을 향해 발사한 1대 요격·파괴",
+   "802e53df3815": "미국·이란 회담 기대가 유조선 공격 여파 상쇄하며 브렌트유 선물 소폭 하락"
   },
   "aiClusters": [
    {
     "articleIds": [
-     "9e257e2e5d0c",
-     "d4e5074da8d1",
-     "25f4cc390a19",
-     "fe014a439985",
-     "bd286dd5c2c0",
-     "f836189e78f3",
-     "f750f431e53c",
-     "406741d6a3ee",
-     "7371dfb086f5",
-     "279fa08497ab",
-     "845b273c8cf8",
-     "f509a512747d",
-     "433ece0aca6d",
-     "f0d3ded0437a",
-     "3c3284dfe7c8",
-     "2d3849f6458d",
-     "022a699d8c34",
-     "5e46371b7e20",
-     "3af72a0fe770",
-     "0573cad5e32f",
-     "509e8464e246",
-     "dc7fd1a7cb83",
-     "5c613f5c92be",
-     "dd5346310110",
-     "8db940bbfd4d",
-     "ec685cb916ac",
-     "cffc0628c34e",
-     "85de62647699",
-     "bf7e5ca9ebda",
-     "144297dfa58a",
-     "439a684cb236",
-     "f7a2ac212d53"
+     "802e53df3815"
     ],
-    "titleKo": "리야드에서 요격 미사일 파편으로 민간인 사망·부상",
-    "type": "missile",
-    "regions": [
-     "riyadh"
-    ],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "dfd8a3843067",
-     "e9b040c34991",
-     "46d214d03c3c",
-     "a29fef9b88bc"
-    ],
-    "titleKo": "연합군, 사우디 서부와 리야드로 향한 후티 드론 3대 요격 발표",
-    "type": "drone",
-    "regions": [
-     "riyadh"
-    ],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "c43ea6f4c073",
-     "81fb5b8be8d8",
-     "770e9d98e5eb",
-     "1a288c14b50f"
-    ],
-    "titleKo": "후티 매체, 사우디의 예멘 공습으로 11~18명 사망 보도",
-    "type": "security",
+    "titleKo": "중동 긴장 속 브렌트유 선물 소폭 하락",
+    "type": "energy",
     "regions": [],
     "regionInferred": false,
     "inferNote": "",
@@ -3457,18 +3406,96 @@
      "cf8d28a1e517",
      "ee3e3bc7e8d4",
      "f7b1ef9860a8",
-     "2c0c3bd81ce4",
-     "161f62435eb3",
-     "9adcc60b3b3d",
-     "e6f6c81f08ad",
-     "e2ab10a869f3",
-     "6ffaf9e3f487",
-     "f06530d07d23"
+     "2c0c3bd81ce4"
     ],
-    "titleKo": "후티, 리야드 발전소·제다 송전시설 공격 주장…제다 변압기 공격은 연합군 발표",
+    "titleKo": "후티, 사우디 발전소·제다 송전시설 공격했다고 주장",
     "type": "energy",
     "regions": [
      "riyadh",
+     "jeddah"
+    ],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": true,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "dfd8a3843067",
+     "e9b040c34991",
+     "46d214d03c3c",
+     "a29fef9b88bc"
+    ],
+    "titleKo": "연합군, 사우디 서부와 리야드 방향 드론 요격 발표",
+    "type": "drone",
+    "regions": [
+     "riyadh"
+    ],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "9e257e2e5d0c",
+     "d4e5074da8d1",
+     "fe014a439985",
+     "bd286dd5c2c0",
+     "f7a2ac212d53",
+     "f836189e78f3",
+     "f750f431e53c",
+     "022a699d8c34",
+     "3af72a0fe770",
+     "dc7fd1a7cb83",
+     "5c613f5c92be",
+     "dd5346310110",
+     "25f4cc390a19",
+     "ec685cb916ac",
+     "cffc0628c34e",
+     "85de62647699",
+     "bf7e5ca9ebda",
+     "144297dfa58a",
+     "439a684cb236",
+     "37e717ea2987",
+     "406741d6a3ee",
+     "7371dfb086f5",
+     "279fa08497ab",
+     "845b273c8cf8",
+     "f509a512747d",
+     "433ece0aca6d",
+     "f0d3ded0437a",
+     "3c3284dfe7c8",
+     "2d3849f6458d",
+     "5e46371b7e20",
+     "0573cad5e32f",
+     "509e8464e246"
+    ],
+    "titleKo": "리야드에서 요격 미사일 파편으로 민간인 사망…각국 규탄",
+    "type": "missile",
+    "regions": [
+     "riyadh"
+    ],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "161f62435eb3",
+     "f06530d07d23",
+     "9adcc60b3b3d",
+     "e6f6c81f08ad",
+     "e2ab10a869f3",
+     "6ffaf9e3f487"
+    ],
+    "titleKo": "연합군, 후티가 제다 송전소 변압기를 공격했다고 발표",
+    "type": "energy",
+    "regions": [
      "jeddah"
     ],
     "regionInferred": false,
@@ -3479,10 +3506,26 @@
    },
    {
     "articleIds": [
-     "498e03cef43e"
+     "c43ea6f4c073",
+     "81fb5b8be8d8",
+     "770e9d98e5eb",
+     "1a288c14b50f"
     ],
-    "titleKo": "연합군, 후티에 물자를 옮기던 선박 4척에 조치",
+    "titleKo": "후티 매체, 예멘 사우디 공습으로 사망자 발생 보도",
     "type": "security",
+    "regions": [],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": true,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "494900f347bd"
+    ],
+    "titleKo": "사우디 앞바다 유조선 피격 보도",
+    "type": "energy",
     "regions": [],
     "regionInferred": false,
     "inferNote": "",
@@ -3492,9 +3535,22 @@
    },
    {
     "articleIds": [
-     "494900f347bd"
+     "3f7f95dcfc1c"
     ],
-    "titleKo": "사우디 인근에서 유조선 피격 보도",
+    "titleKo": "유조선 공격과 사우디·후티 충돌 우려에 걸프 증시 하락",
+    "type": "energy",
+    "regions": [],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
+     "498e03cef43e"
+    ],
+    "titleKo": "연합군, 후티 지원 물자 밀수 의심 선박 4척에 조치",
     "type": "security",
     "regions": [],
     "regionInferred": false,
@@ -3510,8 +3566,11 @@
    },
    {
     "articleIds": [
-     "37e717ea2987"
-    ]
+     "8db940bbfd4d",
+     "527095841809",
+     "5fbb45ff1626"
+    ],
+    "fromRule": true
    },
    {
     "articleIds": [
@@ -3534,9 +3593,7 @@
    },
    {
     "articleIds": [
-     "c59ae64d52ff",
-     "527095841809",
-     "5fbb45ff1626"
+     "c59ae64d52ff"
     ],
     "fromRule": true
    },
@@ -3578,30 +3635,16 @@
      "a26ed73aed24"
     ],
     "fromRule": true
-   },
-   {
-    "articleIds": [
-     "0b2e339f22fd",
-     "eb017d76a9d6",
-     "4efbf2df71e2"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "3f7f95dcfc1c"
-    ],
-    "fromRule": true
    }
   ],
   "aiSummaryKo": [
-   "후티 주장과 연합군 발표로 제다 변압기 공격이 보도됐어요.",
-   "리야드에서 요격 미사일 파편으로 2명이 숨졌다고 보도됐어요.",
-   "연합군은 사우디 서부와 리야드행 드론 3대를 요격했다고 밝혔어요.",
-   "후티 매체는 예멘 공습으로 11~18명이 숨졌다고 보도했어요."
+   "제다 송전 변압기 공격을 연합군이 발표했어요.",
+   "리야드 미사일 파편으로 민간인 2명이 숨졌어요.",
+   "후티는 발전소 공격을 주장했지만 확인되지 않았어요.",
+   "서부·리야드 방향 드론을 요격했다고 발표했어요."
   ],
-  "lastAiAt": 1798421437828,
-  "summaryAt": "2026-12-28T01:30:37.828Z",
+  "lastAiAt": 1798441835987,
+  "summaryAt": "2026-12-28T07:10:35.987Z",
   "promptVersion": 4
  }
 }
