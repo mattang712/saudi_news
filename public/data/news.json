@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-29T11:10:32.587Z",
-  "lastAttemptAt": "2026-12-29T11:10:32.587Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-29T11:20:35.879Z",
+  "lastAttemptAt": "2026-12-29T11:20:35.879Z",
   "aiSummary": true,
   "summaryAt": "2026-12-29T10:20:36.561Z",
   "aiError": null,
@@ -31,76 +31,47 @@
    {
     "name": "AFP",
     "ok": true,
-    "count": 0
+    "count": 1
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 91
+    "count": 89
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 40
+    "count": 41
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 138
+    "count": 139
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 45
+    "count": 46
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 74
+    "count": 71
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -244,6 +215,38 @@
    ]
   },
   {
+   "id": "21b4cde17b02",
+   "articleIds": [
+    "e55c752bfc5a"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "공습 당한 사우디, 드론 날아든 폴란드… 짙어진 전운",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-27T18:10:31.701Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "머니투데이",
+     "cat": "kr",
+     "title": "공습 당한 사우디, 드론 날아든 폴란드… 짙어진 전운",
+     "titleKo": null,
+     "summary": "제목은 사우디가 공습을 당하고 폴란드에 드론이 날아들며 긴장이 짙어졌다고 전해요.",
+     "reportedAt": "2026-12-29T09:59:08.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiS3B4NmNsLUYwREJPNUhGRWs2MVZNYVlMSndjT2t6UTIxcWlHQVpHZk8wQ0wzNWVGMmFzMl83eVJnb0lScXdIcWhOcjFpRFNHeW5sUE5kT0hJbElKTmc5cFJvRGg3QjY00gFuQVVfeXFMT21YNXo2QU5jb1RGWWRKYS0zRDBFa2tCUmlDYzVQUHI0NTZNX1U2YVBMb0I4VExDVk85WUItSGN6R3J6SzN0WXo2emZJQ2otU0UxeXJnd2xGaU10aVhWQ0VXcGZKUHpHU2dxWE1Xa2c?oc=5"
+    }
+   ]
+  },
+  {
    "id": "e296de9138cb",
    "articleIds": [
     "6a1aa84d2da5"
@@ -272,38 +275,6 @@
      "reportedAt": "2026-12-29T06:55:48.000Z",
      "dateOnly": false,
      "url": "https://www.arabnews.com/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern-3018119"
-    }
-   ]
-  },
-  {
-   "id": "21b4cde17b02",
-   "articleIds": [
-    "e55c752bfc5a"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "공습 당한 사우디, 드론 날아든 폴란드… 짙어진 전운",
-   "titleAuto": false,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-27T18:10:31.701Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "머니투데이",
-     "cat": "kr",
-     "title": "공습 당한 사우디, 드론 날아든 폴란드… 짙어진 전운",
-     "titleKo": null,
-     "summary": "제목은 사우디가 공습을 당하고 폴란드에 드론이 날아들며 긴장이 짙어졌다고 전해요.",
-     "reportedAt": "2026-12-28T19:58:49.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiS3B4NmNsLUYwREJPNUhGRWs2MVZNYVlMSndjT2t6UTIxcWlHQVpHZk8wQ0wzNWVGMmFzMl83eVJnb0lScXdIcWhOcjFpRFNHeW5sUE5kT0hJbElKTmc5cFJvRGg3QjY00gFuQVVfeXFMT21YNXo2QU5jb1RGWWRKYS0zRDBFa2tCUmlDYzVQUHI0NTZNX1U2YVBMb0I4VExDVk85WUItSGN6R3J6SzN0WXo2emZJQ2otU0UxeXJnd2xGaU10aVhWQ0VXcGZKUHpHU2dxWE1Xa2c?oc=5"
     }
    ]
   },
@@ -2408,6 +2379,20 @@
     "firstSeen": 1798539636561
    },
    {
+    "id": "e55c752bfc5a",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "머니투데이",
+    "title": "공습 당한 사우디, 드론 날아든 폴란드… 짙어진 전운",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiS3B4NmNsLUYwREJPNUhGRWs2MVZNYVlMSndjT2t6UTIxcWlHQVpHZk8wQ0wzNWVGMmFzMl83eVJnb0lScXdIcWhOcjFpRFNHeW5sUE5kT0hJbElKTmc5cFJvRGg3QjY00gFuQVVfeXFMT21YNXo2QU5jb1RGWWRKYS0zRDBFa2tCUmlDYzVQUHI0NTZNX1U2YVBMb0I4VExDVk85WUItSGN6R3J6SzN0WXo2emZJQ2otU0UxeXJnd2xGaU10aVhWQ0VXcGZKUHpHU2dxWE1Xa2c?oc=5",
+    "reportedAt": 1798538348000,
+    "assumeSaudi": false,
+    "firstSeen": 1798395031701
+   },
+   {
     "id": "6a1aa84d2da5",
     "feed": "Arab News",
     "cat": "local",
@@ -2476,20 +2461,6 @@
     "reportedAt": 1798501242000,
     "assumeSaudi": false,
     "firstSeen": 1798501830220
-   },
-   {
-    "id": "e55c752bfc5a",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "머니투데이",
-    "title": "공습 당한 사우디, 드론 날아든 폴란드… 짙어진 전운",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiS3B4NmNsLUYwREJPNUhGRWs2MVZNYVlMSndjT2t6UTIxcWlHQVpHZk8wQ0wzNWVGMmFzMl83eVJnb0lScXdIcWhOcjFpRFNHeW5sUE5kT0hJbElKTmc5cFJvRGg3QjY00gFuQVVfeXFMT21YNXo2QU5jb1RGWWRKYS0zRDBFa2tCUmlDYzVQUHI0NTZNX1U2YVBMb0I4VExDVk85WUItSGN6R3J6SzN0WXo2emZJQ2otU0UxeXJnd2xGaU10aVhWQ0VXcGZKUHpHU2dxWE1Xa2c?oc=5",
-    "reportedAt": 1798487929000,
-    "assumeSaudi": false,
-    "firstSeen": 1798395031701
    },
    {
     "id": "2ac1e2ec3bed",
