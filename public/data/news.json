@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-29T03:20:35.348Z",
-  "lastAttemptAt": "2026-12-29T03:20:35.348Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-29T03:30:51.094Z",
+  "lastAttemptAt": "2026-12-29T03:30:51.094Z",
   "aiSummary": true,
   "summaryAt": "2026-12-29T02:50:39.387Z",
   "aiError": null,
@@ -21,17 +21,17 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 99
+    "count": 100
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 12
+    "count": 14
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 2
+    "count": 1
    },
    {
     "name": "Arab News",
@@ -41,7 +41,7 @@
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 40
+    "count": 39
    },
    {
     "name": "Asharq Al-Awsat",
@@ -55,25 +55,86 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 1
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 71
+    "count": 70
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
+    "date": "2026-12-27",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
+  {
+   "id": "ad81afbc6233",
+   "articleIds": [
+    "e41c28b9ebeb"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 최소 15명 사망\"",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-29T03:30:51.094Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "cat": "kr",
+     "title": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 최소 15명 사망\"",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-29T03:18:12.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NY0VMM05iUEpvdTJWbkJEUUJ3b2FzQ0xCbHVLOFlONGFzRWpWemZ3NEtFWFdYRmxLd0x0SHpMUGdLWGlObHQtSkV4dnE0UXlTOGpMN2tXMnZyamvSAWBBVV95cUxOd3V4VUZwc0cybWtFSXFhQ2J3azdzQzY3M21HdkRwejRoUVE5eFo5WG8xZXR0WlJRdHFrcTBHd3V2WjRuS0pfX0N5NXQ2bThoTlEwNW5JMFVuVHlkaGxRMlc?oc=5"
+    }
+   ]
+  },
   {
    "id": "8926fc426250",
    "articleIds": [
@@ -1425,38 +1486,6 @@
      "url": "https://english.aawsat.com/node/5356992"
     }
    ]
-  },
-  {
-   "id": "27f724c90032",
-   "articleIds": [
-    "cc25976b4751"
-   ],
-   "type": "drone",
-   "sev": "high",
-   "status": "official",
-   "directive": null,
-   "title": "사우디아라비아, 이라크에서 발사된 무인기의 쿠웨이트 공격 규탄",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-25T20:20:38.699Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Saudi Arabia Condemns UAV Attacks on Kuwait Launched from Iraq",
-     "titleKo": "사우디아라비아, 이라크에서 발사된 무인기의 쿠웨이트 공격 규탄",
-     "summary": "사우디가 이라크에서 출발한 쿠웨이트행 무인기 공격을 규탄했어요.",
-     "reportedAt": "2026-12-26T03:28:28.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQUmpSTzNFcVV3X2UwbWdha3NJdFVua0ZzMURmcmNDR25ZUm1fZzdBZHJLUHZYbGNic1RXZVpsRjZwbVdsZHR1Q3pIRzZ3VXhud2x2Wl9sdDFXdzh4UFZF?oc=5"
-    }
-   ]
   }
  ],
  "timeline": [
@@ -2215,28 +2244,24 @@
    "reportedAt": "2026-12-26T05:25:58.000Z",
    "dateOnly": false,
    "url": "https://english.aawsat.com/node/5356992"
-  },
-  {
-   "id": "cc25976b4751",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "drone",
-   "sev": "high",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "사우디아라비아, 이라크에서 발사된 무인기의 쿠웨이트 공격 규탄",
-   "title": "Saudi Arabia Condemns UAV Attacks on Kuwait Launched from Iraq",
-   "summary": "사우디가 이라크에서 출발한 쿠웨이트행 무인기 공격을 규탄했어요.",
-   "reportedAt": "2026-12-26T03:28:28.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQUmpSTzNFcVV3X2UwbWdha3NJdFVua0ZzMURmcmNDR25ZUm1fZzdBZHJLUHZYbGNic1RXZVpsRjZwbVdsZHR1Q3pIRzZ3VXhud2x2Wl9sdDFXdzh4UFZF?oc=5"
   }
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "e41c28b9ebeb",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "연합뉴스",
+    "title": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 최소 15명 사망\"",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NY0VMM05iUEpvdTJWbkJEUUJ3b2FzQ0xCbHVLOFlONGFzRWpWemZ3NEtFWFdYRmxLd0x0SHpMUGdLWGlObHQtSkV4dnE0UXlTOGpMN2tXMnZyamvSAWBBVV95cUxOd3V4VUZwc0cybWtFSXFhQ2J3azdzQzY3M21HdkRwejRoUVE5eFo5WG8xZXR0WlJRdHFrcTBHd3V2WjRuS0pfX0N5NXQ2bThoTlEwNW5JMFVuVHlkaGxRMlc?oc=5",
+    "reportedAt": 1798514292000,
+    "assumeSaudi": false,
+    "firstSeen": 1798515051094
+   },
    {
     "id": "cadaeab303fa",
     "feed": "Reuters",
@@ -3288,24 +3313,9 @@
     "reportedAt": 1798262758000,
     "assumeSaudi": false,
     "firstSeen": 1798263044733
-   },
-   {
-    "id": "cc25976b4751",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "Saudi Arabia Condemns UAV Attacks on Kuwait Launched from Iraq",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQUmpSTzNFcVV3X2UwbWdha3NJdFVua0ZzMURmcmNDR25ZUm1fZzdBZHJLUHZYbGNic1RXZVpsRjZwbVdsZHR1Q3pIRzZ3VXhud2x2Wl9sdDFXdzh4UFZF?oc=5",
-    "reportedAt": 1798255708000,
-    "assumeSaudi": false,
-    "firstSeen": 1798230038699
    }
   ],
   "summaries": {
-   "cc25976b4751": "사우디가 이라크에서 출발한 쿠웨이트행 무인기 공격을 규탄했어요.",
    "6f24caed5de7": "연합군 대변인에 따르면 사우디 방공망이 리야드를 겨냥한 후티 순항미사일을 요격해 파괴했어요.",
    "abf749b66918": "사우디아라비아는 쿠웨이트 공격이 지역 안보를 해치는 위험한 긴장 고조라고 규탄했어요.",
    "f836189e78f3": "사우디 민방위는 리야드에서 요격된 후티 미사일의 잔해로 여성 2명이 숨지고 24명이 다쳤다고 밝혔어요.",
@@ -3381,7 +3391,6 @@
    "cadaeab303fa": "후티 측 사바 통신은 예멘 모카에서 사우디 공습으로 최소 15명이 숨졌다고 보도했어요."
   },
   "titlesKo": {
-   "cc25976b4751": "사우디아라비아, 이라크에서 발사된 무인기의 쿠웨이트 공격 규탄",
    "abf749b66918": "사우디아라비아: 쿠웨이트에 대한 공격은 역내 안보를 훼손하는 위험한 긴장 고조",
    "6f24caed5de7": "연합군: 방공망, 리야드 겨냥 후티 순항미사일 격추",
    "f836189e78f3": "민방위 당국: 리야드에서 요격된 후티 미사일 잔해에 여성 2명 사망·24명 부상",
@@ -3720,12 +3729,6 @@
    },
    {
     "articleIds": [
-     "cc25976b4751"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
      "0b2e339f22fd",
      "eb017d76a9d6",
      "4efbf2df71e2"
@@ -3735,6 +3738,12 @@
    {
     "articleIds": [
      "3f7f95dcfc1c"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "e41c28b9ebeb"
     ],
     "fromRule": true
    }
