@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-29T20:31:00.946Z",
-  "lastAttemptAt": "2026-12-29T20:31:00.946Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-29T20:32:16.360Z",
+  "lastAttemptAt": "2026-12-29T20:32:16.360Z",
   "aiSummary": true,
   "summaryAt": "2026-12-29T19:40:37.068Z",
   "aiError": null,
@@ -20,23 +20,23 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 50
+    "count": 49
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 12
+    "count": 11
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 1,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 1
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 118
+    "count": 117,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
@@ -51,19 +51,18 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 33
+    "count": 33,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -71,9 +70,72 @@
     "count": 84
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
+    "date": "2026-12-27",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
+  {
+   "id": "c8f5f260dc0e",
+   "articleIds": [
+    "9897e2f98a13"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "예멘 내전 다시 격화…후티 \"사우디 공격에 37명 사망\"",
+   "titleAuto": false,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-29T20:32:16.360Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "아시아경제",
+     "cat": "kr",
+     "title": "예멘 내전 다시 격화…후티 \"사우디 공격에 37명 사망\"",
+     "titleKo": null,
+     "summary": "",
+     "reportedAt": "2026-12-29T20:29:43.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BbDR0Smlfa0V6eTJmWUo1UUNpRHZ0LTR5UkNzSmVKTjNPNEFOaDhZVlhmS1ZTcW1DbkNTbXRZMzJWWmI0dzNxMXUzN3FLdHEyR0U5MmdTMFdqQk96aWEwNw?oc=5"
+    }
+   ]
+  },
   {
    "id": "c22101c6772b",
    "articleIds": [
@@ -2035,6 +2097,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "9897e2f98a13",
+    "feed": "한국 주요 언론",
+    "cat": "kr",
+    "official": false,
+    "lang": "ko",
+    "outlet": "아시아경제",
+    "title": "예멘 내전 다시 격화…후티 \"사우디 공격에 37명 사망\"",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BbDR0Smlfa0V6eTJmWUo1UUNpRHZ0LTR5UkNzSmVKTjNPNEFOaDhZVlhmS1ZTcW1DbkNTbXRZMzJWWmI0dzNxMXUzN3FLdHEyR0U5MmdTMFdqQk96aWEwNw?oc=5",
+    "reportedAt": 1798576183000,
+    "assumeSaudi": false,
+    "firstSeen": 1798576336360
+   },
+   {
     "id": "be71e6721ccc",
     "feed": "Arab News",
     "cat": "local",
@@ -3443,6 +3519,12 @@
      "0b2e339f22fd",
      "eb017d76a9d6",
      "4efbf2df71e2"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "9897e2f98a13"
     ],
     "fromRule": true
    }
