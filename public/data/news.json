@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-29T06:30:41.350Z",
-  "lastAttemptAt": "2026-12-29T06:30:41.350Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-29T06:40:29.972Z",
+  "lastAttemptAt": "2026-12-29T06:40:29.972Z",
   "aiSummary": true,
   "summaryAt": "2026-12-29T04:50:47.744Z",
   "aiError": null,
@@ -21,13 +21,12 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 55,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 49
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 11
+    "count": 12
    },
    {
     "name": "AFP",
@@ -37,44 +36,71 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 103,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 106
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 26,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 40
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 146
+    "count": 145
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 29
+    "count": 30
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 1
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 60
+    "count": 61
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
+    "date": "2026-12-27",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
   {
@@ -293,14 +319,13 @@
    ]
   },
   {
-   "id": "305ea14f1cbe",
+   "id": "2fdff5428b5e",
    "articleIds": [
-    "65da066ca549",
     "06b0f0c8f4ad"
    ],
    "type": "security",
    "sev": "mid",
-   "status": "multi",
+   "status": "single",
    "directive": null,
    "title": "연합군, 사나 대통령궁 공격 후티 주장을 부인",
    "titleAuto": true,
@@ -310,19 +335,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-28T14:10:36.381Z",
+   "collectedAt": "2026-12-28T16:30:41.508Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Coalition denies Houthi claims of strike on presidential palace in Sanaa",
-     "titleKo": "연합군, 사나 대통령궁 공습했다는 후티 주장 부인",
-     "summary": "예멘 합법정부 수립 연합군은 후티가 사나의 공화궁을 공격했다고 한 주장을 부인했어요. 연합군 대변인은 해당 주장이 오해를 불러일으킨다고 밝혔어요.",
-     "reportedAt": "2026-12-28T14:08:14.000Z",
-     "dateOnly": false,
-     "url": "https://www.arabnews.com/saudi-arabia/coalition-denies-houthi-claims-of-strike-on-presidential-palace-in-sanaa-3018057"
-    },
     {
      "outlet": "Saudi Gazette",
      "cat": "local",
@@ -2303,20 +2318,6 @@
     "firstSeen": 1798475441508
    },
    {
-    "id": "65da066ca549",
-    "feed": "Arab News",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Arab News",
-    "title": "Coalition denies Houthi claims of strike on presidential palace in Sanaa",
-    "snippet": "RIYADH: The Coalition to Restore Legitimacy in Yemen on Monday rejected Houthi claims that its forces had targeted the Republican Palace in the Yemeni capital, Sanaa, describing the allegations as misleading. Coalition spokesperson Maj. Gen. Turki Al-Maliki said military operations would continue to target legitimate military objectives in accordance with international humanitarian law, the Saudi ",
-    "url": "https://www.arabnews.com/saudi-arabia/coalition-denies-houthi-claims-of-strike-on-presidential-palace-in-sanaa-3018057",
-    "reportedAt": 1798466894000,
-    "assumeSaudi": false,
-    "firstSeen": 1798467036381
-   },
-   {
     "id": "d4e5074da8d1",
     "feed": "Arab News",
     "cat": "local",
@@ -3340,7 +3341,6 @@
    "770e9d98e5eb": "후티 운영 TV는 사우디의 예멘 공습으로 최소 18명이 숨졌다고 보도했어요.",
    "cf8d28a1e517": "후티 반군은 리야드와 제다의 군사·기반시설을 공격했다고 주장했어요.",
    "34523dc94a61": "후티는 알라의 도움으로 사우디 발전시설을 네 차례 공격했다고 주장했어요.",
-   "65da066ca549": "예멘 합법정부 수립 연합군은 후티가 사나의 공화궁을 공격했다고 한 주장을 부인했어요. 연합군 대변인은 해당 주장이 오해를 불러일으킨다고 밝혔어요.",
    "06b0f0c8f4ad": "연합군 대변인은 후티가 연합군의 사나 공화궁 공격을 주장한 것을 오도라고 일축했어요. 연합군의 작전 방침을 재확인했어요.",
    "5c303d93ce9e": "후티 측 사바 통신은 사우디의 예멘 모카 공습으로 10명 넘게 숨졌다고 보도했어요.",
    "cadaeab303fa": "후티 측 사바 통신은 예멘 모카에서 사우디 공습으로 최소 15명이 숨졌다고 보도했어요."
@@ -3404,7 +3404,6 @@
    "46d214d03c3c": "연합군, 사우디 서부와 수도를 겨냥한 드론 파괴",
    "e9b040c34991": "연합군, 후티 드론 3대 요격하고 민병대 작전 지원 자원 파괴",
    "dfd8a3843067": "연합군: 방공망, 테러리스트 후티 민병대가 사우디아라비아 서부를 향해 발사한 무인기 2대와 리야드 지역을 향해 발사한 1대 요격·파괴",
-   "65da066ca549": "연합군, 사나 대통령궁 공습했다는 후티 주장 부인",
    "06b0f0c8f4ad": "연합군, 사나 공화궁 공격했다는 후티 주장 일축",
    "2ac1e2ec3bed": "사우디 외무장관, 아랍연맹 사무총장과 전화 통화로 역내 정세 논의",
    "5c303d93ce9e": "후티가 운영하는 사바 통신, 예멘 모카에 대한 사우디 공습으로 10명 이상 사망했다고 보도",
@@ -3444,8 +3443,7 @@
    },
    {
     "articleIds": [
-     "06b0f0c8f4ad",
-     "65da066ca549"
+     "06b0f0c8f4ad"
     ],
     "titleKo": "연합군, 사나 대통령궁 공격 후티 주장을 부인",
     "type": "security",
