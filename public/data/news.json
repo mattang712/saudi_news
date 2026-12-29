@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-29T23:40:31.345Z",
-  "lastAttemptAt": "2026-12-29T23:40:31.345Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-29T23:50:51.081Z",
+  "lastAttemptAt": "2026-12-29T23:50:51.081Z",
   "aiSummary": true,
   "summaryAt": "2026-12-29T22:10:48.590Z",
   "aiError": null,
@@ -16,12 +16,12 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 20
+    "count": 22
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 44
+    "count": 45
    },
    {
     "name": "AP",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 131
+    "count": 129
    },
    {
     "name": "Saudi Gazette",
@@ -55,54 +55,57 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 81
+    "count": 79
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "ae9861deb0f1",
+   "articleIds": [
+    "72824352d178"
+   ],
+   "type": "energy",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "예멘 후티 반군, 사우디아라비아 전역 에너지 시설 공격했다고 주장",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-29T23:50:51.081Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+     "titleKo": "예멘 후티 반군, 사우디아라비아 전역 에너지 시설 공격했다고 주장",
+     "summary": "",
+     "reportedAt": "2026-12-29T23:40:15.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5"
+    }
+   ]
+  },
   {
    "id": "9a4593149aac",
    "articleIds": [
@@ -1262,6 +1265,24 @@
  ],
  "timeline": [
   {
+   "id": "72824352d178",
+   "outlet": "Reuters",
+   "official": false,
+   "claim": false,
+   "type": "energy",
+   "sev": "high",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "예멘 후티 반군, 사우디아라비아 전역 에너지 시설 공격했다고 주장",
+   "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+   "summary": "",
+   "reportedAt": "2026-12-29T23:40:15.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5"
+  },
+  {
    "id": "bf207f34578c",
    "outlet": "Reuters",
    "official": false,
@@ -1768,6 +1789,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "72824352d178",
+    "feed": "Reuters",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "Reuters",
+    "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5",
+    "reportedAt": 1798587615000,
+    "assumeSaudi": false,
+    "firstSeen": 1798588251081
+   },
    {
     "id": "5d606fa3c158",
     "feed": "한국 주요 언론",
@@ -2757,7 +2792,8 @@
    "3824b392ad63": "연합군: 방공망, 테러리스트 후티 민병대가 리야드 지역을 향해 발사한 무인기 2대 요격·파괴",
    "b01d5ab45128": "사우디아라비아, 수단 주권에 대한 변함없는 지지 재확인",
    "be71e6721ccc": "사우디아라비아, 수단에 대한 국경 넘은 공격 규탄… 이웃 국가들에 무장 침입 억제 촉구",
-   "bf207f34578c": "예멘 후티 반군, 사우디 공습으로 모카에서 37명 사망했다고 주장"
+   "bf207f34578c": "예멘 후티 반군, 사우디 공습으로 모카에서 37명 사망했다고 주장",
+   "72824352d178": "예멘 후티 반군, 사우디아라비아 전역 에너지 시설 공격했다고 주장"
   },
   "aiClusters": [
    {
@@ -3007,6 +3043,12 @@
    {
     "articleIds": [
      "5d606fa3c158"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "72824352d178"
     ],
     "fromRule": true
    }
