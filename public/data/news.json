@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-29T21:10:35.442Z",
-  "lastAttemptAt": "2026-12-29T21:10:35.442Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-29T21:20:45.372Z",
+  "lastAttemptAt": "2026-12-29T21:20:45.372Z",
   "aiSummary": true,
   "summaryAt": "2026-12-29T19:40:37.068Z",
   "aiError": null,
@@ -20,12 +20,13 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 51
+    "count": 52
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 9
+    "count": 10,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
@@ -35,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 122
+    "count": 124
    },
    {
     "name": "Saudi Gazette",
@@ -54,52 +55,23 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 88
+    "count": 85
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -1333,70 +1305,6 @@
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9uN092XzJqcVFHOTYwR3J3MGxwNVV6bFJTZmtxejI5MWZ6eko0ZHczVGNTY2xKZTZ6TkNQc1VZSllDRjZsMnduM1BR?oc=5"
     }
    ]
-  },
-  {
-   "id": "b54f14cec62d",
-   "articleIds": [
-    "f509a512747d"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "official",
-   "directive": null,
-   "title": "GCC 사무총장, 테러 후티 민병대의 리야드 공격 규탄",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-26T21:20:35.139Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "GCC Secretary-General Condemns Terrorist Houthi Militia Attack on Riyadh",
-     "titleKo": "GCC 사무총장, 테러 후티 민병대의 리야드 공격 규탄",
-     "summary": "GCC 사무총장은 리야드에 대한 후티 민병대의 공격을 규탄했어요.",
-     "reportedAt": "2026-12-26T21:19:23.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9mbjRzbEFLS3ZfOVFwUHdubkEwNDIzSU5QaUExOExoWUdBOENsMlItNzdYa3FoRnJYOUNjT054T2FPMjMyYVhhU0FB?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "61f84409866d",
-   "articleIds": [
-    "433ece0aca6d"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "official",
-   "directive": null,
-   "title": "팔레스타인 외무부, 리야드 공격 규탄",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-26T21:20:35.139Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Palestinian Foreign Ministry Condemns Attack on Riyadh",
-     "titleKo": "팔레스타인 외무부, 리야드 공격 규탄",
-     "summary": "팔레스타인 외교부가 리야드 공격을 규탄했어요.",
-     "reportedAt": "2026-12-26T21:14:08.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBTEoxWHRLWlk5VkhZSEdSNTRac2lucE9MTHdETElPYWxTcDVobVNYSnlUNUtEYlczaXRib3dVdGtGVFZ2OGpWaGVn?oc=5"
-    }
-   ]
   }
  ],
  "timeline": [
@@ -1993,42 +1901,6 @@
    "reportedAt": "2026-12-26T21:33:32.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1MTUwxcEkteE81LVp0NXVkSFk5WHNTN01LYktST2FwYTFyeFdrQ05SbzZLWW84OU9OQUs5ODI2RUN5dFFIR3RjdXJn?oc=5"
-  },
-  {
-   "id": "f509a512747d",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "titleKo": "GCC 사무총장, 테러 후티 민병대의 리야드 공격 규탄",
-   "title": "GCC Secretary-General Condemns Terrorist Houthi Militia Attack on Riyadh",
-   "summary": "GCC 사무총장은 리야드에 대한 후티 민병대의 공격을 규탄했어요.",
-   "reportedAt": "2026-12-26T21:19:23.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9mbjRzbEFLS3ZfOVFwUHdubkEwNDIzSU5QaUExOExoWUdBOENsMlItNzdYa3FoRnJYOUNjT054T2FPMjMyYVhhU0FB?oc=5"
-  },
-  {
-   "id": "433ece0aca6d",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "titleKo": "팔레스타인 외무부, 리야드 공격 규탄",
-   "title": "Palestinian Foreign Ministry Condemns Attack on Riyadh",
-   "summary": "팔레스타인 외교부가 리야드 공격을 규탄했어요.",
-   "reportedAt": "2026-12-26T21:14:08.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBTEoxWHRLWlk5VkhZSEdSNTRac2lucE9MTHdETElPYWxTcDVobVNYSnlUNUtEYlczaXRib3dVdGtGVFZ2OGpWaGVn?oc=5"
   }
  ],
  "_cache": {
@@ -2956,34 +2828,6 @@
     "reportedAt": 1798320812000,
     "assumeSaudi": false,
     "firstSeen": 1798321235133
-   },
-   {
-    "id": "f509a512747d",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "GCC Secretary-General Condemns Terrorist Houthi Militia Attack on Riyadh",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9mbjRzbEFLS3ZfOVFwUHdubkEwNDIzSU5QaUExOExoWUdBOENsMlItNzdYa3FoRnJYOUNjT054T2FPMjMyYVhhU0FB?oc=5",
-    "reportedAt": 1798319963000,
-    "assumeSaudi": false,
-    "firstSeen": 1798320035139
-   },
-   {
-    "id": "433ece0aca6d",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "Palestinian Foreign Ministry Condemns Attack on Riyadh",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBTEoxWHRLWlk5VkhZSEdSNTRac2lucE9MTHdETElPYWxTcDVobVNYSnlUNUtEYlczaXRib3dVdGtGVFZ2OGpWaGVn?oc=5",
-    "reportedAt": 1798319648000,
-    "assumeSaudi": false,
-    "firstSeen": 1798320035139
    }
   ],
   "summaries": {
@@ -2992,8 +2836,6 @@
    "9e257e2e5d0c": "요격된 미사일 잔해로 사우디 수도에서 여성 두 명이 숨졌고, 후티가 공격 주체로 지목됐어요.",
    "279fa08497ab": "바레인은 리야드 민간인을 겨냥한 후티 공격을 강하게 규탄했어요.",
    "845b273c8cf8": "이집트는 사우디아라비아를 겨냥한 공격을 규탄했어요.",
-   "f509a512747d": "GCC 사무총장은 리야드에 대한 후티 민병대의 공격을 규탄했어요.",
-   "433ece0aca6d": "팔레스타인 외교부가 리야드 공격을 규탄했어요.",
    "37e717ea2987": "아랍관광기구는 리야드에 대한 후티 민병대의 공격을 강하게 규탄했어요.",
    "a29fef9b88bc": "연합군은 후티 민병대가 사우디 서부를 향해 발사한 무인기 2대를 방공망으로 요격·파괴했다고 밝혔어요.",
    "f750f431e53c": "후티 미사일 요격 잔해로 사우디에서 2명이 숨졌다고 보도해요. 민간인 사망은 두 달 만이라고 전해요.",
@@ -3059,8 +2901,6 @@
    "f7a2ac212d53": "리야드 부지사, 테러리스트 후티 민병대 공격으로 부상한 민간인 방문",
    "9e257e2e5d0c": "후티에 책임이 돌려지는 가운데 사우디 수도서 요격 미사일 잔해에 여성 2명 사망",
    "37e717ea2987": "아랍관광기구, 테러리스트 후티 민병대의 리야드 공격 강력 규탄",
-   "f509a512747d": "GCC 사무총장, 테러 후티 민병대의 리야드 공격 규탄",
-   "433ece0aca6d": "팔레스타인 외무부, 리야드 공격 규탄",
    "279fa08497ab": "바레인, 리야드 민간인 겨냥한 후티 테러 공격 강력 규탄",
    "845b273c8cf8": "이집트, 사우디아라비아 공격 강력 규탄",
    "406741d6a3ee": "아랍 의회, 후티 민병대의 리야드 공격 강력 규탄",
@@ -3377,18 +3217,6 @@
    {
     "articleIds": [
      "279fa08497ab"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "f509a512747d"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "433ece0aca6d"
     ],
     "fromRule": true
    },
