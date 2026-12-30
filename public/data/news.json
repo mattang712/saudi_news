@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-30T22:50:34.264Z",
-  "lastAttemptAt": "2026-12-30T22:50:34.264Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-30T23:01:00.806Z",
+  "lastAttemptAt": "2026-12-30T23:01:00.806Z",
   "aiSummary": true,
   "summaryAt": "2026-12-30T22:30:37.422Z",
   "aiError": null,
@@ -16,12 +16,13 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 19
+    "count": 18,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 32
+    "count": 33
    },
    {
     "name": "AP",
@@ -55,52 +56,23 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 82
+    "count": 83
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-    "date": "2026-12-30",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -1045,9 +1017,8 @@
    ]
   },
   {
-   "id": "4b3ff7df7587",
+   "id": "14d0acdb60f5",
    "articleIds": [
-    "46d214d03c3c",
     "dfd8a3843067"
    ],
    "type": "drone",
@@ -1062,19 +1033,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-27T23:00:46.024Z",
+   "collectedAt": "2026-12-27T23:40:34.846Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Coalition destroys drones targeting Saudi west, capital",
-     "titleKo": "연합군, 사우디 서부와 수도를 겨냥한 드론 파괴",
-     "summary": "예멘 복구 연합군은 사우디를 겨냥한 후티 드론을 격추했다고 밝혔어요. 알말리키 대변인은 서부에서 두 대를, 수도를 향하던 한 대를 격추했다고 했어요.",
-     "reportedAt": "2026-12-27T22:53:55.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3RBVW1CQjI1QzhPQ0M5cUNjVXh0UVBhSHZiQURvR2pxemd2YmdvM1dTWkJtTU9VMEg5QVgyX2lRbXFHSF9HNWl0TlEwVXFZeVEtNXNBRlV0MFlzcVBCeEN5bExfckthLVptQWJPVXdlTjVYTERzZWVkdzBGVVZvX2FIWXVOMEZ0eWhKSU5YcUc3aWpKa3VDMlZlTGVXMkl3elE?oc=5"
-    },
     {
      "outlet": "SPA (사우디 국영통신)",
      "cat": "local",
@@ -2173,26 +2134,11 @@
     "reportedAt": 1798413077000,
     "assumeSaudi": false,
     "firstSeen": 1798414241754
-   },
-   {
-    "id": "46d214d03c3c",
-    "feed": "Arab News",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Arab News",
-    "title": "Coalition destroys drones targeting Saudi west, capital",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3RBVW1CQjI1QzhPQ0M5cUNjVXh0UVBhSHZiQURvR2pxemd2YmdvM1dTWkJtTU9VMEg5QVgyX2lRbXFHSF9HNWl0TlEwVXFZeVEtNXNBRlV0MFlzcVBCeEN5bExfckthLVptQWJPVXdlTjVYTERzZWVkdzBGVVZvX2FIWXVOMEZ0eWhKSU5YcUc3aWpKa3VDMlZlTGVXMkl3elE?oc=5",
-    "reportedAt": 1798412035000,
-    "assumeSaudi": false,
-    "firstSeen": 1798412446024
    }
   ],
   "summaries": {
    "e55c752bfc5a": "제목은 사우디가 공습을 당하고 폴란드에 드론이 날아들며 긴장이 짙어졌다고 전해요.",
    "25f4cc390a19": "시리아가 후티의 리야드 공격을 강하게 규탄했어요.",
-   "46d214d03c3c": "예멘 복구 연합군은 사우디를 겨냥한 후티 드론을 격추했다고 밝혔어요. 알말리키 대변인은 서부에서 두 대를, 수도를 향하던 한 대를 격추했다고 했어요.",
    "d4e5074da8d1": "리야드 부지사는 수도의 민간인 시설을 겨냥한 후티 공격으로 숨진 여성 두 명의 장례 기도를 이끌었어요. 두 여성은 이집트와 시리아 국적자예요.",
    "27595ee2630c": "후티는 사우디 수도의 발전소와 제다 송전 시설을 공격했다고 주장했어요.",
    "dfd8a3843067": "연합군은 후티가 사우디 서부로 보낸 무인기 2대와 리야드 지역으로 보낸 1대를 방공망으로 요격해 파괴했다고 밝혔어요.",
@@ -2245,7 +2191,6 @@
   "titlesKo": {
    "25f4cc390a19": "시리아, 리야드에 대한 후티 공격 강력 규탄",
    "d4e5074da8d1": "리야드 부지사, 후티 공격으로 숨진 여성 2명 장례 기도 주재",
-   "46d214d03c3c": "연합군, 사우디 서부와 수도를 겨냥한 드론 파괴",
    "e9b040c34991": "연합군, 후티 드론 3대 요격하고 민병대 작전 지원 자원 파괴",
    "dfd8a3843067": "연합군: 방공망, 테러리스트 후티 민병대가 사우디아라비아 서부를 향해 발사한 무인기 2대와 리야드 지역을 향해 발사한 1대 요격·파괴",
    "06b0f0c8f4ad": "연합군, 사나 공화궁 공격했다는 후티 주장 일축",
@@ -2491,8 +2436,7 @@
    },
    {
     "articleIds": [
-     "dfd8a3843067",
-     "46d214d03c3c"
+     "dfd8a3843067"
     ],
     "titleKo": "연합군, 사우디 서부와 리야드 향한 드론 요격",
     "type": "drone",
