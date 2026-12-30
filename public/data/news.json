@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-30T20:20:56.005Z",
-  "lastAttemptAt": "2026-12-30T20:20:56.005Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-30T20:30:44.546Z",
+  "lastAttemptAt": "2026-12-30T20:30:44.546Z",
   "aiSummary": true,
   "summaryAt": "2026-12-30T20:20:56.005Z",
   "aiError": null,
@@ -16,17 +16,19 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 16
+    "count": 15
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 32
+    "count": 31,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 16
+    "count": 13,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
@@ -51,19 +53,18 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 40
+    "count": 40,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 1
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -71,7 +72,38 @@
     "count": 81
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
+    "date": "2026-12-30",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
+    "date": "2026-12-27",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
   {
@@ -288,6 +320,71 @@
      "reportedAt": "2026-12-30T17:45:47.000Z",
      "dateOnly": false,
      "url": "https://www.arabnews.com/saudi-arabia/houthi-projectile-lands-in-saudi-arabias-jazan-region-coalition-says-3018322"
+    }
+   ]
+  },
+  {
+   "id": "e46eedb7d18b",
+   "articleIds": [
+    "6600417660ca"
+   ],
+   "type": "drone",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "민방위청, 위험·재난 대응 위해 스마트 헬멧과 팔콘 드론 투입",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-30T15:40:37.120Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Civil Defense deploys Smart Helmets and Falcon drones to combat hazards and disasters",
+     "titleKo": "민방위청, 위험·재난 대응 위해 스마트 헬멧과 팔콘 드론 투입",
+     "summary": "사우디 내무부가 민방위대에 인공지능 기반 스마트 헬멧과 드론을 도입해 재난 대응 역량을 강화했어요. 이를 통해 비상 상황에서 생명과 재산을 보호하려는 목적이라고 밝혔어요.",
+     "reportedAt": "2026-12-30T14:45:10.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/667333/saudi-arabia/civil-defense-deploys-smart-helmets-and-falcon-drones-to-combat-hazards-and-disasters"
+    }
+   ]
+  },
+  {
+   "id": "dd820f86896c",
+   "articleIds": [
+    "50cf7175e4f6"
+   ],
+   "type": "airport",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "지역 분쟁이 사우디아라비아의 지출과 사업 기회를 어떻게 재편하고 있는가",
+   "titleAuto": true,
+   "regions": [
+    "riyadh",
+    "jeddah"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-30T14:30:58.462Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "How regional conflict is reshaping spending and business opportunities in Saudi Arabia",
+     "titleKo": "지역 분쟁이 사우디아라비아의 지출과 사업 기회를 어떻게 재편하고 있는가",
+     "summary": "항공편 취소로 도하 여행 계획에 차질을 빚은 한 여행객이 사우디 내에서 대체 교통수단으로 개인 차량 이동을 선택했어요. 기사에는 지역 분쟁이 사우디의 소비와 사업 기회에 미치는 영향이 담겼어요.",
+     "reportedAt": "2026-12-30T14:22:12.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/business/how-regional-conflict-is-reshaping-spending-and-business-opportunities-in-saudi-arabia-3018155"
     }
    ]
   },
@@ -580,6 +677,70 @@
      "reportedAt": "2026-12-29T20:41:00.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90enpHZDlKWnhjaTNSaUQyZjJqYWs2M2cwY2VUbTVLUFVBWTl2UXhiVWVxNDhhODJmZTdmV2cwcEYxcXZuT2daa1lnb0JxSGQ4MnhXaWxIMGlvRkRKOUJtU181VDBmd2M?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "c22101c6772b",
+   "articleIds": [
+    "be71e6721ccc"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디아라비아, 수단에 대한 국경 넘은 공격 규탄… 이웃 국가들에 무장 침입 억제 촉구",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-29T19:40:37.068Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Saudi Arabia condemns cross-border attacks on Sudan, urges neighbors to curb armed incursions",
+     "titleKo": "사우디아라비아, 수단에 대한 국경 넘은 공격 규탄… 이웃 국가들에 무장 침입 억제 촉구",
+     "summary": "사우디는 에티오피아에서 수단 영토를 공격한 일을 규탄하고, 주변국에 무장 침입과 국경을 넘는 군사 지원을 막아 달라고 촉구했어요.",
+     "reportedAt": "2026-12-29T19:31:58.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUHhrNTY5dS0yY1FWQVdZMnpFekxfVk13LW1XT0l5RUxTTHM5R1MtUkd0cTFHc1JTS2RJR2NoQ3NTT0pValFRTUtFc043NGk3S0JXaVRCaXNuUTBqWXRJS2FaMThuQVgzMXdjWjF1cU12MElrcDBYMzFfTG11MW5fZ0x6MDVrR0MtZUJ5S1hfNUJwSl9yN1k5dzAzOUQ4Tkd3aDF4ejJYd3hTT0tzdlpWMkw3S2xPcmRMUGdQeW1YbWJsODE2clVxbFM0OWVESzhiRkRhOQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "82189c16cc6c",
+   "articleIds": [
+    "b01d5ab45128"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디아라비아, 수단 주권에 대한 변함없는 지지 재확인",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-29T17:10:52.451Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Saudi Arabia reiterates unwavering support for Sudan’s sovereignty",
+     "titleKo": "사우디아라비아, 수단 주권에 대한 변함없는 지지 재확인",
+     "summary": "사우디 외무차관은 아랍연맹 회의에 참석해 에티오피아의 수단 공격을 논의하고 수단 주권에 대한 사우디의 지지를 재확인했어요.",
+     "reportedAt": "2026-12-29T16:28:09.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/667307/saudi-arabia/saudi-arabia-reiterates-unwavering-support-for-sudans-sovereignty"
     }
    ]
   },
@@ -992,9 +1153,8 @@
    ]
   },
   {
-   "id": "30ffa066ea7e",
+   "id": "7b6311e4dde5",
    "articleIds": [
-    "439a684cb236",
     "25f4cc390a19"
    ],
    "type": "security",
@@ -1009,19 +1169,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-27T08:30:43.154Z",
+   "collectedAt": "2026-12-27T20:40:36.253Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Jordan Condemns Continued Houthi Attacks on Riyadh Region",
-     "titleKo": "요르단, 리야드 지역에 대한 후티의 지속적인 공격 규탄",
-     "summary": "요르단이 리야드 지역을 겨냥한 후티의 지속적인 공격을 규탄했어요.",
-     "reportedAt": "2026-12-27T20:28:24.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0NUNOVkkzeWY0RFZ6cmhMZ3hOWGlLakw4ajFJeVZpNXhkQ0dIb2NPR3JycEdHSEN2ZVpQYXVOM1lhb1g4WFVBZzFn?oc=5"
-    },
     {
      "outlet": "SPA (사우디 국영통신)",
      "cat": "local",
@@ -1438,24 +1588,6 @@
    "reportedAt": "2026-12-27T20:56:14.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5"
-  },
-  {
-   "id": "439a684cb236",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "titleKo": "요르단, 리야드 지역에 대한 후티의 지속적인 공격 규탄",
-   "title": "Jordan Condemns Continued Houthi Attacks on Riyadh Region",
-   "summary": "요르단이 리야드 지역을 겨냥한 후티의 지속적인 공격을 규탄했어요.",
-   "reportedAt": "2026-12-27T20:28:24.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0NUNOVkkzeWY0RFZ6cmhMZ3hOWGlLakw4ajFJeVZpNXhkQ0dIb2NPR3JycEdHSEN2ZVpQYXVOM1lhb1g4WFVBZzFn?oc=5"
   }
  ],
  "_cache": {
@@ -2259,24 +2391,9 @@
     "reportedAt": 1798403640000,
     "assumeSaudi": false,
     "firstSeen": 1798404634521
-   },
-   {
-    "id": "439a684cb236",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "Jordan Condemns Continued Houthi Attacks on Riyadh Region",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0NUNOVkkzeWY0RFZ6cmhMZ3hOWGlLakw4ajFJeVZpNXhkQ0dIb2NPR3JycEdHSEN2ZVpQYXVOM1lhb1g4WFVBZzFn?oc=5",
-    "reportedAt": 1798403304000,
-    "assumeSaudi": false,
-    "firstSeen": 1798360243154
    }
   ],
   "summaries": {
-   "439a684cb236": "요르단이 리야드 지역을 겨냥한 후티의 지속적인 공격을 규탄했어요.",
    "e55c752bfc5a": "제목은 사우디가 공습을 당하고 폴란드에 드론이 날아들며 긴장이 짙어졌다고 전해요.",
    "7096ea223b14": "후티 반군이 사우디 수도 발전소와 제다 송전시설을 공격했다고 주장해요.",
    "ee3e3bc7e8d4": "후티가 사우디 수도 발전소와 제다 송전시설을 공격했다고 주장해요.",
@@ -2335,7 +2452,6 @@
    "e3674f2d4e89": "후티가 사우디 시설 3곳을 공습했다고 전해요. 공격 주체의 주장이에요."
   },
   "titlesKo": {
-   "439a684cb236": "요르단, 리야드 지역에 대한 후티의 지속적인 공격 규탄",
    "25f4cc390a19": "시리아, 리야드에 대한 후티 공격 강력 규탄",
    "d4e5074da8d1": "리야드 부지사, 후티 공격으로 숨진 여성 2명 장례 기도 주재",
    "770e9d98e5eb": "후티 운영 TV, 예멘 사우디 공습으로 최소 18명 사망 보도",
@@ -2612,8 +2728,7 @@
    },
    {
     "articleIds": [
-     "25f4cc390a19",
-     "439a684cb236"
+     "25f4cc390a19"
     ],
     "titleKo": "시리아와 요르단, 리야드에 대한 후티 공격을 규탄",
     "type": "security",
@@ -2672,6 +2787,30 @@
     "articleIds": [
      "d4e5074da8d1"
     ]
+   },
+   {
+    "articleIds": [
+     "6600417660ca"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "50cf7175e4f6"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "be71e6721ccc"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "b01d5ab45128"
+    ],
+    "fromRule": true
    }
   ],
   "aiSummaryKo": [
