@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-30T16:30:44.345Z",
-  "lastAttemptAt": "2026-12-30T16:30:44.345Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-30T16:40:48.882Z",
+  "lastAttemptAt": "2026-12-30T16:40:48.882Z",
   "aiSummary": true,
   "summaryAt": "2026-12-30T15:40:37.120Z",
   "aiError": null,
@@ -15,92 +15,71 @@
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": true,
-    "count": 15
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Reuters",
-    "ok": true,
-    "count": 72
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AP",
-    "ok": true,
-    "count": 15
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AFP",
-    "ok": true,
-    "count": 3
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 125
+    "count": 50,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 50
+    "count": 34,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 170
+    "count": 171
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 42
+    "count": 25,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": true,
-    "count": 73
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -933,14 +912,13 @@
    ]
   },
   {
-   "id": "9b5f51ca0e17",
+   "id": "080d0f1b349f",
    "articleIds": [
-    "fe014a439985",
     "d4e5074da8d1"
    ],
    "type": "missile",
    "sev": "high",
-   "status": "official",
+   "status": "single",
    "directive": null,
    "title": "리야드에서 요격 미사일 잔해로 여성 2명 사망…장례 기도 거행",
    "titleAuto": true,
@@ -950,19 +928,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-27T16:40:34.612Z",
+   "collectedAt": "2026-12-27T21:20:35.134Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Riyadh Deputy Governor Performs Funeral Prayer for Two Martyrs of Terrorist Houthi Militia Attack on Civilian Objects in Riyadh",
-     "titleKo": "리야드 부지사, 리야드 민간 시설을 겨냥한 테러 후티 민병대 공격으로 순교한 2명 장례 기도 집전",
-     "summary": "리야드 부지사가 리야드 민간 시설을 겨냥한 후티 공격으로 숨진 희생자 2명의 장례 기도에 참석했어요.",
-     "reportedAt": "2026-12-27T16:33:55.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ENWhzSENXMlBzNFJSd0ZydHpDbGpWUENjRkhhblREeElOelFmV2dOdDAwd1hkckdhQjFHS2lxc0ZFVkRxQ2J4aWJ3?oc=5"
-    },
     {
      "outlet": "Arab News",
      "cat": "local",
@@ -1183,9 +1151,8 @@
    ]
   },
   {
-   "id": "bc8a9cb12a04",
+   "id": "b935c7e778d2",
    "articleIds": [
-    "1a288c14b50f",
     "770e9d98e5eb",
     "81fb5b8be8d8",
     "c43ea6f4c073"
@@ -1202,19 +1169,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-27T15:20:33.617Z",
+   "collectedAt": "2026-12-27T21:20:35.134Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
-     "titleKo": "예멘 사우디 공습으로 11명 사망…후티 운영 TV 보도",
-     "summary": "후티가 운영하는 TV는 사우디의 예멘 공습으로 11명이 숨졌다고 보도했어요.",
-     "reportedAt": "2026-12-27T16:33:08.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5"
-    },
     {
      "outlet": "Reuters",
      "cat": "wire",
@@ -1590,42 +1547,6 @@
    "reportedAt": "2026-12-27T17:58:42.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VRzd6blF6R3c1WldGbm5QRWQ2WU9UQ1JXS3ZSZFdIUXRtVGhmaWdGU1dDWGFjNnFVcE0ySDg0alNValcxbS1uSk5B?oc=5"
-  },
-  {
-   "id": "fe014a439985",
-   "outlet": "SPA (사우디 국영통신)",
-   "official": true,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "titleKo": "리야드 부지사, 리야드 민간 시설을 겨냥한 테러 후티 민병대 공격으로 순교한 2명 장례 기도 집전",
-   "title": "Riyadh Deputy Governor Performs Funeral Prayer for Two Martyrs of Terrorist Houthi Militia Attack on Civilian Objects in Riyadh",
-   "summary": "리야드 부지사가 리야드 민간 시설을 겨냥한 후티 공격으로 숨진 희생자 2명의 장례 기도에 참석했어요.",
-   "reportedAt": "2026-12-27T16:33:55.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ENWhzSENXMlBzNFJSd0ZydHpDbGpWUENjRkhhblREeElOelFmV2dOdDAwd1hkckdhQjFHS2lxc0ZFVkRxQ2J4aWJ3?oc=5"
-  },
-  {
-   "id": "1a288c14b50f",
-   "outlet": "Reuters",
-   "official": false,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "예멘 사우디 공습으로 11명 사망…후티 운영 TV 보도",
-   "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
-   "summary": "후티가 운영하는 TV는 사우디의 예멘 공습으로 11명이 숨졌다고 보도했어요.",
-   "reportedAt": "2026-12-27T16:33:08.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5"
   }
  ],
  "_cache": {
@@ -2413,40 +2334,10 @@
     "reportedAt": 1798394322000,
     "assumeSaudi": false,
     "firstSeen": 1798394461844
-   },
-   {
-    "id": "fe014a439985",
-    "feed": "SPA (사우디 국영통신)",
-    "cat": "local",
-    "official": true,
-    "lang": "en",
-    "outlet": "SPA (사우디 국영통신)",
-    "title": "Riyadh Deputy Governor Performs Funeral Prayer for Two Martyrs of Terrorist Houthi Militia Attack on Civilian Objects in Riyadh",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ENWhzSENXMlBzNFJSd0ZydHpDbGpWUENjRkhhblREeElOelFmV2dOdDAwd1hkckdhQjFHS2lxc0ZFVkRxQ2J4aWJ3?oc=5",
-    "reportedAt": 1798389235000,
-    "assumeSaudi": false,
-    "firstSeen": 1798389634612
-   },
-   {
-    "id": "1a288c14b50f",
-    "feed": "Reuters",
-    "cat": "wire",
-    "official": false,
-    "lang": "en",
-    "outlet": "Reuters",
-    "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
-    "reportedAt": 1798389188000,
-    "assumeSaudi": false,
-    "firstSeen": 1798384833617
    }
   ],
   "summaries": {
    "439a684cb236": "요르단이 리야드 지역을 겨냥한 후티의 지속적인 공격을 규탄했어요.",
-   "fe014a439985": "리야드 부지사가 리야드 민간 시설을 겨냥한 후티 공격으로 숨진 희생자 2명의 장례 기도에 참석했어요.",
-   "1a288c14b50f": "후티가 운영하는 TV는 사우디의 예멘 공습으로 11명이 숨졌다고 보도했어요.",
    "e55c752bfc5a": "제목은 사우디가 공습을 당하고 폴란드에 드론이 날아들며 긴장이 짙어졌다고 전해요.",
    "161f62435eb3": "세계이슬람연맹이 제다 송전 변압기를 겨냥한 후티 공격을 규탄했어요.",
    "7096ea223b14": "후티 반군이 사우디 수도 발전소와 제다 송전시설을 공격했다고 주장해요.",
@@ -2505,8 +2396,6 @@
   },
   "titlesKo": {
    "439a684cb236": "요르단, 리야드 지역에 대한 후티의 지속적인 공격 규탄",
-   "1a288c14b50f": "예멘 사우디 공습으로 11명 사망…후티 운영 TV 보도",
-   "fe014a439985": "리야드 부지사, 리야드 민간 시설을 겨냥한 테러 후티 민병대 공격으로 순교한 2명 장례 기도 집전",
    "161f62435eb3": "MWL, 제다 전력 변압기 겨냥한 후티 테러 민병대 규탄",
    "2c0c3bd81ce4": "후티, 사우디 발전소 공격 자신들 소행이라고 주장",
    "25f4cc390a19": "시리아, 리야드에 대한 후티 공격 강력 규탄",
@@ -2671,8 +2560,7 @@
     "articleIds": [
      "770e9d98e5eb",
      "c43ea6f4c073",
-     "81fb5b8be8d8",
-     "1a288c14b50f"
+     "81fb5b8be8d8"
     ],
     "titleKo": "후티 매체, 예멘 시장·공장에 대한 사우디 공습으로 사망자 발생 보도",
     "type": "security",
@@ -2771,8 +2659,7 @@
    },
    {
     "articleIds": [
-     "d4e5074da8d1",
-     "fe014a439985"
+     "d4e5074da8d1"
     ],
     "titleKo": "리야드에서 요격 미사일 잔해로 여성 2명 사망…장례 기도 거행",
     "type": "missile",
