@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-30T07:00:51.851Z",
-  "lastAttemptAt": "2026-12-30T07:00:51.851Z",
+  "lastSuccessAt": "2026-12-30T07:10:37.507Z",
+  "lastAttemptAt": "2026-12-30T07:10:37.507Z",
   "aiSummary": true,
   "summaryAt": "2026-12-30T06:01:00.589Z",
   "aiError": null,
@@ -26,7 +26,7 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 9
+    "count": 10
    },
    {
     "name": "AFP",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 117
+    "count": 118
    },
    {
     "name": "Saudi Gazette",
@@ -46,7 +46,7 @@
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 152
+    "count": 151
    },
    {
     "name": "Al Jazeera",
@@ -66,7 +66,7 @@
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 55
+    "count": 54
    }
   ],
   "mofaLatest": [
@@ -103,6 +103,38 @@
   ]
  },
  "events": [
+  {
+   "id": "8d762a3a7872",
+   "articleIds": [
+    "7eb8fc287cd5"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "미국 원유 재고 증가에 유가 1% 넘게 하락",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-30T07:10:37.507Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Oil falls more than 1% as US stockpiles rise",
+     "titleKo": "미국 원유 재고 증가에 유가 1% 넘게 하락",
+     "summary": "",
+     "reportedAt": "2026-12-30T07:06:57.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/business/oil-falls-more-than-1-as-us-stockpiles-rise-3018245"
+    }
+   ]
+  },
   {
    "id": "97e48ce6642c",
    "articleIds": [
@@ -1881,6 +1913,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "7eb8fc287cd5",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Oil falls more than 1% as US stockpiles rise",
+    "snippet": "SINGAPORE: Oil prices fell more than 1 percent on Wednesday as market participants shrugged off fresh Houthi strikes in Saudi Arabia and the US attack on Cuba, while new data showed a rise in American crude stockpiles. Brent crude futures fell $1.02, or 1.1 percent, to $88.35 a barrel at 07:20 a.m. Saudi time, while US West Texas Intermediate futures dropped 85 cents, or 1.1 percent, to $78.08 a b",
+    "url": "https://www.arabnews.com/business/oil-falls-more-than-1-as-us-stockpiles-rise-3018245",
+    "reportedAt": 1798614417000,
+    "assumeSaudi": false,
+    "firstSeen": 1798614637507
+   },
+   {
     "id": "6f3e4b722ea5",
     "feed": "한국 주요 언론",
     "cat": "kr",
@@ -2948,7 +2994,8 @@
    "72824352d178": "예멘 후티 반군, 사우디아라비아 전역 에너지 시설 공격했다고 주장",
    "7ba7d83440da": "후티의 사우디 에너지 시설 추가 공격에도 유가 하락",
    "71c23b68a242": "예멘 후티 반군, 사우디 에너지 시설 공격 주장… 홍해 항구들에 경고",
-   "0e766a2f1174": "사우디 민방위, 후티 위협 이후 자잔 위험 경보 해제"
+   "0e766a2f1174": "사우디 민방위, 후티 위협 이후 자잔 위험 경보 해제",
+   "7eb8fc287cd5": "미국 원유 재고 증가에 유가 1% 넘게 하락"
   },
   "aiClusters": [
    {
@@ -3218,6 +3265,12 @@
     "articleIds": [
      "0b2e339f22fd",
      "eb017d76a9d6"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "7eb8fc287cd5"
     ],
     "fromRule": true
    }
