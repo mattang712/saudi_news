@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2026-12-30T13:30:57.664Z",
-  "lastAttemptAt": "2026-12-30T13:30:57.664Z",
+  "status": "ok",
+  "lastSuccessAt": "2026-12-30T13:40:31.692Z",
+  "lastAttemptAt": "2026-12-30T13:40:31.692Z",
   "aiSummary": true,
   "summaryAt": "2026-12-30T13:10:49.629Z",
   "aiError": null,
@@ -16,31 +16,27 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 11,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 16
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 47,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 47
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 15,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 14
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 3,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 3
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 118
+    "count": 122
    },
    {
     "name": "Saudi Gazette",
@@ -55,30 +51,90 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 45,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 45
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 69
+    "count": 68
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
+    "date": "2026-12-27",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 드론 공격 피격 관련 신변 유의",
+    "date": "2026-12-20",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
+  {
+   "id": "88e0cd0d1aeb",
+   "articleIds": [
+    "e3c7e4a79c27"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 공습으로 예멘서 12명 사망, 후티 보건부 밝혀",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-30T13:40:31.692Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Saudi airstrike kills 12 people in Yemen, Houthi health ministry says",
+     "titleKo": "사우디 공습으로 예멘서 12명 사망, 후티 보건부 밝혀",
+     "summary": "",
+     "reportedAt": "2026-12-30T13:28:59.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbEJ5T2c5LVYzLTZQcFNBU09HNTQwQ1JuYUFybi1EdkZTWTlWMDRBd19abjhrbFRTejF2LXRGNTNqWHUyZnZRRWxEZWMxZ2Q4QlpsdjY0TmVFZHJQMlB2Qk8xaEx4WmEyMkRyb0dJWjJHdnVLTGkwcFdnV2ZxMTlFdlQ5MDR0YVd3ZnZjNFBZWjZya2xaX0hEaTMtNFYwNXhKOUZfRmZPVDJCRkMwdDdPTFdOY2gxNjhtZkQw?oc=5"
+    }
+   ]
+  },
   {
    "id": "f26a7cdc2ddc",
    "articleIds": [
@@ -162,6 +218,38 @@
      "reportedAt": "2026-12-30T08:54:31.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxWU5SWVdiVzd5eWJiYi1FQ09GU0hzRVNoV0NuZF9DcUwtYWFJcjBJd1pPMGZuVXVnSVI0LWpraFZ3VVA3RGxBaVhB?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "e433b14335c4",
+   "articleIds": [
+    "1af23909ee49"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "연합군, 무기 조립용 후티 작업장과 화학물질 생산 실험실 파괴",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-30T13:40:31.692Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Coalition destroys Houthi workshops for assembling weapons, chemical production labs",
+     "titleKo": "연합군, 무기 조립용 후티 작업장과 화학물질 생산 실험실 파괴",
+     "summary": "",
+     "reportedAt": "2026-12-30T08:44:54.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/saudi-arabia/coalition-destroys-houthi-workshops-for-assembling-weapons-chemical-production-labs-3018256"
     }
    ]
   },
@@ -1291,6 +1379,24 @@
  ],
  "timeline": [
   {
+   "id": "e3c7e4a79c27",
+   "outlet": "Reuters",
+   "official": false,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "사우디 공습으로 예멘서 12명 사망, 후티 보건부 밝혀",
+   "title": "Saudi airstrike kills 12 people in Yemen, Houthi health ministry says",
+   "summary": "",
+   "reportedAt": "2026-12-30T13:28:59.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbEJ5T2c5LVYzLTZQcFNBU09HNTQwQ1JuYUFybi1EdkZTWTlWMDRBd19abjhrbFRTejF2LXRGNTNqWHUyZnZRRWxEZWMxZ2Q4QlpsdjY0TmVFZHJQMlB2Qk8xaEx4WmEyMkRyb0dJWjJHdnVLTGkwcFdnV2ZxMTlFdlQ5MDR0YVd3ZnZjNFBZWjZya2xaX0hEaTMtNFYwNXhKOUZfRmZPVDJCRkMwdDdPTFdOY2gxNjhtZkQw?oc=5"
+  },
+  {
    "id": "294c05578d88",
    "outlet": "SPA (사우디 국영통신)",
    "official": true,
@@ -1690,6 +1796,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "e3c7e4a79c27",
+    "feed": "Reuters",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "Reuters",
+    "title": "Saudi airstrike kills 12 people in Yemen, Houthi health ministry says",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbEJ5T2c5LVYzLTZQcFNBU09HNTQwQ1JuYUFybi1EdkZTWTlWMDRBd19abjhrbFRTejF2LXRGNTNqWHUyZnZRRWxEZWMxZ2Q4QlpsdjY0TmVFZHJQMlB2Qk8xaEx4WmEyMkRyb0dJWjJHdnVLTGkwcFdnV2ZxMTlFdlQ5MDR0YVd3ZnZjNFBZWjZya2xaX0hEaTMtNFYwNXhKOUZfRmZPVDJCRkMwdDdPTFdOY2gxNjhtZkQw?oc=5",
+    "reportedAt": 1798637339000,
+    "assumeSaudi": false,
+    "firstSeen": 1798638031692
+   },
+   {
     "id": "4b5b61a307fe",
     "feed": "Saudi Gazette",
     "cat": "local",
@@ -1716,6 +1836,20 @@
     "reportedAt": 1798620871000,
     "assumeSaudi": false,
     "firstSeen": 1798621249147
+   },
+   {
+    "id": "1af23909ee49",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Coalition destroys Houthi workshops for assembling weapons, chemical production labs",
+    "snippet": "RIYADH: The Coalition to Restore Legitimacy in Yemen said it had destroyed Houthi workshops used to assemble ballistic missile and drone components, along with chemical production laboratories supporting the militia’s military operations. The coalition released footage of the strikes but did not specify the locations or number of facilities targeted. Saudi air defenses also intercepted two cruise ",
+    "url": "https://www.arabnews.com/saudi-arabia/coalition-destroys-houthi-workshops-for-assembling-weapons-chemical-production-labs-3018256",
+    "reportedAt": 1798620294000,
+    "assumeSaudi": false,
+    "firstSeen": 1798638031692
    },
    {
     "id": "c7ab28cfaa55",
@@ -2692,7 +2826,9 @@
    "c7ab28cfaa55": "연합군, 사우디아라비아를 향해 발사된 후티 드론·미사일 파괴하고 보복 다짐",
    "294c05578d88": "연합군: 방공망, 테러리스트 후티 민병대가 사우디아라비아 남부와 서부를 향해 발사한 무인기 2대 요격·격추",
    "72c23c444948": "연합군, 후티가 발사한 드론 2대와 순항미사일 2발 요격",
-   "4b5b61a307fe": "연합군, 미사일·드론 부품 조립용 후티 작업장 파괴"
+   "4b5b61a307fe": "연합군, 미사일·드론 부품 조립용 후티 작업장 파괴",
+   "e3c7e4a79c27": "사우디 공습으로 예멘서 12명 사망, 후티 보건부 밝혀",
+   "1af23909ee49": "연합군, 무기 조립용 후티 작업장과 화학물질 생산 실험실 파괴"
   },
   "aiClusters": [
    {
@@ -2989,6 +3125,18 @@
     "articleIds": [
      "25f4cc390a19",
      "439a684cb236"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "e3c7e4a79c27"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "1af23909ee49"
     ],
     "fromRule": true
    }
