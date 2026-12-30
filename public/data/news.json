@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-30T19:20:36.629Z",
-  "lastAttemptAt": "2026-12-30T19:20:36.629Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-30T19:30:58.481Z",
+  "lastAttemptAt": "2026-12-30T19:30:58.481Z",
   "aiSummary": true,
   "summaryAt": "2026-12-30T17:50:52.761Z",
   "aiError": null,
@@ -16,12 +16,12 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 15
+    "count": 14
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 39
+    "count": 36
    },
    {
     "name": "AP",
@@ -31,12 +31,13 @@
    {
     "name": "AFP",
     "ok": true,
-    "count": 3
+    "count": 3,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 121
+    "count": 119
    },
    {
     "name": "Saudi Gazette",
@@ -51,56 +52,29 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 42
+    "count": 42,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 76
+    "count": 67,
+    "note": "일부 주소 실패: HTTP 429"
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-    "date": "2026-12-30",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -998,9 +972,8 @@
    ]
   },
   {
-   "id": "ccf8e5a10f83",
+   "id": "eb1d0626cecf",
    "articleIds": [
-    "2c0c3bd81ce4",
     "f7b1ef9860a8",
     "ee3e3bc7e8d4",
     "cf8d28a1e517",
@@ -1021,19 +994,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-27T19:40:36.068Z",
+   "collectedAt": "2026-12-27T20:20:45.635Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Houthis claim responsibility for attack on Saudi power station",
-     "titleKo": "후티, 사우디 발전소 공격 자신들 소행이라고 주장",
-     "summary": "후티가 사우디 발전소 공격의 책임을 주장했어요.",
-     "reportedAt": "2026-12-27T19:25:02.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5"
-    },
     {
      "outlet": "연합뉴스",
      "cat": "kr",
@@ -1614,24 +1577,6 @@
    "reportedAt": "2026-12-27T20:28:24.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0NUNOVkkzeWY0RFZ6cmhMZ3hOWGlLakw4ajFJeVZpNXhkQ0dIb2NPR3JycEdHSEN2ZVpQYXVOM1lhb1g4WFVBZzFn?oc=5"
-  },
-  {
-   "id": "2c0c3bd81ce4",
-   "outlet": "Reuters",
-   "official": false,
-   "claim": true,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "후티, 사우디 발전소 공격 자신들 소행이라고 주장",
-   "title": "Houthis claim responsibility for attack on Saudi power station",
-   "summary": "후티가 사우디 발전소 공격의 책임을 주장했어요.",
-   "reportedAt": "2026-12-27T19:25:02.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5"
   }
  ],
  "_cache": {
@@ -2435,20 +2380,6 @@
     "reportedAt": 1798402286000,
     "assumeSaudi": false,
     "firstSeen": 1798402845635
-   },
-   {
-    "id": "2c0c3bd81ce4",
-    "feed": "Reuters",
-    "cat": "wire",
-    "official": false,
-    "lang": "en",
-    "outlet": "Reuters",
-    "title": "Houthis claim responsibility for attack on Saudi power station",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5",
-    "reportedAt": 1798399502000,
-    "assumeSaudi": false,
-    "firstSeen": 1798400436068
    }
   ],
   "summaries": {
@@ -2458,7 +2389,6 @@
    "ee3e3bc7e8d4": "후티가 사우디 수도 발전소와 제다 송전시설을 공격했다고 주장해요.",
    "25f4cc390a19": "시리아가 후티의 리야드 공격을 강하게 규탄했어요.",
    "f7b1ef9860a8": "후티가 사우디 수도 발전소와 제다 송전시설을 공격했다고 주장해요.",
-   "2c0c3bd81ce4": "후티가 사우디 발전소 공격의 책임을 주장했어요.",
    "46d214d03c3c": "예멘 복구 연합군은 사우디를 겨냥한 후티 드론을 격추했다고 밝혔어요. 알말리키 대변인은 서부에서 두 대를, 수도를 향하던 한 대를 격추했다고 했어요.",
    "d4e5074da8d1": "리야드 부지사는 수도의 민간인 시설을 겨냥한 후티 공격으로 숨진 여성 두 명의 장례 기도를 이끌었어요. 두 여성은 이집트와 시리아 국적자예요.",
    "27595ee2630c": "후티는 사우디 수도의 발전소와 제다 송전 시설을 공격했다고 주장했어요.",
@@ -2512,7 +2442,6 @@
   },
   "titlesKo": {
    "439a684cb236": "요르단, 리야드 지역에 대한 후티의 지속적인 공격 규탄",
-   "2c0c3bd81ce4": "후티, 사우디 발전소 공격 자신들 소행이라고 주장",
    "25f4cc390a19": "시리아, 리야드에 대한 후티 공격 강력 규탄",
    "d4e5074da8d1": "리야드 부지사, 후티 공격으로 숨진 여성 2명 장례 기도 주재",
    "770e9d98e5eb": "후티 운영 TV, 예멘 사우디 공습으로 최소 18명 사망 보도",
@@ -2738,8 +2667,7 @@
      "7096ea223b14",
      "cf8d28a1e517",
      "ee3e3bc7e8d4",
-     "f7b1ef9860a8",
-     "2c0c3bd81ce4"
+     "f7b1ef9860a8"
     ],
     "titleKo": "후티는 리야드 발전소와 제다 송전 시설 등을 공격했다고 주장해요",
     "type": "energy",
