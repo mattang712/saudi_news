@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "partial",
-  "lastSuccessAt": "2026-12-30T16:40:48.882Z",
-  "lastAttemptAt": "2026-12-30T16:40:48.882Z",
+  "lastSuccessAt": "2026-12-30T16:50:53.544Z",
+  "lastAttemptAt": "2026-12-30T16:50:53.544Z",
   "aiSummary": true,
   "summaryAt": "2026-12-30T15:40:37.120Z",
   "aiError": null,
@@ -15,50 +15,43 @@
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 14
    },
    {
     "name": "Reuters",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 68
    },
    {
     "name": "AP",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 13
    },
    {
     "name": "AFP",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 3
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 50,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 124
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 34,
-    "note": "일부 주소 실패: HTTP 503"
+    "count": 50
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 171
+    "count": 172
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 25,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 41
    },
    {
     "name": "외교부 여행경보",
@@ -74,14 +67,45 @@
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": false,
-    "count": 0,
-    "error": "HTTP 503"
+    "ok": true,
+    "count": 72
    }
   ],
   "mofaLatest": []
  },
  "events": [
+  {
+   "id": "b361ad6171df",
+   "articleIds": [
+    "8755aae2a0ff"
+   ],
+   "type": "drone",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "후티 발사체 자잔에 떨어져…당국, 피해 상황 평가 중",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-30T16:50:53.544Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Houthi projectile lands in Jazan, authorities assessing damage",
+     "titleKo": "후티 발사체 자잔에 떨어져…당국, 피해 상황 평가 중",
+     "summary": "",
+     "reportedAt": "2026-12-30T16:17:30.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/667338/saudi-arabia/houthi-projectile-lands-in-jazan-authorities-assessing-damage"
+    }
+   ]
+  },
   {
    "id": "e46eedb7d18b",
    "articleIds": [
@@ -1552,6 +1576,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "8755aae2a0ff",
+    "feed": "Saudi Gazette",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Saudi Gazette",
+    "title": "Houthi projectile lands in Jazan, authorities assessing damage",
+    "snippet": "RIYADH — A projectile launched by the terrorist Houthi militia toward Al-Mawsim in the Jazan region landed on Wednesday evening. Spokesperson for the Coalition to Restore Legitimacy in Yemen Maj. Gen. Turki Al-Malki announced that the relevant authorities were responding at the site to assess any damage. The Coalition also released footage showing the interception and destruction of two drones and",
+    "url": "https://saudigazette.com.sa/article/667338/saudi-arabia/houthi-projectile-lands-in-jazan-authorities-assessing-damage",
+    "reportedAt": 1798647450000,
+    "assumeSaudi": false,
+    "firstSeen": 1798649453544
+   },
+   {
     "id": "6600417660ca",
     "feed": "Saudi Gazette",
     "cat": "local",
@@ -2426,7 +2464,8 @@
    "4b5b61a307fe": "연합군, 미사일·드론 부품 조립용 후티 작업장 파괴",
    "e3c7e4a79c27": "사우디 공습으로 예멘서 12명 사망, 후티 보건부 밝혀",
    "50cf7175e4f6": "지역 분쟁이 사우디아라비아의 지출과 사업 기회를 어떻게 재편하고 있는가",
-   "6600417660ca": "민방위청, 위험·재난 대응 위해 스마트 헬멧과 팔콘 드론 투입"
+   "6600417660ca": "민방위청, 위험·재난 대응 위해 스마트 헬멧과 팔콘 드론 투입",
+   "8755aae2a0ff": "후티 발사체 자잔에 떨어져…당국, 피해 상황 평가 중"
   },
   "aiClusters": [
    {
@@ -2735,6 +2774,12 @@
    {
     "articleIds": [
      "06b0f0c8f4ad"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "8755aae2a0ff"
     ],
     "fromRule": true
    }
