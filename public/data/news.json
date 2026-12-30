@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-30T14:20:35.465Z",
-  "lastAttemptAt": "2026-12-30T14:20:35.465Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-30T14:30:58.462Z",
+  "lastAttemptAt": "2026-12-30T14:30:58.462Z",
   "aiSummary": true,
   "summaryAt": "2026-12-30T13:10:49.629Z",
   "aiError": null,
@@ -21,7 +21,7 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 62
+    "count": 73
    },
    {
     "name": "AP",
@@ -36,17 +36,17 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 118
+    "count": 119
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 49
+    "count": 46
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 173
+    "count": 172
    },
    {
     "name": "Al Jazeera",
@@ -55,54 +55,58 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 67
+    "count": 68
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "dd820f86896c",
+   "articleIds": [
+    "50cf7175e4f6"
+   ],
+   "type": "airport",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "지역 분쟁이 사우디아라비아의 지출과 사업 기회를 어떻게 재편하고 있는가",
+   "titleAuto": true,
+   "regions": [
+    "riyadh",
+    "jeddah"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-30T14:30:58.462Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "How regional conflict is reshaping spending and business opportunities in Saudi Arabia",
+     "titleKo": "지역 분쟁이 사우디아라비아의 지출과 사업 기회를 어떻게 재편하고 있는가",
+     "summary": "",
+     "reportedAt": "2026-12-30T14:22:12.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/business/how-regional-conflict-is-reshaping-spending-and-business-opportunities-in-saudi-arabia-3018155"
+    }
+   ]
+  },
   {
    "id": "88e0cd0d1aeb",
    "articleIds": [
@@ -955,9 +959,8 @@
    ]
   },
   {
-   "id": "1e0c78d69f06",
+   "id": "30e9c8bce293",
    "articleIds": [
-    "e6f6c81f08ad",
     "9adcc60b3b3d",
     "161f62435eb3",
     "2c0c3bd81ce4",
@@ -981,19 +984,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-27T14:30:45.248Z",
+   "collectedAt": "2026-12-27T14:50:31.070Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "Saudi Gazette",
-     "cat": "local",
-     "title": "Al-Maliki: Houthis attack Jeddah electricity transmission station",
-     "titleKo": "알말리키: 후티, 제다 전력 송전소 공격",
-     "summary": "연합군 대변인은 후티가 제다의 전력 송전소 변압기를 공격했다고 밝혔어요.",
-     "reportedAt": "2026-12-27T14:28:38.000Z",
-     "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/667250/saudi-arabia/al-maliki-houthis-attack-jeddah-electricity-transmission-station"
-    },
     {
      "outlet": "Asharq Al-Awsat",
      "cat": "local",
@@ -1670,6 +1663,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "50cf7175e4f6",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "How regional conflict is reshaping spending and business opportunities in Saudi Arabia",
+    "snippet": "RIYADH: When flight cancellations disrupted Fatimah Al-Hajj’s travel plans to Doha, she turned to an alternative: A private road journey in a 2026 GMC Yukon, costing her SR3,500 ($933). The money she had initially set aside for air travel instead went to a private transportation provider. For Hadeel Ali, the journey home from Riyadh to Jeddah proved even more expensive. After her original travel a",
+    "url": "https://www.arabnews.com/business/how-regional-conflict-is-reshaping-spending-and-business-opportunities-in-saudi-arabia-3018155",
+    "reportedAt": 1798640532000,
+    "assumeSaudi": false,
+    "firstSeen": 1798641058462
+   },
    {
     "id": "e3c7e4a79c27",
     "feed": "Reuters",
@@ -2523,20 +2530,6 @@
     "reportedAt": 1798382463000,
     "assumeSaudi": false,
     "firstSeen": 1798383031070
-   },
-   {
-    "id": "e6f6c81f08ad",
-    "feed": "Saudi Gazette",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Saudi Gazette",
-    "title": "Al-Maliki: Houthis attack Jeddah electricity transmission station",
-    "snippet": "RIYADH — A power transformer at an electricity transmission station in Jeddah had been attacked by the terrorist Houthi militia, Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, has said. “The systematic Houthi attacks targeting civilians and civilian objects will be met with a firm response,” he said in a statement carried by the Saudi Press Agency. Al-Mali",
-    "url": "https://saudigazette.com.sa/article/667250/saudi-arabia/al-maliki-houthis-attack-jeddah-electricity-transmission-station",
-    "reportedAt": 1798381718000,
-    "assumeSaudi": false,
-    "firstSeen": 1798381845248
    }
   ],
   "summaries": {
@@ -2546,7 +2539,6 @@
    "1a288c14b50f": "후티가 운영하는 TV는 사우디의 예멘 공습으로 11명이 숨졌다고 보도했어요.",
    "bd286dd5c2c0": "리야드 부지사가 후티 공격으로 숨진 이집트인과 시리아인 여성 2명의 장례 기도에 참석했어요.",
    "9adcc60b3b3d": "연합군은 후티 민병대가 제다의 송전소 변압기를 공격했다고 밝혔어요.",
-   "e6f6c81f08ad": "연합군 대변인은 후티가 제다의 전력 송전소 변압기를 공격했다고 밝혔어요.",
    "e55c752bfc5a": "제목은 사우디가 공습을 당하고 폴란드에 드론이 날아들며 긴장이 짙어졌다고 전해요.",
    "161f62435eb3": "세계이슬람연맹이 제다 송전 변압기를 겨냥한 후티 공격을 규탄했어요.",
    "7096ea223b14": "후티 반군이 사우디 수도 발전소와 제다 송전시설을 공격했다고 주장해요.",
@@ -2604,7 +2596,6 @@
   "titlesKo": {
    "9e257e2e5d0c": "후티에 책임이 돌려지는 가운데 사우디 수도서 요격 미사일 잔해에 여성 2명 사망",
    "439a684cb236": "요르단, 리야드 지역에 대한 후티의 지속적인 공격 규탄",
-   "e6f6c81f08ad": "알말리키: 후티, 제다 전력 송전소 공격",
    "9adcc60b3b3d": "연합군: 후티 민병대, 제다 전력 송전소 변압기 공격",
    "bd286dd5c2c0": "리야드 부주지사, 후티 테러 공격으로 숨진 여성 2명 장례 기도 집전",
    "1a288c14b50f": "예멘 사우디 공습으로 11명 사망…후티 운영 TV 보도",
@@ -2639,7 +2630,8 @@
    "72c23c444948": "연합군, 후티가 발사한 드론 2대와 순항미사일 2발 요격",
    "4b5b61a307fe": "연합군, 미사일·드론 부품 조립용 후티 작업장 파괴",
    "e3c7e4a79c27": "사우디 공습으로 예멘서 12명 사망, 후티 보건부 밝혀",
-   "1af23909ee49": "연합군, 무기 조립용 후티 작업장과 화학물질 생산 실험실 파괴"
+   "1af23909ee49": "연합군, 무기 조립용 후티 작업장과 화학물질 생산 실험실 파괴",
+   "50cf7175e4f6": "지역 분쟁이 사우디아라비아의 지출과 사업 기회를 어떻게 재편하고 있는가"
   },
   "aiClusters": [
    {
@@ -2797,8 +2789,7 @@
      "f7b1ef9860a8",
      "2c0c3bd81ce4",
      "161f62435eb3",
-     "9adcc60b3b3d",
-     "e6f6c81f08ad"
+     "9adcc60b3b3d"
     ],
     "titleKo": "제다 송전 변압기 피격 확인…후티는 리야드·제다 전력시설 공격을 주장",
     "type": "energy",
@@ -2929,6 +2920,12 @@
    {
     "articleIds": [
      "1af23909ee49"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "50cf7175e4f6"
     ],
     "fromRule": true
    }
