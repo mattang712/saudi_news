@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-30T15:20:35.171Z",
-  "lastAttemptAt": "2026-12-30T15:20:35.171Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-30T15:30:51.786Z",
+  "lastAttemptAt": "2026-12-30T15:30:51.786Z",
   "aiSummary": true,
   "summaryAt": "2026-12-30T15:20:35.171Z",
   "aiError": null,
@@ -20,12 +20,12 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 73
+    "count": 69
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 14
+    "count": 12
    },
    {
     "name": "AFP",
@@ -35,32 +35,34 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 123
+    "count": 120
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 49
+    "count": 50
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 171
+    "count": 172
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 43
+    "count": 41
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -68,72 +70,9 @@
     "count": 69
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 드론 공격 피격 관련 신변 유의",
-    "date": "2026-12-20",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
-  {
-   "id": "e46eedb7d18b",
-   "articleIds": [
-    "6600417660ca"
-   ],
-   "type": "drone",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "민방위청, 위험·재난 대응 위해 스마트 헬멧과 팰컨 드론 배치",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-30T15:10:36.184Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Saudi Gazette",
-     "cat": "local",
-     "title": "Civil Defense deploys Smart Helmets and Falcon drones to combat hazards and disasters",
-     "titleKo": "민방위청, 위험·재난 대응 위해 스마트 헬멧과 팰컨 드론 배치",
-     "summary": "",
-     "reportedAt": "2026-12-30T14:45:10.000Z",
-     "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/667333/saudi-arabia/civil-defense-deploys-smart-helmets-and-falcon-drones-to-combat-hazards-and-disasters"
-    }
-   ]
-  },
   {
    "id": "dd820f86896c",
    "articleIds": [
@@ -1684,20 +1623,6 @@
  "_cache": {
   "articles": [
    {
-    "id": "6600417660ca",
-    "feed": "Saudi Gazette",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Saudi Gazette",
-    "title": "Civil Defense deploys Smart Helmets and Falcon drones to combat hazards and disasters",
-    "snippet": "RIYADH — The Ministry of Interior has significantly enhanced the operational capabilities of Civil Defense personnel by equipping them with cutting-edge technologies powered by artificial intelligence (AI), strengthening their ability to respond to emergencies and safeguard lives and property. These advanced innovations include the “Smart Helmet,” equipped with day- and night-vision cameras, and t",
-    "url": "https://saudigazette.com.sa/article/667333/saudi-arabia/civil-defense-deploys-smart-helmets-and-falcon-drones-to-combat-hazards-and-disasters",
-    "reportedAt": 1798641910000,
-    "assumeSaudi": false,
-    "firstSeen": 1798643436184
-   },
-   {
     "id": "50cf7175e4f6",
     "feed": "Arab News",
     "cat": "local",
@@ -2633,8 +2558,7 @@
    "4b5b61a307fe": "연합군, 미사일·드론 부품 조립용 후티 작업장 파괴",
    "e3c7e4a79c27": "사우디 공습으로 예멘서 12명 사망, 후티 보건부 밝혀",
    "1af23909ee49": "연합군, 무기 조립용 후티 작업장과 화학물질 생산 실험실 파괴",
-   "50cf7175e4f6": "지역 분쟁이 사우디아라비아의 지출과 사업 기회를 어떻게 재편하고 있는가",
-   "6600417660ca": "민방위청, 위험·재난 대응 위해 스마트 헬멧과 팰컨 드론 배치"
+   "50cf7175e4f6": "지역 분쟁이 사우디아라비아의 지출과 사업 기회를 어떻게 재편하고 있는가"
   },
   "aiClusters": [
    {
@@ -2927,12 +2851,6 @@
    {
     "articleIds": [
      "50cf7175e4f6"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "6600417660ca"
     ],
     "fromRule": true
    }
