@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-30T03:00:54.832Z",
-  "lastAttemptAt": "2026-12-30T03:00:54.832Z",
+  "lastSuccessAt": "2026-12-30T03:10:36.888Z",
+  "lastAttemptAt": "2026-12-30T03:10:36.888Z",
   "aiSummary": true,
   "summaryAt": "2026-12-30T03:00:54.832Z",
   "aiError": null,
@@ -16,12 +16,12 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 21
+    "count": 17
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 112
+    "count": 110
    },
    {
     "name": "AP",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 127
+    "count": 128
    },
    {
     "name": "Saudi Gazette",
@@ -51,7 +51,8 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 31
+    "count": 31,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
@@ -66,7 +67,7 @@
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 66
+    "count": 67
    }
   ],
   "mofaLatest": [
@@ -104,6 +105,38 @@
  },
  "events": [
   {
+   "id": "1976e945d316",
+   "articleIds": [
+    "0e766a2f1174"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 민방위, 후티 위협 이후 자잔 위험 경보 해제",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-30T02:40:41.526Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Saudi civil defence lifts danger warning in Jazan after Houthi threats",
+     "titleKo": "사우디 민방위, 후티 위협 이후 자잔 위험 경보 해제",
+     "summary": "",
+     "reportedAt": "2026-12-30T03:03:56.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5"
+    }
+   ]
+  },
+  {
    "id": "4f7867bc48dd",
    "articleIds": [
     "71c23b68a242"
@@ -132,38 +165,6 @@
      "reportedAt": "2026-12-30T02:30:36.000Z",
      "dateOnly": false,
      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "id": "1976e945d316",
-   "articleIds": [
-    "0e766a2f1174"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "사우디 민방위, 후티 위협 이후 자잔 위험 경보 해제",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-30T02:40:41.526Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Saudi civil defence lifts danger warning in Jazan after Houthi threats",
-     "titleKo": "사우디 민방위, 후티 위협 이후 자잔 위험 경보 해제",
-     "summary": "",
-     "reportedAt": "2026-12-30T02:22:55.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5"
     }
    ]
   },
@@ -1359,6 +1360,24 @@
  ],
  "timeline": [
   {
+   "id": "0e766a2f1174",
+   "outlet": "Reuters",
+   "official": false,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "사우디 민방위, 후티 위협 이후 자잔 위험 경보 해제",
+   "title": "Saudi civil defence lifts danger warning in Jazan after Houthi threats",
+   "summary": "",
+   "reportedAt": "2026-12-30T03:03:56.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5"
+  },
+  {
    "id": "71c23b68a242",
    "outlet": "Al Jazeera",
    "official": false,
@@ -1375,24 +1394,6 @@
    "reportedAt": "2026-12-30T02:30:36.000Z",
    "dateOnly": false,
    "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
-  },
-  {
-   "id": "0e766a2f1174",
-   "outlet": "Reuters",
-   "official": false,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "사우디 민방위, 후티 위협 이후 자잔 위험 경보 해제",
-   "title": "Saudi civil defence lifts danger warning in Jazan after Houthi threats",
-   "summary": "",
-   "reportedAt": "2026-12-30T02:22:55.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5"
   },
   {
    "id": "7ba7d83440da",
@@ -1920,6 +1921,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "0e766a2f1174",
+    "feed": "Reuters",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "Reuters",
+    "title": "Saudi civil defence lifts danger warning in Jazan after Houthi threats",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
+    "reportedAt": 1798599836000,
+    "assumeSaudi": false,
+    "firstSeen": 1798598441526
+   },
+   {
     "id": "71c23b68a242",
     "feed": "Al Jazeera",
     "cat": "local",
@@ -1930,20 +1945,6 @@
     "snippet": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
     "reportedAt": 1798597836000,
-    "assumeSaudi": false,
-    "firstSeen": 1798598441526
-   },
-   {
-    "id": "0e766a2f1174",
-    "feed": "Reuters",
-    "cat": "wire",
-    "official": false,
-    "lang": "en",
-    "outlet": "Reuters",
-    "title": "Saudi civil defence lifts danger warning in Jazan after Houthi threats",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
-    "reportedAt": 1798597375000,
     "assumeSaudi": false,
     "firstSeen": 1798598441526
    },
