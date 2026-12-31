@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-31T16:30:39.740Z",
-  "lastAttemptAt": "2026-12-31T16:30:39.740Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-31T16:40:37.083Z",
+  "lastAttemptAt": "2026-12-31T16:40:37.083Z",
   "aiSummary": true,
   "summaryAt": "2026-12-31T15:10:43.933Z",
   "aiError": null,
@@ -16,17 +16,17 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 26
+    "count": 27
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 62
+    "count": 63
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 10
+    "count": 9
    },
    {
     "name": "AFP",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 106
+    "count": 108
    },
    {
     "name": "Saudi Gazette",
@@ -46,7 +46,7 @@
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 163
+    "count": 164
    },
    {
     "name": "Al Jazeera",
@@ -55,13 +55,15 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -69,40 +71,41 @@
     "count": 68
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-    "date": "2026-12-30",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "21b864e3a6ef",
+   "articleIds": [
+    "860ce4bc98df"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디아라비아, 시리아 다라·쿠네이트라 지방에 대한 이스라엘의 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-31T16:40:37.083Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Saudi Arabia Condemns Israeli Attacks on Syria’s Daraa and Quneitra Countrysides",
+     "titleKo": "사우디아라비아, 시리아 다라·쿠네이트라 지방에 대한 이스라엘의 공격 규탄",
+     "summary": "",
+     "reportedAt": "2026-12-31T16:40:01.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5358972"
+    }
+   ]
+  },
   {
    "id": "3e9cd27ba360",
    "articleIds": [
@@ -1427,41 +1430,27 @@
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5"
     }
    ]
-  },
-  {
-   "id": "fa4aed7be50f",
-   "articleIds": [
-    "2ac1e2ec3bed"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "사우디 외무장관, 아랍연맹 사무총장과 전화 통화로 역내 정세 논의",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-28T17:30:57.105Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Saudi Gazette",
-     "cat": "local",
-     "title": "Saudi FM, Arab League chief discuss regional developments in phone call",
-     "titleKo": "사우디 외무장관, 아랍연맹 사무총장과 전화 통화로 역내 정세 논의",
-     "summary": "사우디 외무장관이 아랍연맹 사무총장의 전화를 받았어요. 사무총장은 후티의 계속된 공격을 강하게 규탄했어요.",
-     "reportedAt": "2026-12-28T16:31:46.000Z",
-     "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/667280/saudi-arabia/saudi-fm-arab-league-chief-discuss-regional-developments-in-phone-call"
-    }
-   ]
   }
  ],
  "timeline": [
+  {
+   "id": "860ce4bc98df",
+   "outlet": "Asharq Al-Awsat",
+   "official": false,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "사우디아라비아, 시리아 다라·쿠네이트라 지방에 대한 이스라엘의 공격 규탄",
+   "title": "Saudi Arabia Condemns Israeli Attacks on Syria’s Daraa and Quneitra Countrysides",
+   "summary": "",
+   "reportedAt": "2026-12-31T16:40:01.000Z",
+   "dateOnly": false,
+   "url": "https://english.aawsat.com/node/5358972"
+  },
   {
    "id": "d517c8692298",
    "outlet": "Reuters",
@@ -1879,6 +1868,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "860ce4bc98df",
+    "feed": "Asharq Al-Awsat",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Asharq Al-Awsat",
+    "title": "Saudi Arabia Condemns Israeli Attacks on Syria’s Daraa and Quneitra Countrysides",
+    "snippet": "",
+    "url": "https://english.aawsat.com/node/5358972",
+    "reportedAt": 1798735201000,
+    "assumeSaudi": false,
+    "firstSeen": 1798735237083
+   },
    {
     "id": "ffed015fce35",
     "feed": "Saudi Gazette",
@@ -2790,20 +2793,6 @@
     "reportedAt": 1798501242000,
     "assumeSaudi": false,
     "firstSeen": 1798501830220
-   },
-   {
-    "id": "2ac1e2ec3bed",
-    "feed": "Saudi Gazette",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Saudi Gazette",
-    "title": "Saudi FM, Arab League chief discuss regional developments in phone call",
-    "snippet": "RIYADH — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan received a phone call from Arab League Secretary General Nabil Fahmy.During the call, Fahmy expressed the Arab League general secretariat's condemnation in the strongest terms of the continued attacks by the terrorist Houthi militia against civilians and civilian objects in Saudi Arabia. Prince Faisal and Fahmy also discussed the ",
-    "url": "https://saudigazette.com.sa/article/667280/saudi-arabia/saudi-fm-arab-league-chief-discuss-regional-developments-in-phone-call",
-    "reportedAt": 1798475506000,
-    "assumeSaudi": false,
-    "firstSeen": 1798479057105
    }
   ],
   "summaries": {
@@ -2812,7 +2801,6 @@
    "cadaeab303fa": "후티 측 사바 통신은 예멘 모카에서 사우디 공습으로 최소 15명이 숨졌다고 보도했어요.",
    "93e79bf5d11f": "후티 반군은 사우디가 예멘 모카를 공격해 어린이를 포함해 최소 15명이 숨졌다고 주장했어요.",
    "e41c28b9ebeb": "후티는 사우디의 공격으로 예멘에서 최소 15명이 사망했다고 주장했어요.",
-   "2ac1e2ec3bed": "사우디 외무장관이 아랍연맹 사무총장의 전화를 받았어요. 사무총장은 후티의 계속된 공격을 강하게 규탄했어요.",
    "a3432e67ea26": "후티 반군은 사우디의 예멘 모카 공습으로 어린이를 포함해 26명이 숨졌다고 주장해요.",
    "ad7aa65c64f7": "사우디아라비아는 악의적인 공격에 맞서 국가 안보와 국민을 지키겠다고 밝혔어요.",
    "4159648ca6c1": "후티 측은 사우디의 모카항 공습으로 최소 28명이 숨졌다고 주장했어요.",
@@ -2871,7 +2859,6 @@
    "7af1c0fee642": "사우디아라비아는 시리아 여러 지역에 대한 이스라엘 공격을 규탄했어요. 보도에 따르면 민간인이 다치고 일부는 구금됐어요."
   },
   "titlesKo": {
-   "2ac1e2ec3bed": "사우디 외무장관, 아랍연맹 사무총장과 전화 통화로 역내 정세 논의",
    "5c303d93ce9e": "후티가 운영하는 사바 통신, 예멘 모카에 대한 사우디 공습으로 10명 이상 사망했다고 보도",
    "cadaeab303fa": "후티 측 사바 통신, 사우디의 예멘 모카 공습으로 최소 15명 사망했다고 전해",
    "6ebaac7fc17d": "예멘 후티 반군, 사우디 공습으로 모카서 28명 사망했다고 주장",
@@ -2911,7 +2898,8 @@
    "d517c8692298": "사우디 주도 연합군, 예멘 후티 반군이 홍해 남부에 해상 기뢰 부설을 시작했다고 밝혀",
    "9723a33ff292": "연합군, 후티가 홍해 남부에 해상 기뢰를 매설했다고 비난",
    "fc76a5711925": "연합군, 후티가 홍해에 기뢰를 설치했다고 비난",
-   "ffed015fce35": "알말리키: 후티, 홍해 남부에 무차별적으로 해상 기뢰 부설"
+   "ffed015fce35": "알말리키: 후티, 홍해 남부에 무차별적으로 해상 기뢰 부설",
+   "860ce4bc98df": "사우디아라비아, 시리아 다라·쿠네이트라 지방에 대한 이스라엘의 공격 규탄"
   },
   "aiClusters": [
    {
@@ -3214,12 +3202,6 @@
    },
    {
     "articleIds": [
-     "2ac1e2ec3bed"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
      "e4de112bdd6a",
      "7af1c0fee642",
      "313181e7f02b"
@@ -3253,6 +3235,12 @@
    {
     "articleIds": [
      "ffed015fce35"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "860ce4bc98df"
     ],
     "fromRule": true
    }
