@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-31T21:50:32.830Z",
-  "lastAttemptAt": "2026-12-31T21:50:32.830Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-31T22:01:01.317Z",
+  "lastAttemptAt": "2026-12-31T22:01:01.317Z",
   "aiSummary": true,
   "summaryAt": "2026-12-31T17:30:37.614Z",
   "aiError": null,
@@ -15,33 +15,39 @@
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": true,
-    "count": 21
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 429"
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 25
+    "count": 25,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 9
+    "count": 0,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 5
+    "count": 4,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 95
+    "count": 55,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 48
+    "count": 47,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Asharq Al-Awsat",
@@ -55,52 +61,24 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 75
+    "count": 4,
+    "note": "일부 주소 실패: HTTP 429"
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-    "date": "2026-12-30",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -247,9 +225,9 @@
   {
    "id": "12808ca7c727",
    "articleIds": [
+    "d3fb3aee1901",
     "f5dca262f4fa",
-    "1849dfead63d",
-    "d3fb3aee1901"
+    "1849dfead63d"
    ],
    "type": "missile",
    "sev": "high",
@@ -266,6 +244,16 @@
    "collectedAt": "2026-12-31T03:00:51.544Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+     "titleKo": "사우디아라비아가 미사일 요격하는 가운데 예멘 후티, 리야드 상업용 타워 위협",
+     "summary": "후티가 리야드 상업용 타워를 위협했고, 사우디는 미사일을 요격했다고 보도했어요.",
+     "reportedAt": "2026-12-31T02:36:49.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5"
+    },
     {
      "outlet": "Asharq Al-Awsat",
      "cat": "local",
@@ -285,16 +273,6 @@
      "reportedAt": "2026-12-31T11:10:54.000Z",
      "dateOnly": false,
      "url": "https://saudigazette.com.sa/article/667351/saudi-arabia/saudi-air-defenses-intercept-houthi-ballistic-missile-launched-toward-riyadh-region"
-    },
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
-     "titleKo": "사우디아라비아가 미사일 요격하는 가운데 예멘 후티, 리야드 상업용 타워 위협",
-     "summary": "후티가 리야드 상업용 타워를 위협했고, 사우디는 미사일을 요격했다고 보도했어요.",
-     "reportedAt": "2026-12-31T11:24:07.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5"
     }
    ]
   },
@@ -1411,24 +1389,6 @@
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wWTZFRjdVaVBoNUpwc01IcEpIS29heUR2djRBU2FkdDZvWTh6TzB4MENMcWtvSW9CdzdVN0hUZTZfR0d6Yks4WmR3?oc=5"
   },
   {
-   "id": "d3fb3aee1901",
-   "outlet": "Reuters",
-   "official": false,
-   "claim": false,
-   "type": "missile",
-   "sev": "high",
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "titleKo": "사우디아라비아가 미사일 요격하는 가운데 예멘 후티, 리야드 상업용 타워 위협",
-   "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
-   "summary": "후티가 리야드 상업용 타워를 위협했고, 사우디는 미사일을 요격했다고 보도했어요.",
-   "reportedAt": "2026-12-31T11:24:07.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5"
-  },
-  {
    "id": "d04de7c3f46f",
    "outlet": "SPA (사우디 국영통신)",
    "official": true,
@@ -1463,6 +1423,24 @@
    "reportedAt": "2026-12-31T05:25:45.000Z",
    "dateOnly": false,
    "url": "https://english.aawsat.com/node/5358705"
+  },
+  {
+   "id": "d3fb3aee1901",
+   "outlet": "Reuters",
+   "official": false,
+   "claim": false,
+   "type": "missile",
+   "sev": "high",
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "titleKo": "사우디아라비아가 미사일 요격하는 가운데 예멘 후티, 리야드 상업용 타워 위협",
+   "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+   "summary": "후티가 리야드 상업용 타워를 위협했고, 사우디는 미사일을 요격했다고 보도했어요.",
+   "reportedAt": "2026-12-31T02:36:49.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5"
   },
   {
    "id": "38b717b4b7c7",
@@ -1918,20 +1896,6 @@
     "firstSeen": 1798720835510
    },
    {
-    "id": "d3fb3aee1901",
-    "feed": "Reuters",
-    "cat": "wire",
-    "official": false,
-    "lang": "en",
-    "outlet": "Reuters",
-    "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
-    "reportedAt": 1798716247000,
-    "assumeSaudi": false,
-    "firstSeen": 1798686051544
-   },
-   {
     "id": "1849dfead63d",
     "feed": "Saudi Gazette",
     "cat": "local",
@@ -1972,6 +1936,20 @@
     "reportedAt": 1798694745000,
     "assumeSaudi": false,
     "firstSeen": 1798695039075
+   },
+   {
+    "id": "d3fb3aee1901",
+    "feed": "Reuters",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "Reuters",
+    "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
+    "reportedAt": 1798684609000,
+    "assumeSaudi": false,
+    "firstSeen": 1798686051544
    },
    {
     "id": "38b717b4b7c7",
