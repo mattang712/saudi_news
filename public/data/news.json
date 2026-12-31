@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2026-12-31T22:52:13.870Z",
-  "lastAttemptAt": "2026-12-31T22:52:13.870Z",
+  "status": "partial",
+  "lastSuccessAt": "2026-12-31T23:00:53.542Z",
+  "lastAttemptAt": "2026-12-31T23:00:53.542Z",
   "aiSummary": true,
   "summaryAt": "2026-12-31T22:10:30.631Z",
   "aiError": null,
@@ -21,22 +21,23 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 23
+    "count": 22
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 10
+    "count": 9
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 5
+    "count": 6,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 97
+    "count": 98
    },
    {
     "name": "Saudi Gazette",
@@ -51,58 +52,63 @@
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 37
+    "count": 37,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 72
+    "count": 69,
+    "note": "일부 주소 실패: HTTP 429"
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-    "date": "2026-12-30",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "933b7df69577",
+   "articleIds": [
+    "3447e7de3235"
+   ],
+   "type": "drone",
+   "sev": "high",
+   "status": "official",
+   "directive": null,
+   "title": "연합군: 방공망, 테러리스트 후티 민병대가 사우디아라비아 서부를 향해 발사한 무인기 요격·격추",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-31T23:00:53.542Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Coalition: Air Defenses Intercept and Destroy UAV Launched by the Terrorist Houthi Militia toward Western Saudi Arabia",
+     "titleKo": "연합군: 방공망, 테러리스트 후티 민병대가 사우디아라비아 서부를 향해 발사한 무인기 요격·격추",
+     "summary": "",
+     "reportedAt": "2026-12-31T22:54:52.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZXzhDLXo4WE94UWxmWVJwTG4zT1lvOElOR19pTGpZX2dMTWJsTXVobUVhRUhvQ243d05sYXhobTZMUWlfN1RUSlRR?oc=5"
+    }
+   ]
+  },
   {
    "id": "2a15d5f6b14c",
    "articleIds": [
@@ -274,7 +280,7 @@
      "summary": "사우디는 시리아 남부 다라와 쿠네이트라 일대에 대한 이스라엘의 공격을 강하게 규탄했어요. 사우디 측은 민간인이 다치고 일부가 구금됐다고 밝혔어요.",
      "reportedAt": "2026-12-31T12:25:23.000Z",
      "dateOnly": false,
-     "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-condemns-israeli-attacks-in-southern-syria-3018418"
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlFRYlFKV0dibVAyVWxGTVpvTXBkV1ZhczFlb0hUeFBZUk01bl9IWC1fRTBYd0h5UXRJOGY0Mkl5ejU2X0ltTTNBMk53S2FkTmVBT01Sa3VVY3NGR1dtdnRpa0lqVEZIR2FDZndiWHlnSWMtdXdiUWtBcnlsVG9oMkhzZ0NZUFRZekd6SDk3WjZrOUFvV1VDWEdVRkljS0w2dFRF?oc=5"
     },
     {
      "outlet": "Saudi Gazette",
@@ -1379,6 +1385,24 @@
  ],
  "timeline": [
   {
+   "id": "3447e7de3235",
+   "outlet": "SPA (사우디 국영통신)",
+   "official": true,
+   "claim": false,
+   "type": "drone",
+   "sev": "high",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "연합군: 방공망, 테러리스트 후티 민병대가 사우디아라비아 서부를 향해 발사한 무인기 요격·격추",
+   "title": "Coalition: Air Defenses Intercept and Destroy UAV Launched by the Terrorist Houthi Militia toward Western Saudi Arabia",
+   "summary": "",
+   "reportedAt": "2026-12-31T22:54:52.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZXzhDLXo4WE94UWxmWVJwTG4zT1lvOElOR19pTGpZX2dMTWJsTXVobUVhRUhvQ243d05sYXhobTZMUWlfN1RUSlRR?oc=5"
+  },
+  {
    "id": "e484e865a388",
    "outlet": "SPA (사우디 국영통신)",
    "official": true,
@@ -1832,6 +1856,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "3447e7de3235",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "Coalition: Air Defenses Intercept and Destroy UAV Launched by the Terrorist Houthi Militia toward Western Saudi Arabia",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZXzhDLXo4WE94UWxmWVJwTG4zT1lvOElOR19pTGpZX2dMTWJsTXVobUVhRUhvQ243d05sYXhobTZMUWlfN1RUSlRR?oc=5",
+    "reportedAt": 1798757692000,
+    "assumeSaudi": false,
+    "firstSeen": 1798758053542
+   },
+   {
     "id": "e484e865a388",
     "feed": "SPA (사우디 국영통신)",
     "cat": "local",
@@ -1979,8 +2017,8 @@
     "lang": "en",
     "outlet": "Arab News",
     "title": "Saudi Arabia condemns Israeli attacks in southern Syria",
-    "snippet": "RIYADH: Saudi Arabia on Thursday condemned “in the strongest terms” Israeli attacks in the Daraa and Quneitra countryside in southern Syria, which it said had injured several civilians and led to the detention of others. The attacks targeted the villages of Saida Al-Golan, Maariyah and Abidin and surrounding areas, the Saudi Foreign Ministry said in a statement. The Kingdom renewed its rejection o",
-    "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-condemns-israeli-attacks-in-southern-syria-3018418",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlFRYlFKV0dibVAyVWxGTVpvTXBkV1ZhczFlb0hUeFBZUk01bl9IWC1fRTBYd0h5UXRJOGY0Mkl5ejU2X0ltTTNBMk53S2FkTmVBT01Sa3VVY3NGR1dtdnRpa0lqVEZIR2FDZndiWHlnSWMtdXdiUWtBcnlsVG9oMkhzZ0NZUFRZekd6SDk3WjZrOUFvV1VDWEdVRkljS0w2dFRF?oc=5",
     "reportedAt": 1798719923000,
     "assumeSaudi": false,
     "firstSeen": 1798720835510
@@ -2861,7 +2899,8 @@
    "ffed015fce35": "알말리키: 후티, 홍해 남부에 무차별적으로 해상 기뢰 부설",
    "860ce4bc98df": "사우디아라비아, 시리아 다라·쿠네이트라 지방에 대한 이스라엘의 공격 규탄",
    "d8aefc143db3": "사우디 방공망, 리야드와 서부 지역을 향해 발사된 후티 순항미사일과 드론 요격",
-   "e484e865a388": "연합군: 방공망, 테러리스트 후티 민병대가 리야드 지역을 향해 발사한 순항미사일 요격·파괴"
+   "e484e865a388": "연합군: 방공망, 테러리스트 후티 민병대가 리야드 지역을 향해 발사한 순항미사일 요격·파괴",
+   "3447e7de3235": "연합군: 방공망, 테러리스트 후티 민병대가 사우디아라비아 서부를 향해 발사한 무인기 요격·격추"
   },
   "aiClusters": [
    {
@@ -3182,6 +3221,12 @@
    {
     "articleIds": [
      "e484e865a388"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "3447e7de3235"
     ],
     "fromRule": true
    }
