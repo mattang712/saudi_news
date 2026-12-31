@@ -1,8 +1,8 @@
 {
  "meta": {
   "status": "ok",
-  "lastSuccessAt": "2026-12-31T11:10:33.958Z",
-  "lastAttemptAt": "2026-12-31T11:10:33.958Z",
+  "lastSuccessAt": "2026-12-31T11:20:38.123Z",
+  "lastAttemptAt": "2026-12-31T11:20:38.123Z",
   "aiSummary": true,
   "summaryAt": "2026-12-31T09:30:39.988Z",
   "aiError": null,
@@ -21,12 +21,13 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 38
+    "count": 41
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 14
+    "count": 14,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AFP",
@@ -36,17 +37,17 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 121
+    "count": 119
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 51
+    "count": 53
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 170
+    "count": 171
    },
    {
     "name": "Al Jazeera",
@@ -103,6 +104,38 @@
   ]
  },
  "events": [
+  {
+   "id": "9e6a9d82ae8a",
+   "articleIds": [
+    "1849dfead63d"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "사우디 방공망, 리야드 지역 향해 발사된 후티 탄도미사일 요격",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-31T11:20:38.123Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Saudi air defenses intercept Houthi ballistic missile launched toward Riyadh region",
+     "titleKo": "사우디 방공망, 리야드 지역 향해 발사된 후티 탄도미사일 요격",
+     "summary": "",
+     "reportedAt": "2026-12-31T11:10:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZTlNcVRTaWpfX01Lb21YMVFHR1pDRUVPbk9yT1BRSm5DNk5iTFhwTGlZYUliVmpUTTFwYVJpaVpadmxvS09QRUcxV1Y2TWpaVERpUElRdVNISVJaUTJPRkhJQkN6SXIwU3F0UHpfUDhZc3M3RTljS1VaakRuU1lQTFFtZC1rWGQ4UGpLaTVpeGdSaWpqblo4aXZmZFo3WXFJekhOQkZiZnZoWFZia3E4bTFEWWtBS0hyWFN4RXlfdGlyTkRRUjh0NG9lcldtem13ZjRPU0lB?oc=5"
+    }
+   ]
+  },
   {
    "id": "bebb319d0e04",
    "articleIds": [
@@ -1308,38 +1341,6 @@
      "url": "https://saudigazette.com.sa/article/667277/saudi-arabia/coalition-dismisses-houthi-claims-of-attack-on-sanaa-republican-palace"
     }
    ]
-  },
-  {
-   "id": "080d0f1b349f",
-   "articleIds": [
-    "d4e5074da8d1"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "후티 공격으로 숨진 여성 두 명의 장례 기도 진행",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-27T21:20:35.134Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Riyadh deputy governor leads funeral prayers for two women killed in Houthi attack",
-     "titleKo": "리야드 부지사, 후티 공격으로 숨진 여성 2명 장례 기도 주재",
-     "summary": "리야드 부지사는 수도의 민간인 시설을 겨냥한 후티 공격으로 숨진 여성 두 명의 장례 기도를 이끌었어요. 두 여성은 이집트와 시리아 국적자예요.",
-     "reportedAt": "2026-12-28T11:11:06.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR2YwNEZjUUxsa1hQd010cUE4b3RCbFBOLVdDSW9FS0NJZmdZeE9mdWNjbkpoUmYwVTdFc21IaGo3bFUtaFJ0aVpoZENIMVp1bHpxU0NPMVBjT0ZLOGZwb3lQT3pkX2dXdS1WUVFqbERWNFE0TllveFdvMGFHQ0xNUHd3N0tsejQxa0s1OWF5YWtRdllSYXZpQWJZd0dSamhGZHdUNFl0OHBIYVpzcGJpQUs4OFczTGVwUVJiNHRhNnU4dDFwb0JR?oc=5"
-    }
-   ]
   }
  ],
  "timeline": [
@@ -1724,6 +1725,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "1849dfead63d",
+    "feed": "Saudi Gazette",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Saudi Gazette",
+    "title": "Saudi air defenses intercept Houthi ballistic missile launched toward Riyadh region",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZTlNcVRTaWpfX01Lb21YMVFHR1pDRUVPbk9yT1BRSm5DNk5iTFhwTGlZYUliVmpUTTFwYVJpaVpadmxvS09QRUcxV1Y2TWpaVERpUElRdVNISVJaUTJPRkhJQkN6SXIwU3F0UHpfUDhZc3M3RTljS1VaakRuU1lQTFFtZC1rWGQ4UGpLaTVpeGdSaWpqblo4aXZmZFo3WXFJekhOQkZiZnZoWFZia3E4bTFEWWtBS0hyWFN4RXlfdGlyTkRRUjh0NG9lcldtem13ZjRPU0lB?oc=5",
+    "reportedAt": 1798715400000,
+    "assumeSaudi": false,
+    "firstSeen": 1798716038123
+   },
    {
     "id": "764f3f0f1dbf",
     "feed": "Arab News",
@@ -2537,25 +2552,10 @@
     "reportedAt": 1798473786000,
     "assumeSaudi": false,
     "firstSeen": 1798475441508
-   },
-   {
-    "id": "d4e5074da8d1",
-    "feed": "Arab News",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Arab News",
-    "title": "Riyadh deputy governor leads funeral prayers for two women killed in Houthi attack",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR2YwNEZjUUxsa1hQd010cUE4b3RCbFBOLVdDSW9FS0NJZmdZeE9mdWNjbkpoUmYwVTdFc21IaGo3bFUtaFJ0aVpoZENIMVp1bHpxU0NPMVBjT0ZLOGZwb3lQT3pkX2dXdS1WUVFqbERWNFE0TllveFdvMGFHQ0xNUHd3N0tsejQxa0s1OWF5YWtRdllSYXZpQWJZd0dSamhGZHdUNFl0OHBIYVpzcGJpQUs4OFczTGVwUVJiNHRhNnU4dDFwb0JR?oc=5",
-    "reportedAt": 1798456266000,
-    "assumeSaudi": false,
-    "firstSeen": 1798406435134
    }
   ],
   "summaries": {
    "e55c752bfc5a": "제목은 사우디가 공습을 당하고 폴란드에 드론이 날아들며 긴장이 짙어졌다고 전해요.",
-   "d4e5074da8d1": "리야드 부지사는 수도의 민간인 시설을 겨냥한 후티 공격으로 숨진 여성 두 명의 장례 기도를 이끌었어요. 두 여성은 이집트와 시리아 국적자예요.",
    "06b0f0c8f4ad": "연합군 대변인은 후티가 연합군의 사나 공화궁 공격을 주장한 것을 오도라고 일축했어요. 연합군의 작전 방침을 재확인했어요.",
    "5c303d93ce9e": "후티 측 사바 통신은 사우디의 예멘 모카 공습으로 10명 넘게 숨졌다고 보도했어요.",
    "cadaeab303fa": "후티 측 사바 통신은 예멘 모카에서 사우디 공습으로 최소 15명이 숨졌다고 보도했어요.",
@@ -2609,7 +2609,6 @@
    "64b7e140202f": "후티가 사우디 수도의 54층 건물을 공격 대상으로 예고하며 즉시 대피를 촉구했어요."
   },
   "titlesKo": {
-   "d4e5074da8d1": "리야드 부지사, 후티 공격으로 숨진 여성 2명 장례 기도 주재",
    "06b0f0c8f4ad": "연합군, 사나 공화궁 공격했다는 후티 주장 일축",
    "2ac1e2ec3bed": "사우디 외무장관, 아랍연맹 사무총장과 전화 통화로 역내 정세 논의",
    "5c303d93ce9e": "후티가 운영하는 사바 통신, 예멘 모카에 대한 사우디 공습으로 10명 이상 사망했다고 보도",
@@ -2643,7 +2642,8 @@
    "f5dca262f4fa": "사우디 방공망, 리야드 향해 발사된 후티 탄도미사일 격추",
    "be7f5a72288b": "미국의 이란 추가 타격 검토 보도에 유가 4% 가까이 상승",
    "764f3f0f1dbf": "사우디 자동차·오토바이 연맹, 2027년 국내 모터스포츠 일정 공개",
-   "d04de7c3f46f": "아랍연맹, 사우디아라비아에 대한 테러리스트 후티 민병대의 공격 규탄"
+   "d04de7c3f46f": "아랍연맹, 사우디아라비아에 대한 테러리스트 후티 민병대의 공격 규탄",
+   "1849dfead63d": "사우디 방공망, 리야드 지역 향해 발사된 후티 탄도미사일 요격"
   },
   "aiClusters": [
    {
@@ -2873,21 +2873,6 @@
    },
    {
     "articleIds": [
-     "d4e5074da8d1"
-    ],
-    "titleKo": "후티 공격으로 숨진 여성 두 명의 장례 기도 진행",
-    "type": "security",
-    "regions": [
-     "riyadh"
-    ],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
      "6ad8f88bcb1d"
     ]
    },
@@ -2958,6 +2943,12 @@
    {
     "articleIds": [
      "d04de7c3f46f"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "1849dfead63d"
     ],
     "fromRule": true
    }
