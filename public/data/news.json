@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2027-01-01T17:40:31.680Z",
-  "lastAttemptAt": "2027-01-01T17:40:31.680Z",
+  "status": "partial",
+  "lastSuccessAt": "2027-01-01T17:50:45.247Z",
+  "lastAttemptAt": "2027-01-01T17:50:45.247Z",
   "aiSummary": true,
   "summaryAt": "2027-01-01T08:01:01.183Z",
   "aiError": null,
@@ -21,7 +21,7 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 57
+    "count": 58
    },
    {
     "name": "AP",
@@ -36,17 +36,18 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 75
+    "count": 76
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 48
+    "count": 36,
+    "note": "일부 주소 실패: fetch failed"
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 167
+    "count": 169
    },
    {
     "name": "Al Jazeera",
@@ -55,52 +56,23 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 70
+    "count": 68
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-    "date": "2026-12-30",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -1157,38 +1129,6 @@
      "reportedAt": "2026-12-29T19:10:08.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "018388fdbf0a",
-   "articleIds": [
-    "37715b637bd1"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "후티 반군 \"사우디 공습에 28명 사망\"…정부 측 \"반군 겨냥\"(종합)",
-   "titleAuto": false,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-29T18:00:48.926Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "뉴스1",
-     "cat": "kr",
-     "title": "후티 반군 \"사우디 공습에 28명 사망\"…정부 측 \"반군 겨냥\"(종합)",
-     "titleKo": null,
-     "summary": "후티 반군은 사우디 공습으로 28명이 숨졌다고 주장했고, 정부 측은 반군을 겨냥한 공격이었다고 했어요.",
-     "reportedAt": "2026-12-29T17:49:16.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9INUlIVHQzSVhTMU8wcEhOMnNyZHFfUnR2dnNteks3RjVWNW5PcXdHcGJwS3ZzQ2hNZG81M2pvWXFpcEh3enNabWsydXE1QmpYVF94MVBhUWJ6cEN6Rkh3UHlB?oc=5"
     }
    ]
   }
@@ -2366,26 +2306,11 @@
     "reportedAt": 1798571408000,
     "assumeSaudi": false,
     "firstSeen": 1798573237068
-   },
-   {
-    "id": "37715b637bd1",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "뉴스1",
-    "title": "후티 반군 \"사우디 공습에 28명 사망\"…정부 측 \"반군 겨냥\"(종합)",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9INUlIVHQzSVhTMU8wcEhOMnNyZHFfUnR2dnNteks3RjVWNW5PcXdHcGJwS3ZzQ2hNZG81M2pvWXFpcEh3enNabWsydXE1QmpYVF94MVBhUWJ6cEN6Rkh3UHlB?oc=5",
-    "reportedAt": 1798566556000,
-    "assumeSaudi": false,
-    "firstSeen": 1798567248926
    }
   ],
   "summaries": {
    "be71e6721ccc": "사우디는 에티오피아에서 수단 영토를 공격한 일을 규탄하고, 주변국에 무장 침입과 국경을 넘는 군사 지원을 막아 달라고 촉구했어요.",
    "bf207f34578c": "예멘 후티 반군은 사우디 공습으로 모카에서 37명이 숨졌다고 주장했어요.",
-   "37715b637bd1": "후티 반군은 사우디 공습으로 28명이 숨졌다고 주장했고, 정부 측은 반군을 겨냥한 공격이었다고 했어요.",
    "54f74b46d6f7": "후티군이 사우디 공항과 석유 시설을 목표로 네 차례 공격했다고 주장했어요.",
    "702b03a9c708": "예멘 내전이 다시 격화하는 가운데, 후티는 사우디 공격으로 28명이 숨졌다고 주장했어요.",
    "9897e2f98a13": "예멘 내전이 다시 격화하는 가운데, 후티는 사우디 공격으로 37명이 숨졌다고 주장했어요.",
@@ -2687,11 +2612,6 @@
    {
     "articleIds": [
      "bf207f34578c"
-    ]
-   },
-   {
-    "articleIds": [
-     "37715b637bd1"
     ]
    },
    {
