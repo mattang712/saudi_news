@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2027-01-01T23:20:50.483Z",
-  "lastAttemptAt": "2027-01-01T23:20:50.483Z",
+  "status": "ok",
+  "lastSuccessAt": "2027-01-01T23:30:36.440Z",
+  "lastAttemptAt": "2027-01-01T23:30:36.440Z",
   "aiSummary": true,
   "summaryAt": "2027-01-01T21:10:39.491Z",
   "aiError": null,
@@ -24,12 +24,12 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 9
+    "count": 10
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 8
+    "count": 9
    },
    {
     "name": "Arab News",
@@ -53,25 +53,86 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 65
+    "count": 60
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
+    "date": "2026-12-30",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
+    "date": "2026-12-27",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
+  {
+   "id": "c7ae18607e9a",
+   "articleIds": [
+    "d71335ab8989"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "claim",
+   "directive": null,
+   "title": "후티 운영 알마시라TV, 사나 북쪽 사우디 공습으로 11명 사망했다고 보도",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2027-01-01T19:00:55.415Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
+     "titleKo": "예멘 후티 운영 알마시라 TV, 사나 북부 사우디 공습으로 11명 사망했다고 전해",
+     "summary": "후티가 운영하는 알마시라TV는 사우디의 사나 북쪽 공습으로 11명이 숨졌다고 보도했어요.",
+     "reportedAt": "2027-01-01T22:56:14.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5"
+    }
+   ]
+  },
   {
    "id": "0c73611abcae",
    "articleIds": [
@@ -101,38 +162,6 @@
      "reportedAt": "2027-01-01T18:56:47.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ba1VRMW5BYWV4QXM2LW1aNDFzME1BVFcyM01CRTJ0b0EwSnR3c3NIcWpUcXAtT0hXZGxlcEtPRmFwc3pDVVM5ZkJqT0lqZDVXNkctR2tuWlY?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "c7ae18607e9a",
-   "articleIds": [
-    "d71335ab8989"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "claim",
-   "directive": null,
-   "title": "후티 운영 알마시라TV, 사나 북쪽 사우디 공습으로 11명 사망했다고 보도",
-   "titleAuto": true,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2027-01-01T19:00:55.415Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
-     "titleKo": "예멘 후티 운영 알마시라 TV, 사나 북부 사우디 공습으로 11명 사망했다고 전해",
-     "summary": "후티가 운영하는 알마시라TV는 사우디의 사나 북쪽 공습으로 11명이 숨졌다고 보도했어요.",
-     "reportedAt": "2027-01-01T18:43:06.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5"
     }
    ]
   },
@@ -1014,6 +1043,24 @@
  ],
  "timeline": [
   {
+   "id": "d71335ab8989",
+   "outlet": "Reuters",
+   "official": false,
+   "claim": false,
+   "type": "security",
+   "sev": "mid",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "예멘 후티 운영 알마시라 TV, 사나 북부 사우디 공습으로 11명 사망했다고 전해",
+   "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
+   "summary": "후티가 운영하는 알마시라TV는 사우디의 사나 북쪽 공습으로 11명이 숨졌다고 보도했어요.",
+   "reportedAt": "2027-01-01T22:56:14.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5"
+  },
+  {
    "id": "efdb5c9670c6",
    "outlet": "SPA (사우디 국영통신)",
    "official": true,
@@ -1030,24 +1077,6 @@
    "reportedAt": "2027-01-01T18:56:47.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ba1VRMW5BYWV4QXM2LW1aNDFzME1BVFcyM01CRTJ0b0EwSnR3c3NIcWpUcXAtT0hXZGxlcEtPRmFwc3pDVVM5ZkJqT0lqZDVXNkctR2tuWlY?oc=5"
-  },
-  {
-   "id": "d71335ab8989",
-   "outlet": "Reuters",
-   "official": false,
-   "claim": false,
-   "type": "security",
-   "sev": "mid",
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "titleKo": "예멘 후티 운영 알마시라 TV, 사나 북부 사우디 공습으로 11명 사망했다고 전해",
-   "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
-   "summary": "후티가 운영하는 알마시라TV는 사우디의 사나 북쪽 공습으로 11명이 숨졌다고 보도했어요.",
-   "reportedAt": "2027-01-01T18:43:06.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5"
   },
   {
    "id": "77a3e56a60e0",
@@ -1449,6 +1478,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "d71335ab8989",
+    "feed": "Reuters",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "Reuters",
+    "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5",
+    "reportedAt": 1798844174000,
+    "assumeSaudi": false,
+    "firstSeen": 1798830055415
+   },
+   {
     "id": "efdb5c9670c6",
     "feed": "SPA (사우디 국영통신)",
     "cat": "local",
@@ -1461,20 +1504,6 @@
     "reportedAt": 1798829807000,
     "assumeSaudi": false,
     "firstSeen": 1798833645936
-   },
-   {
-    "id": "d71335ab8989",
-    "feed": "Reuters",
-    "cat": "wire",
-    "official": false,
-    "lang": "en",
-    "outlet": "Reuters",
-    "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5",
-    "reportedAt": 1798828986000,
-    "assumeSaudi": false,
-    "firstSeen": 1798830055415
    },
    {
     "id": "77a3e56a60e0",
