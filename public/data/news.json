@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2027-01-01T10:10:28.152Z",
-  "lastAttemptAt": "2027-01-01T10:10:28.152Z",
+  "status": "partial",
+  "lastSuccessAt": "2027-01-01T10:20:45.581Z",
+  "lastAttemptAt": "2027-01-01T10:20:45.581Z",
   "aiSummary": true,
   "summaryAt": "2027-01-01T08:01:01.183Z",
   "aiError": null,
@@ -26,7 +26,7 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 13
+    "count": 15
    },
    {
     "name": "AFP",
@@ -36,12 +36,12 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 79
+    "count": 80
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 51
+    "count": 50
    },
    {
     "name": "Asharq Al-Awsat",
@@ -55,13 +55,15 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -69,38 +71,7 @@
     "count": 67
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-    "date": "2026-12-30",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -1456,38 +1427,6 @@
      "reportedAt": "2026-12-29T10:41:07.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5oQXd1X1VINGdjWGlTcl82amlNYUhzcWc5dl9mQlZsTmRwcjlkVVE5UXFPVW9wRHlMVERBellSbzM2UjZO?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "c6ccb7ae61ea",
-   "articleIds": [
-    "a3432e67ea26"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "single",
-   "directive": null,
-   "title": "후티 반군, \"사우디의 모차 항 공습으로 26명 사망…어린이 포함\"",
-   "titleAuto": false,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-29T10:20:36.561Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "뉴시스",
-     "cat": "kr",
-     "title": "후티 반군, \"사우디의 모차 항 공습으로 26명 사망…어린이 포함\"",
-     "titleKo": null,
-     "summary": "후티 반군은 사우디의 예멘 모카 공습으로 어린이를 포함해 26명이 숨졌다고 주장해요.",
-     "reportedAt": "2026-12-29T10:12:48.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QeVd3c09FMTlXcUJUVkRtWjlCdWE5N09UenlQc050N0o2YkpsYUpCUTN4d3k0VWZYTTBBZkhDQnpBcFVvT3dmWDNZLTY2OU94TUZEQ0NfdllmbTdRRGVkTNIBeEFVX3lxTE92THlaeGprdUM3STBfSm5ObXVKZ1pJRDZUc3BOaFViamhYdUkzM0xqZk5DRGpCUmVSdVpTeWx0MXRYcmZMcmFCZVdnUjVlTlVLdHlDYWNwaHZDVThpZmZsSUx5b0hDbkhZRHZPUWVueVFFenplSVZtVQ?oc=5"
     }
    ]
   }
@@ -2879,24 +2818,9 @@
     "reportedAt": 1798540867000,
     "assumeSaudi": false,
     "firstSeen": 1798545651738
-   },
-   {
-    "id": "a3432e67ea26",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "뉴시스",
-    "title": "후티 반군, \"사우디의 모차 항 공습으로 26명 사망…어린이 포함\"",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QeVd3c09FMTlXcUJUVkRtWjlCdWE5N09UenlQc050N0o2YkpsYUpCUTN4d3k0VWZYTTBBZkhDQnpBcFVvT3dmWDNZLTY2OU94TUZEQ0NfdllmbTdRRGVkTNIBeEFVX3lxTE92THlaeGprdUM3STBfSm5ObXVKZ1pJRDZUc3BOaFViamhYdUkzM0xqZk5DRGpCUmVSdVpTeWx0MXRYcmZMcmFCZVdnUjVlTlVLdHlDYWNwaHZDVThpZmZsSUx5b0hDbkhZRHZPUWVueVFFenplSVZtVQ?oc=5",
-    "reportedAt": 1798539168000,
-    "assumeSaudi": false,
-    "firstSeen": 1798539636561
    }
   ],
   "summaries": {
-   "a3432e67ea26": "후티 반군은 사우디의 예멘 모카 공습으로 어린이를 포함해 26명이 숨졌다고 주장해요.",
    "ad7aa65c64f7": "사우디아라비아는 악의적인 공격에 맞서 국가 안보와 국민을 지키겠다고 밝혔어요.",
    "4159648ca6c1": "후티 측은 사우디의 모카항 공습으로 최소 28명이 숨졌다고 주장했어요.",
    "6ebaac7fc17d": "예멘 후티는 사우디 공습으로 모카에서 28명이 사망했다고 주장했어요.",
@@ -3278,12 +3202,6 @@
    {
     "articleIds": [
      "db517ab6d928"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "a3432e67ea26"
     ],
     "fromRule": true
    },
