@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2027-01-01T02:30:47.047Z",
-  "lastAttemptAt": "2027-01-01T02:30:47.047Z",
+  "status": "ok",
+  "lastSuccessAt": "2027-01-01T02:40:28.553Z",
+  "lastAttemptAt": "2027-01-01T02:40:28.553Z",
   "aiSummary": true,
   "summaryAt": "2027-01-01T00:20:52.344Z",
   "aiError": null,
@@ -16,7 +16,7 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 15
+    "count": 14
    },
    {
     "name": "Reuters",
@@ -26,7 +26,7 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 9
+    "count": 7
    },
    {
     "name": "AFP",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 90
+    "count": 91
    },
    {
     "name": "Saudi Gazette",
@@ -55,23 +55,52 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 1
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 62
+    "count": 60
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
+    "date": "2026-12-30",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
+    "date": "2026-12-27",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
   {
@@ -295,9 +324,9 @@
    "id": "c0764b7d75c4",
    "articleIds": [
     "de8f0642e7c2",
-    "d3fb3aee1901",
     "f5dca262f4fa",
-    "1849dfead63d"
+    "1849dfead63d",
+    "d3fb3aee1901"
    ],
    "type": "missile",
    "sev": "high",
@@ -325,16 +354,6 @@
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9SQnZ1U0VDcURzc2FGcG5IVEw5OVFCS2RtM2xPbWpGdllydEl0WEdVZlVTRHRuZWhJeDZYWXh0YVB4Ukc3aVkxblFB?oc=5"
     },
     {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
-     "titleKo": "사우디아라비아가 미사일 요격하는 가운데 예멘 후티, 리야드 상업용 타워 위협",
-     "summary": "후티가 리야드 상업용 타워를 위협했고, 사우디는 미사일을 요격했다고 보도했어요.",
-     "reportedAt": "2026-12-31T02:36:49.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5"
-    },
-    {
      "outlet": "Asharq Al-Awsat",
      "cat": "local",
      "title": "Saudi Defenses Down Houthi Ballistic Missile Fired at Riyadh",
@@ -353,6 +372,16 @@
      "reportedAt": "2026-12-31T11:10:54.000Z",
      "dateOnly": false,
      "url": "https://saudigazette.com.sa/article/667351/saudi-arabia/saudi-air-defenses-intercept-houthi-ballistic-missile-launched-toward-riyadh-region"
+    },
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+     "titleKo": "사우디아라비아가 미사일 요격하는 가운데 예멘 후티, 리야드 상업용 타워 위협",
+     "summary": "후티가 리야드 상업용 타워를 위협했고, 사우디는 미사일을 요격했다고 보도했어요.",
+     "reportedAt": "2026-12-31T11:24:07.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5"
     }
    ]
   },
@@ -1553,6 +1582,24 @@
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wWTZFRjdVaVBoNUpwc01IcEpIS29heUR2djRBU2FkdDZvWTh6TzB4MENMcWtvSW9CdzdVN0hUZTZfR0d6Yks4WmR3?oc=5"
   },
   {
+   "id": "d3fb3aee1901",
+   "outlet": "Reuters",
+   "official": false,
+   "claim": false,
+   "type": "missile",
+   "sev": "high",
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "titleKo": "사우디아라비아가 미사일 요격하는 가운데 예멘 후티, 리야드 상업용 타워 위협",
+   "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+   "summary": "후티가 리야드 상업용 타워를 위협했고, 사우디는 미사일을 요격했다고 보도했어요.",
+   "reportedAt": "2026-12-31T11:24:07.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5"
+  },
+  {
    "id": "d04de7c3f46f",
    "outlet": "SPA (사우디 국영통신)",
    "official": true,
@@ -1587,24 +1634,6 @@
    "reportedAt": "2026-12-31T05:25:45.000Z",
    "dateOnly": false,
    "url": "https://english.aawsat.com/node/5358705"
-  },
-  {
-   "id": "d3fb3aee1901",
-   "outlet": "Reuters",
-   "official": false,
-   "claim": false,
-   "type": "missile",
-   "sev": "high",
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "titleKo": "사우디아라비아가 미사일 요격하는 가운데 예멘 후티, 리야드 상업용 타워 위협",
-   "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
-   "summary": "후티가 리야드 상업용 타워를 위협했고, 사우디는 미사일을 요격했다고 보도했어요.",
-   "reportedAt": "2026-12-31T02:36:49.000Z",
-   "dateOnly": false,
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5"
   },
   {
    "id": "38b717b4b7c7",
@@ -2094,6 +2123,20 @@
     "firstSeen": 1798720835510
    },
    {
+    "id": "d3fb3aee1901",
+    "feed": "Reuters",
+    "cat": "wire",
+    "official": false,
+    "lang": "en",
+    "outlet": "Reuters",
+    "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
+    "reportedAt": 1798716247000,
+    "assumeSaudi": false,
+    "firstSeen": 1798686051544
+   },
+   {
     "id": "1849dfead63d",
     "feed": "Saudi Gazette",
     "cat": "local",
@@ -2134,20 +2177,6 @@
     "reportedAt": 1798694745000,
     "assumeSaudi": false,
     "firstSeen": 1798695039075
-   },
-   {
-    "id": "d3fb3aee1901",
-    "feed": "Reuters",
-    "cat": "wire",
-    "official": false,
-    "lang": "en",
-    "outlet": "Reuters",
-    "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
-    "reportedAt": 1798684609000,
-    "assumeSaudi": false,
-    "firstSeen": 1798686051544
    },
    {
     "id": "38b717b4b7c7",
