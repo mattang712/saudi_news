@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2027-01-01T14:50:29.177Z",
-  "lastAttemptAt": "2027-01-01T14:50:29.177Z",
+  "status": "partial",
+  "lastSuccessAt": "2027-01-01T15:00:41.187Z",
+  "lastAttemptAt": "2027-01-01T15:00:41.187Z",
   "aiSummary": true,
   "summaryAt": "2027-01-01T08:01:01.183Z",
   "aiError": null,
@@ -16,17 +16,17 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 13
+    "count": 12
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 18
+    "count": 17
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 10
+    "count": 8
    },
    {
     "name": "AFP",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 83
+    "count": 79
    },
    {
     "name": "Saudi Gazette",
@@ -46,22 +46,24 @@
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 172
+    "count": 171
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 30
+    "count": 31
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 1
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -69,38 +71,7 @@
     "count": 76
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-    "date": "2026-12-30",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -1255,38 +1226,6 @@
      "url": "https://saudigazette.com.sa/article/667307/saudi-arabia/saudi-arabia-reiterates-unwavering-support-for-sudans-sovereignty"
     }
    ]
-  },
-  {
-   "id": "692fb24f1507",
-   "articleIds": [
-    "faa29ec52be9"
-   ],
-   "type": "advisory",
-   "sev": "mid",
-   "status": "official",
-   "directive": "advice",
-   "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-   "titleAuto": false,
-   "regions": [
-    "airport"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-30T19:01:05.787Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "외교부 안전공지",
-     "cat": "official",
-     "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-     "titleKo": null,
-     "summary": "후티는 얀부 동부 송유관 펌프장, 자잔·나즈란 에너지 저장시설, 아브하 공항을 공격했다고 주장했어요. 사우디 측의 공식 확인은 없으며, 외교부는 우리 국민에게 출국하거나 여행을 취소·연기할 것을 권고해요.",
-     "reportedAt": "2026-12-29T15:00:00.000Z",
-     "dateOnly": true,
-     "url": "https://www.0404.go.kr"
-    }
-   ]
   }
  ],
  "timeline": [
@@ -1703,24 +1642,6 @@
    "reportedAt": "2026-12-29T19:10:08.000Z",
    "dateOnly": false,
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5"
-  },
-  {
-   "id": "faa29ec52be9",
-   "outlet": "외교부 안전공지",
-   "official": true,
-   "claim": false,
-   "type": "korean",
-   "sev": "mid",
-   "regions": [
-    "airport"
-   ],
-   "inferred": false,
-   "titleKo": null,
-   "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-   "summary": "후티는 얀부 동부 송유관 펌프장, 자잔·나즈란 에너지 저장시설, 아브하 공항을 공격했다고 주장했어요. 사우디 측의 공식 확인은 없으며, 외교부는 우리 국민에게 출국하거나 여행을 취소·연기할 것을 권고해요.",
-   "reportedAt": "2026-12-29T15:00:00.000Z",
-   "dateOnly": true,
-   "url": "https://www.0404.go.kr"
   }
  ],
  "_cache": {
@@ -2522,22 +2443,6 @@
     "reportedAt": 1798561689000,
     "assumeSaudi": false,
     "firstSeen": 1798564252451
-   },
-   {
-    "id": "faa29ec52be9",
-    "feed": "외교부 안전공지",
-    "cat": "official",
-    "official": true,
-    "lang": "ko",
-    "outlet": "외교부 안전공지",
-    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-    "snippet": "ㅇ 후티 반군은 12.29(월) △얀부 동부 송유관 펌프장 △자잔, 나즈란 에너지 저장시설 △아브하 공항 등에 대한 공격을 실시했다고 주장하였습니다. ㅇ 상기 주장에 대한 사우디측의 공식 확인은 없으나, 최근 아랍연합군과 후티 반군 간 상호 보복 공격이 이어지고 있고 사우디 전역에는 여행경보 3단계(출국권고)가 발령 중입니다. 사우디아라비아에 체류 중인 우리 국민께서는 긴요한 용무가 아닌 한 출국하시고, 여행예정자는 여행을 취소하거나 연기하실 것을 권고드립니다. ㅇ 불가피한 사유로 여행을 계획하시는 경우 사전 여행 계획과 비상연락처를 가족, 주변인에게 알리는 등 긴급 상황 발생에 대해 충분히 대비하시기 바라며, 불요불급한 용무로 잔류하시는 국민께서는 △식수, 식량, 의약품, 휴대용 조명, 보조배터리 등 비상",
-    "url": "https://www.0404.go.kr",
-    "reportedAt": 1798556400000,
-    "dateOnly": true,
-    "presetType": "korean",
-    "assumeSaudi": true,
-    "firstSeen": 1798657265787
    }
   ],
   "summaries": {
@@ -2570,7 +2475,6 @@
    "e3d4f94d9df9": "예멘과 사우디 곳곳에서 공습이 보도됐다는 내용을 다뤄요. 다른 중동 지역 소식도 함께 전해요.",
    "e3674f2d4e89": "후티가 사우디 시설 3곳을 공습했다고 전해요. 공격 주체의 주장이에요.",
    "b51a84c0b9d8": "후티는 아람코 정유시설의 유조선 피격 뒤 사우디 내 네 곳을 공격했다고 주장해요.",
-   "faa29ec52be9": "후티는 얀부 동부 송유관 펌프장, 자잔·나즈란 에너지 저장시설, 아브하 공항을 공격했다고 주장했어요. 사우디 측의 공식 확인은 없으며, 외교부는 우리 국민에게 출국하거나 여행을 취소·연기할 것을 권고해요.",
    "de8f0642e7c2": "사우디 연합군은 후티가 리야드 지역을 향해 발사한 탄도미사일을 방공망으로 요격해 파괴했다고 밝혔어요.",
    "2f5f46670c9c": "후티는 리야드의 상업용 건물을 표적으로 삼았다고 말하며 대피를 촉구했어요.",
    "f5dca262f4fa": "사우디 방공망이 리야드로 발사된 후티 탄도미사일을 격추했다고 보도했어요.",
@@ -2828,19 +2732,6 @@
     "regionInferred": false,
     "inferNote": "",
     "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "faa29ec52be9"
-    ],
-    "titleKo": "외교부, 후티의 얀부·자잔·아브하 공격 주장 관련 신변 유의 당부",
-    "type": "advisory",
-    "regions": [],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": true,
     "evacuationOrder": false,
     "occurredAt": null
    },
