@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2027-01-02T05:40:31.829Z",
-  "lastAttemptAt": "2027-01-02T05:40:31.829Z",
+  "status": "partial",
+  "lastSuccessAt": "2027-01-02T05:50:53.053Z",
+  "lastAttemptAt": "2027-01-02T05:50:53.053Z",
   "aiSummary": true,
   "summaryAt": "2027-01-02T05:30:34.710Z",
   "aiError": null,
@@ -15,94 +15,105 @@
   "sources": [
    {
     "name": "한국 주요 언론",
-    "ok": true,
-    "count": 21
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Reuters",
-    "ok": true,
-    "count": 41
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AP",
-    "ok": true,
-    "count": 22
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "AFP",
-    "ok": true,
-    "count": 12
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 101
+    "count": 50,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 43
+    "count": 34,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 166
+    "count": 167
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 31
+    "count": 25,
+    "note": "일부 주소 실패: HTTP 503"
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
-    "ok": true,
-    "count": 59
+    "ok": false,
+    "count": 0,
+    "error": "HTTP 503"
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-    "date": "2026-12-30",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "17f204a67450",
+   "articleIds": [
+    "28888d8caba1"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "사우디아라비아: 이란에서 알카르지주를 향해 발사된 탄도미사일 5발 요격·파괴",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2027-01-02T05:50:53.053Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Asharq Al-Awsat",
+     "cat": "local",
+     "title": "Saudi Arabia: 5 Ballistic Missiles Launched from Iran Toward Al-Kharj Governorate Intercepted and Destroyed",
+     "titleKo": "사우디아라비아: 이란에서 알카르지주를 향해 발사된 탄도미사일 5발 요격·파괴",
+     "summary": "",
+     "reportedAt": "2027-01-02T05:45:55.000Z",
+     "dateOnly": false,
+     "url": "https://english.aawsat.com/node/5359381"
+    }
+   ]
+  },
   {
    "id": "7f05638bbb4d",
    "articleIds": [
@@ -1205,6 +1216,24 @@
  ],
  "timeline": [
   {
+   "id": "28888d8caba1",
+   "outlet": "Asharq Al-Awsat",
+   "official": false,
+   "claim": false,
+   "type": "missile",
+   "sev": "high",
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "titleKo": "사우디아라비아: 이란에서 알카르지주를 향해 발사된 탄도미사일 5발 요격·파괴",
+   "title": "Saudi Arabia: 5 Ballistic Missiles Launched from Iran Toward Al-Kharj Governorate Intercepted and Destroyed",
+   "summary": "",
+   "reportedAt": "2027-01-02T05:45:55.000Z",
+   "dateOnly": false,
+   "url": "https://english.aawsat.com/node/5359381"
+  },
+  {
    "id": "68bdb8b5a671",
    "outlet": "SPA (사우디 국영통신)",
    "official": true,
@@ -1603,6 +1632,20 @@
  ],
  "_cache": {
   "articles": [
+   {
+    "id": "28888d8caba1",
+    "feed": "Asharq Al-Awsat",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Asharq Al-Awsat",
+    "title": "Saudi Arabia: 5 Ballistic Missiles Launched from Iran Toward Al-Kharj Governorate Intercepted and Destroyed",
+    "snippet": "",
+    "url": "https://english.aawsat.com/node/5359381",
+    "reportedAt": 1798868755000,
+    "assumeSaudi": false,
+    "firstSeen": 1798869053053
+   },
    {
     "id": "b12c0a02c317",
     "feed": "한국 주요 언론",
@@ -2452,7 +2495,8 @@
    "3d8cd0abc09f": "미국·이스라엘의 이란 공격 후 미사일 위협에 대응하는 사우디아라비아·UAE·쿠웨이트",
    "a6646abdef6a": "미국과 이스라엘의 이란 공격 후 미사일 위협에 대처하는 걸프 국가들",
    "94c901afd73e": "사우디아라비아, 이란에서 발사된 미사일 5기 요격했다고 밝혀… 대응 권리 유보",
-   "68bdb8b5a671": "외교부: 사우디아라비아, 알카르즈주에 대한 이란의 노골적이고 무책임한 공격 강력 규탄"
+   "68bdb8b5a671": "외교부: 사우디아라비아, 알카르즈주에 대한 이란의 노골적이고 무책임한 공격 강력 규탄",
+   "28888d8caba1": "사우디아라비아: 이란에서 알카르지주를 향해 발사된 탄도미사일 5발 요격·파괴"
   },
   "aiClusters": [
    {
@@ -2783,6 +2827,12 @@
    {
     "articleIds": [
      "e3c7e4a79c27"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "28888d8caba1"
     ],
     "fromRule": true
    }
