@@ -1,16 +1,16 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2027-01-02T02:50:24.670Z",
-  "lastAttemptAt": "2027-01-02T02:50:24.670Z",
+  "status": "partial",
+  "lastSuccessAt": "2027-01-02T03:00:43.933Z",
+  "lastAttemptAt": "2027-01-02T03:00:43.933Z",
   "aiSummary": true,
-  "summaryAt": "2027-01-02T02:30:32.749Z",
+  "summaryAt": "2027-01-02T03:00:43.933Z",
   "aiError": null,
   "summaryKo": [
-   "사우디는 이란 미사일 5발을 요격했다고 밝혔어요.",
-   "담맘·자푸라·공항 관련 보도는 없어요.",
-   "국영통신은 리야드 서부 향 무인기 2대 요격을 전했어요.",
-   "후티 운영 매체는 사나 북부 공습 사망자가 11명이라고 보도했어요."
+   "사우디는 알카르지행 이란 미사일 5발을 요격했다고 밝혔어요.",
+   "국영통신은 리야드행 후티 무인기 2대 요격을 전했어요.",
+   "후티 운영 매체는 사나 북쪽 공습 사망 11명을 주장했어요.",
+   "사우디 외교부는 이란 사태의 긴장 완화를 촉구했어요."
   ],
   "sources": [
    {
@@ -21,27 +21,29 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 37
+    "count": 18,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 27
+    "count": 24
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 9
+    "count": 10,
+    "note": "일부 주소 실패: HTTP 429"
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 99
+    "count": 101
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 47
+    "count": 46
    },
    {
     "name": "Asharq Al-Awsat",
@@ -55,91 +57,33 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
     "ok": true,
-    "count": 58
+    "count": 57
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-    "date": "2026-12-30",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
-   "id": "4c14b4c178f6",
-   "articleIds": [
-    "3d8cd0abc09f"
-   ],
-   "type": "missile",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "미국·이스라엘의 이란 공격 후 미사일 위협에 대응하는 사우디아라비아·UAE·쿠웨이트",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2027-01-02T02:20:32.101Z",
-   "aiNote": null,
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Saudi Arabia, UAE and Kuwait deal with missile threats after US, Israel attack Iran",
-     "titleKo": "미국·이스라엘의 이란 공격 후 미사일 위협에 대응하는 사우디아라비아·UAE·쿠웨이트",
-     "summary": "",
-     "reportedAt": "2027-01-02T02:18:41.000Z",
-     "dateOnly": false,
-     "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-uae-and-kuwait-deal-with-missile-threats-after-us-israel-attack-iran-3018543"
-    }
-   ]
-  },
-  {
-   "id": "fed8a88e7fd7",
+   "id": "f3ebc37280f1",
    "articleIds": [
     "bc1621021c16",
-    "4ea23bf08e9e"
+    "20b0caaa2328",
+    "4ea23bf08e9e",
+    "a6646abdef6a",
+    "3d8cd0abc09f"
    ],
    "type": "missile",
    "sev": "high",
@@ -148,65 +92,63 @@
    "title": "[속보] 사우디 \"이란이 쏜 탄도미사일 5발 요격\"",
    "titleAuto": false,
    "regions": [
-    "all"
+    "riyadh"
    ],
-   "inferred": false,
-   "inferNote": null,
+   "inferred": true,
+   "inferNote": "알카르지 주는 리야드 지역에 속한다고 추정해요.",
    "occurredAt": null,
-   "collectedAt": "2027-01-02T02:20:32.101Z",
-   "aiNote": null,
+   "collectedAt": "2027-01-02T02:10:30.331Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
     {
      "outlet": "연합뉴스",
      "cat": "kr",
      "title": "[속보] 사우디 \"이란이 쏜 탄도미사일 5발 요격\"",
      "titleKo": null,
-     "summary": "",
+     "summary": "사우디는 이란이 발사한 탄도미사일 5발을 요격했다고 밝혔어요.",
      "reportedAt": "2027-01-02T02:02:43.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQMEhWanNfY1JRak9hWG9YQ1lybWlBQUZNVDFoSTRfRFl6Y3FBeGpoRm1NdkI3SlYwVEI4UmJqTktKMGNoZWE1ZU01bE1naWR3MVFfa2YwclBxR0E?oc=5"
+    },
+    {
+     "outlet": "한국경제",
+     "cat": "kr",
+     "title": "[속보] 사우디 \"이란이 쏜 탄도미사일 5발 요격\" [AFP]",
+     "titleKo": null,
+     "summary": "사우디는 이란이 발사한 탄도미사일 5발을 요격했다고 밝혔어요.",
+     "reportedAt": "2027-01-02T02:04:12.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FdEIwdGNtaWJlNkJMdWFQYU9LZ09kRjVxYUpZaFpsVUhjQWhjdE05dVdBaEhiUDM5TVVYNGZtRXdUcThySUR2cUpIdTEtcHV6ZWF2VklWNk84UQ?oc=5"
     },
     {
      "outlet": "매일경제",
      "cat": "kr",
      "title": "[속보] 사우디 “이란이 쏜 탄도미사일 5발 요격”",
      "titleKo": null,
-     "summary": "",
+     "summary": "사우디는 이란이 발사한 탄도미사일 5발을 요격했다고 밝혔어요.",
      "reportedAt": "2027-01-02T02:09:13.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VcHkwR1JfZFl4cl9VNGVNTG1NSjlORUg3ZXdvenplWXJCVkJ2RnNtckNWU1M5bDE1ampVY3ZXZGdIRWhqaHdIM3RIV21ZbkZCdFE?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "422bbaf36d49",
-   "articleIds": [
-    "20b0caaa2328"
-   ],
-   "type": "missile",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "[속보] 사우디 \"이란이 쏜 탄도미사일 5발 요격\" [AFP]",
-   "titleAuto": false,
-   "regions": [
-    "all"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2027-01-02T02:10:30.331Z",
-   "aiNote": null,
-   "sources": [
+    },
     {
-     "outlet": "한국경제",
-     "cat": "kr",
-     "title": "[속보] 사우디 \"이란이 쏜 탄도미사일 5발 요격\" [AFP]",
-     "titleKo": null,
-     "summary": "",
-     "reportedAt": "2027-01-02T02:04:12.000Z",
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Gulf states deal with missile threats after US and Israel attack Iran",
+     "titleKo": "미국과 이스라엘의 이란 공격 후 미사일 위협에 대처하는 걸프 국가들",
+     "summary": "걸프 국가들이 미사일 위협에 대응 중이며, 사우디는 알카르지 주를 향한 이란 탄도미사일 5발을 요격했다고 밝혔어요.",
+     "reportedAt": "2027-01-02T02:18:41.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FdEIwdGNtaWJlNkJMdWFQYU9LZ09kRjVxYUpZaFpsVUhjQWhjdE05dVdBaEhiUDM5TVVYNGZtRXdUcThySUR2cUpIdTEtcHV6ZWF2VklWNk84UQ?oc=5"
+     "url": "https://www.arabnews.com/saudi-arabia/gulf-states-deal-with-missile-threats-after-us-and-israel-attack-iran-3018543"
+    },
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Saudi Arabia, UAE and Kuwait deal with missile threats after US, Israel attack Iran",
+     "titleKo": "미국·이스라엘의 이란 공격 후 미사일 위협에 대응하는 사우디아라비아·UAE·쿠웨이트",
+     "summary": "미국과 이스라엘의 이란 공격 뒤 사우디아라비아와 아랍에미리트, 쿠웨이트가 미사일 위협에 대응하고 있다고 전해요.",
+     "reportedAt": "2027-01-02T02:19:46.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcTdnLS13OUxyOTgwYUZYLVJUQ000ZkQybnA1Z1ZWeWFmT1ZlS1otT1l2d240V0VKcms5eDB2S3p3N3VWUzNJXzllbUJsajFsNVAwVHl4UEt1UUlhMDhIYUxKTDBiLVVOV2F5UnJtUGhWM0FQLTNpOEl4VHcxRzdCcURkbHRhODI5YUc3VWJiQm1Zam1iSVh0bmdhM1Q3ZGtIX1dscE9FTG51bEpzRFlYRVlRUmJVWlU4Q29JX3ZST1BleU5KS1E?oc=5"
     }
    ]
   },
@@ -219,7 +161,7 @@
    "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "사우디, 미·이스라엘의 이란 공격에 긴장 완화 촉구",
+   "title": "사우디 외교부, 미·이스라엘의 이란 공격 뒤 긴장 완화 촉구",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -251,7 +193,7 @@
    "sev": "mid",
    "status": "claim",
    "directive": null,
-   "title": "후티 운영 방송, 사우디 공습으로 사나 북부서 11명 사망했다고 보도",
+   "title": "후티 운영 매체, 사나 북쪽 사우디 공습으로 11명 사망했다고 주장",
    "titleAuto": true,
    "regions": [
     "all"
@@ -283,7 +225,7 @@
    "sev": "high",
    "status": "official",
    "directive": null,
-   "title": "연합군, 리야드 지역으로 향한 후티 무인기 2대 요격",
+   "title": "연합군, 리야드 지역을 향한 후티 무인기 2대 요격",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -307,16 +249,15 @@
    ]
   },
   {
-   "id": "812063454d82",
+   "id": "11297d2a4acb",
    "articleIds": [
-    "d04de7c3f46f",
     "77a3e56a60e0"
    ],
    "type": "security",
    "sev": "mid",
    "status": "official",
    "directive": null,
-   "title": "바레인과 아랍연맹, 후티의 사우디 공격 규탄",
+   "title": "바레인, 후티의 사우디 민간·경제 시설 공격 규탄",
    "titleAuto": true,
    "regions": [
     "all"
@@ -324,19 +265,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-31T10:30:35.783Z",
+   "collectedAt": "2027-01-01T08:01:01.183Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Arab League Condemns Terrorist Houthi Militia Attacks on Saudi Arabia",
-     "titleKo": "아랍연맹, 사우디아라비아에 대한 테러리스트 후티 민병대의 공격 규탄",
-     "summary": "아랍연맹이 후티의 사우디 공격을 규탄했어요.",
-     "reportedAt": "2026-12-31T09:23:08.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lN1poVzZJbWtYaDNEbzh5Ym9mS0NtckVtbWFxU3E0LURfdWIzME5OMk5UTVl0Y2Z3Uk9DODFla2VuckJFUUhUZHM1dGJwODdUMmk5UERPeEJpc3dOekEtWUo3TU9wOHYzZGc?oc=5"
-    },
     {
      "outlet": "SPA (사우디 국영통신)",
      "cat": "local",
@@ -362,7 +293,7 @@
    "sev": "high",
    "status": "official",
    "directive": null,
-   "title": "연합군, 리야드·서부로 향한 후티 미사일과 무인기 요격",
+   "title": "연합군, 리야드행 순항미사일·무인기와 홍해의 폭발물 적재 선박 대응",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -502,74 +433,12 @@
    ]
   },
   {
-   "id": "7d6c52aaebcd",
+   "id": "1fa07967b69f",
    "articleIds": [
-    "313181e7f02b",
-    "7af1c0fee642",
-    "e4de112bdd6a",
-    "860ce4bc98df"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "official",
-   "directive": null,
-   "title": "사우디, 시리아 남부에 대한 이스라엘 공격 규탄",
-   "titleAuto": true,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-31T12:40:35.510Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Arab News",
-     "cat": "local",
-     "title": "Saudi Arabia condemns Israeli attacks in southern Syria",
-     "titleKo": "사우디아라비아, 시리아 남부에 대한 이스라엘의 공격 규탄",
-     "summary": "사우디는 시리아 남부 다라와 쿠네이트라 일대에 대한 이스라엘의 공격을 강하게 규탄했어요. 사우디 측은 민간인이 다치고 일부가 구금됐다고 밝혔어요.",
-     "reportedAt": "2026-12-31T12:25:23.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlFRYlFKV0dibVAyVWxGTVpvTXBkV1ZhczFlb0hUeFBZUk01bl9IWC1fRTBYd0h5UXRJOGY0Mkl5ejU2X0ltTTNBMk53S2FkTmVBT01Sa3VVY3NGR1dtdnRpa0lqVEZIR2FDZndiWHlnSWMtdXdiUWtBcnlsVG9oMkhzZ0NZUFRZekd6SDk3WjZrOUFvV1VDWEdVRkljS0w2dFRF?oc=5"
-    },
-    {
-     "outlet": "Saudi Gazette",
-     "cat": "local",
-     "title": "Saudi Arabia strongly condemns Israeli attacks on Syria",
-     "titleKo": "사우디, 시리아에 대한 이스라엘 공격 강력 규탄",
-     "summary": "사우디는 민간인 부상과 구금이 발생한 시리아 내 이스라엘 공격을 규탄했어요. 공격 지역으로 다라와 쿠네이트라의 여러 지역이 언급됐어요.",
-     "reportedAt": "2026-12-31T13:46:07.000Z",
-     "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/667357/saudi-arabia/saudi-arabia-strongly-condemns-israeli-attacks-on-syria"
-    },
-    {
-     "outlet": "SPA (사우디 국영통신)",
-     "cat": "local",
-     "title": "Saudi Arabia Condemns Israeli Attacks on Countryside of Daraa and Quneitra in Syria",
-     "titleKo": "사우디아라비아, 시리아 다라·쿠네이트라 농촌 지역에 대한 이스라엘의 공격 규탄",
-     "summary": "사우디아라비아가 시리아 다라와 쿠네이트라 시골 지역에 대한 이스라엘 공격을 규탄했어요.",
-     "reportedAt": "2026-12-31T13:49:37.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wWTZFRjdVaVBoNUpwc01IcEpIS29heUR2djRBU2FkdDZvWTh6TzB4MENMcWtvSW9CdzdVN0hUZTZfR0d6Yks4WmR3?oc=5"
-    },
-    {
-     "outlet": "Asharq Al-Awsat",
-     "cat": "local",
-     "title": "Saudi Arabia Condemns Israeli Attacks on Syria’s Daraa and Quneitra Countrysides",
-     "titleKo": "사우디아라비아, 시리아 다라·쿠네이트라 지방에 대한 이스라엘의 공격 규탄",
-     "summary": "사우디아라비아가 시리아 다라와 쿠네이트라 농촌 지역에 대한 이스라엘의 공격을 규탄했어요.",
-     "reportedAt": "2026-12-31T16:40:01.000Z",
-     "dateOnly": false,
-     "url": "https://english.aawsat.com/node/5358972"
-    }
-   ]
-  },
-  {
-   "id": "c0764b7d75c4",
-   "articleIds": [
+    "2f5f46670c9c",
     "de8f0642e7c2",
+    "64b7e140202f",
+    "ccbe755ab550",
     "f5dca262f4fa",
     "1849dfead63d",
     "d3fb3aee1901"
@@ -578,17 +447,27 @@
    "sev": "high",
    "status": "official",
    "directive": null,
-   "title": "사우디 방공망, 리야드로 향한 후티 탄도미사일 요격",
-   "titleAuto": true,
+   "title": "예멘 후티 반군, 사우디 수도 54층 빌딩 공격 예고…\"즉시 대피하라\"",
+   "titleAuto": false,
    "regions": [
     "riyadh"
    ],
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-31T01:10:44.907Z",
+   "collectedAt": "2026-12-30T23:20:38.732Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
+    {
+     "outlet": "Reuters",
+     "cat": "wire",
+     "title": "Yemen's Houthis urge evacuation of Riyadh commercial tower, say it is a target",
+     "titleKo": "예멘 후티, 리야드 상업용 타워 대피 촉구…표적이라고 밝혀",
+     "summary": "후티는 리야드의 상업용 건물을 표적으로 삼았다고 말하며 대피를 촉구했어요.",
+     "reportedAt": "2026-12-30T23:32:56.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5"
+    },
     {
      "outlet": "SPA (사우디 국영통신)",
      "cat": "local",
@@ -598,6 +477,26 @@
      "reportedAt": "2026-12-31T01:03:03.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9SQnZ1U0VDcURzc2FGcG5IVEw5OVFCS2RtM2xPbWpGdllydEl0WEdVZlVTRHRuZWhJeDZYWXh0YVB4Ukc3aVkxblFB?oc=5"
+    },
+    {
+     "outlet": "뉴스1",
+     "cat": "kr",
+     "title": "예멘 후티 반군, 사우디 수도 54층 빌딩 공격 예고…\"즉시 대피하라\"",
+     "titleKo": null,
+     "summary": "후티가 사우디 수도의 54층 건물을 공격 대상으로 예고하며 즉시 대피를 촉구했어요.",
+     "reportedAt": "2026-12-31T01:31:49.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3YzVnb1BQbVNKRVNXd0oyWnhiUlNBTENMdUpUWkdzUDhVNWZaVTEwQVpwZHlIOXMtOS02ZS1HX0dLMEZ1UDVBcThaSlh6Q1luR3FReWtkUzFIVEk1ZlVqWExn?oc=5"
+    },
+    {
+     "outlet": "뉴시스",
+     "cat": "kr",
+     "title": "사우디 연합군, 수도 리야드의 타워 빌딩 향한 후티무인기 요격",
+     "titleKo": null,
+     "summary": "사우디 연합군이 리야드 타워를 향한 후티 무인기를 요격했다고 보도했어요.",
+     "reportedAt": "2026-12-31T01:46:18.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WU25BVEZpUGo1bFhsVHg0VGZJYTF6bGhUVnowYVNmakNnWlZUcTVnOTdtR1VHWHpxd25XQ3RDbzI0c0xWcGxJS0hFMFJFTzlsWHFhaHlVMlM5VlBXY1JVQkFSaUhudXlya2NydUE3dVdGRmZEX3FkRNIBeEFVX3lxTE5WU25BVEZpUGo1bFhsVHg0VGZJYTF6bGhUVnowYVNmakNnWlZUcTVnOTdtR1VHWHpxd25XQ3RDbzI0c0xWcGxJS0hFMFJFTzlsWHFhaHlVMlM5VlBXY1JVQkFSaUhudXlya2NydUE3dVdGRmZEX3FkRA?oc=5"
     },
     {
      "outlet": "Asharq Al-Awsat",
@@ -632,6 +531,38 @@
    ]
   },
   {
+   "id": "424c93c1ce52",
+   "articleIds": [
+    "d04de7c3f46f"
+   ],
+   "type": "advisory",
+   "sev": "mid",
+   "status": "official",
+   "directive": "advice",
+   "title": "아랍연맹, 후티의 사우디 공격 규탄",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-31T10:30:35.783Z",
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Arab League Condemns Terrorist Houthi Militia Attacks on Saudi Arabia",
+     "titleKo": "아랍연맹, 사우디아라비아에 대한 테러리스트 후티 민병대의 공격 규탄",
+     "summary": "아랍연맹이 후티의 사우디 공격을 규탄했어요.",
+     "reportedAt": "2026-12-31T09:23:08.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lN1poVzZJbWtYaDNEbzh5Ym9mS0NtckVtbWFxU3E0LURfdWIzME5OMk5UTVl0Y2Z3Uk9DODFla2VuckJFUUhUZHM1dGJwODdUMmk5UERPeEJpc3dOekEtWUo3TU9wOHYzZGc?oc=5"
+    }
+   ]
+  },
+  {
    "id": "3a45872b0fb1",
    "articleIds": [
     "38b717b4b7c7"
@@ -640,7 +571,7 @@
    "sev": "high",
    "status": "single",
    "directive": null,
-   "title": "사우디 관련 후티 공격 보도 뒤 국제유가 변동",
+   "title": "리야드에 대한 후티 공격 보도 뒤 유가 상승",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -785,81 +716,6 @@
    ]
   },
   {
-   "id": "7f4a67ed5b43",
-   "articleIds": [
-    "ccbe755ab550"
-   ],
-   "type": "drone",
-   "sev": "high",
-   "status": "single",
-   "directive": null,
-   "title": "사우디 연합군, 수도 리야드의 타워 빌딩 향한 후티무인기 요격",
-   "titleAuto": false,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-31T01:50:32.029Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "뉴시스",
-     "cat": "kr",
-     "title": "사우디 연합군, 수도 리야드의 타워 빌딩 향한 후티무인기 요격",
-     "titleKo": null,
-     "summary": "사우디 연합군이 리야드 타워를 향한 후티 무인기를 요격했다고 보도했어요.",
-     "reportedAt": "2026-12-31T01:46:18.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WU25BVEZpUGo1bFhsVHg0VGZJYTF6bGhUVnowYVNmakNnWlZUcTVnOTdtR1VHWHpxd25XQ3RDbzI0c0xWcGxJS0hFMFJFTzlsWHFhaHlVMlM5VlBXY1JVQkFSaUhudXlya2NydUE3dVdGRmZEX3FkRNIBeEFVX3lxTE5WU25BVEZpUGo1bFhsVHg0VGZJYTF6bGhUVnowYVNmakNnWlZUcTVnOTdtR1VHWHpxd25XQ3RDbzI0c0xWcGxJS0hFMFJFTzlsWHFhaHlVMlM5VlBXY1JVQkFSaUhudXlya2NydUE3dVdGRmZEX3FkRA?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "1caa150c22f0",
-   "articleIds": [
-    "2f5f46670c9c",
-    "64b7e140202f"
-   ],
-   "type": "security",
-   "sev": "mid",
-   "status": "claim",
-   "directive": null,
-   "title": "예멘 후티 반군, 사우디 수도 54층 빌딩 공격 예고…\"즉시 대피하라\"",
-   "titleAuto": false,
-   "regions": [
-    "riyadh"
-   ],
-   "inferred": false,
-   "inferNote": null,
-   "occurredAt": null,
-   "collectedAt": "2026-12-30T23:20:38.732Z",
-   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "cat": "wire",
-     "title": "Yemen's Houthis urge evacuation of Riyadh commercial tower, say it is a target",
-     "titleKo": "예멘 후티, 리야드 상업용 타워 대피 촉구…표적이라고 밝혀",
-     "summary": "후티는 리야드의 상업용 건물을 표적으로 삼았다고 말하며 대피를 촉구했어요.",
-     "reportedAt": "2026-12-30T23:32:56.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5"
-    },
-    {
-     "outlet": "뉴스1",
-     "cat": "kr",
-     "title": "예멘 후티 반군, 사우디 수도 54층 빌딩 공격 예고…\"즉시 대피하라\"",
-     "titleKo": null,
-     "summary": "후티가 사우디 수도의 54층 건물을 공격 대상으로 예고하며 즉시 대피를 촉구했어요.",
-     "reportedAt": "2026-12-31T01:31:49.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3YzVnb1BQbVNKRVNXd0oyWnhiUlNBTENMdUpUWkdzUDhVNWZaVTEwQVpwZHlIOXMtOS02ZS1HX0dLMEZ1UDVBcThaSlh6Q1luR3FReWtkUzFIVEk1ZlVqWExn?oc=5"
-    }
-   ]
-  },
-  {
    "id": "b6e7f6fea6b1",
    "articleIds": [
     "e3d4f94d9df9"
@@ -868,7 +724,7 @@
    "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "예멘·사우디아라비아 곳곳서 공습 보도… 기타 중동 소식",
+   "title": "예멘과 사우디 등에서 공습 보도",
    "titleAuto": true,
    "regions": [
     "all"
@@ -877,7 +733,7 @@
    "inferNote": null,
    "occurredAt": null,
    "collectedAt": "2026-12-30T20:20:56.005Z",
-   "aiNote": null,
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
     {
      "outlet": "AP",
@@ -901,7 +757,7 @@
    "sev": "high",
    "status": "multi",
    "directive": null,
-   "title": "후티 발사체, 자잔 지역에 떨어져 당국이 피해 확인",
+   "title": "연합군 발표: 후티 발사체가 자잔 지역에 떨어져 당국이 피해를 확인 중",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -939,11 +795,11 @@
    "articleIds": [
     "6600417660ca"
    ],
-   "type": "drone",
-   "sev": "high",
+   "type": "security",
+   "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "민방위청, 위험·재난 대응 위해 스마트 헬멧과 팔콘 드론 투입",
+   "title": "사우디 민방위, 재난 대응용 스마트 헬멧과 드론 도입",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -952,7 +808,7 @@
    "inferNote": null,
    "occurredAt": null,
    "collectedAt": "2026-12-30T15:40:37.120Z",
-   "aiNote": null,
+   "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
     {
      "outlet": "Saudi Gazette",
@@ -975,7 +831,7 @@
    "sev": "mid",
    "status": "claim",
    "directive": null,
-   "title": "후티 보건부, 사우디 공습으로 예멘서 12명 사망했다고 발표",
+   "title": "후티 보건부, 예멘에서 사우디 공습으로 12명 사망했다고 밝혀",
    "titleAuto": true,
    "regions": [
     "all"
@@ -1007,7 +863,7 @@
    "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "연합군, 후티의 미사일·무인기 부품 조립 시설 파괴",
+   "title": "연합군, 후티의 미사일·무인기 부품 조립 작업장 파괴",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -1037,11 +893,11 @@
     "c7ab28cfaa55",
     "294c05578d88"
    ],
-   "type": "missile",
+   "type": "drone",
    "sev": "high",
    "status": "official",
    "directive": null,
-   "title": "연합군, 사우디 남부·서부로 향한 후티 무인기와 순항미사일 요격",
+   "title": "연합군, 사우디 남부·서부를 향한 후티 무인기와 순항미사일 요격",
    "titleAuto": true,
    "regions": [
     "riyadh"
@@ -1093,7 +949,7 @@
    "sev": "mid",
    "status": "single",
    "directive": null,
-   "title": "사우디 민방위, 자잔의 위험 경보 해제",
+   "title": "사우디 민방위, 후티 위협 뒤 자잔의 위험 경보 해제",
    "titleAuto": true,
    "regions": [
     "all"
@@ -1525,11 +1381,25 @@
     "lang": "en",
     "outlet": "Arab News",
     "title": "Saudi Arabia, UAE and Kuwait deal with missile threats after US, Israel attack Iran",
-    "snippet": "RIYADH: Gulf states were dealing with missile threats early on Saturday as the US and Israel escalated a regional conflict with Tehran by launching massive attacks across Iran. Saudi Arabia said it intercepted five ballistic missiles launched by Iran that were heading toward Al-Kharj governorate, southeast of Riyadh. The Saudi Civil Defense issued an alert for Al-Kharj, then gave the all clear whe",
-    "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-uae-and-kuwait-deal-with-missile-threats-after-us-israel-attack-iran-3018543",
-    "reportedAt": 1798856321000,
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcTdnLS13OUxyOTgwYUZYLVJUQ000ZkQybnA1Z1ZWeWFmT1ZlS1otT1l2d240V0VKcms5eDB2S3p3N3VWUzNJXzllbUJsajFsNVAwVHl4UEt1UUlhMDhIYUxKTDBiLVVOV2F5UnJtUGhWM0FQLTNpOEl4VHcxRzdCcURkbHRhODI5YUc3VWJiQm1Zam1iSVh0bmdhM1Q3ZGtIX1dscE9FTG51bEpzRFlYRVlRUmJVWlU4Q29JX3ZST1BleU5KS1E?oc=5",
+    "reportedAt": 1798856386000,
     "assumeSaudi": false,
     "firstSeen": 1798856432101
+   },
+   {
+    "id": "a6646abdef6a",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Gulf states deal with missile threats after US and Israel attack Iran",
+    "snippet": "RIYADH: Gulf states were dealing with missile threats early on Saturday as the US and Israel escalated a regional conflict with Tehran by launching massive attacks across Iran. Saudi Arabia said it intercepted five ballistic missiles launched by Iran that were heading toward Al-Kharj governorate, southeast of Riyadh. The Saudi Civil Defense issued an alert for Al-Kharj, then gave the all clear whe",
+    "url": "https://www.arabnews.com/saudi-arabia/gulf-states-deal-with-missile-threats-after-us-and-israel-attack-iran-3018543",
+    "reportedAt": 1798856321000,
+    "assumeSaudi": false,
+    "firstSeen": 1798858843933
    },
    {
     "id": "4ea23bf08e9e",
@@ -2261,7 +2131,12 @@
    "c2d34e124052": "연합군이 리야드 방향 후티 무인기와 순항미사일, 홍해의 폭발물 적재 선박을 파괴했다고 보도했어요.",
    "d71335ab8989": "후티가 운영하는 알마시라TV는 사우디의 사나 북쪽 공습으로 11명이 숨졌다고 보도했어요.",
    "a2e1b0905821": "미국과 이스라엘이 이란을 공격하자 사우디는 긴장 고조를 멈추라고 촉구했어요. 사우디 외교부는 상황을 깊은 우려 속에 지켜보고 있다고 밝혔어요.",
-   "efdb5c9670c6": "연합군은 후티가 리야드 지역을 향해 발사한 무인기 2대를 방공망이 요격해 파괴했다고 밝혔어요."
+   "efdb5c9670c6": "연합군은 후티가 리야드 지역을 향해 발사한 무인기 2대를 방공망이 요격해 파괴했다고 밝혔어요.",
+   "3d8cd0abc09f": "미국과 이스라엘의 이란 공격 뒤 사우디아라비아와 아랍에미리트, 쿠웨이트가 미사일 위협에 대응하고 있다고 전해요.",
+   "a6646abdef6a": "걸프 국가들이 미사일 위협에 대응 중이며, 사우디는 알카르지 주를 향한 이란 탄도미사일 5발을 요격했다고 밝혔어요.",
+   "4ea23bf08e9e": "사우디는 이란이 발사한 탄도미사일 5발을 요격했다고 밝혔어요.",
+   "20b0caaa2328": "사우디는 이란이 발사한 탄도미사일 5발을 요격했다고 밝혔어요.",
+   "bc1621021c16": "사우디는 이란이 발사한 탄도미사일 5발을 요격했다고 밝혔어요."
   },
   "titlesKo": {
    "71c23b68a242": "예멘 후티 반군, 사우디 에너지 시설 공격 주장… 홍해 항구들에 경고",
@@ -2298,14 +2173,34 @@
    "d71335ab8989": "예멘 후티 운영 알마시라 TV, 사나 북부 사우디 공습으로 11명 사망했다고 전해",
    "efdb5c9670c6": "연합군: 방공망, 테러리스트 후티 민병대가 사우디아라비아 서부 리야드 지역을 향해 발사한 무인기 2대 요격·파괴",
    "a2e1b0905821": "미국·이스라엘의 이란 대규모 공격 속 사우디아라비아, 긴장 고조 중단 촉구",
-   "3d8cd0abc09f": "미국·이스라엘의 이란 공격 후 미사일 위협에 대응하는 사우디아라비아·UAE·쿠웨이트"
+   "3d8cd0abc09f": "미국·이스라엘의 이란 공격 후 미사일 위협에 대응하는 사우디아라비아·UAE·쿠웨이트",
+   "a6646abdef6a": "미국과 이스라엘의 이란 공격 후 미사일 위협에 대처하는 걸프 국가들"
   },
   "aiClusters": [
    {
     "articleIds": [
+     "3d8cd0abc09f",
+     "a6646abdef6a",
+     "4ea23bf08e9e",
+     "20b0caaa2328",
+     "bc1621021c16"
+    ],
+    "titleKo": "사우디가 이란발 탄도미사일 5발을 요격했다고 밝혔어요",
+    "type": "missile",
+    "regions": [
+     "riyadh"
+    ],
+    "regionInferred": true,
+    "inferNote": "알카르지 주는 리야드 지역에 속한다고 추정해요.",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
      "a2e1b0905821"
     ],
-    "titleKo": "사우디, 미·이스라엘의 이란 공격에 긴장 완화 촉구",
+    "titleKo": "사우디 외교부, 미·이스라엘의 이란 공격 뒤 긴장 완화 촉구",
     "type": "advisory",
     "regions": [],
     "regionInferred": false,
@@ -2318,7 +2213,7 @@
     "articleIds": [
      "d71335ab8989"
     ],
-    "titleKo": "후티 운영 방송, 사우디 공습으로 사나 북부서 11명 사망했다고 보도",
+    "titleKo": "후티 운영 매체, 사나 북쪽 사우디 공습으로 11명 사망했다고 주장",
     "type": "security",
     "regions": [],
     "regionInferred": false,
@@ -2331,7 +2226,7 @@
     "articleIds": [
      "efdb5c9670c6"
     ],
-    "titleKo": "연합군, 리야드 지역으로 향한 후티 무인기 2대 요격",
+    "titleKo": "연합군, 리야드 지역을 향한 후티 무인기 2대 요격",
     "type": "drone",
     "regions": [
      "riyadh"
@@ -2344,10 +2239,9 @@
    },
    {
     "articleIds": [
-     "77a3e56a60e0",
-     "d04de7c3f46f"
+     "77a3e56a60e0"
     ],
-    "titleKo": "바레인과 아랍연맹, 후티의 사우디 공격 규탄",
+    "titleKo": "바레인, 후티의 사우디 민간·경제 시설 공격 규탄",
     "type": "security",
     "regions": [],
     "regionInferred": false,
@@ -2364,7 +2258,7 @@
      "e484e865a388",
      "d8aefc143db3"
     ],
-    "titleKo": "연합군, 리야드·서부로 향한 후티 미사일과 무인기 요격",
+    "titleKo": "연합군, 리야드행 순항미사일·무인기와 홍해의 폭발물 적재 선박 대응",
     "type": "missile",
     "regions": [
      "riyadh"
@@ -2383,23 +2277,7 @@
      "ecce142eb1ec",
      "d517c8692298"
     ],
-    "titleKo": "연합군, 후티가 홍해 남부에 기뢰를 부설하기 시작했다고 발표",
-    "type": "security",
-    "regions": [],
-    "regionInferred": false,
-    "inferNote": "",
-    "claimOnly": false,
-    "evacuationOrder": false,
-    "occurredAt": null
-   },
-   {
-    "articleIds": [
-     "860ce4bc98df",
-     "e4de112bdd6a",
-     "7af1c0fee642",
-     "313181e7f02b"
-    ],
-    "titleKo": "사우디, 시리아 남부에 대한 이스라엘 공격 규탄",
+    "titleKo": "연합군, 후티가 홍해 남부에 해상 기뢰를 부설하기 시작했다고 밝혀",
     "type": "security",
     "regions": [],
     "regionInferred": false,
@@ -2413,9 +2291,12 @@
      "d3fb3aee1901",
      "1849dfead63d",
      "f5dca262f4fa",
-     "de8f0642e7c2"
+     "ccbe755ab550",
+     "64b7e140202f",
+     "de8f0642e7c2",
+     "2f5f46670c9c"
     ],
-    "titleKo": "사우디 방공망, 리야드로 향한 후티 탄도미사일 요격",
+    "titleKo": "후티의 리야드 상업용 타워 위협 속 미사일·무인기 요격",
     "type": "missile",
     "regions": [
      "riyadh"
@@ -2428,11 +2309,26 @@
    },
    {
     "articleIds": [
+     "d04de7c3f46f"
+    ],
+    "titleKo": "아랍연맹, 후티의 사우디 공격 규탄",
+    "type": "advisory",
+    "regions": [],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
+   },
+   {
+    "articleIds": [
      "38b717b4b7c7"
     ],
-    "titleKo": "사우디 관련 후티 공격 보도 뒤 국제유가 변동",
+    "titleKo": "리야드에 대한 후티 공격 보도 뒤 유가 상승",
     "type": "energy",
-    "regions": [],
+    "regions": [
+     "riyadh"
+    ],
     "regionInferred": false,
     "inferNote": "",
     "claimOnly": false,
@@ -2451,7 +2347,7 @@
      "6f3e4b722ea5",
      "71c23b68a242"
     ],
-    "titleKo": "후티, 사우디 에너지시설·공항 등 공격했다고 주장",
+    "titleKo": "후티, 사우디 에너지 시설 등 여러 곳을 공격했다고 주장",
     "type": "energy",
     "regions": [
      "riyadh",
@@ -2465,27 +2361,24 @@
    },
    {
     "articleIds": [
-     "2f5f46670c9c",
-     "64b7e140202f"
+     "b631e3289956",
+     "8755aae2a0ff"
     ],
-    "titleKo": "후티, 리야드 상업용 타워가 표적이라며 대피 촉구",
-    "type": "security",
-    "regions": [
-     "riyadh"
-    ],
+    "titleKo": "연합군 발표: 후티 발사체가 자잔 지역에 떨어져 당국이 피해를 확인 중",
+    "type": "missile",
+    "regions": [],
     "regionInferred": false,
     "inferNote": "",
-    "claimOnly": true,
+    "claimOnly": false,
     "evacuationOrder": false,
     "occurredAt": null
    },
    {
     "articleIds": [
-     "b631e3289956",
-     "8755aae2a0ff"
+     "6600417660ca"
     ],
-    "titleKo": "후티 발사체, 자잔 지역에 떨어져 당국이 피해 확인",
-    "type": "missile",
+    "titleKo": "사우디 민방위, 재난 대응용 스마트 헬멧과 드론 도입",
+    "type": "security",
     "regions": [],
     "regionInferred": false,
     "inferNote": "",
@@ -2497,7 +2390,7 @@
     "articleIds": [
      "e3c7e4a79c27"
     ],
-    "titleKo": "후티 보건부, 사우디 공습으로 예멘서 12명 사망했다고 발표",
+    "titleKo": "후티 보건부, 예멘에서 사우디 공습으로 12명 사망했다고 밝혀",
     "type": "security",
     "regions": [],
     "regionInferred": false,
@@ -2510,7 +2403,7 @@
     "articleIds": [
      "4b5b61a307fe"
     ],
-    "titleKo": "연합군, 후티의 미사일·무인기 부품 조립 시설 파괴",
+    "titleKo": "연합군, 후티의 미사일·무인기 부품 조립 작업장 파괴",
     "type": "security",
     "regions": [],
     "regionInferred": false,
@@ -2525,8 +2418,8 @@
      "c7ab28cfaa55",
      "72c23c444948"
     ],
-    "titleKo": "연합군, 사우디 남부·서부로 향한 후티 무인기와 순항미사일 요격",
-    "type": "missile",
+    "titleKo": "연합군, 사우디 남부·서부를 향한 후티 무인기와 순항미사일 요격",
+    "type": "drone",
     "regions": [],
     "regionInferred": false,
     "inferNote": "",
@@ -2538,7 +2431,7 @@
     "articleIds": [
      "0e766a2f1174"
     ],
-    "titleKo": "사우디 민방위, 자잔의 위험 경보 해제",
+    "titleKo": "사우디 민방위, 후티 위협 뒤 자잔의 위험 경보 해제",
     "type": "advisory",
     "regions": [],
     "regionInferred": false,
@@ -2549,49 +2442,26 @@
    },
    {
     "articleIds": [
-     "ccbe755ab550"
-    ]
-   },
-   {
-    "articleIds": [
      "e3d4f94d9df9"
     ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "6600417660ca"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "20b0caaa2328"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "3d8cd0abc09f"
-    ],
-    "fromRule": true
-   },
-   {
-    "articleIds": [
-     "4ea23bf08e9e",
-     "bc1621021c16"
-    ],
-    "fromRule": true
+    "titleKo": "예멘과 사우디 등에서 공습 보도",
+    "type": "security",
+    "regions": [],
+    "regionInferred": false,
+    "inferNote": "",
+    "claimOnly": false,
+    "evacuationOrder": false,
+    "occurredAt": null
    }
   ],
   "aiSummaryKo": [
-   "사우디는 이란 미사일 5발을 요격했다고 밝혔어요.",
-   "담맘·자푸라·공항 관련 보도는 없어요.",
-   "국영통신은 리야드 서부 향 무인기 2대 요격을 전했어요.",
-   "후티 운영 매체는 사나 북부 공습 사망자가 11명이라고 보도했어요."
+   "사우디는 알카르지행 이란 미사일 5발을 요격했다고 밝혔어요.",
+   "국영통신은 리야드행 후티 무인기 2대 요격을 전했어요.",
+   "후티 운영 매체는 사나 북쪽 공습 사망 11명을 주장했어요.",
+   "사우디 외교부는 이란 사태의 긴장 완화를 촉구했어요."
   ],
-  "lastAiAt": 1798849232747,
-  "summaryAt": "2027-01-02T02:30:32.749Z",
+  "lastAiAt": 1798858843933,
+  "summaryAt": "2027-01-02T03:00:43.933Z",
   "promptVersion": 4
  }
 }
