@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2027-01-02T00:40:29.517Z",
-  "lastAttemptAt": "2027-01-02T00:40:29.517Z",
+  "status": "partial",
+  "lastSuccessAt": "2027-01-02T00:41:48.814Z",
+  "lastAttemptAt": "2027-01-02T00:41:48.814Z",
   "aiSummary": true,
   "summaryAt": "2027-01-02T00:20:32.747Z",
   "aiError": null,
@@ -21,17 +21,17 @@
    {
     "name": "Reuters",
     "ok": true,
-    "count": 52
+    "count": 47
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 23
+    "count": 24
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 11
+    "count": 10
    },
    {
     "name": "Arab News",
@@ -55,13 +55,15 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -69,38 +71,7 @@
     "count": 62
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-    "date": "2026-12-30",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -568,9 +539,8 @@
    ]
   },
   {
-   "id": "7f6a3c72ff67",
+   "id": "e48ea0931bc3",
    "articleIds": [
-    "22685b96779b",
     "d562fe768ac1",
     "71c23b68a242",
     "6f3e4b722ea5",
@@ -586,7 +556,7 @@
    "sev": "high",
    "status": "claim",
    "directive": null,
-   "title": "후티 “사우디 에너지 시설 3곳 공격…아브하 공항 운항 중단”",
+   "title": "예멘 후티, 사우디 에너지시설 공격 주장…항구 7곳 대피 경고",
    "titleAuto": false,
    "regions": [
     "riyadh",
@@ -595,19 +565,9 @@
    "inferred": false,
    "inferNote": null,
    "occurredAt": null,
-   "collectedAt": "2026-12-30T01:00:47.607Z",
+   "collectedAt": "2026-12-30T01:20:35.505Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "KBS",
-     "cat": "kr",
-     "title": "후티 “사우디 에너지 시설 3곳 공격…아브하 공항 운항 중단”",
-     "titleKo": null,
-     "summary": "후티가 사우디 에너지 시설 3곳을 공격했다고 주장했어요. 아브하 공항 운항이 중단됐다는 내용도 담겼어요.",
-     "reportedAt": "2026-12-30T00:41:00.000Z",
-     "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YSnBjVHFncWRiNEExZTRIZ2Z0Q0ZadkFIU3pQU09hckxBQkdQUXN6NkNSa2YwVG04djJBQjlVMFdPREstcFFDRHVsbE1jR1JfS01RS2trcGEybkE?oc=5"
-    },
     {
      "outlet": "뉴스1",
      "cat": "kr",
@@ -2132,24 +2092,9 @@
     "reportedAt": 1798593114000,
     "assumeSaudi": false,
     "firstSeen": 1798593635505
-   },
-   {
-    "id": "22685b96779b",
-    "feed": "한국 주요 언론",
-    "cat": "kr",
-    "official": false,
-    "lang": "ko",
-    "outlet": "KBS",
-    "title": "후티 “사우디 에너지 시설 3곳 공격…아브하 공항 운항 중단”",
-    "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YSnBjVHFncWRiNEExZTRIZ2Z0Q0ZadkFIU3pQU09hckxBQkdQUXN6NkNSa2YwVG04djJBQjlVMFdPREstcFFDRHVsbE1jR1JfS01RS2trcGEybkE?oc=5",
-    "reportedAt": 1798591260000,
-    "assumeSaudi": false,
-    "firstSeen": 1798592447607
    }
   ],
   "summaries": {
-   "22685b96779b": "후티가 사우디 에너지 시설 3곳을 공격했다고 주장했어요. 아브하 공항 운항이 중단됐다는 내용도 담겼어요.",
    "6f3e4b722ea5": "후티는 사우디의 에너지시설 등 4곳을 공격했으며, 사우디의 공격에 대응한 것이라고 주장해요.",
    "0e766a2f1174": "로이터는 후티의 위협 뒤 자잔 민방위가 위험 경보를 해제했다고 전해요.",
    "71c23b68a242": "후티는 사우디 에너지 시설 공격을 주장하고 홍해 항구들에 경고했어요. 사우디 주도 연합군은 예멘 내 후티의 탄도미사일·드론 작업장을 타격했다고 밝혔어요.",
@@ -2384,8 +2329,7 @@
      "d5a250b19b6c",
      "6f3e4b722ea5",
      "71c23b68a242",
-     "d562fe768ac1",
-     "22685b96779b"
+     "d562fe768ac1"
     ],
     "titleKo": "후티, 사우디 에너지시설·공항 등 공격했다고 주장",
     "type": "energy",
