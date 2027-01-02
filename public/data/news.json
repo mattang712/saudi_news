@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2027-01-02T00:20:32.747Z",
-  "lastAttemptAt": "2027-01-02T00:20:32.747Z",
+  "status": "partial",
+  "lastSuccessAt": "2027-01-02T00:30:51.193Z",
+  "lastAttemptAt": "2027-01-02T00:30:51.193Z",
   "aiSummary": true,
   "summaryAt": "2027-01-02T00:20:32.747Z",
   "aiError": null,
@@ -16,17 +16,17 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 8
+    "count": 9
    },
    {
     "name": "Reuters",
     "ok": true,
-    "count": 52
+    "count": 48
    },
    {
     "name": "AP",
     "ok": true,
-    "count": 18
+    "count": 20
    },
    {
     "name": "AFP",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 82
+    "count": 81
    },
    {
     "name": "Saudi Gazette",
@@ -55,13 +55,15 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -69,38 +71,7 @@
     "count": 63
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-    "date": "2026-12-30",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
   {
@@ -786,6 +757,38 @@
    ]
   },
   {
+   "id": "b6e7f6fea6b1",
+   "articleIds": [
+    "e3d4f94d9df9"
+   ],
+   "type": "security",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "예멘·사우디아라비아 곳곳서 공습 보도… 기타 중동 소식",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-30T20:20:56.005Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "AP",
+     "cat": "wire",
+     "title": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news",
+     "titleKo": "예멘·사우디아라비아 곳곳서 공습 보도… 기타 중동 소식",
+     "summary": "예멘과 사우디 곳곳에서 공습이 보도됐다는 내용을 다뤄요. 다른 중동 지역 소식도 함께 전해요.",
+     "reportedAt": "2026-12-30T22:00:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw?oc=5"
+    }
+   ]
+  },
+  {
    "id": "d9adf78c0148",
    "articleIds": [
     "8755aae2a0ff",
@@ -825,6 +828,38 @@
      "reportedAt": "2026-12-30T17:45:47.000Z",
      "dateOnly": false,
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTVnVmlzMUNHYktYTjV1UlFhb1ZZTWZGNk5BYzAxNjhram9VV2lnOVV0bkQtS3RIb2E2RzhSTU1CV2hvTHpCc2NyQ0pjUWZ6ZWx3R3NMZVlHdDBTbGRzQVhfUG1pUzdrSW4tbXNuQ0JoMGtxeTRjbjdqcVlBLWVaYXc4MEJlRFdmWGZzM2lrUEpfQmRIekR5bkR0M0EyalJ4elBzRXZlcmpVcjlkRFo1d2pTQ0w?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "e46eedb7d18b",
+   "articleIds": [
+    "6600417660ca"
+   ],
+   "type": "drone",
+   "sev": "high",
+   "status": "single",
+   "directive": null,
+   "title": "민방위청, 위험·재난 대응 위해 스마트 헬멧과 팔콘 드론 투입",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2026-12-30T15:40:37.120Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Civil Defense deploys Smart Helmets and Falcon drones to combat hazards and disasters",
+     "titleKo": "민방위청, 위험·재난 대응 위해 스마트 헬멧과 팔콘 드론 투입",
+     "summary": "사우디 내무부가 민방위대에 인공지능 기반 스마트 헬멧과 드론을 도입해 재난 대응 역량을 강화했어요. 이를 통해 비상 상황에서 생명과 재산을 보호하려는 목적이라고 밝혔어요.",
+     "reportedAt": "2026-12-30T14:45:10.000Z",
+     "dateOnly": false,
+     "url": "https://saudigazette.com.sa/article/667333/saudi-arabia/civil-defense-deploys-smart-helmets-and-falcon-drones-to-combat-hazards-and-disasters"
     }
    ]
   },
@@ -2423,6 +2458,18 @@
     "articleIds": [
      "ccbe755ab550"
     ]
+   },
+   {
+    "articleIds": [
+     "e3d4f94d9df9"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "6600417660ca"
+    ],
+    "fromRule": true
    }
   ],
   "aiSummaryKo": [
