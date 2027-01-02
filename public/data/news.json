@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "ok",
-  "lastSuccessAt": "2027-01-02T08:20:25.823Z",
-  "lastAttemptAt": "2027-01-02T08:20:25.823Z",
+  "status": "partial",
+  "lastSuccessAt": "2027-01-02T08:30:40.061Z",
+  "lastAttemptAt": "2027-01-02T08:30:40.061Z",
   "aiSummary": true,
   "summaryAt": "2027-01-02T07:50:26.973Z",
   "aiError": null,
@@ -16,7 +16,7 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 24
+    "count": 23
    },
    {
     "name": "Reuters",
@@ -36,7 +36,7 @@
    {
     "name": "Arab News",
     "ok": true,
-    "count": 103
+    "count": 104
    },
    {
     "name": "Saudi Gazette",
@@ -46,7 +46,7 @@
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 159
+    "count": 156
    },
    {
     "name": "Al Jazeera",
@@ -55,13 +55,15 @@
    },
    {
     "name": "외교부 여행경보",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "외교부 안전공지",
-    "ok": true,
-    "count": 0
+    "ok": false,
+    "count": 0,
+    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -69,40 +71,41 @@
     "count": 63
    }
   ],
-  "mofaLatest": [
-   {
-    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
-    "date": "2026-10-11",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-04-08",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
-    "date": "2026-03-20",
-    "outlet": "외교부 여행경보"
-   },
-   {
-    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
-    "date": "2026-12-30",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
-    "date": "2026-12-27",
-    "outlet": "외교부 안전공지"
-   },
-   {
-    "title": "자잔 항구 부두 피격 관련 신변 유의",
-    "date": "2026-12-21",
-    "outlet": "외교부 안전공지"
-   }
-  ]
+  "mofaLatest": []
  },
  "events": [
+  {
+   "id": "9c0577486e9f",
+   "articleIds": [
+    "f92754163141"
+   ],
+   "type": "missile",
+   "sev": "high",
+   "status": "official",
+   "directive": null,
+   "title": "국방부: 방공망, 이란에서 리야드 지역을 향해 발사된 탄도미사일 2기 요격·파괴",
+   "titleAuto": true,
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2027-01-02T08:30:40.061Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "SPA (사우디 국영통신)",
+     "cat": "local",
+     "title": "Defense Ministry: Air Defenses Intercept, Destroy Two Ballistic Missiles Launched from Iran Toward Riyadh Region",
+     "titleKo": "국방부: 방공망, 이란에서 리야드 지역을 향해 발사된 탄도미사일 2기 요격·파괴",
+     "summary": "",
+     "reportedAt": "2027-01-02T08:28:07.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1RW1lNUZGaVB2LWl4dUlaQ21EMzU2bkxZZ0pncTAtQkJXZGFyYU5rX1VFQm9YXy05N09PQVRwcFZISHFRbWNjWUVB?oc=5"
+    }
+   ]
+  },
   {
    "id": "8aacc95d1c9f",
    "articleIds": [
@@ -1258,9 +1261,8 @@
    ]
   },
   {
-   "id": "69deb3e2aaa8",
+   "id": "14e557c254cf",
    "articleIds": [
-    "72c23c444948",
     "c7ab28cfaa55",
     "294c05578d88"
    ],
@@ -1271,7 +1273,7 @@
    "title": "연합군, 사우디를 겨냥한 후티 무인기와 순항미사일 요격",
    "titleAuto": true,
    "regions": [
-    "riyadh"
+    "all"
    ],
    "inferred": false,
    "inferNote": null,
@@ -1279,16 +1281,6 @@
    "collectedAt": "2026-12-30T08:40:35.511Z",
    "aiNote": "제목과 요약은 AI가 기사 내용만 보고 정리했어요.",
    "sources": [
-    {
-     "outlet": "Saudi Gazette",
-     "cat": "local",
-     "title": "Coalition intercepts two drones and two cruise missiles launched by Houthis",
-     "titleKo": "연합군, 후티가 발사한 드론 2대와 순항미사일 2발 요격",
-     "summary": "연합군은 수요일 아침 후티가 발사한 드론 두 대와 순항미사일 두 발을 요격·파괴했다고 발표했어요.",
-     "reportedAt": "2026-12-30T08:24:11.000Z",
-     "dateOnly": false,
-     "url": "https://saudigazette.com.sa/article/667322/saudi-arabia/coalition-intercepts-two-drones-and-two-cruise-missiles-launched-by-houthis"
-    },
     {
      "outlet": "Asharq Al-Awsat",
      "cat": "local",
@@ -1313,6 +1305,24 @@
   }
  ],
  "timeline": [
+  {
+   "id": "f92754163141",
+   "outlet": "SPA (사우디 국영통신)",
+   "official": true,
+   "claim": false,
+   "type": "missile",
+   "sev": "high",
+   "regions": [
+    "riyadh"
+   ],
+   "inferred": false,
+   "titleKo": "국방부: 방공망, 이란에서 리야드 지역을 향해 발사된 탄도미사일 2기 요격·파괴",
+   "title": "Defense Ministry: Air Defenses Intercept, Destroy Two Ballistic Missiles Launched from Iran Toward Riyadh Region",
+   "summary": "",
+   "reportedAt": "2027-01-02T08:28:07.000Z",
+   "dateOnly": false,
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1RW1lNUZGaVB2LWl4dUlaQ21EMzU2bkxZZ0pncTAtQkJXZGFyYU5rX1VFQm9YXy05N09PQVRwcFZISHFRbWNjWUVB?oc=5"
+  },
   {
    "id": "39f4bf43fd9a",
    "outlet": "Reuters",
@@ -1767,6 +1777,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "f92754163141",
+    "feed": "SPA (사우디 국영통신)",
+    "cat": "local",
+    "official": true,
+    "lang": "en",
+    "outlet": "SPA (사우디 국영통신)",
+    "title": "Defense Ministry: Air Defenses Intercept, Destroy Two Ballistic Missiles Launched from Iran Toward Riyadh Region",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1RW1lNUZGaVB2LWl4dUlaQ21EMzU2bkxZZ0pncTAtQkJXZGFyYU5rX1VFQm9YXy05N09PQVRwcFZISHFRbWNjWUVB?oc=5",
+    "reportedAt": 1798878487000,
+    "assumeSaudi": false,
+    "firstSeen": 1798878640061
+   },
+   {
     "id": "1532deb38199",
     "feed": "AFP",
     "cat": "wire",
@@ -1970,7 +1994,7 @@
     "lang": "en",
     "outlet": "Arab News",
     "title": "Middle East nations deal with missile threats after US and Israel attack Iran",
-    "snippet": "RIYADH: Middle East nations reported explosions and have been dealing with missile threats early on Saturday as the US and Israel escalated a regional conflict with Tehran by launching massive attacks across Iran. Residents heard sounds of explosions in Dubai early Saturday, and authorities said one person had been killed and two injured as debris from an air defense interception fell in Dubai’s N",
+    "snippet": "RIYADH: Middle East nations reported explosions and have been dealing with missile threats early on Saturday as the US and Israel escalated a regional conflict with Tehran by launching massive attacks across Iran. Residents heard sounds of explosions in Dubai early Saturday, and authorities said one person had been killed and 12 others injured as debris from an air defense interception fell in Dub",
     "url": "https://www.arabnews.com/saudi-arabia/middle-east-nations-deal-with-missile-threats-after-us-and-israel-attack-iran-3018543",
     "reportedAt": 1798856321000,
     "assumeSaudi": false,
@@ -2591,27 +2615,12 @@
     "reportedAt": 1798619850000,
     "assumeSaudi": false,
     "firstSeen": 1798620035511
-   },
-   {
-    "id": "72c23c444948",
-    "feed": "Saudi Gazette",
-    "cat": "local",
-    "official": false,
-    "lang": "en",
-    "outlet": "Saudi Gazette",
-    "title": "Coalition intercepts two drones and two cruise missiles launched by Houthis",
-    "snippet": "RIYADH — The Coalition air defenses intercepted and destroyed two drones and two cruise missiles launched by the Houthi terroristmilitia on Wednesday morning. The Coalition to Restore Legitimacy in Yemen spokesperson Maj. Gen. Turki Al-Malki said in separate announcements that the two drones were launched toward the west of the Kingdom. Al-Malki also announced the interception and destruction of t",
-    "url": "https://saudigazette.com.sa/article/667322/saudi-arabia/coalition-intercepts-two-drones-and-two-cruise-missiles-launched-by-houthis",
-    "reportedAt": 1798619051000,
-    "assumeSaudi": false,
-    "firstSeen": 1798621836613
    }
   ],
   "summaries": {
    "c7ab28cfaa55": "연합군은 사우디를 향해 발사된 후티 드론과 미사일을 격추했다고 밝혔고, 보복을 예고했어요.",
    "4b5b61a307fe": "연합군은 후티의 미사일·드론 부품 조립에 쓰이는 작업장을 파괴했다고 밝혔어요. 해당 작업장은 후티의 군사 활동을 지원하는 곳이라고 설명했어요.",
    "294c05578d88": "연합군은 사우디 남부와 서부를 향해 발사된 UAV 두 대를 방공망으로 요격·파괴했다고 발표했어요.",
-   "72c23c444948": "연합군은 수요일 아침 후티가 발사한 드론 두 대와 순항미사일 두 발을 요격·파괴했다고 발표했어요.",
    "6600417660ca": "사우디 내무부가 민방위대에 인공지능 기반 스마트 헬멧과 드론을 도입해 재난 대응 역량을 강화했어요. 이를 통해 비상 상황에서 생명과 재산을 보호하려는 목적이라고 밝혔어요.",
    "e3c7e4a79c27": "후티 보건부는 사우디의 예멘 공습으로 12명이 숨졌다고 밝혔어요.",
    "b631e3289956": "예멘 후티가 발사한 발사체가 사우디 자잔주 알마우심에 떨어졌다고 연합군 대변인이 밝혔어요. 당국은 현장에서 피해 가능성을 살펴보고 있어요.",
@@ -2670,7 +2679,6 @@
   "titlesKo": {
    "c7ab28cfaa55": "연합군, 사우디아라비아를 향해 발사된 후티 드론·미사일 파괴하고 보복 다짐",
    "294c05578d88": "연합군: 방공망, 테러리스트 후티 민병대가 사우디아라비아 남부와 서부를 향해 발사한 무인기 2대 요격·격추",
-   "72c23c444948": "연합군, 후티가 발사한 드론 2대와 순항미사일 2발 요격",
    "4b5b61a307fe": "연합군, 미사일·드론 부품 조립용 후티 작업장 파괴",
    "e3c7e4a79c27": "사우디 공습으로 예멘서 12명 사망, 후티 보건부 밝혀",
    "6600417660ca": "민방위청, 위험·재난 대응 위해 스마트 헬멧과 팔콘 드론 투입",
@@ -2710,7 +2718,8 @@
    "71a3fe11f958": "미국·이스라엘의 대이란 전쟁 속 역내 항공사들, 항공편 일정 조정",
    "06942389a865": "사우디아라비아: 이란에서 알카르즈주를 향해 발사된 탄도미사일 7발 요격·파괴",
    "c0e899dafbde": "미국과 이스라엘의 이란 공격 이후 미사일 위협에 대응하는 중동 국가들",
-   "1532deb38199": "사우디아라비아·바레인·이라크·오만… 미국·이스라엘 공습에 이란 반격. 실시간 보도 확인하세요"
+   "1532deb38199": "사우디아라비아·바레인·이라크·오만… 미국·이스라엘 공습에 이란 반격. 실시간 보도 확인하세요",
+   "f92754163141": "국방부: 방공망, 이란에서 리야드 지역을 향해 발사된 탄도미사일 2기 요격·파괴"
   },
   "aiClusters": [
    {
@@ -3011,8 +3020,7 @@
    {
     "articleIds": [
      "294c05578d88",
-     "c7ab28cfaa55",
-     "72c23c444948"
+     "c7ab28cfaa55"
     ],
     "titleKo": "연합군, 사우디를 겨냥한 후티 무인기와 순항미사일 요격",
     "type": "missile",
@@ -3058,6 +3066,12 @@
    {
     "articleIds": [
      "1532deb38199"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "f92754163141"
     ],
     "fromRule": true
    }
