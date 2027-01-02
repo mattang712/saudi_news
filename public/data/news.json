@@ -1,8 +1,8 @@
 {
  "meta": {
-  "status": "partial",
-  "lastSuccessAt": "2027-01-02T07:00:55.324Z",
-  "lastAttemptAt": "2027-01-02T07:00:55.324Z",
+  "status": "ok",
+  "lastSuccessAt": "2027-01-02T07:10:27.448Z",
+  "lastAttemptAt": "2027-01-02T07:10:27.448Z",
   "aiSummary": true,
   "summaryAt": "2027-01-02T05:30:34.710Z",
   "aiError": null,
@@ -16,7 +16,7 @@
    {
     "name": "한국 주요 언론",
     "ok": true,
-    "count": 22
+    "count": 21
    },
    {
     "name": "Reuters",
@@ -26,45 +26,42 @@
    {
     "name": "AP",
     "ok": true,
-    "count": 20
+    "count": 21
    },
    {
     "name": "AFP",
     "ok": true,
-    "count": 8,
-    "note": "일부 주소 실패: HTTP 429"
+    "count": 13
    },
    {
     "name": "Arab News",
     "ok": true,
-    "count": 101
+    "count": 102
    },
    {
     "name": "Saudi Gazette",
     "ok": true,
-    "count": 48
+    "count": 52
    },
    {
     "name": "Asharq Al-Awsat",
     "ok": true,
-    "count": 165
+    "count": 166
    },
    {
     "name": "Al Jazeera",
     "ok": true,
-    "count": 32
+    "count": 33
    },
    {
     "name": "외교부 여행경보",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "외교부 안전공지",
-    "ok": false,
-    "count": 0,
-    "error": "접속 실패 (https: UND_ERR_CONNECT_TIMEOUT / http: UND_ERR_CONNECT_TIMEOUT)"
+    "ok": true,
+    "count": 0
    },
    {
     "name": "SPA (사우디 국영통신)",
@@ -72,9 +69,72 @@
     "count": 58
    }
   ],
-  "mofaLatest": []
+  "mofaLatest": [
+   {
+    "title": "사우디아라비아 여행경보 상향 조정(3단계 출국권고)",
+    "date": "2026-10-11",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 주베일 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-04-08",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "사우디아라비아 얀부 지역 여행경보 3단계(출국권고)로 상향",
+    "date": "2026-03-20",
+    "outlet": "외교부 여행경보"
+   },
+   {
+    "title": "후티 반군의 얀부, 자잔, 아브하 등지 공격 주장 관련 신변 유의",
+    "date": "2026-12-30",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "젯다 소재 송전시설 피격 관련 신변 유의",
+    "date": "2026-12-27",
+    "outlet": "외교부 안전공지"
+   },
+   {
+    "title": "자잔 항구 부두 피격 관련 신변 유의",
+    "date": "2026-12-21",
+    "outlet": "외교부 안전공지"
+   }
+  ]
  },
  "events": [
+  {
+   "id": "3235cfdb6bfc",
+   "articleIds": [
+    "06caf9b2322e"
+   ],
+   "type": "airport",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "사우디아, 역내 긴장 고조 속 걸프 5개 목적지 항공편 운항 중단",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2027-01-02T07:10:27.448Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "cat": "local",
+     "title": "Saudia suspends flights to five Gulf destinations amid regional escalation",
+     "titleKo": "사우디아, 역내 긴장 고조 속 걸프 5개 목적지 항공편 운항 중단",
+     "summary": "",
+     "reportedAt": "2027-01-02T07:01:00.000Z",
+     "dateOnly": false,
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ3VXRE1hc1lyVlFFS3lMOVJRNERpLWR3R3BXS2d2M2hrd2RHcmpxczQzWVpJRDRoeE1URUR4dEtyOUZKdFYzWEZCaFJMcUdobzZuOEVsaVhEb1BQLWdzNTJNQ2pCa2tWeV9MZDVqR0l6dXh2NFMySGhfMVdrT3FOdmZ1RjVNUWlaamo2Q1ZEVzY2X1gyYWprWkFPTVJEUzhKSl9ZaFZONDFfYkRmVDFXb3lSVWo2Ymw2WVB3R24xTlZPNXlveDYtc0NUcExEQ3NvY1gxZQ?oc=5"
+    }
+   ]
+  },
   {
    "id": "c276883d595a",
    "articleIds": [
@@ -199,7 +259,39 @@
      "summary": "미국의 이란 재공격 뒤 사우디와 UAE, 요르단 등이 피격됐다는 종합 보도예요.",
      "reportedAt": "2027-01-02T05:21:04.000Z",
      "dateOnly": false,
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYWDNqWXM0RmRQZnlIVjlUSGQ4TmpIR2FDVWxxaWJFeWRuVVZKMzdWY3FCSXNVanJ2REJ2bG9hbHRBM0xsVFhyeVAwcGkzZ2JnY0g1OVc2cGI2SlMwenhWcnBSVEVoRW5tczBfTS1vemEybDVzeTFPMNIBeEFVX3lxTFBYWDNqWXM0RmRQZnlIVjlUSGQ4TmpIR2FDVWxxaWJFeWRuVVZKMzdWY3FCSXNVanJ2REJ2bG9hbHRBM0xsVFhyeVAwcGkzZ2JnY0g1OVc2cGI2SlMwenhWcnBSVEVoRW5tczBfTS1vemEybDVzeTFPMA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMOVNLTFZjSjRTM015Y0hHQUl3MWR0eE5XVEdJbkRhVFZXN3h5Vkk4UGhQaWU4TExPaWdfbGVkVlFRenRJdTVkN3VlOUc1eXMwYlF0d1ZIRkd5MV9tVnozVtIBeEFVX3lxTFBYWDNqWXM0RmRQZnlIVjlUSGQ4TmpIR2FDVWxxaWJFeWRuVVZKMzdWY3FCSXNVanJ2REJ2bG9hbHRBM0xsVFhyeVAwcGkzZ2JnY0g1OVc2cGI2SlMwenhWcnBSVEVoRW5tczBfTS1vemEybDVzeTFPMA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "615679d4ab1e",
+   "articleIds": [
+    "71a3fe11f958"
+   ],
+   "type": "airport",
+   "sev": "mid",
+   "status": "single",
+   "directive": null,
+   "title": "미국·이스라엘의 대이란 전쟁 속 역내 항공사들, 항공편 일정 조정",
+   "titleAuto": true,
+   "regions": [
+    "all"
+   ],
+   "inferred": false,
+   "inferNote": null,
+   "occurredAt": null,
+   "collectedAt": "2027-01-02T07:10:27.448Z",
+   "aiNote": null,
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "cat": "local",
+     "title": "Regional airlines adjust flight schedules amid US-Israel war on Iran",
+     "titleKo": "미국·이스라엘의 대이란 전쟁 속 역내 항공사들, 항공편 일정 조정",
+     "summary": "",
+     "reportedAt": "2027-01-02T04:01:19.000Z",
+     "dateOnly": false,
+     "url": "https://www.arabnews.com/middle-east/regional-airlines-adjust-flight-schedules-amid-us-israel-war-on-iran-3018548"
     }
    ]
   },
@@ -1686,6 +1778,20 @@
  "_cache": {
   "articles": [
    {
+    "id": "06caf9b2322e",
+    "feed": "Saudi Gazette",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Saudi Gazette",
+    "title": "Saudia suspends flights to five Gulf destinations amid regional escalation",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ3VXRE1hc1lyVlFFS3lMOVJRNERpLWR3R3BXS2d2M2hrd2RHcmpxczQzWVpJRDRoeE1URUR4dEtyOUZKdFYzWEZCaFJMcUdobzZuOEVsaVhEb1BQLWdzNTJNQ2pCa2tWeV9MZDVqR0l6dXh2NFMySGhfMVdrT3FOdmZ1RjVNUWlaamo2Q1ZEVzY2X1gyYWprWkFPTVJEUzhKSl9ZaFZONDFfYkRmVDFXb3lSVWo2Ymw2WVB3R24xTlZPNXlveDYtc0NUcExEQ3NvY1gxZQ?oc=5",
+    "reportedAt": 1798873260000,
+    "assumeSaudi": false,
+    "firstSeen": 1798873827448
+   },
+   {
     "id": "4fffcd5ff2cf",
     "feed": "Saudi Gazette",
     "cat": "local",
@@ -1736,10 +1842,24 @@
     "outlet": "뉴시스",
     "title": "[美 이란 재공격]사우디·UAE·요르단 등 피격…\"불길엔 국경 없다\"(종합)",
     "snippet": "",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYWDNqWXM0RmRQZnlIVjlUSGQ4TmpIR2FDVWxxaWJFeWRuVVZKMzdWY3FCSXNVanJ2REJ2bG9hbHRBM0xsVFhyeVAwcGkzZ2JnY0g1OVc2cGI2SlMwenhWcnBSVEVoRW5tczBfTS1vemEybDVzeTFPMNIBeEFVX3lxTFBYWDNqWXM0RmRQZnlIVjlUSGQ4TmpIR2FDVWxxaWJFeWRuVVZKMzdWY3FCSXNVanJ2REJ2bG9hbHRBM0xsVFhyeVAwcGkzZ2JnY0g1OVc2cGI2SlMwenhWcnBSVEVoRW5tczBfTS1vemEybDVzeTFPMA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMOVNLTFZjSjRTM015Y0hHQUl3MWR0eE5XVEdJbkRhVFZXN3h5Vkk4UGhQaWU4TExPaWdfbGVkVlFRenRJdTVkN3VlOUc1eXMwYlF0d1ZIRkd5MV9tVnozVtIBeEFVX3lxTFBYWDNqWXM0RmRQZnlIVjlUSGQ4TmpIR2FDVWxxaWJFeWRuVVZKMzdWY3FCSXNVanJ2REJ2bG9hbHRBM0xsVFhyeVAwcGkzZ2JnY0g1OVc2cGI2SlMwenhWcnBSVEVoRW5tczBfTS1vemEybDVzeTFPMA?oc=5",
     "reportedAt": 1798867264000,
     "assumeSaudi": false,
     "firstSeen": 1798867834710
+   },
+   {
+    "id": "71a3fe11f958",
+    "feed": "Arab News",
+    "cat": "local",
+    "official": false,
+    "lang": "en",
+    "outlet": "Arab News",
+    "title": "Regional airlines adjust flight schedules amid US-Israel war on Iran",
+    "snippet": "DUBAI: Saudi Arabian airline Saudia has temporarily suspended flights to Kuwait, Abu Dhabi, Dubai, Bahrain and Doha until 8 a.m. Sunday due to ongoing regional developments. In Dubai, Emirates Airlines have temporarily suspended check-in for flights departing from Dubai following potential threats on Saturday morning. Several arrivals at Dubai International (DXB) were delayed or cancelled, accordi",
+    "url": "https://www.arabnews.com/middle-east/regional-airlines-adjust-flight-schedules-amid-us-israel-war-on-iran-3018548",
+    "reportedAt": 1798862479000,
+    "assumeSaudi": false,
+    "firstSeen": 1798873827448
    },
    {
     "id": "68bdb8b5a671",
@@ -2549,7 +2669,9 @@
    "68bdb8b5a671": "외교부: 사우디아라비아, 알카르즈주에 대한 이란의 노골적이고 무책임한 공격 강력 규탄",
    "28888d8caba1": "사우디아라비아: 이란에서 알카르지주를 향해 발사된 탄도미사일 5발 요격·파괴",
    "39f4bf43fd9a": "사우디아라비아, 이란에서 발사된 미사일 7발 요격했다고 밝혀… 대응할 권리 보유",
-   "4fffcd5ff2cf": "사우디아라비아, 알카르지를 겨냥한 이란 탄도미사일 7기 요격… 대응할 권리 보유"
+   "4fffcd5ff2cf": "사우디아라비아, 알카르지를 겨냥한 이란 탄도미사일 7기 요격… 대응할 권리 보유",
+   "06caf9b2322e": "사우디아, 역내 긴장 고조 속 걸프 5개 목적지 항공편 운항 중단",
+   "71a3fe11f958": "미국·이스라엘의 대이란 전쟁 속 역내 항공사들, 항공편 일정 조정"
   },
   "aiClusters": [
    {
@@ -2896,6 +3018,18 @@
    {
     "articleIds": [
      "4fffcd5ff2cf"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "06caf9b2322e"
+    ],
+    "fromRule": true
+   },
+   {
+    "articleIds": [
+     "71a3fe11f958"
     ],
     "fromRule": true
    }
